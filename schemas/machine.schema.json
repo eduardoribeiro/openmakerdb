@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmakerdb.org/schemas/machine.schema.json",
+  "title": "Machine",
+  "type": "object",
+  "required": ["schema_version", "id", "name", "brand_id", "tech_type", "kinematics", "enclosure", "heated_chamber", "build_volume_mm"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "brand_id": { "$ref": "common.schema.json#/$defs/id" },
+    "tech_type": { "$ref": "common.schema.json#/$defs/techType" },
+    "kinematics": { "enum": ["cartesian", "corexy", "corexz", "delta", "belt", "scara", "gantry", "bed-slinger", "other"] },
+    "enclosure": { "enum": ["none", "partial", "full"] },
+    "heated_chamber": {
+      "type": "object",
+      "required": ["active"],
+      "additionalProperties": false,
+      "properties": {
+        "active": { "type": "boolean" },
+        "max_temp_c": { "type": "number", "minimum": 0, "maximum": 200 }
+      }
+    },
+    "build_volume_mm": {
+      "type": "object",
+      "required": ["x", "y", "z"],
+      "additionalProperties": false,
+      "properties": {
+        "x": { "type": "number", "exclusiveMinimum": 0 },
+        "y": { "type": "number", "exclusiveMinimum": 0 },
+        "z": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_nozzle_temp_c": { "type": "number" },
+        "max_bed_temp_c": { "type": "number" },
+        "max_speed_mm_s": { "type": "number" },
+        "nozzle_diameters_mm": { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0 } }
+      }
+    },
+    "multi_material": {
+      "type": "object",
+      "required": ["units"],
+      "additionalProperties": false,
+      "properties": {
+        "units": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type", "slots"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "type": "string", "description": "e.g. cfs, ams, mmu, toolchanger" },
+              "name": { "type": "string" },
+              "slots": { "type": "integer", "minimum": 1, "maximum": 16 },
+              "max_units": { "type": "integer", "minimum": 1, "description": "How many of this unit can be chained" },
+              "supports_rfid": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "connectivity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "firmware": { "type": "string" },
+        "adapter_hint": { "enum": ["moonraker", "bambu-lan", "octoprint", "prusalink", "other"] }
+      }
+    },
+    "url": { "$ref": "common.schema.json#/$defs/url" }
+  }
+}

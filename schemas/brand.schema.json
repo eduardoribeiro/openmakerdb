@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmakerdb.org/schemas/brand.schema.json",
+  "title": "Brand",
+  "type": "object",
+  "required": ["schema_version", "id", "name"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "website": { "$ref": "common.schema.json#/$defs/url" },
+    "country": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO 3166-1 alpha-2" },
+    "aliases": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+  }
+}

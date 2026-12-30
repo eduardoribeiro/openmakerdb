@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmakerdb.org/schemas/material.schema.json",
+  "title": "Material",
+  "type": "object",
+  "required": ["schema_version", "id", "name", "brand_id", "tech_type", "material_class", "specs", "variants", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "brand_id": { "$ref": "common.schema.json#/$defs/id" },
+    "tech_type": { "$ref": "common.schema.json#/$defs/techType" },
+    "material_class": { "type": "string", "pattern": "^[A-Z0-9][A-Za-z0-9+-]*$", "description": "e.g. PLA, PETG, ABS, ASA, TPU, PA, PC" },
+    "specs": {
+      "type": "object",
+      "description": "Technology-specific properties. FDM keys are typed below; other tech types may add keys.",
+      "properties": {
+        "diameter_mm": { "enum": [1.75, 2.85] },
+        "density_g_cm3": { "type": "number", "exclusiveMinimum": 0 },
+        "nozzle_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
+        "bed_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
+        "drying": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "temp_c": { "type": "number" }, "hours": { "type": "number" } }
+        },
+        "abrasive": { "type": "boolean" },
+        "flags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+      }
+    },
+    "variants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "color_name"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "color_name": { "type": "string" },
+          "color_hex": { "$ref": "common.schema.json#/$defs/hexColor" },
+          "finish": { "enum": ["standard", "matte", "silk", "transparent", "glow", "metallic", "other"] },
+          "net_weight_g": { "type": "number", "exclusiveMinimum": 0 },
+          "gtin": { "type": "string", "pattern": "^[0-9]{8,14}$" },
+          "sku": { "type": "string" }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source", "upstream_id", "license", "last_synced"],
+      "additionalProperties": false,
+      "properties": {
+        "source": { "type": "string", "description": "e.g. seed, manufacturer, community, spoolman-db" },
+        "upstream_id": { "type": ["string", "null"] },
+        "license": { "type": "string", "description": "SPDX identifier or free text" },
+        "last_synced": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}

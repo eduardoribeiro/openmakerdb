@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "esun-pla-plus",
+  "name": "PLA+",
+  "brand_id": "esun",
+  "tech_type": "fdm",
+  "material_class": "PLA",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.24,
+    "nozzle_temp_c": { "min": 205, "max": 225 },
+    "bed_temp_c": { "min": 50, "max": 60 },
+    "drying": { "temp_c": 55, "hours": 6 },
+    "flags": ["toughened"]
+  },
+  "variants": [
+    { "id": "esun-pla-plus-black", "color_name": "Black", "color_hex": "#1A1A1A", "finish": "standard", "net_weight_g": 1000 },
+    { "id": "esun-pla-plus-white", "color_name": "White", "color_hex": "#F2F2F2", "finish": "standard", "net_weight_g": 1000 }
+  ],
+  "provenance": { "source": "seed", "upstream_id": null, "license": "CC0-1.0", "last_synced": "2026-12-30" }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmakerdb.org/schemas/profile.schema.json",
+  "title": "Profile",
+  "type": "object",
+  "required": ["schema_version", "id", "name", "material_id", "settings"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "material_id": { "$ref": "common.schema.json#/$defs/id" },
+    "machine_id": { "$ref": "common.schema.json#/$defs/id" },
+    "machine_match": {
+      "type": "object",
+      "description": "Capability filter; all given fields must match.",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "tech_type": { "$ref": "common.schema.json#/$defs/techType" },
+        "enclosure": { "type": "array", "items": { "enum": ["none", "partial", "full"] }, "minItems": 1 },
+        "heated_chamber": { "type": "boolean" },
+        "kinematics": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "min_build_volume_mm": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "x": { "type": "number" }, "y": { "type": "number" }, "z": { "type": "number" } }
+        }
+      }
+    },
+    "environment": {
+      "type": "object",
+      "description": "Conditions under which the profile applies.",
+      "additionalProperties": false,
+      "properties": {
+        "ambient_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
+        "humidity_pct": { "$ref": "common.schema.json#/$defs/range" },
+        "enclosure_closed": { "type": "boolean" }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "nozzle_temp_c": { "type": "number" },
+        "first_layer_nozzle_temp_c": { "type": "number" },
+        "bed_temp_c": { "type": "number" },
+        "chamber_temp_c": { "type": "number" },
+        "part_fan_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "max_volumetric_speed_mm3_s": { "type": "number", "exclusiveMinimum": 0 },
+        "print_speed_mm_s": { "type": "number", "exclusiveMinimum": 0 },
+        "retraction_mm": { "type": "number", "minimum": 0 },
+        "flow_ratio": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "notes": { "type": "string" }
+  },
+  "oneOf": [
+    { "required": ["machine_id"] },
+    { "required": ["machine_match"] }
+  ]
+}
