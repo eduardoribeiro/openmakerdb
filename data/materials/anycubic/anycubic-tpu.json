@@ -1,0 +1,258 @@
+{
+  "brand_id": "anycubic",
+  "external_ids": {
+    "ofd_path": "anycubic/TPU/tpu",
+    "ofd_uuid": "1774de9f-5fea-4310-8d1e-dcc4cbc20702",
+    "spoolmandb_id": "anycubic/tpu/tpu"
+  },
+  "id": "anycubic-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1774de9f-5fea-4310-8d1e-dcc4cbc20702",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/anycubic/TPU/tpu"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "anycubic/tpu/tpu",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/anycubic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 127,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2357d2c7-52ae-4c62-b419-f0a387c928e4",
+        "spoolmandb_id": "anycubic/tpu/tpu/black"
+      },
+      "hex": "#212721",
+      "id": "anycubic-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9dd77027-0f38-4da1-a682-ce8169d4088e"
+          },
+          "gtin": {
+            "spool": "6974662353092"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af162a3e-cffd-4d1b-99d4-68944071e1f4",
+        "spoolmandb_id": "anycubic/tpu/tpu/blue"
+      },
+      "hex": "#005EB8",
+      "id": "anycubic-tpu-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d306081d-0e4b-4e7c-9bce-5586a27e4f92"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a28fda5-cd34-4d49-9c5d-8d10079e213c",
+        "spoolmandb_id": "anycubic/tpu/tpu/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "anycubic-tpu-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7f06a5d-ff12-4b02-b504-0b349ad29b44"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "anycubic/tpu/tpu/clear"
+      },
+      "id": "anycubic-tpu-clear-2",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "409e4a18-4776-4c7a-b2cb-056b13d34be9",
+        "spoolmandb_id": "anycubic/tpu/tpu/green"
+      },
+      "hex": "#79C000",
+      "id": "anycubic-tpu-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90260ce2-9481-4e78-a3b9-6b4260f2c20f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71057295-087e-4c8f-85ec-126894099458",
+        "spoolmandb_id": "anycubic/tpu/tpu/grey"
+      },
+      "hex": "#63666A",
+      "id": "anycubic-tpu-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6eb43196-daf8-4a36-93aa-561937c1e02d"
+          },
+          "gtin": {
+            "spool": "6974662353108"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "918347e1-38a6-4716-819d-7b2e7835214b",
+        "spoolmandb_id": "anycubic/tpu/tpu/milky-white"
+      },
+      "hex": "#E9E9E7",
+      "id": "anycubic-tpu-milky-white",
+      "name": "Milky White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88d6f567-7bde-45a6-9adf-60972d7f171c"
+          },
+          "gtin": {
+            "spool": "6974662353177"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c634ba61-fdd3-4e29-a9a7-c9992c55db3e",
+        "spoolmandb_id": "anycubic/tpu/tpu/orange"
+      },
+      "hex": "#FF6A13",
+      "id": "anycubic-tpu-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20481991-e1f4-4f2f-90e7-f8f8c8b23dd5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "12765b6b-3ed5-459f-b274-1f33f42f4397",
+        "spoolmandb_id": "anycubic/tpu/tpu/purple"
+      },
+      "hex": "#A438A8",
+      "id": "anycubic-tpu-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a8c3109-853a-49b8-950a-828f50fc00d5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fcb4a1d6-ca49-41f7-9e66-21a8b4aecdd2",
+        "spoolmandb_id": "anycubic/tpu/tpu/red"
+      },
+      "hex": "#D22630",
+      "id": "anycubic-tpu-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eaecc9cf-01be-4ec0-9da3-ac7b340a9770"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    }
+  ]
+}

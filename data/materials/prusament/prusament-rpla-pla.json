@@ -1,0 +1,87 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PLA/rpla",
+    "ofd_uuid": "974f64a9-5744-49b1-a0af-1d32401e5914"
+  },
+  "id": "prusament-rpla-pla",
+  "material_class": "PLA",
+  "name": "rPLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "974f64a9-5744-49b1-a0af-1d32401e5914",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PLA/rpla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ae9b377b-6926-4825-96a3-bd246a891342"
+      },
+      "hex": "#674B42",
+      "id": "prusament-rpla-pla-algae",
+      "name": "Algae",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "593f5de5-30da-425e-8314-abf955ad264e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "375a18c2-a80e-4aac-904c-89b88a24dfa2"
+      },
+      "hex": "#CCC9C0",
+      "id": "prusament-rpla-pla-corn",
+      "name": "Corn",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f589496-e9d7-495d-8eb3-a86710d5df31"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a515b65-63be-40b3-84ce-27756c96f169"
+      },
+      "hex": "#5E4940",
+      "id": "prusament-rpla-pla-wine",
+      "name": "Wine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fb5bcef-6cd6-4071-ab4c-527faf382f43"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

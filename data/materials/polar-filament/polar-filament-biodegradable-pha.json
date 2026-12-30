@@ -1,0 +1,70 @@
+{
+  "brand_id": "polar-filament",
+  "external_ids": {
+    "ofd_path": "polar_filament/PHA/biodegradable_pha",
+    "ofd_uuid": "37f44390-9d74-47cd-97e7-cb35ec3e125d"
+  },
+  "id": "polar-filament-biodegradable-pha",
+  "material_class": "PHA",
+  "name": "Biodegradable Pha",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "37f44390-9d74-47cd-97e7-cb35ec3e125d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polar_filament/PHA/biodegradable_pha"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 0,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "167312fb-8fea-47ea-9f7a-1b0dfc564d1f"
+      },
+      "hex": "#1D1D1D",
+      "id": "polar-filament-biodegradable-pha-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01e20007-9081-44c1-b4a8-15319616ce11"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b2b0413-8209-498f-867e-0f884797d533"
+      },
+      "hex": "#F1E6B2",
+      "id": "polar-filament-biodegradable-pha-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b474ed76-d81f-401c-a9f1-3cf1ce8835f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

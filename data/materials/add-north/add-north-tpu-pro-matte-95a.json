@@ -1,0 +1,111 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/TPU/tpu_pro_matte_95a",
+    "ofd_uuid": "6a7b6a08-ad60-4415-9dc3-14709c9a3fe8"
+  },
+  "id": "add-north-tpu-pro-matte-95a",
+  "material_class": "TPU",
+  "name": "TPU Pro Matte 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6a7b6a08-ad60-4415-9dc3-14709c9a3fe8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/TPU/tpu_pro_matte_95a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 175,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cd2066bd-5218-4662-8906-76ac622da773"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "add-north-tpu-pro-matte-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3bd6ddca-bff9-42ce-9f3a-eaf609ad74be"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d531dd9e-d0be-47dd-9ae8-659c033be55a"
+          },
+          "gtin": {
+            "spool": "7340182903823"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANTM14BLK",
+          "tare_weight_g": 207
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b1695f8-67f3-445b-ae1a-c0744865f430"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "add-north-tpu-pro-matte-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2befc2d3-6bd1-4558-8582-4d84b065838e"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3022c4ee-3e43-4f64-ab97-c3ab7a0b084e"
+          },
+          "gtin": {
+            "spool": "7340182904059"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANTM14WHT",
+          "tare_weight_g": 207
+        }
+      ]
+    }
+  ]
+}

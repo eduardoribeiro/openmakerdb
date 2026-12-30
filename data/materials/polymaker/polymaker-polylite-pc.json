@@ -1,0 +1,84 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PC/polylite_pc",
+    "ofd_uuid": "1d1dfa40-cc0d-42aa-ae05-03a85cac93d4"
+  },
+  "id": "polymaker-polylite-pc",
+  "material_class": "PC",
+  "name": "Polylite PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1d1dfa40-cc0d-42aa-ae05-03a85cac93d4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PC/polylite_pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3e1590b0-d5a8-4430-ac44-795940563d10"
+      },
+      "hex": "#E4E7E5",
+      "id": "polymaker-polylite-pc-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5eb92c02-6e56-409e-9d7a-724d4230e479"
+          },
+          "gtin": {
+            "spool": "6938936710424"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC01001",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "59343284-b198-473b-9664-b7f666f27b15"
+          },
+          "gtin": {
+            "spool": "6938936701910"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "684615c9-8fa1-491c-93ea-d0d48f52a6e2"
+          },
+          "gtin": {
+            "spool": "6938936712688"
+          },
+          "net_weight_g": 3000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

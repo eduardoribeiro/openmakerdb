@@ -1,0 +1,302 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PVB/pvb",
+    "ofd_uuid": "a2c31941-5b46-4176-a6e1-f0c21d67cab2",
+    "spoolmandb_id": "prusament/pvb/pvb"
+  },
+  "id": "prusament-pvb",
+  "material_class": "PVB",
+  "name": "PVB",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a2c31941-5b46-4176-a6e1-f0c21d67cab2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PVB/pvb"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/pvb/pvb",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 193,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0a94ddbf-9622-43cf-a079-865617e8d741"
+      },
+      "hex": "#51CC00",
+      "id": "prusament-pvb-bright-green",
+      "name": "Bright Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f44a3fc6-89d6-4c64-8196-dc3a774877ad"
+          },
+          "gtin": {
+            "spool": "8594173675513"
+          },
+          "net_weight_g": 500
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52c47cac-763f-4516-b632-6425d48226ec",
+        "spoolmandb_id": "prusament/pvb/pvb/bright-green-transparent"
+      },
+      "hex": "#D3DE5F",
+      "id": "prusament-pvb-bright-green-transparent",
+      "name": "Bright Green Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be560a7c-41d7-43d8-a669-18a7c110787e"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc082614-ba2e-4f91-8a4e-5c0d2f5d506b"
+      },
+      "hex": "#2941BD",
+      "id": "prusament-pvb-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50ecb553-a077-4b57-9cfd-8e5546ae8ca4"
+          },
+          "gtin": {
+            "spool": "8594173675506"
+          },
+          "net_weight_g": 500
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78be0328-a2c5-4da2-9efd-74b9b7662c2e",
+        "spoolmandb_id": "prusament/pvb/pvb/dark-blue-transparent"
+      },
+      "hex": "#0061C0",
+      "id": "prusament-pvb-dark-blue-transparent",
+      "name": "Dark Blue Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34cad86f-4cbf-49e6-8e30-2cd0a8a91bbf"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0767db4e-215c-494d-b1d0-a46681493558"
+      },
+      "hex": "#F6FB38",
+      "id": "prusament-pvb-light-yellow",
+      "name": "Light Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b55a2e27-8865-40b5-ba8e-125452f2d9e4"
+          },
+          "gtin": {
+            "spool": "8594173675483"
+          },
+          "net_weight_g": 500
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6524e2d1-024f-4cf3-90be-4521027746ad",
+        "spoolmandb_id": "prusament/pvb/pvb/light-yellow-transparent"
+      },
+      "hex": "#F3DD3B",
+      "id": "prusament-pvb-light-yellow-transparent",
+      "name": "Light Yellow Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e2385b1-77bf-4812-933a-b74947231e93"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a91c9be-cbfc-4ea8-ba23-9fb00a078d6d"
+      },
+      "hex": "#FFFFFF",
+      "id": "prusament-pvb-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c4ae2b0-6cfe-4a95-a830-068989dde8ce"
+          },
+          "gtin": {
+            "spool": "8594173675476"
+          },
+          "net_weight_g": 500
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8af366b2-3a5e-4fee-9175-b08021d881ae",
+        "spoolmandb_id": "prusament/pvb/pvb/natural-transparent"
+      },
+      "hex": "#E3E4DF",
+      "id": "prusament-pvb-natural-transparent",
+      "name": "Natural Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0185c505-4d25-47e2-9095-e5eab24b0b4d"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a82db2b-847c-414b-aa0b-bdb7c4ead5ab"
+      },
+      "hex": "#FF6600",
+      "id": "prusament-pvb-prusa-orange",
+      "name": "Prusa Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bde094e0-1718-402e-871a-e399fa0f5b2f"
+          },
+          "gtin": {
+            "spool": "8594173675490"
+          },
+          "net_weight_g": 500
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d06b8c0-87e2-42fb-9121-de05f3a47e87",
+        "spoolmandb_id": "prusament/pvb/pvb/prusa-orange-transparent"
+      },
+      "hex": "#FD8C13",
+      "id": "prusament-pvb-prusa-orange-transparent",
+      "name": "Prusa Orange Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eda44093-b2ef-482c-a7d0-935d8756b85f"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b12531e7-f62d-4c10-bc11-299e0f1c4160"
+      },
+      "hex": "#7B7B7B",
+      "id": "prusament-pvb-smoky-black",
+      "name": "Smoky Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c565b22-1cc2-49ce-9121-89c136a0d16d"
+          },
+          "gtin": {
+            "spool": "8594173675520"
+          },
+          "net_weight_g": 500
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5dc03969-7d7b-420e-98b1-7b9dbcaefcfa",
+        "spoolmandb_id": "prusament/pvb/pvb/smoky-black-transparent"
+      },
+      "hex": "#BDBFBC",
+      "id": "prusament-pvb-smoky-black-transparent",
+      "name": "Smoky Black Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02276cbd-5d3e-46f7-9741-dab19f982eff"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

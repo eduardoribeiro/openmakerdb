@@ -1,0 +1,54 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/PEBA/rebound_peba_85a",
+    "ofd_uuid": "c32cbd06-b828-46c2-8070-1dfe4d7cd9a8"
+  },
+  "id": "siraya-tech-rebound-peba-85a",
+  "material_class": "PEBA",
+  "name": "Rebound PEBA 85A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c32cbd06-b828-46c2-8070-1dfe4d7cd9a8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/PEBA/rebound_peba_85a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 60
+    },
+    "density_g_cm3": 1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "shore_hardness": "85A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e49107c7-8915-4402-b2ed-907d783e4b6f"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-rebound-peba-85a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afcf2f03-353e-4ac1-8dd6-6afd73eb57fc"
+          },
+          "net_weight_g": 800
+        }
+      ]
+    }
+  ]
+}

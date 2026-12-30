@@ -1,0 +1,105 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PETG/easyprint_petg",
+    "ofd_uuid": "1a1cfe7f-50b1-438a-851a-18940ac10052"
+  },
+  "id": "primacreator-easyprint-petg",
+  "material_class": "PETG",
+  "name": "Easyprint PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1a1cfe7f-50b1-438a-851a-18940ac10052",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PETG/easyprint_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "95806130-3b43-4338-95fd-60b078d6e59b"
+      },
+      "hex": "#000000",
+      "id": "primacreator-easyprint-petg-solid-black",
+      "name": "Solid Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37b248fa-30a5-413a-93ed-7c49d42dab67"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "60e87d6d-626a-402a-b165-61025db386c6"
+      },
+      "hex": "#6A6C6E",
+      "id": "primacreator-easyprint-petg-solid-silver",
+      "name": "Solid Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09db9bb7-9954-4fda-a106-c3d2973c3ffb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41fdc396-ead7-4f9c-94e5-7f045c347358"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-easyprint-petg-solid-white",
+      "name": "Solid White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c155ba9-aa01-4363-8b82-db5ab8bcfcf9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe72021b-335a-41b7-9e4a-a271d2dce4bc"
+      },
+      "hex": "#BB264D",
+      "id": "primacreator-easyprint-petg-transparent-rose",
+      "name": "Transparent Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06a74f2f-40fa-4392-8b02-983c22f1a72a"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

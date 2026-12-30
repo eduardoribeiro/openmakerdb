@@ -1,0 +1,53 @@
+{
+  "brand_id": "zyltech",
+  "external_ids": {
+    "ofd_path": "zyltech/PLA/cf_pla",
+    "ofd_uuid": "d7bc73bf-13f0-4a3e-a2ae-17a2efda3ee7"
+  },
+  "id": "zyltech-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d7bc73bf-13f0-4a3e-a2ae-17a2efda3ee7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/zyltech/PLA/cf_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cffefb85-6b5f-4c87-9c00-74322a9ffcd0"
+      },
+      "hex": "#000000",
+      "id": "zyltech-pla-cf-composite",
+      "name": "Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6199aa0b-6e0a-4a20-98da-d6bf1afd72e2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

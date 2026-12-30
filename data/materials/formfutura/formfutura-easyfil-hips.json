@@ -1,0 +1,362 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/HIPS/easyfil_hips",
+    "ofd_uuid": "6032e631-c4f6-4a87-b7ca-cfcdce5f268b"
+  },
+  "id": "formfutura-easyfil-hips",
+  "material_class": "HIPS",
+  "name": "EasyFil HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6032e631-c4f6-4a87-b7ca-cfcdce5f268b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/HIPS/easyfil_hips"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8002e24b-cf4f-4cd6-8dc1-e07117d80c39"
+      },
+      "hex": "#000000",
+      "id": "formfutura-easyfil-hips-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2a0d1ff2-d2e0-4be8-b7f8-27044165165b"
+          },
+          "gtin": {
+            "spool": "8720574299571"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-285BLCK-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f085d58b-40ad-46cf-8154-f91968cf0c90"
+          },
+          "gtin": {
+            "spool": "8718924471685"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-175BLCK-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "105e6e1e-18ed-446c-a727-fff85660343c"
+          },
+          "gtin": {
+            "spool": "8718924471692"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-285BLCK-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5dde6495-6ba6-4536-9798-22a556c77945"
+          },
+          "gtin": {
+            "spool": "8720629069999"
+          },
+          "net_weight_g": 2000,
+          "sku": "EHPS-175BLCK-02000",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e0f17e4-3e7f-4626-8671-34e5f586e962"
+      },
+      "hex": "#0E21AE",
+      "id": "formfutura-easyfil-hips-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a1a016ed-b2f3-4549-8022-7115e684e7b3"
+          },
+          "gtin": {
+            "spool": "8720574299595"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-285DBLU-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b18c9a7a-f39a-4df7-a4a4-f5c1c70667cc"
+          },
+          "gtin": {
+            "spool": "8718924471746"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-175DBLU-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0925bc28-ba26-4646-bea9-711cd25c6b90"
+          },
+          "gtin": {
+            "spool": "8718924471753"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-285DBLU-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb7daf3a-2358-481b-bdfc-675dec485663"
+      },
+      "hex": "#727376",
+      "id": "formfutura-easyfil-hips-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b41f9933-302a-490c-b4c0-177ac707f190"
+          },
+          "gtin": {
+            "spool": "8720574299601"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-175GREY-00250"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "42da3544-b2f1-4fc3-ba64-df23b73a77e7"
+          },
+          "gtin": {
+            "spool": "8720574299618"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-285GREY-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4afa14b6-99c4-48f4-8e11-35d588b27c56"
+          },
+          "gtin": {
+            "spool": "8718924471708"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-175GREY-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3fadd3fd-def6-4f76-888a-a1c18481a7b9"
+          },
+          "gtin": {
+            "spool": "8718924471715"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-285GREY-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "263a5df7-0868-4d43-afe2-88d1aac6061b"
+      },
+      "hex": "#D9D8DE",
+      "id": "formfutura-easyfil-hips-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d45cfd2e-82ac-4d36-bacc-8d181fe41afc"
+          },
+          "gtin": {
+            "spool": "8720574299632"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-285NTRL-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fc24dcf-a287-4ad8-aae0-2e4b2b58c147"
+          },
+          "gtin": {
+            "spool": "8718924472200"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-175NTRL-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "10973bd4-3ee6-4b17-9f90-b65dc878709e"
+          },
+          "gtin": {
+            "spool": "8718924478981"
+          },
+          "net_weight_g": 2000,
+          "sku": "EHPS-175NTRL-02000",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "237644a8-2f4b-472d-863e-816b8e37549a"
+      },
+      "hex": "#D33D3D",
+      "id": "formfutura-easyfil-hips-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1bba86c9-fcfd-4fac-a580-65bcbbf1c662"
+          },
+          "gtin": {
+            "spool": "8720574299649"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-175REDC-00250"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fa432626-e472-4eb6-8405-75b297a21beb"
+          },
+          "gtin": {
+            "spool": "8720574299656"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-285REDC-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0746b6f7-568d-4140-851c-edf0df46ad4a"
+          },
+          "gtin": {
+            "spool": "8718924471722"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-175REDC-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2ad91550-9b52-46c0-99d2-b6f5b3aef761"
+          },
+          "gtin": {
+            "spool": "8718924471739"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-285REDC-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4327af49-63b2-4540-bae1-2c3c6f4c25f1"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-easyfil-hips-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6bc41c47-6f3f-4d7b-a153-c809d5071f20"
+          },
+          "gtin": {
+            "spool": "8720574299670"
+          },
+          "net_weight_g": 250,
+          "sku": "EHPS-285WHTE-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8ad1ff8-c333-4216-93f3-8597df5171ea"
+          },
+          "gtin": {
+            "spool": "8718924471661"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-175WHTE-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e461d03e-0bd4-48e7-ae7d-e66697194028"
+          },
+          "gtin": {
+            "spool": "8718924471678"
+          },
+          "net_weight_g": 750,
+          "sku": "EHPS-285WHTE-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ff14753-0b31-4fbb-895e-03470f575c7c"
+          },
+          "gtin": {
+            "spool": "8718924478721"
+          },
+          "net_weight_g": 2000,
+          "sku": "EHPS-175WHTE-02000",
+          "tare_weight_g": 600
+        }
+      ]
+    }
+  ]
+}

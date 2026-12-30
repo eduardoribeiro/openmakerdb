@@ -1,0 +1,101 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PETG/polymax_petg",
+    "ofd_uuid": "01db15f7-e2a5-45d6-b0ec-2224b6bc0452"
+  },
+  "id": "polymaker-polymax-petg",
+  "material_class": "PETG",
+  "name": "Polymax PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "01db15f7-e2a5-45d6-b0ec-2224b6bc0452",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PETG/polymax_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "516c920c-36e8-4634-bd34-a64a91cbe48d"
+      },
+      "hex": "#000000",
+      "id": "polymaker-polymax-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f84bd3b7-32ab-4a17-8580-55956fb7df80"
+          },
+          "gtin": {
+            "spool": "6938936710530"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0b9d9442-acc4-4ba8-8170-f0f471cd476f"
+          },
+          "gtin": {
+            "spool": "6938936711759"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c92dabe2-2225-4b09-851a-2df2a00a433a"
+      },
+      "hex": "#FFFFFF",
+      "id": "polymaker-polymax-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d28bb11-579e-49fa-b255-ad6ab84544b0"
+          },
+          "gtin": {
+            "spool": "6938936710547"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cf5df3d5-69cf-4718-8625-f1adf96a70c6"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

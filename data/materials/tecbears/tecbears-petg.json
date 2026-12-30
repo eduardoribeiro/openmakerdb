@@ -1,0 +1,192 @@
+{
+  "brand_id": "tecbears",
+  "external_ids": {
+    "ofd_path": "tecbears/PETG/petg",
+    "ofd_uuid": "dd691433-73b2-4b79-a728-17c68f7e9107",
+    "spoolmandb_id": "tecbears/petg/petg"
+  },
+  "id": "tecbears-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dd691433-73b2-4b79-a728-17c68f7e9107",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tecbears/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tecbears/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tecbears.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 157,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "58b355d2-dd74-4389-a7d7-902ffa46af2a",
+        "spoolmandb_id": "tecbears/petg/petg/black"
+      },
+      "hex": "#010101",
+      "id": "tecbears-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92bbec77-2f3a-449b-b530-ad0e4cde776f"
+          },
+          "net_weight_g": 1000,
+          "sku": "01650627a",
+          "tare_weight_g": 157
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "daa699a1-3648-450e-9a4d-5231649dc872",
+        "spoolmandb_id": "tecbears/petg/petg/blue"
+      },
+      "hex": "#0000FF",
+      "id": "tecbears-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a472b864-f717-4fa2-88e7-2f540a2d3d96"
+          },
+          "net_weight_g": 1000,
+          "sku": "B0FGTTKNHF",
+          "tare_weight_g": 157
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00f380a3-e21b-4ced-a87c-b5321407348f",
+        "spoolmandb_id": "tecbears/petg/petg/grey"
+      },
+      "hex": "#5C5C5C",
+      "id": "tecbears-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6192f23-d4ea-4e8c-b654-7269860e1e0e"
+          },
+          "net_weight_g": 1000,
+          "sku": "B0FGTSNC9S",
+          "tare_weight_g": 157
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1238503-4cb1-45b4-898c-8a818f19f8fe",
+        "spoolmandb_id": "tecbears/petg/petg/orange"
+      },
+      "hex": "#FF8800",
+      "id": "tecbears-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4d949c5-fe09-4794-874b-00c3f805e29c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 157
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b0e0fbe-7f07-4a19-a812-bb850becff7d",
+        "spoolmandb_id": "tecbears/petg/petg/red"
+      },
+      "hex": "#FF0000",
+      "id": "tecbears-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e126f78b-37b3-401b-bf88-4d9ae7b90651"
+          },
+          "net_weight_g": 1000,
+          "sku": "B0CSFTBJ6G",
+          "tare_weight_g": 157
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88ae3779-3195-4347-91b8-b74807b407db",
+        "spoolmandb_id": "tecbears/petg/petg/transparent"
+      },
+      "hex": "#E4E7E5",
+      "id": "tecbears-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7cc4f9b8-cbd7-4ef7-8a69-aec29d84f9c0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 157
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "144350ac-c7b0-424c-80f1-997af09218a3",
+        "spoolmandb_id": "tecbears/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tecbears-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d7c81e8-0bad-43b3-9ed2-e622b7b6c7a1"
+          },
+          "net_weight_g": 1000,
+          "sku": "01150627a",
+          "tare_weight_g": 157
+        }
+      ]
+    }
+  ]
+}

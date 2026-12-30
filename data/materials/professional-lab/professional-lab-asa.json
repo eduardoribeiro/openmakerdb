@@ -1,0 +1,241 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/ASA/asa",
+    "ofd_uuid": "255589c4-b6ce-437d-96c4-47e63e369582",
+    "spoolmandb_id": "professional-lab/asa/asa"
+  },
+  "id": "professional-lab-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "255589c4-b6ce-437d-96c4-47e63e369582",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "chamber_temp_c": {
+      "max": 65,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 85
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4b2f5b4f-d3f2-49ca-b3bf-8ac4439b029f",
+        "spoolmandb_id": "professional-lab/asa/asa/black"
+      },
+      "hex": "#000000",
+      "id": "professional-lab-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f41db9de-7349-47ed-90a3-a58f0041b12c"
+          },
+          "gtin": {
+            "spool": "5903707922222"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P132-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f751a20-5188-4c0e-b556-70512e034f51",
+        "spoolmandb_id": "professional-lab/asa/asa/blue"
+      },
+      "hex": "#0372E9",
+      "id": "professional-lab-asa-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e52a7ddb-f40a-445d-8d5c-2d68781b82e3"
+          },
+          "gtin": {
+            "spool": "5903707922260"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P136-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "019ab879-0dd9-4827-9cbd-fa74ac5ab9ca",
+        "spoolmandb_id": "professional-lab/asa/asa/glass-fiber-black"
+      },
+      "hex": "#050B11",
+      "id": "professional-lab-asa-glass-fiber-black",
+      "name": "glass fiber black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce5f0d04-8625-493b-bacf-8615e235d745"
+          },
+          "gtin": {
+            "spool": "5903707922291"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P139-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd49fd9b-75a8-4f40-aa96-4f69bc7b00e9",
+        "spoolmandb_id": "professional-lab/asa/asa/gray"
+      },
+      "hex": "#9FA9B6",
+      "id": "professional-lab-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "425b4f8c-6818-4034-b253-78756bcba332"
+          },
+          "gtin": {
+            "spool": "5903707922253"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P135-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ea32c6c-e6c6-45b8-bbdb-16911c141bc8",
+        "spoolmandb_id": "professional-lab/asa/asa/green"
+      },
+      "hex": "#0EFF26",
+      "id": "professional-lab-asa-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "322ab873-1807-4d50-94ea-a342f12bc3a5"
+          },
+          "gtin": {
+            "spool": "5903707922277"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P137-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7766e96e-506d-4a03-8360-875a4298da3b",
+        "spoolmandb_id": "professional-lab/asa/asa/red"
+      },
+      "hex": "#FF1942",
+      "id": "professional-lab-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16d79a2b-fbd3-41a8-b75b-4ff0517ca19a"
+          },
+          "gtin": {
+            "spool": "5903707922284"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P138-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d20110a-9cff-4039-bcb7-0a650c33968d",
+        "spoolmandb_id": "professional-lab/asa/asa/silver"
+      },
+      "hex": "#E5ECF1",
+      "id": "professional-lab-asa-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2435db92-948f-4863-b16c-95dab13d0572"
+          },
+          "gtin": {
+            "spool": "5903707922246"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P134-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "541cd51a-8d03-47f4-8fe2-2b760321fbda",
+        "spoolmandb_id": "professional-lab/asa/asa/white"
+      },
+      "hex": "#F5F5F5",
+      "id": "professional-lab-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f88be69d-06c1-41d5-a08d-06f4ba3aea4f"
+          },
+          "gtin": {
+            "spool": "5903707922239"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P133-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

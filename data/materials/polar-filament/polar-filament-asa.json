@@ -1,0 +1,53 @@
+{
+  "brand_id": "polar-filament",
+  "external_ids": {
+    "ofd_path": "polar_filament/ASA/asa",
+    "ofd_uuid": "27866f09-1c1d-49f7-a6bf-c3c953da4b8b"
+  },
+  "id": "polar-filament-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "27866f09-1c1d-49f7-a6bf-c3c953da4b8b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polar_filament/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "856e6a34-0e91-44ca-a3b4-780ca101ecab"
+      },
+      "hex": "#ACB1BA",
+      "id": "polar-filament-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3f772ab-2ff4-4ae9-ba39-0e2a7a5a11a6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

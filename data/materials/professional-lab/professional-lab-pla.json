@@ -1,0 +1,717 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/PLA/pla",
+    "ofd_uuid": "080a992f-19b2-4eeb-8339-81a4e7364018",
+    "spoolmandb_id": "professional-lab/pla/pla"
+  },
+  "id": "professional-lab-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "080a992f-19b2-4eeb-8339-81a4e7364018",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "flags": [
+      "carbon-fiber",
+      "wood-fill"
+    ],
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4e1111e1-ab5e-4f4a-9d7a-ea48c21ef585",
+        "spoolmandb_id": "professional-lab/pla/pla/apple-green"
+      },
+      "hex": "#00F900",
+      "id": "professional-lab-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80001a1d-6403-4e30-ab8d-9e213017ab02"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7cddf4b-5364-414b-92cd-eca477128895",
+        "spoolmandb_id": "professional-lab/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "professional-lab-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5c61ed1-9452-4074-a665-0b3ab7f321a7"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8b03dc4-5368-43c4-a217-01cc905a5650",
+        "spoolmandb_id": "professional-lab/pla/pla/blue"
+      },
+      "hex": "#3A88FE",
+      "id": "professional-lab-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "623cefa4-b368-4f7f-80a6-f36ea51039b6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbe70bdc-b69d-4acc-afdb-b98069f43fa0",
+        "spoolmandb_id": "professional-lab/pla/pla/brown"
+      },
+      "hex": "#AA7942",
+      "id": "professional-lab-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "854475c9-3562-40f9-bbc0-b138358feeab"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f13a3b4-7db5-465f-b109-5c4b847cbe0f",
+        "spoolmandb_id": "professional-lab/pla/pla/chocolate"
+      },
+      "hex": "#831100",
+      "id": "professional-lab-pla-chocolate",
+      "name": "Chocolate",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a73c296c-d004-42f8-b4e6-c53b2b7288ae"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a14dced7-467f-417b-8ef4-848004713e28",
+        "spoolmandb_id": "professional-lab/pla/pla/claret"
+      },
+      "hex": "#7F1734",
+      "id": "professional-lab-pla-claret",
+      "name": "Claret",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26722b02-a5c3-4bc9-99e4-a5419432a4a8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fef32acd-73e9-4fb0-93a8-91bc895d4d18",
+        "spoolmandb_id": "professional-lab/pla/pla/cyan"
+      },
+      "hex": "#00FDFF",
+      "id": "professional-lab-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da75f0a3-8fcb-42e3-921a-83d557bd95b4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "59294f06-69e0-4a87-b0fd-442b451ae9cf",
+        "spoolmandb_id": "professional-lab/pla/pla/gradient"
+      },
+      "hex": "#00C7FC",
+      "id": "professional-lab-pla-gradient",
+      "multi_color_hexes": [
+        "#00C7FC",
+        "#96D35F",
+        "#FFFC41",
+        "#FFAA00"
+      ],
+      "name": "Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9570e611-ba75-4484-80a4-84efeb1beabb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d299a18c-7f23-4974-9fae-7e3d4b5a3bd6",
+        "spoolmandb_id": "professional-lab/pla/pla/grass-green"
+      },
+      "hex": "#B1DD8C",
+      "id": "professional-lab-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "524b1db6-7799-41ed-b0f3-c17de3d020fb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f5d5f224-cb88-481b-a1ed-4eee680461ad",
+        "spoolmandb_id": "professional-lab/pla/pla/gray"
+      },
+      "hex": "#AAAAAA",
+      "id": "professional-lab-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "489d2210-d589-40e7-b0c4-93f30ba6205d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af340626-c30e-4933-8a6a-af1c7f3e4f7e",
+        "spoolmandb_id": "professional-lab/pla/pla/green"
+      },
+      "hex": "#669C35",
+      "id": "professional-lab-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04c5053d-ae90-4dfa-a240-9cb7e04d5da4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e5e8103-b51a-41e7-af5b-42aa8e9781a1",
+        "spoolmandb_id": "professional-lab/pla/pla/light-brown"
+      },
+      "hex": "#AA7942",
+      "id": "professional-lab-pla-light-brown",
+      "name": "Light brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7008a241-b04c-4939-af88-0e9ac32269f6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7cdc69a-76b6-4ed7-8fd7-6c22ffb339ba",
+        "spoolmandb_id": "professional-lab/pla/pla/magenta"
+      },
+      "hex": "#FF40FF",
+      "id": "professional-lab-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea6bc525-0dca-4ca8-ae36-ef296d96ac39"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "professional-lab/pla/pla/marble"
+      },
+      "hex": "#D6D6D6",
+      "id": "professional-lab-pla-marble",
+      "name": "Marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f085274-fc7c-4410-a0a8-2738765cf45f",
+        "spoolmandb_id": "professional-lab/pla/pla/navy-blue"
+      },
+      "hex": "#000080",
+      "id": "professional-lab-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fac5d96-4cd6-4f39-a3ca-d32178b485cb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1373b495-67e4-43c2-b27a-d935c0a6967a",
+        "spoolmandb_id": "professional-lab/pla/pla/new-pink"
+      },
+      "hex": "#F9D3E0",
+      "id": "professional-lab-pla-new-pink",
+      "name": "New Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8ac4bf4-f137-4dcc-84c7-efcd3c61239a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4433dd9d-5d50-43a5-8676-13229b3b5382",
+        "spoolmandb_id": "professional-lab/pla/pla/olive-green"
+      },
+      "hex": "#6F7608",
+      "id": "professional-lab-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba4c777a-0105-4975-a0e3-15202d0c57fc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28bb2b91-c938-4435-be2a-f0485cb35901",
+        "spoolmandb_id": "professional-lab/pla/pla/orange"
+      },
+      "hex": "#FFB43F",
+      "id": "professional-lab-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b30a32d9-c5f7-4348-89ac-b93e4cf4fb7e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8aea6b5d-f4d0-49db-bb47-1547c18b6969"
+      },
+      "hex": "#AEC6E8",
+      "id": "professional-lab-pla-pastel-blue",
+      "name": "Pastel blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1937d3b-58f4-4a0b-a058-5753d972d0e3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7df64edd-dc01-40e1-82fa-e3e8f171edc3",
+        "spoolmandb_id": "professional-lab/pla/pla/plum"
+      },
+      "hex": "#8E4585",
+      "id": "professional-lab-pla-plum",
+      "name": "Plum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ef1017e-b037-4827-b8d3-bbca16612130"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0174571-d85a-4ff0-89ea-a82d452b19b3",
+        "spoolmandb_id": "professional-lab/pla/pla/purple"
+      },
+      "hex": "#9929BD",
+      "id": "professional-lab-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88ab3f0f-5698-4fdb-b98e-22b46ceb6f60"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8da26ce9-15a7-4e1e-a511-164898b493f2",
+        "spoolmandb_id": "professional-lab/pla/pla/raspberry"
+      },
+      "hex": "#C72C48",
+      "id": "professional-lab-pla-raspberry",
+      "name": "Raspberry",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f43b99e3-6fc3-4cdd-95d9-5ac3b1d54cf4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f7ea6fa-e1f8-40a7-b44b-b6c79060c5cc",
+        "spoolmandb_id": "professional-lab/pla/pla/red"
+      },
+      "hex": "#FF2600",
+      "id": "professional-lab-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f458f167-a0ea-4ea8-b640-3c77ddbe6046"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "professional-lab/pla/pla/sand-gold"
+      },
+      "hex": "#C4BC00",
+      "id": "professional-lab-pla-sand-gold",
+      "name": "Sand Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fbbedca7-cc2c-4f32-bc73-47367e64f9a6",
+        "spoolmandb_id": "professional-lab/pla/pla/silver"
+      },
+      "hex": "#C0C0C0",
+      "id": "professional-lab-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef484d16-4a90-435a-87a3-95b135308287"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06b7c513-acc5-4784-83a1-eb1118dcc4f8",
+        "spoolmandb_id": "professional-lab/pla/pla/skin"
+      },
+      "hex": "#F2C9AC",
+      "id": "professional-lab-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a57829be-7b89-4aa7-9ba9-58e0a3a6459f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a95a0bcc-ceb2-40c6-a66c-65d071e78dd7",
+        "spoolmandb_id": "professional-lab/pla/pla/transparent"
+      },
+      "hex": "#FFFFFF",
+      "id": "professional-lab-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5381eadd-6c3f-46d7-862e-e77c5d2a28be"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e8b00dc-aaef-499d-97d7-ca78dba248cc",
+        "spoolmandb_id": "professional-lab/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "professional-lab-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7caf6074-e0ec-4853-8e49-bd5aefba1e45"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "professional-lab/pla/pla/wood"
+      },
+      "hex": "#B1874F",
+      "id": "professional-lab-pla-wood",
+      "name": "Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "429b824e-476d-477c-80c9-4c5031f75432",
+        "spoolmandb_id": "professional-lab/pla/pla/yellow"
+      },
+      "hex": "#F5EC00",
+      "id": "professional-lab-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3545f2e-d28f-40c5-8517-55003c92d236"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

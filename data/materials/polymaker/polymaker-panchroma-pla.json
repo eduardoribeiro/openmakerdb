@@ -1,0 +1,120 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PLA/panchroma_pla",
+    "ofd_uuid": "313db3d1-c74a-42ef-9219-1b1f3635dc6b"
+  },
+  "id": "polymaker-panchroma-pla",
+  "material_class": "PLA",
+  "name": "Panchroma PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "313db3d1-c74a-42ef-9219-1b1f3635dc6b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PLA/panchroma_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.32,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "440a3006-c26f-4c02-813b-624ba94cc6fb"
+      },
+      "hex": "#D0DF00",
+      "id": "polymaker-panchroma-pla-army-light-green",
+      "name": "Army Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd929f0b-a48d-4b78-b8ad-dba44bd0dbb4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "024b32b9-5224-43be-b3a0-be5ba7152e81"
+      },
+      "id": "polymaker-panchroma-pla-dual-special-yin-yang",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#C3CCD5"
+      ],
+      "name": "Dual Special Yin Yang",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e011cf47-e8e7-4f1e-81df-90ec5459d1ee"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "72918946-267f-42cf-ae00-0edd759aa9c3"
+      },
+      "hex": "#FFC946",
+      "id": "polymaker-panchroma-pla-satin",
+      "name": "Satin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2eeb6bfc-4f3c-493e-80a8-f05b2e6c6faf"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "032ec470-abc0-455b-84c0-0fd645de4b09"
+      },
+      "id": "polymaker-panchroma-pla-uv-shift-natural-to-orange",
+      "multi_color_hexes": [
+        "#F6A25C",
+        "#F2EFE9"
+      ],
+      "name": "Uv Shift Natural To Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61314445-ed5e-4525-9ae0-ee4cc42ad6f6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

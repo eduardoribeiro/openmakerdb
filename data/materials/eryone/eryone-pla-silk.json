@@ -1,0 +1,969 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PLA/pla_silk",
+    "ofd_uuid": "5180a63f-0f85-451a-abd1-c6ec4e96bfc0",
+    "spoolmandb_id": "eryone/silk/pla"
+  },
+  "id": "eryone-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5180a63f-0f85-451a-abd1-c6ec4e96bfc0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PLA/pla_silk"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "eryone/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/eryone.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 55
+    },
+    "density_g_cm3": 1.32,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 187,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "43abe04c-b3bc-452c-acb8-4fc54400a564"
+      },
+      "finish": "silk",
+      "hex": "#362E7C",
+      "id": "eryone-pla-silk-black-and-blue-and-purple",
+      "name": "Black&Blue&Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38dd4cfa-4873-498f-b83b-b93611b5beb2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20ff9aee-be95-406a-b527-7121d38cee60"
+      },
+      "finish": "silk",
+      "hex": "#C5C1A5",
+      "id": "eryone-pla-silk-black-and-dark-gold",
+      "name": "Black & Dark Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c905706-baa2-4126-a6cf-1d4580a341da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22ce0e9f-d050-4349-af52-fa06a6bd514d"
+      },
+      "finish": "silk",
+      "hex": "#063B46",
+      "id": "eryone-pla-silk-black-and-dark-green",
+      "name": "Black & dark green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2bbaa43f-f868-4d92-b9e2-03cca634eb6b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87a38a8c-f304-4172-aef2-16ea9943025e",
+        "spoolmandb_id": "eryone/silk/pla/black-and-gold-and-purple"
+      },
+      "finish": "silk",
+      "hex": "#80550F",
+      "id": "eryone-pla-silk-black-and-gold-and-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#D5983E",
+        "#5B3378"
+      ],
+      "name": "Black&Gold&Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b656a59c-5290-443b-8a90-c42c65ac8a7c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c27e20df-c019-4c11-87fd-3e6344aea3dd"
+      },
+      "finish": "silk",
+      "hex": "#4E2971",
+      "id": "eryone-pla-silk-black-and-purple",
+      "name": "Black&Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16e4f628-0b53-4232-85fa-4e3d35f6172c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4997809d-b3da-4295-91c3-d0e629001021"
+      },
+      "finish": "silk",
+      "hex": "#522E38",
+      "id": "eryone-pla-silk-black-and-red",
+      "name": "Black&Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc37b8d4-b43f-4b36-899e-0c6e327638de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd7e0a62-bd35-4bf8-8e9d-d5d642024913"
+      },
+      "finish": "silk",
+      "hex": "#963801",
+      "id": "eryone-pla-silk-black-and-red-and-gold",
+      "name": "Black & Red & Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6def84ed-aea3-4523-b661-f454c764efc6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6fe0e7bc-d0a3-491c-b7eb-50b6c5931f2a"
+      },
+      "finish": "silk",
+      "hex": "#50254D",
+      "id": "eryone-pla-silk-black-and-rose",
+      "name": "Black & Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cb703a5-2765-4bcc-a319-8f7389e0ea88"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "eryone/silk/pla/black-and-rose-red"
+      },
+      "id": "eryone-pla-silk-black-and-rose-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#C21E56"
+      ],
+      "name": "Black & Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1689f8e7-2077-4eb0-a147-e3ae2b902dc9"
+      },
+      "finish": "silk",
+      "hex": "#52DCFF",
+      "id": "eryone-pla-silk-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1c17b32-80b3-47c8-9bc3-4adcba4301ae"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c29cd742-a433-43d2-9eea-5ceaa52afc9a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b791864-dce0-485a-ad6a-34149b36dc5f"
+      },
+      "finish": "silk",
+      "hex": "#2BA7A2",
+      "id": "eryone-pla-silk-blue-and-green",
+      "name": "Blue&Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1808a1a5-5832-4f23-a329-d2f31c6a2044"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33c34c48-5b9e-44db-8b3a-0343e4fe9c6d"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8f73b73-578c-4f03-9eee-7eb6eba9a1de"
+      },
+      "finish": "silk",
+      "hex": "#1837BA",
+      "id": "eryone-pla-silk-blue-and-purple",
+      "name": "Blue & Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14393f44-fdb3-45d0-9da6-4ac1e5d8144b"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88332334-db96-4f86-8fc3-f38a1f33d587"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "abd70c42-c21e-48f5-991a-b93ff3545978"
+      },
+      "finish": "silk",
+      "hex": "#00848E",
+      "id": "eryone-pla-silk-blue-green-and-orange",
+      "name": "Blue green & Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a84eb69e-d2fb-4c15-870a-f6242a929c8f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66317a8e-f1c8-4208-9d25-1aceba90983a",
+        "spoolmandb_id": "eryone/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#DA7A6F",
+      "id": "eryone-pla-silk-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "401c8511-16b3-4491-98a4-eea3e2fb5658"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70361236-da00-4d26-881b-3ca09ef5231f"
+      },
+      "finish": "silk",
+      "hex": "#A0C6BB",
+      "id": "eryone-pla-silk-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79829f72-7edd-4bba-ab7d-38d8c87852be"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9386687e-c364-4306-bbbc-a3132a183c82"
+      },
+      "finish": "silk",
+      "hex": "#5A825E",
+      "id": "eryone-pla-silk-dark-green-and-midnight-blue-and-black",
+      "name": "Dark Green & Midnight Blue & Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "106894d7-dbd6-418e-b6bf-246ad4d281cc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bca1a015-2c63-48e2-a431-af281c92ede9"
+      },
+      "finish": "silk",
+      "hex": "#BA5B7D",
+      "id": "eryone-pla-silk-dark-green-and-purple-and-yellow",
+      "name": "Dark green&Purple&Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca0501e1-c264-4ebc-831d-7c2f205536a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f167144-9b78-43c9-8dbe-6afda69b203f",
+        "spoolmandb_id": "eryone/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#F29F43",
+      "id": "eryone-pla-silk-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91b21e93-c6c2-4bf5-9ef8-91c3319c14fb"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fabc16d5-d630-42d8-af5b-864c5369090f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65863378-f590-490f-bfcb-f92e0cbc7c6a"
+      },
+      "finish": "silk",
+      "hex": "#00ABD2",
+      "id": "eryone-pla-silk-gold-and-blue",
+      "name": "Gold & Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a33adf86-1313-4e8c-817f-7e0865a09619"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a3317f5-4dd3-4178-a7ed-5bcb8c32b15c"
+      },
+      "finish": "silk",
+      "hex": "#00479E",
+      "id": "eryone-pla-silk-gold-and-blue-and-purple",
+      "name": "Gold&Blue&Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "518fe2b8-2ac8-44aa-a41a-d21eb4dca62a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f14658ec-91d3-467f-8298-f37f6448926f"
+      },
+      "finish": "silk",
+      "hex": "#CF7C41",
+      "id": "eryone-pla-silk-gold-and-copper",
+      "name": "Gold&Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d273b43b-3044-4889-bb31-142579b73dff"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2238636-6572-4a7c-a212-78273681dce1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ca77937-0cfc-4dd3-9b4f-4c33bf5bfbcc"
+      },
+      "finish": "silk",
+      "hex": "#AA821A",
+      "id": "eryone-pla-silk-gold-and-green-and-purple",
+      "name": "Gold&Green&Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b78d747-af58-40e6-bc40-54d0718eee5c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9d7735b-bd53-459c-bc41-56aad39dd741"
+      },
+      "finish": "silk",
+      "hex": "#A73E51",
+      "id": "eryone-pla-silk-gold-and-purple",
+      "name": "Gold&Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6443aab8-846b-410f-8dfc-94e8eefe084a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "843d9dd2-3a95-48a3-872b-6772296be9f1"
+      },
+      "finish": "silk",
+      "hex": "#B09A6A",
+      "id": "eryone-pla-silk-gold-and-silver",
+      "name": "Gold&Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09a59de4-058a-4326-878f-0daafcddddba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "edf1e25d-7b63-4519-bad0-a40bde3a034b"
+      },
+      "finish": "silk",
+      "hex": "#FDDAB6",
+      "id": "eryone-pla-silk-gold-and-silver-and-copper",
+      "name": "GOLD&SILVER&COPPER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69215677-5c0c-4a01-909e-7cf3f088a701"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "187a1e4c-47e1-4590-b5b0-d376322ace98"
+      },
+      "finish": "silk",
+      "hex": "#90F6EA",
+      "id": "eryone-pla-silk-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49c8aebe-0550-464b-8cb6-d5dae1a7acac"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ce42257-a866-45fc-9fd8-2c65f7c20008"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2767dd1b-d49a-4908-8071-f635b9eb429b"
+      },
+      "finish": "silk",
+      "hex": "#193F79",
+      "id": "eryone-pla-silk-midnight-blue-and-black",
+      "name": "Midnight Blue & Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b006f8e-244f-4b0e-858a-39563f4b5060"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e6b708b-9dd6-4d40-9621-052a9f6aec7d"
+      },
+      "finish": "silk",
+      "hex": "#242C79",
+      "id": "eryone-pla-silk-midnight-blue-and-silver",
+      "name": "Midnight Blue & Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b70e9cb1-fe26-4415-ba18-82205e86bbab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3f4d38a-0174-4831-8560-bb4bdd9cb6da"
+      },
+      "finish": "silk",
+      "hex": "#9189AB",
+      "id": "eryone-pla-silk-orange-and-blue",
+      "name": "Orange & Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b01d5cd4-8cd3-4a66-b973-5c4b8a42bca7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "841956d1-bd56-45a9-b030-f31f82e7cd25"
+      },
+      "finish": "silk",
+      "hex": "#FFFF72",
+      "id": "eryone-pla-silk-orange-and-blue-and-green",
+      "name": "ORANGE&BLUE&GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae4aeb0c-7cbc-4a68-9fb9-7ea2bc795873"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61f74015-6ebf-41be-b6d8-ed5715578285"
+      },
+      "finish": "silk",
+      "hex": "#FFCDD9",
+      "id": "eryone-pla-silk-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38e501a2-0f87-49f8-af11-19ae2ecbbc90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd15af24-ec3b-4a73-af28-3bef60a5cff4"
+      },
+      "finish": "silk",
+      "hex": "#0D5C3F",
+      "id": "eryone-pla-silk-purple-and-green",
+      "name": "Purple & Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b3be8ed-d54c-497e-8f00-e6e4133cd528"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e6de103-0aec-4448-a759-9cc7b539bc9c"
+      },
+      "finish": "silk",
+      "hex": "#862EA7",
+      "id": "eryone-pla-silk-purple-and-orange",
+      "name": "Purple & Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d22d8be7-6f56-487d-9cd4-2a02235dab71"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ebcb4c70-44c4-4973-9eec-7254ce01718e"
+      },
+      "finish": "silk",
+      "hex": "#FFB9FF",
+      "id": "eryone-pla-silk-purple-and-teal-and-burnt-orange",
+      "name": "Purple & Teal & Burnt Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "154c2d94-7124-4ba0-baf2-10c22dd9f4fc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6dfdc93a-1ab1-4089-99cd-67b1bb3d8312"
+      },
+      "finish": "silk",
+      "hex": "#7E74B0",
+      "id": "eryone-pla-silk-red-and-blue",
+      "name": "Red&Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4127d65c-dfcc-4615-84ea-0cee2db8d95e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ea119f6-94c9-46cb-b7ac-2cff6ddf6c80"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe3478ce-2e57-4d29-a73c-f1004e342457"
+      },
+      "finish": "silk",
+      "hex": "#1AD7CC",
+      "id": "eryone-pla-silk-red-and-blue-and-green",
+      "name": "Red&Blue&Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ae69ef3-111c-48af-a726-cca8afd390c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6cb20c9-0733-4c8a-a0f9-97a38b666616"
+      },
+      "finish": "silk",
+      "hex": "#FE7D7B",
+      "id": "eryone-pla-silk-red-and-gold",
+      "name": "Red&Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee9b332e-0df7-4b1d-8a7c-854d4a2c37cf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0de32f7f-550d-46bf-910c-f38b4c674b6e"
+      },
+      "finish": "silk",
+      "hex": "#D5C2C8",
+      "id": "eryone-pla-silk-red-and-gold-and-blue",
+      "name": "Red&Gold&Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75630281-1b1d-4c70-8e31-906293e54675"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f11fc958-101c-4b0b-a84a-d5df6d601940"
+      },
+      "finish": "silk",
+      "hex": "#F9A799",
+      "id": "eryone-pla-silk-red-and-gold-and-purple",
+      "name": "Red&Gold&Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6e89ce6-a069-4cad-a4e1-83c12df09df7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5175af8-97c7-4cbf-a520-65f5c337a03d"
+      },
+      "finish": "silk",
+      "hex": "#494922",
+      "id": "eryone-pla-silk-red-and-green",
+      "name": "Red&Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f1b4cec-09ad-461e-b266-253c23cf08d2"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c2e7a5d-5204-4c22-a483-3e65963bbe0b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe35ea8b-12ff-4377-9027-4db981596f2e"
+      },
+      "finish": "silk",
+      "hex": "#F3DABE",
+      "id": "eryone-pla-silk-red-and-purple-and-green",
+      "name": "Red&Purple&Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75cbeb77-3a3f-480a-86e7-f5e6a5c5d676"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a163a57d-3d51-4c98-a1f1-c966b34703dc"
+      },
+      "finish": "silk",
+      "hex": "#F5AAF1",
+      "id": "eryone-pla-silk-red-and-yellow-and-blue",
+      "name": "Red&Yellow&Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e0a04ea-cf25-417f-8c89-7af21c3c12cc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "033fc7d6-2b33-4cf6-bc00-bc7917a1f378"
+      },
+      "finish": "silk",
+      "hex": "#543269",
+      "id": "eryone-pla-silk-rose-red-and-light-blue",
+      "name": "Rose Red & Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97ab9e78-ba66-44b8-8dd1-a30ef8300ef2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "858ebad9-da9c-4283-baff-0af14fa5d840"
+      },
+      "finish": "silk",
+      "hex": "#F2B7A7",
+      "id": "eryone-pla-silk-sapphire-green-and-orange-red-and-gold",
+      "name": "Sapphire green & Orange red & Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a467b134-c990-4d84-a475-16c1bfdab637"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "324db8d6-0819-4582-9be5-e0784be0a9d1"
+      },
+      "finish": "silk",
+      "hex": "#B6BEC7",
+      "id": "eryone-pla-silk-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93f10dd3-984f-4f0b-aeb4-36ab931a66d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3c9b53bd-43cb-492b-9da3-61999752f6a3"
+      },
+      "finish": "silk",
+      "hex": "#F0F0EE",
+      "id": "eryone-pla-silk-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "05f91530-e3d2-41a2-882f-dbf901fe37a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e352fc41-2b19-451a-a461-32ab48294df4"
+      },
+      "finish": "silk",
+      "hex": "#74B73C",
+      "id": "eryone-pla-silk-yellow-and-green",
+      "name": "Yellow&Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fb4a5f4-1299-4b56-b174-7972ff19abf5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

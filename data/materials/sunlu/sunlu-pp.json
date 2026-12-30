@@ -1,0 +1,126 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PP/pp",
+    "ofd_uuid": "08d87965-7e79-4a4a-85e3-6890c634f478"
+  },
+  "id": "sunlu-pp",
+  "material_class": "PP",
+  "name": "PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "08d87965-7e79-4a4a-85e3-6890c634f478",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PP/pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "df3fc6a7-e4b4-491f-98ea-656000522465"
+      },
+      "hex": "#FFFFFF",
+      "id": "sunlu-pp-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab59c13f-5ff6-4933-8ddd-9001d95c270c"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e049ccd4-9a9e-46ee-9eb6-05fded926d81"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1762f955-2066-41e9-84db-ecf932ac07b8"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0212b4bd-055f-4949-87a2-e476866c3b76"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9855d7dd-88f8-454c-9ff9-4adb34af12a6"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b399b600-9275-4808-be61-d7a84f1028e7"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "206ee3c3-f50b-449f-ab70-e632b2b32761"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4adbb938-5a72-4d63-bf40-63ffa740c8a3"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eaaa518a-f3f4-4a07-a9a8-45ee545bd5cb"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7724196e-99b0-45ee-a3c6-2bbeccf5cac2"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "787e87d7-c5e9-4bd9-b204-b9fe0c475340"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "brand_id": "nobufil",
+  "external_ids": {
+    "ofd_path": "nobufil/ABS/glow_abs",
+    "ofd_uuid": "a5edc3e9-4cf4-4ca1-a028-3344740a7ab8"
+  },
+  "id": "nobufil-glow-abs",
+  "material_class": "ABS",
+  "name": "Glow ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a5edc3e9-4cf4-4ca1-a028-3344740a7ab8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/nobufil/ABS/glow_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ba750231-1a55-4416-a3b0-df2f8bd35450"
+      },
+      "glow": true,
+      "id": "nobufil-glow-abs-blue",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#0099E6"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "569dbc1c-efd1-4f82-b824-dab3b675a227"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "757cca3a-9302-4ad4-81a7-e773f83be65b"
+      },
+      "glow": true,
+      "id": "nobufil-glow-abs-green",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#62E480"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28264c54-729f-4744-bda8-c9328ce0332d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PC/pc",
+    "ofd_uuid": "d66bd89b-ffdb-47e7-8f13-7f56ac3a7d8d"
+  },
+  "id": "3dxtech-pc",
+  "material_class": "PC",
+  "name": "PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d66bd89b-ffdb-47e7-8f13-7f56ac3a7d8d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PC/pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 255
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "df8e7ae4-099a-439e-b29c-d8fc535de86c"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pc-ez-polycarbonate-black",
+      "name": "ez Polycarbonate Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66b1ba75-88aa-4462-86cd-b1dd777adc80"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1663880-76fd-4c48-b217-c92fe6536aef"
+      },
+      "hex": "#6A6C6E",
+      "id": "3dxtech-pc-ez-polycarbonate-dark-grey",
+      "name": "ez Polycarbonate Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65d871ca-82a4-4615-bb9c-3aff2a02cf05"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1bf96a1a-aff0-4357-a6a9-3f0785b0440e"
+      },
+      "hex": "#E20010",
+      "id": "3dxtech-pc-ez-polycarbonate-true-red",
+      "name": "ez Polycarbonate True Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aabbcb54-1938-468c-9390-c0631f8358f0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e41b9e96-4f8b-40d8-82eb-c6179fa6e9e3"
+      },
+      "hex": "#FFFFFF",
+      "id": "3dxtech-pc-ez-polycarbonate-white",
+      "name": "ez Polycarbonate White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8caebb96-5ece-4d15-9402-cf870e68fa3c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "582ad32d-6326-4ea1-a7a9-acce86971ffd"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pc-firewire-fr-abs-black",
+      "name": "Firewire FR--ABS Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5e264a5-50ec-4244-bd1d-1ddd809670c0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

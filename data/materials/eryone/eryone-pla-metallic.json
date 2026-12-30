@@ -1,0 +1,104 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PLA/pla_metallic",
+    "ofd_uuid": "1363780f-e153-48dc-88ee-83a3134b1c23"
+  },
+  "id": "eryone-pla-metallic",
+  "material_class": "PLA",
+  "name": "PLA Metallic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1363780f-e153-48dc-88ee-83a3134b1c23",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PLA/pla_metallic"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 55
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "49f36ec9-c484-45fc-8449-619d0f10b6a5"
+      },
+      "hex": "#DEA56F",
+      "id": "eryone-pla-metallic-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9df7bc8-2f37-414b-8c67-7292076aa77c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e1efbc9-d652-4ded-8552-5d25cac2df4f"
+      },
+      "hex": "#84827E",
+      "id": "eryone-pla-metallic-iron",
+      "name": "Iron",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fa3c3e9-3c98-4361-94f1-9d44d95fbd72"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbdb20f2-5f82-4342-9c79-25dbca81cd3d"
+      },
+      "hex": "#DCDCDC",
+      "id": "eryone-pla-metallic-stainless-steel",
+      "name": "Stainless Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50d5314d-584f-44cf-8365-fab30871b673"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9441352c-9d09-45f5-af9f-3e6d8efcaa20"
+      },
+      "hex": "#969696",
+      "id": "eryone-pla-metallic-wolfram",
+      "name": "Wolfram",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19c92d5d-cd6a-4b46-be7f-acfd5b34c2ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

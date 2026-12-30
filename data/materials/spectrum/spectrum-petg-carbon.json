@@ -1,0 +1,81 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PETG/petg_carbon",
+    "ofd_uuid": "dd0ffd5f-340b-4f71-8c46-37f0bc090d18"
+  },
+  "id": "spectrum-petg-carbon",
+  "material_class": "PETG",
+  "name": "PETG Carbon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dd0ffd5f-340b-4f71-8c46-37f0bc090d18",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PETG/petg_carbon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.32,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "204c3ddd-46a7-46c5-bcd0-a81f7d043115"
+      },
+      "hex": "#13161D",
+      "id": "spectrum-petg-carbon-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f03cf958-1bd9-43be-af91-c13cf24699e8"
+          },
+          "gtin": {
+            "spool": "5903175652409"
+          },
+          "net_weight_g": 500,
+          "sku": "80467"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "463d5ce4-8a81-4fac-b036-9270f1f8f9f5"
+          },
+          "gtin": {
+            "refill": "5905991404132",
+            "spool": "5903175652416"
+          },
+          "net_weight_g": 1000,
+          "sku": "80468",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4863b25-8c98-43f8-929a-0a080849e106"
+          },
+          "gtin": {
+            "spool": "5903175659002"
+          },
+          "net_weight_g": 2000,
+          "sku": "80838"
+        }
+      ]
+    }
+  ]
+}

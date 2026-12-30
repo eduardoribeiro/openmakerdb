@@ -1,0 +1,55 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PETG/petg_silk",
+    "ofd_uuid": "64964543-64d7-4cae-8ba3-a7ab7c934d2b"
+  },
+  "id": "esun-3d-silk-petg",
+  "material_class": "PETG",
+  "name": "Silk PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "64964543-64d7-4cae-8ba3-a7ab7c934d2b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PETG/petg_silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b528cebe-306f-44ee-a855-6df965f368ea"
+      },
+      "finish": "silk",
+      "hex": "#D9D8DE",
+      "id": "esun-3d-silk-petg-transparent-natural",
+      "name": "Transparent Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9ead357-7bd9-4da7-bfcd-7c971ae24ac8"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

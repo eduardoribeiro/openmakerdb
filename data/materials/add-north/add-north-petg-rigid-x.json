@@ -1,0 +1,165 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PETG/rigid_x",
+    "ofd_uuid": "0af5d9eb-4221-475a-9998-8a77fb25706e",
+    "spoolmandb_id": "add-north/rigid-x/petg"
+  },
+  "id": "add-north-petg-rigid-x",
+  "material_class": "PETG",
+  "name": "PETG Rigid X",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0af5d9eb-4221-475a-9998-8a77fb25706e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PETG/rigid_x"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/rigid-x/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 70
+    },
+    "density_g_cm3": 1.32,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 245
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 175,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 175,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "42da536f-f4d3-49a0-a0b9-2736f9d3d45c",
+        "spoolmandb_id": "add-north/rigid-x/petg/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-petg-rigid-x-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6238c927-1b46-4d09-8a18-7a15fdc655ba"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94854d56-4910-4a25-9646-2979c480276f"
+          },
+          "gtin": {
+            "spool": "7340182903373"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANRX14BLA",
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c873850-4aa4-40c2-af56-b244161716c3",
+        "spoolmandb_id": "add-north/rigid-x/petg/charcoal-blue"
+      },
+      "hex": "#67778A",
+      "id": "add-north-petg-rigid-x-charcoal-blue",
+      "name": "Charcoal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b59e0467-401e-49a5-a59c-4e79a499b926"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f088106-befa-4181-aa38-3a5bb3595fbd"
+          },
+          "gtin": {
+            "spool": "7340182904141"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANRX14BLU",
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa6f0196-8c4f-4341-9732-88adeae38bd3",
+        "spoolmandb_id": "add-north/rigid-x/petg/green-camo"
+      },
+      "hex": "#78866B",
+      "id": "add-north-petg-rigid-x-green-camo",
+      "name": "Green Camo",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d87f04c-e84c-4644-befc-c0ae869a3356"
+          },
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fbb98db-7ff8-4fb4-8dca-44c4b825c337"
+          },
+          "gtin": {
+            "spool": "7340182901607"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANRX14GRC",
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

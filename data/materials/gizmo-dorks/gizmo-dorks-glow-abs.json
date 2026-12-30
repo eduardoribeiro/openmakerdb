@@ -1,0 +1,78 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/ABS/glow_abs",
+    "ofd_uuid": "ef8c2cbb-3f2d-43a4-b798-9f48ca460548"
+  },
+  "id": "gizmo-dorks-glow-abs",
+  "material_class": "ABS",
+  "name": "Glow ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ef8c2cbb-3f2d-43a4-b798-9f48ca460548",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/ABS/glow_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "81be9bec-de6c-4522-902c-78db94cd378e"
+      },
+      "glow": true,
+      "id": "gizmo-dorks-glow-abs-in-the-dark",
+      "multi_color_hexes": [
+        "#58C91B",
+        "#EADAC2"
+      ],
+      "name": "In the Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fbefedc-f230-4ff8-a69a-9f909561ffda"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0d2390d-5ce5-4d31-b807-68e4b0aa26a6"
+      },
+      "glow": true,
+      "id": "gizmo-dorks-glow-abs-low-odor-glow-in-the-dark-blue",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#0095FF"
+      ],
+      "name": "Low Odor Glow in the Dark (Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db39703d-4787-4123-acac-65c8fcaf7c33"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

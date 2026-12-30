@@ -1,0 +1,232 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/ABS/abs",
+    "ofd_uuid": "279d9984-0e43-4968-beec-0d148211d8c2",
+    "spoolmandb_id": "snapmaker/abs/abs"
+  },
+  "id": "snapmaker-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "279d9984-0e43-4968-beec-0d148211d8c2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "chamber_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "327b4d23-e0cd-481c-93ed-f5c84fe78cea",
+        "spoolmandb_id": "snapmaker/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "snapmaker-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3f50604-4cbc-4ac0-b6f9-05ffb9d94eba"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5900709-d059-4bc0-b512-eab09111c0db"
+      },
+      "hex": "#54585A",
+      "id": "snapmaker-abs-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cae2aa17-773a-42fc-9722-bff8d54ff24e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "890f3717-f8f8-4bce-b7f8-05b3fb1efd2c"
+      },
+      "hex": "#3A913F",
+      "id": "snapmaker-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8eb8efa6-7bd7-4679-b3e0-34a8f985b49a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b46b1209-e58c-4efb-af50-e1ca95770e87"
+      },
+      "hex": "#5BC2E7",
+      "id": "snapmaker-abs-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e42d4da-b760-43a9-a0e1-8db4f5f66228"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe3cfdaa-c220-4066-8f72-21e707afafd8"
+      },
+      "hex": "#002677",
+      "id": "snapmaker-abs-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a398081-57d3-40cd-9b34-5652d1683b02"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02a91ed4-15d9-4faf-8e6c-b8b554de39cc"
+      },
+      "hex": "#FF6A13",
+      "id": "snapmaker-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "811bd66b-0384-4015-979f-ac4d6f6ff444"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8622dcd-010e-46cc-a6d5-fb295bc4ab5a"
+      },
+      "hex": "#6E3FA3",
+      "id": "snapmaker-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b812c12-df99-41f0-bf8e-dc48981acbdd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2241101-54d2-46ed-ba71-d60bc27461bb"
+      },
+      "hex": "#DE4343",
+      "id": "snapmaker-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce3eda96-6254-4eb9-8769-3cf8da93dc0c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5ca5120-e377-4c5f-b155-d8b2b23d9713",
+        "spoolmandb_id": "snapmaker/abs/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "snapmaker-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad38d17a-dac8-46e3-afc2-bc827eca2cef"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7cf6b1c5-a8fb-4286-a40e-e69c9a7b4cc0"
+      },
+      "hex": "#FFB81C",
+      "id": "snapmaker-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b58eee6-75c6-4a71-b1b2-0c55ddba0fe5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ABS/titanx_abs",
+    "ofd_uuid": "525e4138-aaab-4e93-9b89-85e3f68f8cb1"
+  },
+  "id": "formfutura-titanx-abs",
+  "material_class": "ABS",
+  "name": "TitanX",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "525e4138-aaab-4e93-9b89-85e3f68f8cb1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ABS/titanx_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 245
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "15516102-54c3-4713-a45d-7d50027ee4c5"
+      },
+      "hex": "#000000",
+      "id": "formfutura-titanx-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "95b58153-78ca-485e-8aef-b6045024c1e8"
+          },
+          "gtin": {
+            "spool": "8720574298680"
+          },
+          "net_weight_g": 250,
+          "sku": "TITX-285BLCK-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbfda2bc-1597-4ea5-b7aa-192a51da3178"
+          },
+          "gtin": {
+            "spool": "8718924476130"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-175BLCK-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "60b14534-aca7-4e0c-8e33-61bfb3152bc1"
+          },
+          "gtin": {
+            "spool": "8718924476147"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-285BLCK-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "592438c2-d75c-47d2-88b1-e1816e4b56eb"
+          },
+          "gtin": {
+            "spool": "8718924477816"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-175BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1d6a70de-3646-4dcd-9b3f-8f80821b4ceb"
+          },
+          "gtin": {
+            "spool": "8718924477823"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-285BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e51b961-74e1-4bbd-8f67-67e1e69f5be1"
+          },
+          "gtin": {
+            "spool": "8718924477830"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-175BLCK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0be3cd19-39a6-4f06-bbf2-f9c5f15de791"
+          },
+          "gtin": {
+            "spool": "8718924477847"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-285BLCK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8741f2a2-6e64-4fda-86fa-a5ce7622cae9"
+          },
+          "gtin": {
+            "spool": "8720574291704"
+          },
+          "net_weight_g": 8000,
+          "sku": "TITX-175BLCK-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aadf957b-d3f0-4141-9c81-91e7c54a1bdb"
+      },
+      "hex": "#0E21AE",
+      "id": "formfutura-titanx-abs-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c262daef-2394-4f1b-a272-8e2a34536e1b"
+          },
+          "gtin": {
+            "spool": "8720574298789"
+          },
+          "net_weight_g": 250,
+          "sku": "TITX-285DBLU-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ede95a2f-027b-45b9-8dc7-6c2c87134289"
+          },
+          "gtin": {
+            "spool": "8718924476253"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-175DBLU-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "05c64edb-0fb8-484a-b22e-77558ba79c11"
+          },
+          "gtin": {
+            "spool": "8718924476260"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-285DBLU-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e1ee531-e201-429a-9440-122db00c67de"
+          },
+          "gtin": {
+            "spool": "8718924477267"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-175DBLU-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0af0e2a2-85a4-4192-90f2-5a154978f292"
+      },
+      "hex": "#727376",
+      "id": "formfutura-titanx-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "352e5359-2cd7-466d-82b3-6d8f61ece09e"
+          },
+          "gtin": {
+            "spool": "8720574298765"
+          },
+          "net_weight_g": 250,
+          "sku": "TITX-285GREY-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a1879f8-32f3-4fec-a3a2-3eab50288ec0"
+          },
+          "gtin": {
+            "spool": "8718924476192"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-175GREY-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "221a06bd-b322-4e8f-a340-94580e4fd54c"
+          },
+          "gtin": {
+            "spool": "8718924476208"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-285GREY-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d7c2a0b-9a40-4551-b646-91955848306e"
+          },
+          "gtin": {
+            "spool": "8718924470718"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-175GREY-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd33db9d-83dc-4351-8d61-492c2c5fe2d9"
+          },
+          "gtin": {
+            "spool": "8720574291759"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-175GREY-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80d45ecc-0c3a-4f26-803d-69c2820a92db"
+          },
+          "gtin": {
+            "spool": "8719956550829"
+          },
+          "net_weight_g": 8000,
+          "sku": "TITX-175GREY-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d94ab96-a619-4b9d-8f2f-8539cf065968"
+      },
+      "hex": "#C3CCD5",
+      "id": "formfutura-titanx-abs-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "036c9e8d-9aa7-4d08-9ae9-28f844833f75"
+          },
+          "gtin": {
+            "spool": "8720574298758"
+          },
+          "net_weight_g": 250,
+          "sku": "TITX-285LGRY-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4f7500b-2113-4738-93ed-ef646518ba5c"
+          },
+          "gtin": {
+            "spool": "8718924476215"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-175LGRY-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "426c9497-b2cc-46ee-8eba-cf77fbdc9c01"
+          },
+          "gtin": {
+            "spool": "8718924476222"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-285LGRY-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df6a1d7d-b530-4bcb-9e6c-e6ab828cb607"
+          },
+          "gtin": {
+            "spool": "8718924477854"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-175LGRY-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ba857a8c-5f1f-4d60-ac98-b70183d00fa6"
+          },
+          "gtin": {
+            "spool": "8718924477861"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-285LGRY-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fdaa243-33e4-48df-8362-0b3a56a184d7"
+          },
+          "gtin": {
+            "spool": "8718924477878"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-175LGRY-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "862aac9e-7f90-4631-9411-0749c74c28d1"
+          },
+          "gtin": {
+            "spool": "8718924477885"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-285LGRY-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9949feb-a5bb-469f-b355-b20a8bd4eda9"
+          },
+          "gtin": {
+            "spool": "8720574291766"
+          },
+          "net_weight_g": 8000,
+          "sku": "TITX-175LGRY-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "67660636-052a-4774-875f-f2ba96fabd18"
+      },
+      "hex": "#DFDFD3",
+      "id": "formfutura-titanx-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ceb1daec-a8c7-4a5b-a453-79a5e091277d"
+          },
+          "gtin": {
+            "spool": "8720574298741"
+          },
+          "net_weight_g": 250,
+          "sku": "TITX-285NTRL-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e9079b6-ebe3-4158-8432-0797442a5227"
+          },
+          "gtin": {
+            "spool": "8718924476178"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-175NTRL-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f3bfcaec-f5b5-4443-ad8b-21e69afc26fc"
+          },
+          "gtin": {
+            "spool": "8718924476185"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-285NTRL-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "541273de-8c49-4ed0-84a8-9542290a67fc"
+          },
+          "gtin": {
+            "spool": "8718924477977"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-175NTRL-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8890888c-69b3-4b8d-87fd-c467c05dd18b"
+          },
+          "gtin": {
+            "spool": "8718924477984"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-285NTRL-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "057c5554-c31d-4629-a2ee-1e38fca1b847"
+          },
+          "gtin": {
+            "spool": "8718924478011"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-175NTRL-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f19e769d-d526-458a-b618-5353887040ce"
+          },
+          "gtin": {
+            "spool": "8718924478028"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-285NTRL-04500",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06342c31-9c1c-481e-8ae4-31f501bdbf49"
+      },
+      "hex": "#F00C00",
+      "id": "formfutura-titanx-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "835e0893-2cd9-4224-9f85-25b9cbb83d75"
+          },
+          "gtin": {
+            "spool": "8720574298710"
+          },
+          "net_weight_g": 250,
+          "sku": "TITX-285REDC-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11ea3638-c595-44a8-bc1c-e9fdfa5736ce"
+          },
+          "gtin": {
+            "spool": "8718924476239"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-175REDC-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a60d81c3-f8f5-43b1-8114-a276a12a3743"
+          },
+          "gtin": {
+            "spool": "8718924476246"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-285REDC-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea6b740b-0b77-4185-a5bf-139cb88a7725"
+          },
+          "gtin": {
+            "spool": "8718924477205"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-175REDC-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b130915-8c7c-473d-9591-f8aa94ee50b6"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-titanx-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ccde2c8f-de01-4241-9d9f-66ad39b421e1"
+          },
+          "gtin": {
+            "spool": "8718924476154"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-175WHTE-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "46235a31-6a29-45ac-9080-9830b2e8297c"
+          },
+          "gtin": {
+            "spool": "8718924476161"
+          },
+          "net_weight_g": 750,
+          "sku": "TITX-285WHTE-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40ec4fd8-c66a-4308-a7a0-ff9aca0ed355"
+          },
+          "gtin": {
+            "spool": "8718924477786"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-175WHTE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9b08af6d-53b1-438a-96e5-de399211abc7"
+          },
+          "gtin": {
+            "spool": "8718924477779"
+          },
+          "net_weight_g": 2300,
+          "sku": "TITX-285WHTE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de667e30-b997-41be-b3d0-3ac05536e603"
+          },
+          "gtin": {
+            "spool": "8718924477809"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-175WHTE-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0033b2d6-8a14-4bd4-92a0-bc1af9d41368"
+          },
+          "gtin": {
+            "spool": "8718924477793"
+          },
+          "net_weight_g": 4500,
+          "sku": "TITX-285WHTE-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14744dfa-83ca-48be-a9d3-bdb497b55a3c"
+          },
+          "gtin": {
+            "spool": "8720574291810"
+          },
+          "net_weight_g": 8000,
+          "sku": "TITX-175WHTE-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    }
+  ]
+}

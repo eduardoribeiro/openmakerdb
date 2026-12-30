@@ -1,0 +1,60 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/PA6/hyper_pa6_cf",
+    "ofd_uuid": "4e27e41c-5306-4474-bca1-fbc3aaa05053"
+  },
+  "id": "creality-hyper-pa6-cf",
+  "material_class": "PA6",
+  "name": "Hyper PA6-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4e27e41c-5306-4474-bca1-fbc3aaa05053",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/PA6/hyper_pa6_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 280
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e62f2014-df94-412c-a01c-3839c439e1b4"
+      },
+      "hex": "#000000",
+      "id": "creality-hyper-pa6-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75bff9c3-203b-435d-b0be-de764da7366d"
+          },
+          "gtin": {
+            "spool": "697790574189"
+          },
+          "net_weight_g": 1000,
+          "sku": "3301060034"
+        }
+      ]
+    }
+  ]
+}

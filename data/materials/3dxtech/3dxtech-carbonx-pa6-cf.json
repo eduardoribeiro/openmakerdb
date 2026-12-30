@@ -1,0 +1,85 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "spoolmandb_id": "3dxtech/carbonx/pa6-cf"
+  },
+  "id": "3dxtech-carbonx-pa6-cf",
+  "material_class": "PA6-CF",
+  "name": "CarbonX™",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3dxtech/carbonx/pa6-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3dxtech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.17,
+    "spool_types": [
+      {
+        "tare_weight_g": 240,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 340,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 945,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dxtech/carbonx/pa6-cf/black"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-carbonx-pa6-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 240
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 240
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 945
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 945
+        }
+      ]
+    }
+  ]
+}

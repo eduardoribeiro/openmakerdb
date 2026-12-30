@@ -1,0 +1,60 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/epla_hs",
+    "ofd_uuid": "366f5f1e-a756-477f-a41b-8587f8939a84"
+  },
+  "id": "esun-3d-epla-plus-hs-pla",
+  "material_class": "PLA",
+  "name": "ePLA+HS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "366f5f1e-a756-477f-a41b-8587f8939a84",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/epla_hs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9ff32f6d-7c86-489b-b12c-e4742b25d65b"
+      },
+      "hex": "#272729",
+      "id": "esun-3d-epla-plus-hs-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "273c9f8b-36a1-4a38-89f0-be6edbd4f4c3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

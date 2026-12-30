@@ -1,0 +1,138 @@
+{
+  "brand_id": "recreus",
+  "external_ids": {
+    "ofd_path": "recreus/PLA/pla",
+    "ofd_uuid": "0f07cc9e-ab79-4ce1-afd7-61d4c046d508"
+  },
+  "id": "recreus-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0f07cc9e-ab79-4ce1-afd7-61d4c046d508",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/recreus/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6517a8c2-4c4d-4b70-9f9e-c0ae3a3a229a"
+      },
+      "hex": "#000000",
+      "id": "recreus-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b09fd577-e45b-4492-948c-372f37e1a26c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c2846c9-3642-4f85-8006-23a6004a6b48"
+      },
+      "hex": "#545252",
+      "id": "recreus-pla-lw-black",
+      "name": "LW Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e8a8fab-b397-464d-826a-034deabad15b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9456ec6d-cc05-4646-ac01-18050a333fd5"
+      },
+      "hex": "#DFDFD3",
+      "id": "recreus-pla-lw-natural",
+      "name": "LW Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d18a6b3-5297-493d-9b62-ce99a8df87c8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0593fdf-e9fa-4317-a9dd-c572635f348c"
+      },
+      "hex": "#DBD8D1",
+      "id": "recreus-pla-purifier",
+      "name": "Purifier",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c018b9b4-49cb-4afd-ab41-2fdb05d75f94"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c651f883-7966-4243-929e-ec5d93907d12"
+      },
+      "hex": "#EC0000",
+      "id": "recreus-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7fa767cf-2d89-426d-92cc-7795c0f7b383"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c2cca21-79c5-4a80-9d1d-2d4814c3cc83"
+      },
+      "hex": "#F5F5F5",
+      "id": "recreus-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90baa090-5bce-4efc-ac71-911ebf76fae2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

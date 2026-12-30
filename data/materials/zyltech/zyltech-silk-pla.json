@@ -1,0 +1,1077 @@
+{
+  "brand_id": "zyltech",
+  "external_ids": {
+    "ofd_path": "zyltech/PLA/silk_pla",
+    "ofd_uuid": "793dc967-3939-4e7a-9c1b-9013a88747b6",
+    "spoolmandb_id": "zyltech/silk/pla"
+  },
+  "id": "zyltech-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "793dc967-3939-4e7a-9c1b-9013a88747b6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/zyltech/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "zyltech/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/zyltech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3e5b5797-afa8-4a77-87ac-8cf577b107bb",
+        "spoolmandb_id": "zyltech/silk/pla/amber-oxide-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#3B3E3F",
+      "id": "zyltech-silk-pla-amber-oxide-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#3B3E3F",
+        "#7E472A",
+        "#FEC8A4"
+      ],
+      "name": "Amber Oxide Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf12b24a-a2b1-420c-85c3-8527a0489629"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df928ef1-2af3-4212-8b83-9b044559f9e9",
+        "spoolmandb_id": "zyltech/silk/pla/aqua-serenity-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#0353BA",
+      "id": "zyltech-silk-pla-aqua-serenity-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#11784F"
+      ],
+      "name": "Aqua Serenity Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7a472a3-5e40-4b4f-8691-ae20467db9af"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e83bdac-aa66-41e1-b275-e80f11027c92",
+        "spoolmandb_id": "zyltech/silk/pla/black-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "zyltech-silk-pla-black-new-made-in-usa-premium-composite",
+      "name": "Black New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb5f3c7d-0cc6-47fc-b7dc-22120ae92544"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28156016-876a-4d29-907c-10573c3aa2ac",
+        "spoolmandb_id": "zyltech/silk/pla/blue-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#0353BA",
+      "id": "zyltech-silk-pla-blue-new-made-in-usa-premium-composite",
+      "name": "Blue New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e87c0044-3f42-450e-944a-36d3d542a7f2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d7a8778-3d32-48a0-9fdf-f2b0f54e8b0b",
+        "spoolmandb_id": "zyltech/silk/pla/bronze-metallic"
+      },
+      "finish": "silk",
+      "hex": "#A98C4B",
+      "id": "zyltech-silk-pla-bronze-metallic",
+      "name": "Bronze Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f1b99d2-90b8-445e-8b04-a37e3cd460fd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4a7b8db-6ed8-40ea-abe2-36dbaffed506",
+        "spoolmandb_id": "zyltech/silk/pla/burnished-brilliance-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#4C5051",
+      "id": "zyltech-silk-pla-burnished-brilliance-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#4C5051",
+        "#EEEA44"
+      ],
+      "name": "Burnished Brilliance Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "724c820e-5c13-49d1-8b86-67a206f56446"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3e3c9ea-f6b5-4482-a577-c91e6e0b056b",
+        "spoolmandb_id": "zyltech/silk/pla/candy-skies-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#0099E6",
+      "id": "zyltech-silk-pla-candy-skies-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#FAD61B",
+        "#77A54B",
+        "#FC8397",
+        "#6C47B2"
+      ],
+      "name": "Candy Skies 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39472e7a-de36-4e37-b83d-a2a8b9bc0452"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3bac3a19-c4e5-4857-80ca-1d38722deeae",
+        "spoolmandb_id": "zyltech/silk/pla/celestial-cascade-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#1E5A4F",
+      "id": "zyltech-silk-pla-celestial-cascade-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#1E5A4F",
+        "#0353BA",
+        "#6C47B2",
+        "#7E472A"
+      ],
+      "name": "Celestial Cascade 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "333f9d95-9ecf-4693-aa9a-ed2e78d41a51"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0653bda5-6921-4102-8fd7-014090e9eb09",
+        "spoolmandb_id": "zyltech/silk/pla/coinage-metals-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#E0E0DC",
+      "id": "zyltech-silk-pla-coinage-metals-tri-color",
+      "multi_color_hexes": [
+        "#E0E0DC",
+        "#724E3D",
+        "#FF9C66"
+      ],
+      "name": "Coinage Metals Tri-Color",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08bb2c14-d452-4a44-9234-b4d31ac2bf7e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "887ba5d7-c26b-4eb6-b20c-fd03b46828c0",
+        "spoolmandb_id": "zyltech/silk/pla/coral-dream-dual-gradient"
+      },
+      "finish": "silk",
+      "hex": "#E72F1D",
+      "id": "zyltech-silk-pla-coral-dream-dual-gradient",
+      "multi_color_hexes": [
+        "#E72F1D",
+        "#FF7A33"
+      ],
+      "name": "Coral Dream Dual Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44e83f10-735f-4e5f-914c-cae7edcbb6b9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0faac625-daeb-4bd2-9ab8-60d85893a4a6",
+        "spoolmandb_id": "zyltech/silk/pla/crimson-noir-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#C00000",
+      "id": "zyltech-silk-pla-crimson-noir-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C00000",
+        "#4C5051"
+      ],
+      "name": "Crimson Noir Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e69c10ac-924e-43d2-94ce-dbd56541b6f0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1f5d580-b3bd-463c-a51b-9aac3785d39c",
+        "spoolmandb_id": "zyltech/silk/pla/electric-dream-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#FFD342",
+      "id": "zyltech-silk-pla-electric-dream-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFD342",
+        "#0378D0",
+        "#D55D8C"
+      ],
+      "name": "Electric Dream Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e952b3db-8a27-4195-bd6d-3a126c35fcc8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ed46afd-fa32-4672-91c2-5075540d41cd",
+        "spoolmandb_id": "zyltech/silk/pla/emerald-water-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#06B100",
+      "id": "zyltech-silk-pla-emerald-water-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#06B100",
+        "#40B6E4"
+      ],
+      "name": "Emerald Water Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48d0fa8b-7317-4485-a26e-276c76a791d0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64d325ae-989a-4ace-9ff4-9122cbd5881e",
+        "spoolmandb_id": "zyltech/silk/pla/exotic-orchid-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#26A648",
+      "id": "zyltech-silk-pla-exotic-orchid-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#26A648",
+        "#FF72B6"
+      ],
+      "name": "Exotic Orchid Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "170e4b70-49bd-4716-85a1-d5de0a1a2455"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4df290ee-700b-4433-b658-f3e799f4a6fc",
+        "spoolmandb_id": "zyltech/silk/pla/forest-palette-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#67B357",
+      "id": "zyltech-silk-pla-forest-palette-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#67B357",
+        "#39B9DB",
+        "#E8BD00",
+        "#BBA0DA"
+      ],
+      "name": "Forest Palette 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71654a73-1dd1-4574-a4bf-0c19d708a074"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "961e2476-1578-46ed-a1b0-0fdbda4de983",
+        "spoolmandb_id": "zyltech/silk/pla/glossy-black"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "zyltech-silk-pla-glossy-black",
+      "name": "Glossy Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba691106-45c2-4225-947c-042d3cd16a5a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "705907fb-f6d9-4e6c-b455-cef0694bba50",
+        "spoolmandb_id": "zyltech/silk/pla/gold-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#FFCB47",
+      "id": "zyltech-silk-pla-gold-new-made-in-usa-premium-composite",
+      "name": "Gold New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4846080b-eef5-4eeb-9ae3-bb3a12d6a001"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab717f62-33f3-4dbb-be76-a788d788166d",
+        "spoolmandb_id": "zyltech/silk/pla/golden-halo-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#ACB1BA",
+      "id": "zyltech-silk-pla-golden-halo-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#ACB1BA",
+        "#F7D979"
+      ],
+      "name": "Golden Halo Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "035e9849-f503-40e0-9902-6588b949a44e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3bd6c579-cb47-414b-8950-5bda6f29c800",
+        "spoolmandb_id": "zyltech/silk/pla/green-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#26A648",
+      "id": "zyltech-silk-pla-green-new-made-in-usa-premium-composite",
+      "name": "Green New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "348b37fb-989b-4279-a60a-02794cb43708"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98287e54-16a6-4198-a5f3-ed739537b5ea",
+        "spoolmandb_id": "zyltech/silk/pla/kaleidoscope-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#02A76B",
+      "id": "zyltech-silk-pla-kaleidoscope-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#02A76B",
+        "#0353BA",
+        "#F87FB5"
+      ],
+      "name": "Kaleidoscope Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83832a31-a6cf-4fca-ae11-7bb1851de9b2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0ceaaf3-c8cc-4155-b104-3980d353d9b1",
+        "spoolmandb_id": "zyltech/silk/pla/lemonade-breeze-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#E4FF33",
+      "id": "zyltech-silk-pla-lemonade-breeze-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E4FF33",
+        "#0099E6"
+      ],
+      "name": "Lemonade Breeze Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9607b688-4619-48b9-99af-76f7d1229bae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32b6dae3-dd85-49dc-b5ed-5ac36cf1b16f",
+        "spoolmandb_id": "zyltech/silk/pla/lucky-clover-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#C3CCD5",
+      "id": "zyltech-silk-pla-lucky-clover-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C3CCD5",
+        "#519F61",
+        "#FBE9B8"
+      ],
+      "name": "Lucky Clover Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa4c7c2f-698a-4420-ad63-ed7436971d08"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34198d17-83e4-4610-ae3b-45829fe987c4",
+        "spoolmandb_id": "zyltech/silk/pla/macaron-medley-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#BB5152",
+      "id": "zyltech-silk-pla-macaron-medley-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#BB5152",
+        "#BE6730",
+        "#FFC946",
+        "#26A648",
+        "#4F7BBB"
+      ],
+      "name": "Macaron Medley 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73289fb3-f8df-4300-81ab-d9851cb623ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b405c364-8965-40de-b280-4f565d23976d",
+        "spoolmandb_id": "zyltech/silk/pla/midnight-plum-dual-gradient"
+      },
+      "finish": "silk",
+      "hex": "#9F6979",
+      "id": "zyltech-silk-pla-midnight-plum-dual-gradient",
+      "multi_color_hexes": [
+        "#9F6979",
+        "#7142A3"
+      ],
+      "name": "Midnight Plum Dual Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13d64e82-99f3-4cec-800f-a34b03cac0da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44d84354-3b5d-450b-bc5f-39563772a26a",
+        "spoolmandb_id": "zyltech/silk/pla/new-rainbow-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#AE96D4",
+      "id": "zyltech-silk-pla-new-rainbow-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#AE96D4",
+        "#39B9DB",
+        "#B3DF3A",
+        "#EEEA44"
+      ],
+      "name": "New Rainbow 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4a39ac3-5579-4296-97e1-2c13c62fb121"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2187b3da-d3e2-49a5-89f0-8dce0d19c320",
+        "spoolmandb_id": "zyltech/silk/pla/nikko-s-hot-rod-red-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "zyltech-silk-pla-nikko-s-hot-rod-red-new-made-in-usa-premium-composite",
+      "name": "Nikko's Hot Rod Red New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "382e0f96-0ee0-44ae-a5ca-0b9aec9abcfb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a42b0685-53fe-4639-8447-0a65aeb35531",
+        "spoolmandb_id": "zyltech/silk/pla/pink-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#FFBDD1",
+      "id": "zyltech-silk-pla-pink-new-made-in-usa-premium-composite",
+      "name": "Pink New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e45da9e7-9752-420a-bde0-67807d77d0ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77159943-8281-4e98-9d6b-0f7b2766c6cf",
+        "spoolmandb_id": "zyltech/silk/pla/psychedelic-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#E72F1D",
+      "id": "zyltech-silk-pla-psychedelic-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#E72F1D",
+        "#375680",
+        "#515234",
+        "#E8BD00"
+      ],
+      "name": "Psychedelic 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae2119ad-6a75-4de8-8823-6dafd7ff913c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f9250ba-edad-4142-8fad-a416e76b4c82",
+        "spoolmandb_id": "zyltech/silk/pla/purple-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#6C47B2",
+      "id": "zyltech-silk-pla-purple-new-made-in-usa-premium-composite",
+      "name": "Purple New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02b0209d-1f5f-44c0-b0d0-82d438ab8633"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46fb7ead-4124-45f4-ba83-489fcd568f54",
+        "spoolmandb_id": "zyltech/silk/pla/rainbow-radiance-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#6C47B2",
+      "id": "zyltech-silk-pla-rainbow-radiance-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#6C47B2",
+        "#EEEA44",
+        "#26A648",
+        "#E23288",
+        "#4C5051"
+      ],
+      "name": "Rainbow Radiance 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42af4eb2-11c0-4fdf-b9f3-1c5bea4b6f1e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d69a729a-2900-4ff1-aa4f-547233936ee8",
+        "spoolmandb_id": "zyltech/silk/pla/regal-vineyard-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#3D9441",
+      "id": "zyltech-silk-pla-regal-vineyard-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#3D9441",
+        "#6C47B2",
+        "#BF4427"
+      ],
+      "name": "Regal Vineyard Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb94a17a-0f90-49eb-935a-92599d887135"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37571f99-abac-4a51-8fc8-75d0740f811a",
+        "spoolmandb_id": "zyltech/silk/pla/shadow-blade-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "zyltech-silk-pla-shadow-blade-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#ACB1BA"
+      ],
+      "name": "Shadow Blade Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c29b8c9-0e20-4ce6-8fbe-bca6e2161939"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "006ac05b-5c61-4d8e-9373-d66a1f92318d",
+        "spoolmandb_id": "zyltech/silk/pla/silver-sky-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#ACB1BA",
+      "id": "zyltech-silk-pla-silver-sky-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#ACB1BA",
+        "#0099E6"
+      ],
+      "name": "Silver Sky Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5691ee27-3720-4c12-97cc-4807dbe43360"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16804d43-49f5-4e28-95b0-df0ac819563e",
+        "spoolmandb_id": "zyltech/silk/pla/stellar-flare-dual-gradient"
+      },
+      "finish": "silk",
+      "hex": "#15817B",
+      "id": "zyltech-silk-pla-stellar-flare-dual-gradient",
+      "multi_color_hexes": [
+        "#15817B",
+        "#0099E6"
+      ],
+      "name": "Stellar Flare Dual Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa3911fd-c0ee-4bf7-bd56-478fa6442113"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c01a46ee-d005-4e5c-ba8c-2f17dd9476c5",
+        "spoolmandb_id": "zyltech/silk/pla/sunny-indigo-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#5FBCDD",
+      "id": "zyltech-silk-pla-sunny-indigo-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#5FBCDD",
+        "#8873C7",
+        "#EEEA44"
+      ],
+      "name": "Sunny Indigo Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4346837-136b-43ad-b6c3-ef69d32e997a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9454502-0ee2-42a5-9e0e-0e8e34590cc6",
+        "spoolmandb_id": "zyltech/silk/pla/sunset-serenade-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#E72F1D",
+      "id": "zyltech-silk-pla-sunset-serenade-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E72F1D",
+        "#FF9A14"
+      ],
+      "name": "Sunset Serenade Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe59ef2a-2826-4ed3-b300-8140cbe0f7dd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "298ad948-f2ec-456e-b897-54a1470d32d0",
+        "spoolmandb_id": "zyltech/silk/pla/technicolor-twist-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#9FEC41",
+      "id": "zyltech-silk-pla-technicolor-twist-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#9FEC41",
+        "#BE6730",
+        "#EFDC4C",
+        "#39B9DB",
+        "#8873C7"
+      ],
+      "name": "Technicolor Twist 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "812448d6-f8ce-4855-a5d6-401a9e17cc50"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0d10e75-b66c-4de6-a57d-dbe77cf24c9e",
+        "spoolmandb_id": "zyltech/silk/pla/texas-sky-dual-color"
+      },
+      "finish": "silk",
+      "hex": "#0099E6",
+      "id": "zyltech-silk-pla-texas-sky-dual-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#FC6D8E"
+      ],
+      "name": "Texas Sky Dual Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a3cc694-89a6-4e31-bf89-55effd5faab5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0557e8e6-b90f-480d-86a7-9a4723a0786d",
+        "spoolmandb_id": "zyltech/silk/pla/tiger-s-eye-dual-gradient"
+      },
+      "finish": "silk",
+      "hex": "#1D1D1D",
+      "id": "zyltech-silk-pla-tiger-s-eye-dual-gradient",
+      "multi_color_hexes": [
+        "#1D1D1D",
+        "#833F4D"
+      ],
+      "name": "Tiger's Eye Dual Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68200289-42e5-40a7-aec9-8f96a5b74339"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b234e008-da41-4bee-885b-749966ac775b",
+        "spoolmandb_id": "zyltech/silk/pla/tropical-breeze-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#60AB61",
+      "id": "zyltech-silk-pla-tropical-breeze-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#60AB61",
+        "#F6A25C",
+        "#0378D0"
+      ],
+      "name": "Tropical Breeze Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8cd11419-38e2-4578-a439-1ccc1a7c87f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15911161-40c2-4701-82f6-d23fda545f67",
+        "spoolmandb_id": "zyltech/silk/pla/uncle-jessy-s-gun-metal-silver-metallic"
+      },
+      "finish": "silk",
+      "hex": "#C5C5BF",
+      "id": "zyltech-silk-pla-uncle-jessy-s-gun-metal-silver-metallic",
+      "name": "Uncle Jessy's Gun Metal Silver Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ef120ed-08c1-4114-a1af-2f5e4eda8d78"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "04575e73-c796-441c-8bc2-0a943cbcbb46",
+        "spoolmandb_id": "zyltech/silk/pla/vibrant-treasures-tri-color"
+      },
+      "finish": "silk",
+      "hex": "#FF72B6",
+      "id": "zyltech-silk-pla-vibrant-treasures-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FF72B6",
+        "#F3C102",
+        "#519F61"
+      ],
+      "name": "Vibrant Treasures Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1605fcca-a1cf-4eb8-acef-278236e2cb45"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc294c2b-376a-45ba-beeb-9226d0614309",
+        "spoolmandb_id": "zyltech/silk/pla/vivid-fusion-2024-rainbow-series"
+      },
+      "finish": "silk",
+      "hex": "#4F7BBB",
+      "id": "zyltech-silk-pla-vivid-fusion-2024-rainbow-series",
+      "multi_color_hexes": [
+        "#4F7BBB",
+        "#FC6D8E",
+        "#FF8B47",
+        "#95D05C",
+        "#8873C7"
+      ],
+      "name": "Vivid Fusion 2024 Rainbow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba1b4fa3-e149-410a-9ad0-c6e659242634"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f210e7e-06eb-43de-8257-8f7642789c70",
+        "spoolmandb_id": "zyltech/silk/pla/white-new-made-in-usa-premium-composite"
+      },
+      "finish": "silk",
+      "hex": "#FFFFFF",
+      "id": "zyltech-silk-pla-white-new-made-in-usa-premium-composite",
+      "name": "White New Made In USA Premium Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a13873b3-b9be-47cc-a6e0-3a1c41ccfd71"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

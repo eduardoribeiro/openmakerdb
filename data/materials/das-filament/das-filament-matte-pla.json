@@ -1,0 +1,72 @@
+{
+  "brand_id": "das-filament",
+  "external_ids": {
+    "ofd_path": "das_filament/PLA/matte_pla",
+    "ofd_uuid": "b4349cee-16c2-4237-a0f0-5c0ba5c2a629"
+  },
+  "id": "das-filament-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b4349cee-16c2-4237-a0f0-5c0ba5c2a629",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/das_filament/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 205
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bb9a4e15-c923-495d-9b7f-11f96e31b92f"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "das-filament-matte-pla-schwarz-matt",
+      "name": "Schwarz matt",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea49fbc7-1796-4bd1-a9c9-fbd6461d8c8e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd1369ba-ff3b-4144-a0c3-4185bdac9e84"
+      },
+      "finish": "matte",
+      "hex": "#EFEFEF",
+      "id": "das-filament-matte-pla-tonwei-matt",
+      "name": "Tonweiß matt",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8abb518e-978c-4837-bafa-2cb117ba39b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "brand_id": "aceaddity",
+  "external_ids": {
+    "ofd_path": "aceaddity/PLA/silk_magic_pla",
+    "ofd_uuid": "f2a88722-fa24-42f6-870d-b6652b6a3d11"
+  },
+  "id": "aceaddity-silk-magic-pla",
+  "material_class": "PLA",
+  "name": "Silk Magic PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f2a88722-fa24-42f6-870d-b6652b6a3d11",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/aceaddity/PLA/silk_magic_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2c00af51-d469-4d9e-ae36-218e1479dc5d"
+      },
+      "finish": "silk",
+      "id": "aceaddity-silk-magic-pla-blue-rose-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#4169E1",
+        "#E8537A"
+      ],
+      "name": "Blue Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4252f9c-8029-441d-ae00-5717d660b0a3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0d5e8ae-2a37-4c09-9031-3bf8c30ddba2"
+      },
+      "finish": "silk",
+      "id": "aceaddity-silk-magic-pla-gold-copper-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D4AF37",
+        "#B87333"
+      ],
+      "name": "Gold Copper Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4697b27e-9226-420e-b7ba-43ab9c228d7d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1dad8a3-542e-4594-bd0a-53186490f222"
+      },
+      "finish": "silk",
+      "id": "aceaddity-silk-magic-pla-gold-rose-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D4AF37",
+        "#E8537A"
+      ],
+      "name": "Gold Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65521617-6488-4217-9c35-cc369d7abd23"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

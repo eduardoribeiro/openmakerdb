@@ -1,0 +1,134 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/ASA/aura_asa",
+    "ofd_uuid": "aea87b8e-ca7d-4443-beeb-70465e6ad980",
+    "spoolmandb_id": "tectonic-3d/aura/asa"
+  },
+  "id": "tectonic-3d-aura-asa",
+  "material_class": "ASA",
+  "name": "Aura ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aea87b8e-ca7d-4443-beeb-70465e6ad980",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/ASA/aura_asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/aura/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ea9e31e0-6097-4465-a209-37d297579560",
+        "spoolmandb_id": "tectonic-3d/aura/asa/black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-aura-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43a85547-d6f3-4beb-b5d3-b7ccf5a45d15"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3efa03f3-2ced-47d5-9155-4d6e78a7ea98",
+        "spoolmandb_id": "tectonic-3d/aura/asa/light-grey-ral-7035"
+      },
+      "hex": "#C5C7C4",
+      "id": "tectonic-3d-aura-asa-light-grey-ral-7035",
+      "name": "Light Grey RAL 7035",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f3dcd1d-fb95-40f5-a9d5-9c652c824f5f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80ca13bf-305f-4406-b237-8d5c20117ac4",
+        "spoolmandb_id": "tectonic-3d/aura/asa/nato-green-ral-6031"
+      },
+      "hex": "#495746",
+      "id": "tectonic-3d-aura-asa-nato-green-ral-6031",
+      "name": "Nato Green RAL 6031",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "415183b0-97c3-4bcc-b1e9-d095bb1f9e9a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d95b8bed-f66b-4666-9033-7cd2d52bc8f9",
+        "spoolmandb_id": "tectonic-3d/aura/asa/natural"
+      },
+      "hex": "#D9D8DE",
+      "id": "tectonic-3d-aura-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ea8b302-c4e7-46e0-8954-49583a01e860"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e7ac1ad-b8f9-4b2b-8714-1b24b9326377",
+        "spoolmandb_id": "tectonic-3d/aura/asa/white-ral-9016"
+      },
+      "hex": "#F0F1EA",
+      "id": "tectonic-3d-aura-asa-white-ral-9016",
+      "name": "White RAL 9016",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "145cb7cf-d352-4a2f-8d26-a312c046fd29"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

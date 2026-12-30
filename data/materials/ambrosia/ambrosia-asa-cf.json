@@ -1,0 +1,132 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/ASA/cf",
+    "ofd_uuid": "be15d304-a8c7-493c-a1c0-da203695d0f0"
+  },
+  "id": "ambrosia-asa-cf",
+  "material_class": "ASA",
+  "name": "ASA-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "be15d304-a8c7-493c-a1c0-da203695d0f0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/ASA/cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a0746b87-8db8-4de7-90cd-f4eb06bf4b38"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-asa-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8cc1a2d8-9bf5-4469-993a-9d5c9ff897d3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d60f55a-a201-4738-ad7f-ffd2f33e728f"
+      },
+      "hex": "#454A56",
+      "id": "ambrosia-asa-cf-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2f9f08f-6822-4a20-92b8-857126c49c83"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9453464e-b8c1-48a2-ac51-0268dfc53a37"
+      },
+      "hex": "#4C3B3B",
+      "id": "ambrosia-asa-cf-dark-red",
+      "name": "Dark Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59a623f6-5cd0-4ee1-962c-6f9c0404b25f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42ebf682-68cb-4334-8a9d-07243cb264f9"
+      },
+      "hex": "#5B6670",
+      "id": "ambrosia-asa-cf-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52d04eb7-e975-4205-b00f-78897c51239f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "099db02b-1090-44ff-95e8-209d6b8b7fb7"
+      },
+      "hex": "#5E4690",
+      "id": "ambrosia-asa-cf-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79929c60-678c-4a54-8e85-d3980a281592"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

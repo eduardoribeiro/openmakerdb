@@ -1,0 +1,53 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/PA6/cf_pa6",
+    "ofd_uuid": "832370dd-7550-476c-9579-4e0eaeb417bf"
+  },
+  "id": "sainsmart-pa6-cf",
+  "material_class": "PA6",
+  "name": "PA6 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "832370dd-7550-476c-9579-4e0eaeb417bf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/PA6/cf_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "adb6c901-c578-493d-abda-485e43a88763"
+      },
+      "hex": "#000000",
+      "id": "sainsmart-pa6-cf-nylon-plus-carbon-fiber-black",
+      "name": "Nylon+ Carbon Fiber Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23853562-7e60-484a-bdda-f89e7eb6e6cf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

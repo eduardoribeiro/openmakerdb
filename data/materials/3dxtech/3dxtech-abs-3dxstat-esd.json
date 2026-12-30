@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/ABS/3dxstat_esd",
+    "ofd_uuid": "34e0cddb-70c2-47b7-8f71-68dd18a13200"
+  },
+  "id": "3dxtech-abs-3dxstat-esd",
+  "material_class": "ABS",
+  "name": "ABS 3DXStat ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "34e0cddb-70c2-47b7-8f71-68dd18a13200",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/ABS/3dxstat_esd"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cd8b1cf1-76b7-4be5-b1c2-70a634ac1266"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-abs-3dxstat-esd-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e260e7f8-832c-4940-9736-1d5e433acced"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

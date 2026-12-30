@@ -1,0 +1,76 @@
+{
+  "brand_id": "teqstone",
+  "external_ids": {
+    "spoolmandb_id": "teqstone/tpu-95a/tpu-95a"
+  },
+  "id": "teqstone-tpu-95a-tpu-95a",
+  "material_class": "TPU-95A",
+  "name": "TPU-95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "teqstone/tpu-95a/tpu-95a",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/teqstone.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "teqstone/tpu-95a/tpu-95a/black"
+      },
+      "hex": "#000000",
+      "id": "teqstone-tpu-95a-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "teqstone/tpu-95a/tpu-95a/green"
+      },
+      "hex": "#00AA00",
+      "id": "teqstone-tpu-95a-tpu-95a-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "teqstone/tpu-95a/tpu-95a/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "teqstone-tpu-95a-tpu-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

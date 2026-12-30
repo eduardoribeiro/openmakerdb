@@ -1,0 +1,70 @@
+{
+  "brand_id": "polar-filament",
+  "external_ids": {
+    "ofd_path": "polar_filament/TPU/biodegradable_flexible_95a_soft_tpu",
+    "ofd_uuid": "93d6d5b4-d78a-49be-ac14-54503809daa3"
+  },
+  "id": "polar-filament-biodegradable-flexible-95a-soft-tpu",
+  "material_class": "TPU",
+  "name": "Biodegradable Flexible 95A Soft TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "93d6d5b4-d78a-49be-ac14-54503809daa3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polar_filament/TPU/biodegradable_flexible_95a_soft_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "06207a36-abdb-4b4c-a84b-435e93680b37"
+      },
+      "hex": "#000000",
+      "id": "polar-filament-biodegradable-flexible-95a-soft-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd3ac617-0b3a-4f0e-af46-495ddd3247c5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad08ee5c-e01a-414b-be45-9d426bfa0151"
+      },
+      "hex": "#F1E6B2",
+      "id": "polar-filament-biodegradable-flexible-95a-soft-tpu-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40e16750-7dcc-4289-9af3-b9f6a6477620"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

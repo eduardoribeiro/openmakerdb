@@ -1,0 +1,61 @@
+{
+  "brand_id": "acesay",
+  "external_ids": {
+    "ofd_path": "acesay/TPU/tpu_95a_black",
+    "ofd_uuid": "14ab1a71-4f10-4525-878a-ae28d5d6714e"
+  },
+  "id": "acesay-tpu-95a",
+  "material_class": "TPU",
+  "name": "TPU 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "14ab1a71-4f10-4525-878a-ae28d5d6714e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/acesay/TPU/tpu_95a_black"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5b188393-2666-4e1b-b6d0-eb87f900765b"
+      },
+      "hex": "#000000",
+      "id": "acesay-tpu-95a-black",
+      "name": "BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49f70b47-eeca-4189-ae62-c635044a9bd2"
+          },
+          "net_weight_g": 250,
+          "sku": "TPU-95A-BLACK",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

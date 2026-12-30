@@ -1,0 +1,342 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/ASA/asa",
+    "ofd_uuid": "297d80e6-80d9-4167-939d-8a5eb4a77f38"
+  },
+  "id": "spectrum-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "297d80e6-80d9-4167-939d-8a5eb4a77f38",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8434c3a9-1a8f-4a6c-bbc6-41a548bf1291"
+      },
+      "hex": "#000000",
+      "id": "spectrum-asa-electrically-conductive-black",
+      "name": "Electrically Conductive Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "015528d9-2636-4b3b-a2f6-696e27c793f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "189e45aa-da38-45e0-8fb9-2c9b33497487"
+      },
+      "hex": "#EC0000",
+      "id": "spectrum-asa-flameguard-275-bloody-red",
+      "name": "FlameGuard 275 Bloody Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5db95c44-5405-40e6-82ce-d93830e11cc6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e88a301-e3a5-4429-bc34-f44aa770f5e4"
+      },
+      "hex": "#595959",
+      "id": "spectrum-asa-flameguard-275-dark-grey",
+      "name": "FlameGuard 275 Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f67ff23-2b0a-4453-a1c1-bacdea106842"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a88e608-d08f-449f-b7c1-d4a38f76c00c"
+      },
+      "hex": "#EFEFEF",
+      "id": "spectrum-asa-flameguard-275-polar-white",
+      "name": "FlameGuard 275 Polar White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5216ad48-a47a-40f0-b845-f2e19cde0186"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "75dc632a-0c4a-452e-a163-607998be98da"
+      },
+      "hex": "#595959",
+      "id": "spectrum-asa-flameguard-275-silver-star",
+      "name": "FlameGuard 275 Silver Star",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a706db3f-ab85-49c9-bf53-7ca0e53c1d48"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d237587e-3604-418e-b345-d7ff397faa72"
+      },
+      "hex": "#EC0000",
+      "id": "spectrum-asa-lw-ultrafoam-bloody-red",
+      "name": "LW- UltraFoam Bloody Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fde2f7c-b3b4-447d-8656-4ba219d9628e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "487df6c4-5486-4bc4-9935-ff70c7a9f2d5"
+      },
+      "hex": "#6A6C6E",
+      "id": "spectrum-asa-lw-ultrafoam-dark-grey",
+      "name": "LW- UltraFoam Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83a15bae-685e-41ed-ac91-931232fe0eb7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b66268ed-fae6-4321-8416-b58e1646d349"
+      },
+      "hex": "#D6D7D8",
+      "id": "spectrum-asa-lw-ultrafoam-light-grey",
+      "name": "LW- UltraFoam Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3aeae8f2-ab40-4c41-80b0-bb10f6a020a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d44684e4-cb23-4f67-b675-3d3b09034c30"
+      },
+      "hex": "#DFDFD3",
+      "id": "spectrum-asa-lw-ultrafoam-natural",
+      "name": "LW- UltraFoam Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02031460-6cc5-4330-b3a7-493f2fc304b0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e14aa7c5-ca80-4774-be89-89bcae0f1fba"
+      },
+      "hex": "#2C365E",
+      "id": "spectrum-asa-lw-ultrafoam-navy-blue",
+      "name": "LW- UltraFoam Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1597338-f540-42b5-afb9-6a13dc92f192"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a259b569-bda1-4ebd-a15f-2f455952f069"
+      },
+      "hex": "#EFEFEF",
+      "id": "spectrum-asa-lw-ultrafoam-pure-white",
+      "name": "LW- UltraFoam Pure White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d347af12-6b06-49d8-af3c-130945196feb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65a0c515-b7af-4783-a494-013479a2f702"
+      },
+      "hex": "#000000",
+      "id": "spectrum-asa-lw-ultrafoam-traffic-black",
+      "name": "LW- UltraFoam Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d907fbd5-3eed-4763-b5fc-5f6b66c9b8ae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02c349da-252f-4639-81fd-b210668f4bec"
+      },
+      "hex": "#26A648",
+      "id": "spectrum-asa-the-filament-grass-green",
+      "name": "The Filament Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f798ae19-4648-4ebf-bb8d-88b807140ea0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f478badb-e17a-478f-a4f7-2ff41f153203"
+      },
+      "hex": "#000000",
+      "id": "spectrum-asa-the-filament-midnight-black",
+      "name": "The Filament Midnight Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d33fca3-e324-4701-84f9-1ea039c9a8f1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9b0afb93-7df5-4c4b-ab7d-020e5d3baddd"
+      },
+      "hex": "#EC0000",
+      "id": "spectrum-asa-the-filament-pure-red",
+      "name": "The Filament Pure Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89c07fef-52a2-4afe-8a56-98fc743e7c62"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00b8f9c0-0921-47ac-ad02-71ff5e0b801c"
+      },
+      "hex": "#0378D0",
+      "id": "spectrum-asa-the-filament-sky-blue",
+      "name": "The Filament Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba54c3cf-9f57-49c3-bf63-eb8705bcb68f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7430bc2e-f9c3-41b4-a6fa-1d527f81030c"
+      },
+      "hex": "#3F4647",
+      "id": "spectrum-asa-the-filament-slate-grey",
+      "name": "The Filament Slate Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e181d79-8b63-42a9-b2c3-9f9141c7becb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88fbdf5c-6dc4-413c-9ac4-7ddd7becef50"
+      },
+      "hex": "#EFEFEF",
+      "id": "spectrum-asa-the-filament-traffic-white",
+      "name": "The Filament Traffic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa2663c5-202f-4d45-a471-c9231df696b9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

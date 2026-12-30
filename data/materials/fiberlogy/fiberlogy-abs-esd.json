@@ -1,0 +1,63 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/ABS/abs_esd",
+    "ofd_uuid": "80514351-b176-48ed-be60-6e0ac4df0211"
+  },
+  "id": "fiberlogy-abs-esd",
+  "material_class": "ABS",
+  "name": "ABS ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "80514351-b176-48ed-be60-6e0ac4df0211",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/ABS/abs_esd"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 320,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "96e8724f-f9f2-4f74-8b08-fd3f5d6edcb8"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-abs-esd-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aed82d3a-3870-417d-ad43-cf6d8c9a3253"
+          },
+          "gtin": {
+            "spool": "5902560992328"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 320
+        }
+      ]
+    }
+  ]
+}

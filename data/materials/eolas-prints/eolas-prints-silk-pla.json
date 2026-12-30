@@ -1,0 +1,108 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/PLA/silk_pla",
+    "ofd_uuid": "bf0ca584-b3cf-4c59-992b-60b9ea26bafd"
+  },
+  "id": "eolas-prints-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bf0ca584-b3cf-4c59-992b-60b9ea26bafd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "45dbc393-a5b2-4325-afe0-5b504bc12bc4"
+      },
+      "finish": "silk",
+      "hex": "#B26E3E",
+      "id": "eolas-prints-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28a28581-b6e0-4497-a8f0-c179fdae3038"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27649223-512f-4bda-adc3-76441e1080d5"
+      },
+      "finish": "silk",
+      "hex": "#C9774B",
+      "id": "eolas-prints-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d623b8d9-61e2-4217-ac7e-ae4c2f164b1b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86a8ce48-964f-496d-9a35-989dca2d7411"
+      },
+      "finish": "silk",
+      "hex": "#F4AC23",
+      "id": "eolas-prints-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bc6b5d5-bfb1-4cd2-ac88-f6e875e88814"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df61bd37-3557-4403-b447-a9170cdef270"
+      },
+      "finish": "silk",
+      "hex": "#AEB8C1",
+      "id": "eolas-prints-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e95e5a68-68a3-4cb5-95a0-7e93afbaea08"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

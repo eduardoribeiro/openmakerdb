@@ -1,0 +1,418 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PLA/bulk_pla",
+    "ofd_uuid": "6c1e3553-89d5-4cce-80c1-ccaded9719ca"
+  },
+  "id": "formfutura-bulk-pla",
+  "material_class": "PLA",
+  "name": "Bulk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6c1e3553-89d5-4cce-80c1-ccaded9719ca",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PLA/bulk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3fc37e3d-78a2-4406-939f-de8039587ff6"
+      },
+      "hex": "#000000",
+      "id": "formfutura-bulk-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "118d0f52-6862-461b-9a54-551ce422275d"
+          },
+          "gtin": {
+            "spool": "8720847069351"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175BLCK-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aaccab26-1ab6-4723-8772-fcec639f76e7"
+          },
+          "gtin": {
+            "spool": "8720847069368"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "057eb2a0-ac2d-4eb7-98f7-ae480af8cf2d"
+          },
+          "gtin": {
+            "spool": "8720847069375"
+          },
+          "net_weight_g": 4500,
+          "sku": "BPLA-175BLCK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba9a1f58-079e-44c3-b5f7-c3a9ed1773ec"
+          },
+          "gtin": {
+            "spool": "8720847069382"
+          },
+          "net_weight_g": 8000,
+          "sku": "BPLA-175BLCK-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "defa8619-78cb-4743-93d7-035194437b48"
+      },
+      "hex": "#2500DB",
+      "id": "formfutura-bulk-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0b2859b-d3c7-40f3-b454-22dc588386f1"
+          },
+          "gtin": {
+            "spool": "8720847069214"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175DBLU-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25e4a3bc-b08f-4c88-8a3a-c11cb4d78f7f"
+          },
+          "gtin": {
+            "spool": "8720847069221"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175DBLU-02300"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6a1a025-f9ad-453d-b37e-af594912a44b"
+      },
+      "hex": "#167E1D",
+      "id": "formfutura-bulk-pla-forest-green",
+      "name": "Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de767a2b-6ade-4989-ab90-e27a9237b667"
+          },
+          "gtin": {
+            "spool": "8720847069238"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175FGRN-01000",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f28f5464-fcbd-4096-8a39-5a26fd7f3330"
+      },
+      "finish": "matte",
+      "hex": "#AD1A1A",
+      "id": "formfutura-bulk-pla-matt-autumn-red",
+      "name": "Matt Autumn Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64715d8c-149b-47f5-a4b9-abcd33fb7685"
+          },
+          "gtin": {
+            "spool": "8720847069252"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175MARD-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebde5527-282f-4824-b1bf-ff272f491e8d"
+          },
+          "gtin": {
+            "spool": "8720847069269"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175MARD-02300"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f235975-21ff-4161-b4b2-4c6017501f77"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "formfutura-bulk-pla-matt-black",
+      "name": "Matt Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc54c996-e683-4d22-96cc-47652fe81c64"
+          },
+          "gtin": {
+            "spool": "8720847069139"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175MTBK-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b45becd-3e61-4aec-8b1d-d347672b39bc"
+          },
+          "gtin": {
+            "spool": "8720847069146"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175MTBK-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29571f99-704b-408d-8456-5eb06ad0715e"
+      },
+      "finish": "matte",
+      "hex": "#A9AB3B",
+      "id": "formfutura-bulk-pla-matt-mustard-yellow",
+      "name": "Matt Mustard Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24696af5-3d4f-4206-898f-0cc1a3b49a41"
+          },
+          "gtin": {
+            "spool": "8720847069191"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175MMYW-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c5dfe05-c5fc-4210-bec5-9c487ffa08d1"
+          },
+          "gtin": {
+            "spool": "8720847069207"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175MMYW-02300"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7bea46bb-347d-4ace-9922-801b7deebbdc"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "formfutura-bulk-pla-matt-white",
+      "name": "Matt White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc87b486-2951-4dde-8437-30a904275a4d"
+          },
+          "gtin": {
+            "spool": "8720847069078"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175MTWH-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e189d5a9-7769-4286-a1a0-107b47764ed9"
+          },
+          "gtin": {
+            "spool": "8720847069085"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175MTWH-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b24b9198-02e5-4f1c-8c66-cda635e97a0b"
+      },
+      "hex": "#7A7A7A",
+      "id": "formfutura-bulk-pla-medium-grey",
+      "name": "Medium Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae6dc7fd-6abb-4396-b588-6212c1165528"
+          },
+          "gtin": {
+            "spool": "8720847069276"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175MDGY-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d73c4a80-82b9-43a6-9229-64e6166c3d6e"
+          },
+          "gtin": {
+            "spool": "8720847069283"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175MDGY-02300"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0703d20e-6116-402c-9806-b09f7d67b295"
+      },
+      "hex": "#BFBFBF",
+      "id": "formfutura-bulk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f11c2ff-aaca-41a1-ae51-eea48d3f0129"
+          },
+          "gtin": {
+            "spool": "8720847068330"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175SLVR-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb6cb72c-d8de-4f0a-8fda-406a58aabdc4"
+          },
+          "gtin": {
+            "spool": "8720847068347"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175SLVR-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a653a175-87a8-4ee7-9954-874a32dce46f"
+          },
+          "gtin": {
+            "spool": "8720847068361"
+          },
+          "net_weight_g": 8000,
+          "sku": "BPLA-175SLVR-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b36fd764-c76f-4a6c-9685-e0b2527b7ec7"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-bulk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aebe4180-36a3-438e-b1c0-94b94e7a317b"
+          },
+          "gtin": {
+            "spool": "8720847069290"
+          },
+          "net_weight_g": 1000,
+          "sku": "BPLA-175WHTE-01000",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cba7927c-0bd7-4464-8c51-bd4ce4373661"
+          },
+          "gtin": {
+            "spool": "8720847069306"
+          },
+          "net_weight_g": 2300,
+          "sku": "BPLA-175WHTE-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

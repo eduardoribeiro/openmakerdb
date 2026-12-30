@@ -1,0 +1,57 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/PETG/glow_petg",
+    "ofd_uuid": "0ed77e8c-050f-459d-9469-6cd2acc965be"
+  },
+  "id": "extrudr-glow-petg",
+  "material_class": "PETG",
+  "name": "Glow PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0ed77e8c-050f-459d-9469-6cd2acc965be",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/PETG/glow_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dbe8f4f2-7274-48bb-ade6-7c6a71b44c54"
+      },
+      "glow": true,
+      "id": "extrudr-glow-petg-glowex",
+      "multi_color_hexes": [
+        "#06B100",
+        "#E4E7E5"
+      ],
+      "name": "Glowex",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65bdc0d2-e63f-41ba-80d2-bc77655090c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

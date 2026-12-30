@@ -1,0 +1,61 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "spoolmandb_id": "polymaker/polydissolve-s1/pva"
+  },
+  "id": "polymaker-polydissolve-s1-pva",
+  "material_class": "PVA",
+  "name": "PolyDissolve™ S1",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "polymaker/polydissolve-s1/pva",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/polymaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.13,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 215
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 125,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "polymaker/polydissolve-s1/pva/natural"
+      },
+      "hex": "#E8E6D0",
+      "id": "polymaker-polydissolve-s1-pva-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "brand_id": "matter3d-inc",
+  "external_ids": {
+    "ofd_path": "matter3d_inc/PLA/pla",
+    "ofd_uuid": "7130502d-36a7-47a2-bbf7-a0717f00a9e8",
+    "spoolmandb_id": "matter3d-inc/pla/pla"
+  },
+  "id": "matter3d-inc-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7130502d-36a7-47a2-bbf7-a0717f00a9e8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/matter3d_inc/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "matter3d-inc/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/matter3dinc.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 65
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 205
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "52949461-eac8-42c0-80ea-1df50a92b815",
+        "spoolmandb_id": "matter3d-inc/pla/pla/aqua"
+      },
+      "hex": "#74E5EA",
+      "id": "matter3d-inc-pla-aqua",
+      "name": "Aqua",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5876796f-b60e-4089-839f-6a9b5758120c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "12042a24-ab99-4f8d-b338-a6635edbd4c9",
+        "spoolmandb_id": "matter3d-inc/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "matter3d-inc-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdaa3638-3a81-4967-a9c7-8935ef6a64a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f7de49a-5421-419f-a639-cb9a3fa881ff",
+        "spoolmandb_id": "matter3d-inc/pla/pla/blue"
+      },
+      "hex": "#0000B3",
+      "id": "matter3d-inc-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f717bbae-60ae-47e5-8632-36447d7d69c9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fb64699-ac9e-4c96-ae5b-91f371884c17",
+        "spoolmandb_id": "matter3d-inc/pla/pla/bone-white"
+      },
+      "hex": "#D7D0C0",
+      "id": "matter3d-inc-pla-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be1e40cd-db7a-49a2-94b9-cabe311db18c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b5648c4f-864c-40f9-8000-6a2681515757",
+        "spoolmandb_id": "matter3d-inc/pla/pla/bubblegum-pink"
+      },
+      "hex": "#E87191",
+      "id": "matter3d-inc-pla-bubblegum-pink",
+      "name": "Bubblegum Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea86fda7-37a4-4614-adaa-1e43b695891b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07af1d9e-c2f3-49b9-8da4-1fe351bbad17",
+        "spoolmandb_id": "matter3d-inc/pla/pla/caterpillar-yellow"
+      },
+      "hex": "#FFCC00",
+      "id": "matter3d-inc-pla-caterpillar-yellow",
+      "name": "Caterpillar Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86a1608d-8623-4974-8c0d-b458fa9222f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10b256fc-9181-4416-a2f5-1e34ff5ec09a",
+        "spoolmandb_id": "matter3d-inc/pla/pla/cayman-blue"
+      },
+      "hex": "#009CDE",
+      "id": "matter3d-inc-pla-cayman-blue",
+      "name": "Cayman Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "555230a2-a0f9-4a2e-a15e-947d7fda5f64"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "668c47bb-9f0e-4470-9a29-09aa9e0ed263",
+        "spoolmandb_id": "matter3d-inc/pla/pla/chocolate-brown"
+      },
+      "hex": "#7B3F00",
+      "id": "matter3d-inc-pla-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "943ea4e4-88d8-4fcd-b8e8-739be8e5d0fc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5252a6ce-0ecf-4039-ba98-5f246591d016",
+        "spoolmandb_id": "matter3d-inc/pla/pla/clay-brick-red"
+      },
+      "hex": "#853523",
+      "id": "matter3d-inc-pla-clay-brick-red",
+      "name": "Clay/Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bce6936-ca3e-4d36-9638-b652d36688f8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e50d96a7-fb6f-4945-bb7c-8d00b7e9d493",
+        "spoolmandb_id": "matter3d-inc/pla/pla/dark-forest-green"
+      },
+      "hex": "#44693D",
+      "id": "matter3d-inc-pla-dark-forest-green",
+      "name": "Dark/Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52463c9a-2f9f-4211-b177-9865057240e2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d863be51-5bc7-4f74-a0ae-4f74de68533a",
+        "spoolmandb_id": "matter3d-inc/pla/pla/egg-shell-white"
+      },
+      "hex": "#EEEAE6",
+      "id": "matter3d-inc-pla-egg-shell-white",
+      "name": "Egg Shell White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42775209-ed7e-4342-b1f0-277133c77bcb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e43ed0a3-d215-4260-8a99-1ae57ffd7f67",
+        "spoolmandb_id": "matter3d-inc/pla/pla/evergreen"
+      },
+      "hex": "#0D5C54",
+      "id": "matter3d-inc-pla-evergreen",
+      "name": "Evergreen",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "214f7bc4-ca1b-40c7-8f8c-b6e9beeab522"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55d91a90-a64a-4ab8-9a6c-248ad93367e2",
+        "spoolmandb_id": "matter3d-inc/pla/pla/fighter-jet-blue"
+      },
+      "hex": "#023862",
+      "id": "matter3d-inc-pla-fighter-jet-blue",
+      "name": "Fighter Jet Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df34ba41-d352-44c7-a8ab-2e587b804e44"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54a58215-ed25-4613-8aef-c68c42b42566",
+        "spoolmandb_id": "matter3d-inc/pla/pla/fuchsia-magenta"
+      },
+      "hex": "#C20078",
+      "id": "matter3d-inc-pla-fuchsia-magenta",
+      "name": "Fuchsia/Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b2ffe28-06f1-4287-ac13-6513d88ec9a3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e8cfff1-41a2-48dd-b7c3-9a0fb34239d0",
+        "spoolmandb_id": "matter3d-inc/pla/pla/glitter-blue"
+      },
+      "hex": "#4F03D7",
+      "id": "matter3d-inc-pla-glitter-blue",
+      "name": "/Glitter Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64ca26e8-a466-4337-93c9-c54e8db9db77"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "321ac25b-8203-490a-aa21-64458478e365",
+        "spoolmandb_id": "matter3d-inc/pla/pla/grape-drink-purple"
+      },
+      "hex": "#800080",
+      "id": "matter3d-inc-pla-grape-drink-purple",
+      "name": "Grape Drink Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe30abd8-daab-4844-b70c-35bb02499d66"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5683dbb9-1b9c-4f68-a3b1-27c3f0ccce0a",
+        "spoolmandb_id": "matter3d-inc/pla/pla/grass-green"
+      },
+      "hex": "#009925",
+      "id": "matter3d-inc-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a05f7105-ade6-42e8-b923-310e5d0ffa85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79d37581-df53-47cc-87d7-16b270d0a277",
+        "spoolmandb_id": "matter3d-inc/pla/pla/gunmetal-grey"
+      },
+      "hex": "#0F1314",
+      "id": "matter3d-inc-pla-gunmetal-grey",
+      "name": "Gunmetal Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8810449-f22f-44fa-92b9-567f8dd71947"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7a4a2fd-63d4-4b47-91dc-85e03f347a2a",
+        "spoolmandb_id": "matter3d-inc/pla/pla/industrial-blue"
+      },
+      "hex": "#007987",
+      "id": "matter3d-inc-pla-industrial-blue",
+      "name": "Industrial Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c279ab8f-bb3b-43ec-9387-3c54fcba032f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77fe0c64-560d-40ea-b901-2080fa6b081a",
+        "spoolmandb_id": "matter3d-inc/pla/pla/khaki-desert-tan"
+      },
+      "hex": "#FAEAAC",
+      "id": "matter3d-inc-pla-khaki-desert-tan",
+      "name": "Khaki/ Desert Tan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd16af5a-97d2-4358-b2df-4efcc01ffecd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20728201-bf25-4dbd-a784-42a127c0f88a",
+        "spoolmandb_id": "matter3d-inc/pla/pla/lavender"
+      },
+      "hex": "#845CD6",
+      "id": "matter3d-inc-pla-lavender",
+      "name": "Lavender",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6c9f084-25a5-4edb-9f17-9d6c48c0cd62"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "238993ad-f163-4356-b694-07c8b8c348c5",
+        "spoolmandb_id": "matter3d-inc/pla/pla/light-grey"
+      },
+      "hex": "#D9D9D6",
+      "id": "matter3d-inc-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a697fc35-0589-40e2-ad03-3509a770c961"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32d73b9f-20d6-49e5-8c54-69fbec872b83",
+        "spoolmandb_id": "matter3d-inc/pla/pla/light-pink"
+      },
+      "hex": "#FFB5C0",
+      "id": "matter3d-inc-pla-light-pink",
+      "name": "Light Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd683002-501d-4e55-8a93-2e3190e7b553"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fec81cbd-fc33-477d-8b61-65278c1f1808",
+        "spoolmandb_id": "matter3d-inc/pla/pla/lime-green"
+      },
+      "hex": "#97D700",
+      "id": "matter3d-inc-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69633c99-15eb-42a1-872a-decc27c4f9a0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fde2f11d-189e-4bdd-a115-488590525f72",
+        "spoolmandb_id": "matter3d-inc/pla/pla/mocha-brown"
+      },
+      "hex": "#CB5400",
+      "id": "matter3d-inc-pla-mocha-brown",
+      "name": "Mocha Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0950cfa-69ea-449b-80aa-0257ef05fc19"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d478f2a-3842-411a-87a0-0f7e0e8c2fdf",
+        "spoolmandb_id": "matter3d-inc/pla/pla/neon-green"
+      },
+      "hex": "#73D700",
+      "id": "matter3d-inc-pla-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cce7f00-d426-46d5-9a1b-24bf5615cb23"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "471ebf03-f2ef-4107-8c07-ff224c0f704b",
+        "spoolmandb_id": "matter3d-inc/pla/pla/ocean-blue"
+      },
+      "hex": "#0056F9",
+      "id": "matter3d-inc-pla-ocean-blue",
+      "name": "Ocean Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "abb8c979-3f16-41c6-9da5-6ef246051162"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0d36154-4ac4-4b38-86a5-1f66088cde42",
+        "spoolmandb_id": "matter3d-inc/pla/pla/peach"
+      },
+      "hex": "#FFC3A0",
+      "id": "matter3d-inc-pla-peach",
+      "name": "Peach",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a5c9abe-0047-42db-986c-7bad96ef035c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23a57e33-fd3d-414d-850e-c8400f8c112c",
+        "spoolmandb_id": "matter3d-inc/pla/pla/recycled"
+      },
+      "hex": "#000000",
+      "id": "matter3d-inc-pla-recycled",
+      "name": "Recycled",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34478cfe-4ae4-4086-aa92-e0653588c163"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "718ab79d-bd21-46f8-963d-e487d60e4c7f",
+        "spoolmandb_id": "matter3d-inc/pla/pla/red"
+      },
+      "hex": "#F80000",
+      "id": "matter3d-inc-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "05db18f2-c139-4544-9a24-ae8a8d1bbc94"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0e76558-6bfc-457f-bb0c-851a4cfed9df",
+        "spoolmandb_id": "matter3d-inc/pla/pla/royal-purple"
+      },
+      "hex": "#4B006E",
+      "id": "matter3d-inc-pla-royal-purple",
+      "name": "Royal Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79eb5d9f-d300-4f72-bf11-a1c86ec7a0a2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5bea6321-6f45-4916-ad2b-ea1a6a5991fe",
+        "spoolmandb_id": "matter3d-inc/pla/pla/safety-orange"
+      },
+      "hex": "#FE5000",
+      "id": "matter3d-inc-pla-safety-orange",
+      "name": "Safety Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3ff3ddb-2166-4e49-a16e-adbc0dd0caba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2346875-576b-43ce-bbdb-70713e9f76a7",
+        "spoolmandb_id": "matter3d-inc/pla/pla/sandstone"
+      },
+      "hex": "#D1B48D",
+      "id": "matter3d-inc-pla-sandstone",
+      "name": "Sandstone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8279860-ddb7-49c1-92b2-7d382e47293c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd7c1cd3-19ab-49e1-99f2-11a22f37ac4c",
+        "spoolmandb_id": "matter3d-inc/pla/pla/sky-blue"
+      },
+      "hex": "#87CEFA",
+      "id": "matter3d-inc-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8984d5fe-45dd-4f87-91dc-f17940e2d826"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6b97cfd-ecc0-4d3f-87df-c73d0128cf36",
+        "spoolmandb_id": "matter3d-inc/pla/pla/slate-grey"
+      },
+      "hex": "#808080",
+      "id": "matter3d-inc-pla-slate-grey",
+      "name": "Slate Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22148e10-b0b5-4223-893f-9fe62919d2ed"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7303909-18b2-484f-bbb5-2e2979608428",
+        "spoolmandb_id": "matter3d-inc/pla/pla/snow-white"
+      },
+      "hex": "#F9FDFE",
+      "id": "matter3d-inc-pla-snow-white",
+      "name": "Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3744d4cf-86ba-49c2-8f95-d83a7b5139cf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2807302-6120-4b5d-ab76-8dacd37423bd",
+        "spoolmandb_id": "matter3d-inc/pla/pla/sunshine-yellow"
+      },
+      "hex": "#FFE900",
+      "id": "matter3d-inc-pla-sunshine-yellow",
+      "name": "Sunshine Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2eb481f6-9485-439e-bf8d-c022e483acd6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00bb9bfd-caec-4f85-97fb-259d5ac05eef",
+        "spoolmandb_id": "matter3d-inc/pla/pla/turquoise"
+      },
+      "hex": "#8CFFDB",
+      "id": "matter3d-inc-pla-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a619fdbc-9f94-4dae-a568-eede6c86df61"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2fb6becf-35a1-4b9e-b732-dba75e802cc4",
+        "spoolmandb_id": "matter3d-inc/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "matter3d-inc-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0517c04f-ff2e-4ace-804c-7a24ab5b1f19"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ec29697-c966-4cc1-8d1b-c9bfc2d6b47e",
+        "spoolmandb_id": "matter3d-inc/pla/pla/wine-red"
+      },
+      "hex": "#C01616",
+      "id": "matter3d-inc-pla-wine-red",
+      "name": "Wine Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b50ba3a-b8a0-4455-86d6-408a3e20a02a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PEBA/peba",
+    "ofd_uuid": "43d73815-cd2e-46a3-aae1-cc0739ba45f4",
+    "spoolmandb_id": "novtau/peba/peba"
+  },
+  "id": "novtau-peba",
+  "material_class": "PEBA",
+  "name": "PEBA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "43d73815-cd2e-46a3-aae1-cc0739ba45f4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PEBA/peba"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/peba/peba",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c8a3f094-3e24-4eb9-9560-36a80f7d5603",
+        "spoolmandb_id": "novtau/peba/peba/black"
+      },
+      "hex": "#323232",
+      "id": "novtau-peba-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af9a0990-777b-4090-899a-7e66e3629578"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b61b517a-3937-470f-b0f5-1f180fd2b1b8",
+        "spoolmandb_id": "novtau/peba/peba/blue"
+      },
+      "hex": "#3AB5F6",
+      "id": "novtau-peba-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "746795c2-9507-41ee-a29b-31968cce1021"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af466a59-d959-472f-bd83-9e3a83b2cf2e",
+        "spoolmandb_id": "novtau/peba/peba/orange"
+      },
+      "hex": "#F99D41",
+      "id": "novtau-peba-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33f03aa1-5125-40e8-b234-41e3e7acb059"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8399ba4-c7ac-49de-8368-46c179c8ff77",
+        "spoolmandb_id": "novtau/peba/peba/rainbow-blue-purple"
+      },
+      "hex": "#C0B1F2",
+      "id": "novtau-peba-rainbow-blue-purple",
+      "multi_color_hexes": [
+        "#55BDE7",
+        "#A590E1",
+        "#DB71BD"
+      ],
+      "name": "Rainbow Blue-Purple",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d31ec086-0ba1-40f5-a1b7-00f5e02da6ec"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ab3543e-ed5b-41eb-9c2b-57a6796eb450",
+        "spoolmandb_id": "novtau/peba/peba/red"
+      },
+      "hex": "#F25663",
+      "id": "novtau-peba-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9eeda78-ea8a-4d99-87f2-716fae137223"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6c08085-f021-4f63-9dfd-57133cc086a9",
+        "spoolmandb_id": "novtau/peba/peba/summer-rainbow"
+      },
+      "hex": "#F7D754",
+      "id": "novtau-peba-summer-rainbow",
+      "multi_color_hexes": [
+        "#26A6DA",
+        "#4CCE70",
+        "#DDB233",
+        "#EC6D46",
+        "#E74D6D"
+      ],
+      "name": "Summer Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e1dc39d-b7e1-4cee-9d48-8227cff79b8f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05f1edeb-4944-45ea-a4dc-c6ec588b614d",
+        "spoolmandb_id": "novtau/peba/peba/white"
+      },
+      "hex": "#EFEEEA",
+      "id": "novtau-peba-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0dfa653-0037-405d-ae58-07042bd2a815"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

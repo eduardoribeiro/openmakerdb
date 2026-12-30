@@ -1,0 +1,81 @@
+{
+  "brand_id": "fusion",
+  "external_ids": {
+    "spoolmandb_id": "fusion/pctg/pctg"
+  },
+  "id": "fusion-pctg",
+  "material_class": "PCTG",
+  "name": "PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "fusion/pctg/pctg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/fusion.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "fusion/pctg/pctg/atomic-orange"
+      },
+      "hex": "#FF3300",
+      "id": "fusion-pctg-atomic-orange",
+      "name": "Atomic Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "fusion/pctg/pctg/cold-fusion-blue"
+      },
+      "hex": "#00CED1",
+      "id": "fusion-pctg-cold-fusion-blue",
+      "name": "Cold Fusion Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "fusion/pctg/pctg/reactor-red"
+      },
+      "hex": "#FF0000",
+      "id": "fusion-pctg-reactor-red",
+      "name": "Reactor Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

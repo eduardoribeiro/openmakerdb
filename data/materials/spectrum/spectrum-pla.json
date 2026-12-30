@@ -1,0 +1,532 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/pla",
+    "ofd_uuid": "b388c4e0-350f-4f4f-ac4f-2c025ce86030"
+  },
+  "id": "spectrum-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b388c4e0-350f-4f4f-ac4f-2c025ce86030",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.54,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "36cabdda-64e6-4fa2-9506-19c03d9f2bc1"
+      },
+      "hex": "#FFFFFF",
+      "id": "spectrum-pla-arctic-white",
+      "name": "Arctic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f0e0573-e0fd-400b-8257-12ee18dabf36"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "865f630c-7a30-420e-a73e-2de21a2a3553"
+      },
+      "hex": "#FAD61B",
+      "id": "spectrum-pla-bahama-yellow",
+      "name": "Bahama Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35cfb51a-53cc-4b28-bf4c-d74a8fc0aa88"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91ed0f89-c1ea-4654-93ba-4625c933b764"
+      },
+      "hex": "#AD312D",
+      "id": "spectrum-pla-bloody-red",
+      "name": "Bloody Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc7d377f-7f7e-471d-a78e-b215611a4d39"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30591f9a-ace6-4ad4-b33e-5c49415fbc06"
+      },
+      "hex": "#599499",
+      "id": "spectrum-pla-blue-lagoon",
+      "name": "Blue Lagoon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d38a0a0-c7c8-4b35-a588-101c864d0159"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da5405ad-8f02-4d7b-a332-d948cd53a9d8"
+      },
+      "hex": "#FA8423",
+      "id": "spectrum-pla-carrot-orange",
+      "name": "Carrot Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "addd62c3-b40d-4b02-bc48-1a8440a70845"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a242457-ecb7-45a1-ae5a-fc92e9541d4d"
+      },
+      "hex": "#694D3F",
+      "id": "spectrum-pla-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c84bcaa6-715f-4dfc-a7ab-a8a99d5ffd79"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4bff491-c3df-4bdd-8e56-8fde6086bebf"
+      },
+      "hex": "#DFDFD3",
+      "id": "spectrum-pla-coral",
+      "name": "Coral",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0aa22159-a8d8-4482-8308-83f00c503694"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1ef1e18-147b-4506-aef3-0d97a3781ecc"
+      },
+      "hex": "#5A696C",
+      "id": "spectrum-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12f54985-6831-4b89-b3c4-1a2a7bf1bc3c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f772c374-a89d-4720-80a8-d6126bd7462e"
+      },
+      "hex": "#000000",
+      "id": "spectrum-pla-deep-black",
+      "name": "Deep Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "425bf573-c2db-423d-b24b-8eedab540de9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb86261f-cb8c-433c-b7b9-7e74ef6411d5"
+      },
+      "hex": "#AB713E",
+      "id": "spectrum-pla-default",
+      "name": "Default",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd938da9-af84-4369-8f54-781a0e28e708"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3733520-3357-40a2-b6dd-0c682ab044d8"
+      },
+      "hex": "#AD4E38",
+      "id": "spectrum-pla-dragon-red",
+      "name": "Dragon Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7540be5a-8778-4236-9920-ffdd761a1b5e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e273699-316c-47c8-9acd-a583aebaed58"
+      },
+      "hex": "#000000",
+      "id": "spectrum-pla-electrically-conductive",
+      "name": "Electrically Conductive",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ef9e0eb-2048-4b45-b1ec-ac30a495d5db"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e3d6187-24b5-4377-92b7-15b290e131af"
+      },
+      "hex": "#3D9441",
+      "id": "spectrum-pla-forest-green",
+      "name": "Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bd298a2-cb93-4257-9a3a-8c3c55cccfa3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61e1b721-b6ed-48a2-95f6-2bb6d42e7caa"
+      },
+      "hex": "#EFE8D8",
+      "id": "spectrum-pla-ivory-beige",
+      "name": "Ivory Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbafb5e6-ba56-4cca-b5fd-78160fe8973b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a564abc-20ad-46c5-b459-8d4093e2814d"
+      },
+      "hex": "#A288B6",
+      "id": "spectrum-pla-lavender-violet",
+      "name": "Lavender Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b054f6d-f823-4f27-994f-38fa595ea2e8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fec3f499-2e20-4f4d-8f96-dc638c20fa0d"
+      },
+      "hex": "#BBDB4B",
+      "id": "spectrum-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd4fa2e1-3ba3-41a0-b446-98f8ce10beff"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "67a1c264-ec8a-4e8b-a0fc-c679bdf60533"
+      },
+      "hex": "#FF8133",
+      "id": "spectrum-pla-lion-orange",
+      "name": "Lion Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1685ab6a-65df-4bea-9c63-0279e7f9cd85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b201b432-1b9f-4b21-84d0-1b1a388bfc9d"
+      },
+      "hex": "#FF5786",
+      "id": "spectrum-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f7c563f-27db-4c49-bc71-5e484a9848e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cde06d54-b8d1-449e-93a0-d4854db02754"
+      },
+      "hex": "#8C7547",
+      "id": "spectrum-pla-military-khaki",
+      "name": "Military Khaki",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84be85d8-fa9f-4cba-a187-e1d0befad5e2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bdeeff90-177f-4249-918b-9b7857d857be"
+      },
+      "hex": "#DFDFD3",
+      "id": "spectrum-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2540ec21-76a6-4e45-ac1a-bb5c1115bfc6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1067ba39-1e2d-46e9-af65-2f4d1a3c73a8"
+      },
+      "hex": "#09048E",
+      "id": "spectrum-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55b6f923-2602-493f-93b3-e3937a6f38b0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d70948c-bd71-4df7-94a3-a7f264066e52"
+      },
+      "hex": "#0378D0",
+      "id": "spectrum-pla-pacific-blue",
+      "name": "Pacific Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5f45d7c-78e3-4e10-81f3-03b7d87c005b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a788425-ec18-4da7-9068-a3f236714a65"
+      },
+      "hex": "#8C7354",
+      "id": "spectrum-pla-pearl-bronze",
+      "name": "Pearl Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8438dbb-2fe1-4993-afb8-7b7e11e53de8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bdd15f0e-7b02-4391-9812-9c16c9736d95"
+      },
+      "hex": "#DDB95D",
+      "id": "spectrum-pla-pearl-gold",
+      "name": "Pearl Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0611332d-7b95-49bb-92b8-1f4325d9a640"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a356c36-0226-4163-9894-71fdc96209a6"
+      },
+      "hex": "#E65A9D",
+      "id": "spectrum-pla-pink-panther",
+      "name": "Pink Panther",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ef368e3-fb07-41d9-8a77-42f69269511e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ba0c197-4a0a-4e7a-839d-19e6bf089704"
+      },
+      "hex": "#EFEFEF",
+      "id": "spectrum-pla-polar-white",
+      "name": "Polar White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fc3d29e-1f0d-4766-a2ff-df994dbc0853"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e70b00a-7a09-4064-b2f0-18c9a0c93d35"
+      },
+      "hex": "#C4BCB3",
+      "id": "spectrum-pla-premium",
+      "name": "Premium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "915d902f-b98d-4bca-91db-a95fb706b54b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85015cc0-c048-4764-a3e5-0b534eab0f76"
+      },
+      "hex": "#9F9F9F",
+      "id": "spectrum-pla-silver-star",
+      "name": "Silver Star",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd0eb164-4388-48a5-b156-1d454ec40d4c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "589f7add-a711-4786-83a6-e8ac7482672b"
+      },
+      "id": "spectrum-pla-thermoactive-red",
+      "multi_color_hexes": [
+        "#EFEFEF",
+        "#FF4F4D"
+      ],
+      "name": "Thermoactive Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1c75c71-7d16-4338-84aa-b514b86c570a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

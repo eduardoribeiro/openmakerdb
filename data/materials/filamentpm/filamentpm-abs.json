@@ -1,0 +1,548 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/ABS/abs",
+    "ofd_uuid": "deb06384-3b48-43d1-854b-550aed7f5d65"
+  },
+  "id": "filamentpm-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "deb06384-3b48-43d1-854b-550aed7f5d65",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e06e6a62-2a59-4596-91e7-1000f717cd8b"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4106f9d2-0af6-4db7-ae72-6b6ae62e1753"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71e05e38-e3a2-4fe2-aa28-2edafb4685c4"
+      },
+      "hex": "#0378D0",
+      "id": "filamentpm-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "333b77df-7058-4dce-90e8-a40b4120922b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32d12d86-8e2a-405b-a91a-a96509d93f1b"
+      },
+      "hex": "#1F2761",
+      "id": "filamentpm-abs-extrafill-cobalt-blue",
+      "name": "Extrafill \"Cobalt Blue\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c1024832-c9b9-458e-9139-fe6924e69c09"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8b53753-9ebc-4a35-b903-5a8ca6636e3f"
+      },
+      "hex": "#C5C5BF",
+      "id": "filamentpm-abs-extrafill-concrete-grey",
+      "name": "Extrafill \"Concrete Grey\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61cebeb8-b75f-4ad9-be3d-438af7a7e0cd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80c7d03b-4789-4948-b226-5d572be64fd3"
+      },
+      "hex": "#F47D59",
+      "id": "filamentpm-abs-extrafill-luminous-orange",
+      "name": "Extrafill \"Luminous Orange\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c8abab0-f51a-4981-994f-cb8334558be1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bff36678-1c70-42e0-bb2e-cf007df9e213"
+      },
+      "hex": "#ACB1BA",
+      "id": "filamentpm-abs-extrafill-metallic-grey",
+      "name": "Extrafill \"Metallic Grey\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9f885fa-261e-47e2-9627-8f616b8265ba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "894db362-0cfe-43c3-af95-ef98d16e8ac7"
+      },
+      "hex": "#EADAC2",
+      "id": "filamentpm-abs-extrafill-natural",
+      "name": "Extrafill \"Natural\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2035c9d9-4e06-40ae-a3bc-3888049ee8d9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a9c1f1d-063f-46e9-b3b6-532b572a6947"
+      },
+      "hex": "#A6662E",
+      "id": "filamentpm-abs-extrafill-signal-brown",
+      "name": "Extrafill \"Signal Brown\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97c17b4d-036f-4b70-a018-3eb22afc3bed"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b362e49b-9528-477c-8021-1c8e2e4fe169"
+      },
+      "hex": "#40B6E4",
+      "id": "filamentpm-abs-extrafill-sky-blue",
+      "name": "Extrafill \"Sky Blue\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52370bae-b651-422b-94bf-40bf74f2ef8e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2cf40803-5e4d-4ddc-86d1-50c2057d19af"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-abs-extrafill-traffic-black",
+      "name": "Extrafill \"Traffic Black\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "843a3034-b986-486c-8fd3-6d2a8773d2e9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a077a50-50cb-4234-ad03-f1ed4ecd3f9f"
+      },
+      "hex": "#DF3303",
+      "id": "filamentpm-abs-extrafill-traffic-red",
+      "name": "Extrafill \"Traffic Red\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f82cd673-68fd-41df-8413-8cae12d3ddc2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1a2be07-9f73-43f5-b235-0c92ca2d275c"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentpm-abs-extrafill-traffic-white",
+      "name": "Extrafill \"Traffic White\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d48585b5-3815-4ee8-850d-f3a154e02bf6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44aad328-99c9-4fec-9e52-136649a69250"
+      },
+      "hex": "#FBE200",
+      "id": "filamentpm-abs-extrafill-traffic-yellow",
+      "name": "Extrafill \"Traffic Yellow\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41685a6d-a912-4ca0-a244-5a6bc50e572e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0cc92d1-320f-4431-ab70-21dd131a7c9e"
+      },
+      "hex": "#F2EFE9",
+      "id": "filamentpm-abs-extrafill-transparent",
+      "name": "Extrafill \"Transparent\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc44f2d7-2763-42ca-a118-4a360c519f6f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "507b6197-e9be-4d3b-adb3-80271f271e34"
+      },
+      "hex": "#267F67",
+      "id": "filamentpm-abs-extrafill-turquoise-green",
+      "name": "Extrafill \"Turquoise Green\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ff95f5b-6b4b-4cdc-807f-89fd49664417"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9da36e0-059c-4ca3-9104-a3f5704de35a"
+      },
+      "hex": "#BA8960",
+      "id": "filamentpm-abs-glittering-sahara",
+      "name": "Glittering Sahara",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5dd95a36-ee60-4434-a0c2-a7abe9ebafb5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "26563c99-da9e-484b-a920-c9354028302e"
+      },
+      "hex": "#26A648",
+      "id": "filamentpm-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be7b56cc-67e0-48c9-a198-af7a3479c593"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cce9ece8-9e91-44b9-a442-4cdc33f5cecd"
+      },
+      "hex": "#C3CCD5",
+      "id": "filamentpm-abs-marble-dark",
+      "name": "Marble Dark",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "051f63d2-e618-4807-af65-48a3640037b5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab163d3d-fda3-4904-b67a-b5056a71c010"
+      },
+      "hex": "#F67405",
+      "id": "filamentpm-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86d0beae-7205-456d-9f31-dde23a108608"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "786b5431-0beb-4410-b4cb-d23eea52ae90"
+      },
+      "hex": "#178B9F",
+      "id": "filamentpm-abs-petrol-green",
+      "name": "Petrol Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22bcbe0b-f702-4df1-b104-908463c16115"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cdf5f983-4545-441f-90da-07dc50de4ed4"
+      },
+      "hex": "#C00000",
+      "id": "filamentpm-abs-scarlet-stardust",
+      "name": "Scarlet Stardust",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "466a8e39-15e9-4d20-b631-409be8ce7a9d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "47f43706-29b6-4f68-9441-42c035779582"
+      },
+      "hex": "#818184",
+      "id": "filamentpm-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef45a6a2-7bb1-4c12-bf50-afb340c5e345"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4e0d0fe-8980-4cdb-b42a-c82972164a23"
+      },
+      "hex": "#06924D",
+      "id": "filamentpm-abs-sparkling-jungle",
+      "name": "Sparkling Jungle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58e107f3-1e33-4475-aa85-98bbd4cbfed0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1801fbfe-19de-4f26-ad96-765a2f8d1ccd"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-abs-t-black",
+      "name": "T - Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e62547f3-e250-42a1-acbf-cf092bfe6c22"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1082e0fa-1ab9-4981-a3cb-ecd96259e432"
+      },
+      "hex": "#FF8E24",
+      "id": "filamentpm-abs-t-orange",
+      "name": "T - Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b6f28c8-3d27-4384-b422-296e4af2c5b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "146eebab-859d-448f-95b3-53108b0782e8"
+      },
+      "hex": "#999AA0",
+      "id": "filamentpm-abs-t-silver",
+      "name": "T - Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2df489b-8bc7-45bc-9822-e6f6516b09f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e785a4be-73b8-4ae7-835e-988c2725e4a6"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentpm-abs-t-white",
+      "name": "T - White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f284613-8543-413c-871f-7061f31eba11"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c02d3b4-7867-48ae-ad1f-3492e908f53b"
+      },
+      "hex": "#9AED51",
+      "id": "filamentpm-abs-t-yellowgreen",
+      "name": "T - Yellowgreen",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86273f9d-7906-4309-87a5-eb19dd28a94d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "840ff6b1-3ed1-47a0-a8af-2a1671e1b031"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentpm-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e625ee62-222b-4480-8e8e-e584ff078b70"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6afb55ee-67d5-4d31-acd1-b5eeb4cb1606"
+      },
+      "hex": "#FFD342",
+      "id": "filamentpm-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9dd9648-d2cf-4f3f-bc3c-22d46f314614"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

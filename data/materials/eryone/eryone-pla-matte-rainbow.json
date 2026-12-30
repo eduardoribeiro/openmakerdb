@@ -1,0 +1,70 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PLA/pla_matte_rainbow",
+    "ofd_uuid": "3c55fab1-c86f-4908-9603-9ef181017e1e"
+  },
+  "id": "eryone-pla-matte-rainbow",
+  "material_class": "PLA",
+  "name": "PLA Matte Rainbow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3c55fab1-c86f-4908-9603-9ef181017e1e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PLA/pla_matte_rainbow"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 55
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3c21e8b6-39c9-426e-8820-d5c3136e3b75"
+      },
+      "hex": "#AADEFA",
+      "id": "eryone-pla-matte-rainbow-macarons",
+      "name": "Macarons",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6017b2a9-ce34-4ec7-9c56-fed443f51d12"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0857b394-c63c-42bb-9565-31b275cb91d1"
+      },
+      "hex": "#63B8DE",
+      "id": "eryone-pla-matte-rainbow-watercolor-five-colors",
+      "name": "Watercolor five colors",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24ef4745-5c5f-48ac-b36f-d935c1877b4f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

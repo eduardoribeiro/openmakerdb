@@ -1,0 +1,392 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ASA/reform_rapollo",
+    "ofd_uuid": "8764796f-4ae5-4fa3-a812-e1efa3dadb5d"
+  },
+  "id": "formfutura-asa-reform-rapollo",
+  "material_class": "ASA",
+  "name": "ASA ReForm – rApollo",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8764796f-4ae5-4fa3-a812-e1efa3dadb5d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ASA/reform_rapollo"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 700,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "65e77b95-aa6c-4229-b232-7fadc3f18146"
+      },
+      "hex": "#000000",
+      "id": "formfutura-asa-reform-rapollo-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "01a73a6b-9e7f-41eb-998d-3b204d55b2ee"
+          },
+          "gtin": {
+            "spool": "8720629060491"
+          },
+          "net_weight_g": 250,
+          "sku": "RAPO-285BLCK-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38985513-a515-40c3-b2be-4217c920d5b4"
+          },
+          "gtin": {
+            "spool": "8720629060422"
+          },
+          "net_weight_g": 1000,
+          "sku": "RAPO-175BLCK-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c22cb209-6c93-4196-8048-eb59b8d9589f"
+          },
+          "gtin": {
+            "spool": "8720629060507"
+          },
+          "net_weight_g": 1000,
+          "sku": "RAPO-285BLCK-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ed1392e-4803-44dc-89bd-32444bfb4891"
+          },
+          "gtin": {
+            "spool": "8720629060439"
+          },
+          "net_weight_g": 2300,
+          "sku": "RAPO-175BLCK-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9ce60c31-ab7d-4890-a43c-7590f38999a2"
+          },
+          "gtin": {
+            "spool": "8720629060514"
+          },
+          "net_weight_g": 2300,
+          "sku": "RAPO-285BLCK-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce20ac4e-8559-48cd-a8c8-41f844412de1"
+          },
+          "gtin": {
+            "spool": "8720629060453"
+          },
+          "net_weight_g": 3500,
+          "sku": "RAPO-175BLCK-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 700
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a7dfaece-fcfd-478c-96a6-33afc79efb60"
+          },
+          "gtin": {
+            "spool": "8720629060538"
+          },
+          "net_weight_g": 3500,
+          "sku": "RAPO-285BLCK-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 700
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d7d0ed8-1e29-42f3-aa2e-bcc26837c247"
+          },
+          "gtin": {
+            "spool": "8720629060460"
+          },
+          "net_weight_g": 4500,
+          "sku": "RAPO-175BLCK-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "69b80dbe-5550-48e4-a913-577fb22e0c3c"
+          },
+          "gtin": {
+            "spool": "8720629060545"
+          },
+          "net_weight_g": 4500,
+          "sku": "RAPO-285BLCK-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb5b1d5f-7d9c-4112-9589-e8c9da4c2853"
+      },
+      "hex": "#666666",
+      "id": "formfutura-asa-reform-rapollo-charcoal-grey",
+      "name": "Charcoal Grey",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a0b9c3bf-4a1c-4a39-9801-81c48c78e391"
+          },
+          "gtin": {
+            "spool": "8720629060583"
+          },
+          "net_weight_g": 250,
+          "sku": "RAPO-285CCGY-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bde1466f-8d02-4d81-93db-58272b3416e9"
+          },
+          "gtin": {
+            "spool": "8720629060590"
+          },
+          "net_weight_g": 1000,
+          "sku": "RAPO-175CCGY-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33310389-2cff-476c-abc3-faab663d8a1e"
+          },
+          "gtin": {
+            "spool": "8720629060620"
+          },
+          "net_weight_g": 2300,
+          "sku": "RAPO-175CCGY-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe3eb15b-4119-43dc-b74f-be3c96a98f43"
+          },
+          "gtin": {
+            "spool": "8720629060651"
+          },
+          "net_weight_g": 3500,
+          "sku": "RAPO-175CCGY-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 700
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8c5ea74-4625-4683-b827-d45e7e27d074"
+          },
+          "gtin": {
+            "spool": "8720629060675"
+          },
+          "net_weight_g": 4500,
+          "sku": "RAPO-175CCGY-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b19dda3-e004-4505-9358-27349a7e90c3"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-asa-reform-rapollo-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67d26a28-904d-4ea8-a8d3-5d053d8eac43"
+          },
+          "gtin": {
+            "spool": "8720629060736"
+          },
+          "net_weight_g": 250,
+          "sku": "RAPO-175WHTE-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0f6f3c74-f91e-41d7-acff-2de6c14b2145"
+          },
+          "gtin": {
+            "spool": "8720629060811"
+          },
+          "net_weight_g": 250,
+          "sku": "RAPO-285WHTE-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63b33a0c-5265-446d-bf7c-4104a4279ea7"
+          },
+          "gtin": {
+            "spool": "8720629060743"
+          },
+          "net_weight_g": 1000,
+          "sku": "RAPO-175WHTE-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9b3543be-3206-4d7e-9f68-e69c78a84f43"
+          },
+          "gtin": {
+            "spool": "8720629060828"
+          },
+          "net_weight_g": 1000,
+          "sku": "RAPO-285WHTE-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac5ceeb9-8134-4869-ad1e-ecbe25a03b00"
+          },
+          "gtin": {
+            "spool": "8720629060750"
+          },
+          "net_weight_g": 2300,
+          "sku": "RAPO-175WHTE-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "162a7f6a-150e-4e3c-ac7c-08b57405817e"
+          },
+          "gtin": {
+            "spool": "8720629060835"
+          },
+          "net_weight_g": 2300,
+          "sku": "RAPO-285WHTE-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9150302b-d242-439f-a156-a957630cca59"
+          },
+          "gtin": {
+            "spool": "8720629060774"
+          },
+          "net_weight_g": 3500,
+          "sku": "RAPO-175WHTE-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 700
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ec5e5a78-5281-4455-8b1f-17cdd692fc75"
+          },
+          "gtin": {
+            "spool": "8720629060859"
+          },
+          "net_weight_g": 3500,
+          "sku": "RAPO-285WHTE-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 700
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "253b402b-a940-4bc1-824b-552a3d666f06"
+          },
+          "gtin": {
+            "spool": "8720629060781"
+          },
+          "net_weight_g": 4500,
+          "sku": "RAPO-175WHTE-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2632fe19-bae2-4a78-a05f-6a93a25275ad"
+          },
+          "gtin": {
+            "spool": "8720629060866"
+          },
+          "net_weight_g": 4500,
+          "sku": "RAPO-285WHTE-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    }
+  ]
+}

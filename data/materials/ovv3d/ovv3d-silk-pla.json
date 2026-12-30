@@ -1,0 +1,513 @@
+{
+  "brand_id": "ovv3d",
+  "external_ids": {
+    "ofd_path": "ovv3d/PLA/silk_pla",
+    "ofd_uuid": "e4e951cb-0cc2-4dc2-98ae-52ca3f68f4d2"
+  },
+  "id": "ovv3d-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e4e951cb-0cc2-4dc2-98ae-52ca3f68f4d2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ovv3d/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a25ee01d-cecd-4f7c-bdee-6095cab6465e"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-black-blue",
+      "multi_color_hexes": [
+        "#000000",
+        "#0E21AE"
+      ],
+      "name": "Black Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0067273d-2d5c-4f35-9dcd-560444e34803"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fbaefc56-8108-4184-9eab-7170b17adc0f"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-black-green",
+      "multi_color_hexes": [
+        "#11784F",
+        "#000000"
+      ],
+      "name": "Black Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89fb2623-9e80-4951-b4ca-f66ef83956bb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8920f074-ce1f-4c9f-934b-006e79ff3fdc"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-black-purple",
+      "multi_color_hexes": [
+        "#000000",
+        "#6000B0"
+      ],
+      "name": "Black Purple",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55ac0410-2fef-4801-a343-a7db13203400"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fc70ad6-d218-4502-a14d-c67885d4564a"
+      },
+      "finish": "silk",
+      "hex": "#C66547",
+      "id": "ovv3d-silk-pla-metal-copper",
+      "name": "Metal Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79e8254d-7a79-41c2-9693-98addd297060"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88fda0b9-5e69-48c8-b2b1-7a063819c22a"
+      },
+      "finish": "silk",
+      "hex": "#FFCB47",
+      "id": "ovv3d-silk-pla-metal-gold",
+      "name": "Metal Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "10c4114d-856b-4df4-a27f-9743a0149a74"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb50c010-5c68-4791-96f9-f0c47c4319ca"
+      },
+      "finish": "silk",
+      "hex": "#8846AE",
+      "id": "ovv3d-silk-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53be3fa0-0cab-450d-b0e7-75acbf3ec8a0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "490c749c-8c79-4f30-9462-0fff41922f1f"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-rainbow",
+      "multi_color_hexes": [
+        "#FCE575",
+        "#7AB352",
+        "#82E3EC",
+        "#F87FB5",
+        "#A67DFF"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cafb3e4-2a7a-4461-a739-0b38b0582376"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "400510ba-df42-4f02-a53e-b3b6d2c644c9"
+      },
+      "finish": "silk",
+      "hex": "#5FEFF9",
+      "id": "ovv3d-silk-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4abd0ffa-9ba3-4b4d-88a1-7def584c4379"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2bb9fe4f-a8bb-43a3-ade8-bdb082f9f457"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-tri-color-black-blue-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#8846AE",
+        "#2E56F1"
+      ],
+      "name": "Tri-color Black Blue Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f61e08d-0e87-4465-8fec-fc98e9f3f1ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f21d8d93-f346-4de3-8062-0fb9157eb730"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-tri-color-blue-green-orange",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FF8133",
+        "#41A840",
+        "#386DFF"
+      ],
+      "name": "Tri-color Blue Green Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ffba8662-60a4-49ee-94b3-d59144e152d1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d28739bd-95f5-4e58-bf87-d9a5747c272b"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-tri-color-red-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#386DFF",
+        "#41A840",
+        "#EB0075"
+      ],
+      "name": "Tri-color Red Blue Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3262392a-20cd-45d1-9908-e3ea158d3118"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d37c4955-b44e-499e-b6c7-d23362efac20"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-tri-color-red-blue-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FBE200",
+        "#E03F26",
+        "#0353BA"
+      ],
+      "name": "Tri-color Red Blue Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5aa7dc7-ade7-4ee5-8a93-b60cecbc2e73"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0dda5bee-29aa-48a1-a69d-e5534a3cb0f1"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-tri-color-sky-blue-and-pink-and-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFC946",
+        "#5FEFF9",
+        "#F06E92"
+      ],
+      "name": "Tri-color Sky Blue & Pink & Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56a0db2d-4d9e-461d-8b12-74bda56808e8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0fff380b-990a-411a-9ffc-c3c74b4f63a9"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-tri-color-sky-blue-and-rose-red-and-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#5FEFF9",
+        "#62E480",
+        "#E23288"
+      ],
+      "name": "Tri-color Sky Blue & Rose Red & Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a816c37-94f0-4d46-a035-2bd1f2979ed8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c6387fed-243a-4763-8e9c-270a4a183677"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#62E480",
+        "#386DFF"
+      ],
+      "name": "Two-color Blue Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5cb46e9-8bfc-4af4-8d96-aaee4022fe05"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7dfbbe9d-f441-4395-9bed-35f7cd308de6"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-blue-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#ED1536",
+        "#2E56F1"
+      ],
+      "name": "Two-color Blue Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "649a336a-021a-42a3-bd23-805880198c35"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fdd8be5f-d604-4d97-bc9b-6e883c93f512"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-green-plus-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#B645A9",
+        "#62E480"
+      ],
+      "name": "Two-color Green+ Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6c68e9b-a89f-4e6a-a61e-75d1c0d2f69e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ece83790-e679-44f9-80b7-d6e6e84d9583"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-red-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#C01616"
+      ],
+      "name": "Two-color Red Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfcde671-7dbc-4a15-8a4a-3a7c6a56d6c3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df480de1-5f4a-4213-bed9-4c040a12796f"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-red-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E03F26",
+        "#FFCB47"
+      ],
+      "name": "Two-color Red Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82900a6f-3474-42e8-a396-caab0a2b5b7e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a93b254-c79b-4388-b903-93bcc9a82733"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-sky-blue-plus-pink",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F06E92",
+        "#5FEFF9"
+      ],
+      "name": "Two-color Sky Blue+ Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "825fffd5-88d7-480b-87ea-762e7067ee46"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bea6fc6f-14c0-4ca5-83db-c40539291833"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-sky-blue-plus-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#1ADAFB",
+        "#9D00B1"
+      ],
+      "name": "Two-color Sky Blue+ Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fa143da-b08a-4cff-9833-b7be7ec9ec59"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8a89f1f-41e3-40e4-92c9-95b332ba5eab"
+      },
+      "finish": "silk",
+      "id": "ovv3d-silk-pla-two-color-sky-blue-plus-rose-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0078BF",
+        "#C63DBA"
+      ],
+      "name": "Two-color Sky Blue+ Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77919c09-b87e-4967-8ebc-47276d402908"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

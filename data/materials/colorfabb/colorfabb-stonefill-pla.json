@@ -1,0 +1,87 @@
+{
+  "brand_id": "colorfabb",
+  "external_ids": {
+    "ofd_path": "colorfabb/PLA/stonefill_pla",
+    "ofd_uuid": "c2c2c6ae-ab1b-4d9b-ae45-007a7a3ef693"
+  },
+  "id": "colorfabb-stonefill-pla",
+  "material_class": "PLA",
+  "name": "StoneFill PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c2c2c6ae-ab1b-4d9b-ae45-007a7a3ef693",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/colorfabb/PLA/stonefill_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2a47a2e7-2f8c-4126-b94f-e5c40258cc19"
+      },
+      "hex": "#C3CCD5",
+      "id": "colorfabb-stonefill-pla-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5247d7bc-2c6c-4188-960f-31b75da04374"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f60afbf9-c394-46ae-9566-d0bdfb2ba219"
+      },
+      "hex": "#707126",
+      "id": "colorfabb-stonefill-pla-moss-green",
+      "name": "Moss Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbd278c3-0c0c-4d95-a241-de49d6e5dd91"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b4e5bb6f-e6b5-4c9a-b998-aaf147476a39"
+      },
+      "hex": "#B47D6C",
+      "id": "colorfabb-stonefill-pla-red-brick",
+      "name": "Red Brick",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8272ed26-1ac2-4249-bd2c-96ba4e95e483"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

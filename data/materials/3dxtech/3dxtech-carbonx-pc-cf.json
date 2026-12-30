@@ -1,0 +1,58 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "spoolmandb_id": "3dxtech/carbonx/pc-cf"
+  },
+  "id": "3dxtech-carbonx-pc-cf",
+  "material_class": "PC-CF",
+  "name": "CarbonX™",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3dxtech/carbonx/pc-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3dxtech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.36,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 310,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 945,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dxtech/carbonx/pc-cf/black"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-carbonx-pc-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 310
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 945
+        }
+      ]
+    }
+  ]
+}

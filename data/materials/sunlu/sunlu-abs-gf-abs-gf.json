@@ -1,0 +1,59 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "spoolmandb_id": "sunlu/abs-gf/abs-gf"
+  },
+  "id": "sunlu-abs-gf-abs-gf",
+  "material_class": "ABS-GF",
+  "name": "ABS-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/abs-gf/abs-gf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.016,
+    "diameter_mm": 1.75,
+    "flags": [
+      "glass-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/abs-gf/abs-gf/natural"
+      },
+      "hex": "#FFFFFF",
+      "id": "sunlu-abs-gf-abs-gf-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

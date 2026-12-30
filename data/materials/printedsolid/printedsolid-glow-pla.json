@@ -1,0 +1,61 @@
+{
+  "brand_id": "printedsolid",
+  "external_ids": {
+    "ofd_path": "printedsolid/PLA/glow_pla",
+    "ofd_uuid": "5eba6089-d446-447a-ad31-e6ad903baede"
+  },
+  "id": "printedsolid-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5eba6089-d446-447a-ad31-e6ad903baede",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/printedsolid/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f4d906ce-0fdf-4e18-b1df-e62345202e82"
+      },
+      "glow": true,
+      "id": "printedsolid-glow-pla-rainbow-luminous-rainbow-colorful",
+      "multi_color_hexes": [
+        "#40E0D0",
+        "#CF4042",
+        "#FF8E24",
+        "#FCE575",
+        "#6C47B2"
+      ],
+      "name": "Rainbow Luminous Rainbow-Colorful",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a53c1681-0ba0-4de0-be88-8d4d313d924f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

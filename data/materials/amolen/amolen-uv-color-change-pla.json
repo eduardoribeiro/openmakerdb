@@ -1,0 +1,116 @@
+{
+  "brand_id": "amolen",
+  "external_ids": {
+    "ofd_path": "amolen/PLA/uv_color_change_pla",
+    "ofd_uuid": "b1c6b372-bc73-463a-b150-f242a25c3ff6"
+  },
+  "id": "amolen-uv-color-change-pla",
+  "material_class": "PLA",
+  "name": "UV Color Change PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b1c6b372-bc73-463a-b150-f242a25c3ff6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/amolen/PLA/uv_color_change_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8dd81061-c7a6-411e-a534-9fa14ce64ce7"
+      },
+      "id": "amolen-uv-color-change-pla-blue",
+      "multi_color_hexes": [
+        "#617FCC",
+        "#E5E0E3"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f62346d-749e-43a8-b38e-414759f8c5e3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b33fef3a-3bc0-4448-840b-bb2987ee6ce8"
+      },
+      "id": "amolen-uv-color-change-pla-green",
+      "multi_color_hexes": [
+        "#206233",
+        "#E5F1EA"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65112afe-5774-4aa9-9e0c-ab0f7dce8e85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc3129e1-6c4a-4570-9b57-d42e637dc8a3"
+      },
+      "id": "amolen-uv-color-change-pla-hot-pink",
+      "multi_color_hexes": [
+        "#DE008E",
+        "#E5E0E3"
+      ],
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59a8a4a8-7804-42ba-83e6-b5f2102f43b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c03f1990-2fbd-499d-b1a8-3d62758833fa"
+      },
+      "id": "amolen-uv-color-change-pla-purple",
+      "multi_color_hexes": [
+        "#BA009E",
+        "#E5E0E3"
+      ],
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d38745f7-d811-4326-813e-d6c1c654f58c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

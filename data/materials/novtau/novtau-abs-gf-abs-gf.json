@@ -1,0 +1,67 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "spoolmandb_id": "novtau/abs-gf/abs-gf"
+  },
+  "id": "novtau-abs-gf-abs-gf",
+  "material_class": "ABS-GF",
+  "name": "ABS-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/abs-gf/abs-gf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "flags": [
+      "glass-fiber"
+    ],
+    "spool_types": [
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/abs-gf/abs-gf/black"
+      },
+      "hex": "#2C2D2C",
+      "id": "novtau-abs-gf-abs-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/abs-gf/abs-gf/white"
+      },
+      "hex": "#CFD0CB",
+      "id": "novtau-abs-gf-abs-gf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

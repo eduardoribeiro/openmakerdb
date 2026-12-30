@@ -1,0 +1,334 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/silk_pla",
+    "ofd_uuid": "34c742bd-5cd8-4938-8a9e-6eb74e5de29a",
+    "spoolmandb_id": "snapmaker/silk/pla"
+  },
+  "id": "snapmaker-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "34c742bd-5cd8-4938-8a9e-6eb74e5de29a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7b657a19-3242-4203-a6cf-2ef2720e335a",
+        "spoolmandb_id": "snapmaker/silk/pla/aqua-blue"
+      },
+      "finish": "silk",
+      "hex": "#4CC1CB",
+      "id": "snapmaker-silk-pla-aqua-blue",
+      "name": "Aqua Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d90ee8a6-6978-4108-b3d7-a18568c52fcb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8bd2a308-e5b3-427d-a0b7-be566cb2945d",
+        "spoolmandb_id": "snapmaker/silk/pla/bright-orange"
+      },
+      "finish": "silk",
+      "hex": "#EB6232",
+      "id": "snapmaker-silk-pla-bright-orange",
+      "name": "Bright Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "215755ed-2a7f-4bc7-b0ce-c922d7882efc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "63815465-4be6-4fad-8bd5-02388b685be0",
+        "spoolmandb_id": "snapmaker/silk/pla/champagne"
+      },
+      "finish": "silk",
+      "hex": "#F3CFB2",
+      "id": "snapmaker-silk-pla-champagne",
+      "name": "Champagne",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dddbca1b-48fc-4b8c-9bd2-1a7e263ef962"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f96ea875-59be-4bd5-aa68-43b6d20829bd",
+        "spoolmandb_id": "snapmaker/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#AF6B4C",
+      "id": "snapmaker-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f27f9968-841e-4178-a0cc-7d8fce1af9ee"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a92238a6-0bab-4803-afc6-1e6fa0bd3fca",
+        "spoolmandb_id": "snapmaker/silk/pla/emerald-green"
+      },
+      "finish": "silk",
+      "hex": "#55B687",
+      "id": "snapmaker-silk-pla-emerald-green",
+      "name": "Emerald Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c734cdb5-8a84-4c6f-b396-6aeabd4e7831"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d012b9b-ba39-4e64-8f49-70c98f9c39fd",
+        "spoolmandb_id": "snapmaker/silk/pla/garnet-red"
+      },
+      "finish": "silk",
+      "hex": "#C1443F",
+      "id": "snapmaker-silk-pla-garnet-red",
+      "name": "Garnet Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "240d776b-9786-4acb-a011-2022ae8f4b15"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb235530-596f-4fbe-9789-f9319e43c44d",
+        "spoolmandb_id": "snapmaker/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#F6CE1B",
+      "id": "snapmaker-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be287654-004a-4772-94d0-575e33f372dd"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec89e982-992f-4ea3-b636-ccdb79babbb0",
+        "spoolmandb_id": "snapmaker/silk/pla/ink-black"
+      },
+      "finish": "silk",
+      "hex": "#363538",
+      "id": "snapmaker-silk-pla-ink-black",
+      "name": "Ink Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ae495e4-1f58-4714-900f-ff90dbfe9b13"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55783c6c-eab5-4f42-b2f7-8fc6fe3e24ab",
+        "spoolmandb_id": "snapmaker/silk/pla/neon-green"
+      },
+      "finish": "silk",
+      "hex": "#A8FF54",
+      "id": "snapmaker-silk-pla-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4090d213-f9ea-49aa-b6d8-5872412a2a09"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b475fd31-9841-4d5b-a9a3-686097e15529",
+        "spoolmandb_id": "snapmaker/silk/pla/olive-green"
+      },
+      "finish": "silk",
+      "hex": "#7F865B",
+      "id": "snapmaker-silk-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a753bc85-95a6-4f4d-953a-621b0aa7f0d5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "347d792f-12fa-4ea8-a8b8-06ff33df6ca4",
+        "spoolmandb_id": "snapmaker/silk/pla/pearl-pink"
+      },
+      "finish": "silk",
+      "hex": "#EFC2CA",
+      "id": "snapmaker-silk-pla-pearl-pink",
+      "name": "Pearl Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93601f64-eb36-4378-8a07-11656b1c9824"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b32b379-b606-469f-9060-a5015980e356",
+        "spoolmandb_id": "snapmaker/silk/pla/pearl-white"
+      },
+      "finish": "silk",
+      "hex": "#DFE4E4",
+      "id": "snapmaker-silk-pla-pearl-white",
+      "name": "Pearl White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9d1003d-502a-4805-b1d2-a66731554e5d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da1a0233-7af8-48ff-99fb-432318c7e597",
+        "spoolmandb_id": "snapmaker/silk/pla/sapphire-blue"
+      },
+      "finish": "silk",
+      "hex": "#768EC7",
+      "id": "snapmaker-silk-pla-sapphire-blue",
+      "name": "Sapphire Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f67fbb41-f5bc-45bf-afd1-3611d8b2f295"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3041538-ff6f-4cdd-8e6a-87200d6e4002",
+        "spoolmandb_id": "snapmaker/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#BCC2C8",
+      "id": "snapmaker-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "027dfc93-5a19-47fb-9140-cb4ba12c8e0f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    }
+  ]
+}

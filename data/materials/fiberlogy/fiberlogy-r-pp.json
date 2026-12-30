@@ -1,0 +1,52 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PP/r_pp",
+    "ofd_uuid": "371e99ab-5a7b-4272-98cd-3ecdd0e370d9"
+  },
+  "id": "fiberlogy-r-pp",
+  "material_class": "PP",
+  "name": "R PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "371e99ab-5a7b-4272-98cd-3ecdd0e370d9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PP/r_pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a9439045-4169-476e-b662-ea6c9c3275da"
+      },
+      "hex": "#0E100D",
+      "id": "fiberlogy-r-pp-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20d71bc1-d316-49c7-883c-72f5eda2a0d4"
+          },
+          "gtin": {
+            "spool": "5902560997309"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

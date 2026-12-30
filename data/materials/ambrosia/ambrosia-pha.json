@@ -1,0 +1,174 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/PHA/standard",
+    "ofd_uuid": "d81cbfbd-bc20-4652-ab60-71d15484e220",
+    "spoolmandb_id": "ambrosia/pha/pha"
+  },
+  "id": "ambrosia-pha",
+  "material_class": "PHA",
+  "name": "PHA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d81cbfbd-bc20-4652-ab60-71d15484e220",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/PHA/standard"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/pha/pha",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 0,
+      "min": 0
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 205,
+      "min": 185
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 174,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 174,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cbd92ad8-bb50-4b2f-a6b3-de008ef877d4",
+        "spoolmandb_id": "ambrosia/pha/pha/black"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-pha-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa3084b5-aac8-40f2-9f7c-9af5b29d2092"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94bd402a-6c57-441e-9856-1970ec9644c4",
+        "spoolmandb_id": "ambrosia/pha/pha/fog-white"
+      },
+      "hex": "#FFFFFF",
+      "id": "ambrosia-pha-fog-white",
+      "name": "Fog White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7438fdf9-2977-4c2d-9e78-f23e5f470414"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37273f39-788b-4b20-bfa2-684190696fb3",
+        "spoolmandb_id": "ambrosia/pha/pha/lichen-yellow"
+      },
+      "hex": "#DFC349",
+      "id": "ambrosia-pha-lichen-yellow",
+      "name": "Lichen Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0bc7eff3-93d4-4fab-9f0f-c58fd1598d14"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0513c489-1071-480d-a021-458c643b7572",
+        "spoolmandb_id": "ambrosia/pha/pha/natural"
+      },
+      "hex": "#E0D9CD",
+      "id": "ambrosia-pha-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3d22aed-4541-4a18-8223-4c8289f87956"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e226cd8e-9ff6-4612-ad83-8284c15fc2a0",
+        "spoolmandb_id": "ambrosia/pha/pha/pine-green"
+      },
+      "hex": "#278E5C",
+      "id": "ambrosia-pha-pine-green",
+      "name": "Pine Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b58ae71-5fbe-43db-ad4b-15d5dff988f6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c535c1c-f188-43db-9e80-841d0025e2bc",
+        "spoolmandb_id": "ambrosia/pha/pha/slate-blue"
+      },
+      "hex": "#7E9EBF",
+      "id": "ambrosia-pha-slate-blue",
+      "name": "Slate Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4ca6d07-8d29-4df4-ad72-9ce0b5c2f196"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 174
+        }
+      ]
+    }
+  ]
+}

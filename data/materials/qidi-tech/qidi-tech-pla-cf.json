@@ -1,0 +1,132 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PLA/cf",
+    "ofd_uuid": "a77b837c-58d2-4b6e-bf21-fa8c9bf3eb49"
+  },
+  "id": "qidi-tech-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a77b837c-58d2-4b6e-bf21-fa8c9bf3eb49",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PLA/cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e4134f17-deda-4ed8-a86c-50a1af717a4a"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-pla-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa9eb662-bb3a-416a-afa2-2534f3f12f45"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20808504-553d-40d6-9058-b3eaf9fbdc22"
+      },
+      "hex": "#9A5C6B",
+      "id": "qidi-tech-pla-cf-dark-red",
+      "name": "Dark Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d545fe92-0115-4cef-9d7a-cbf5ec400d8d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac8cb928-0cfa-4bd1-b37a-15ff8df67c5f"
+      },
+      "hex": "#660066",
+      "id": "qidi-tech-pla-cf-lavender-purple",
+      "name": "Lavender Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8429e454-9bf1-43c7-b49b-1c4e1291651b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a43c38fd-25ec-4816-af02-2115a785c5f9"
+      },
+      "hex": "#566B8F",
+      "id": "qidi-tech-pla-cf-midnight-blue",
+      "name": "Midnight Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7beb07f-aebd-40b2-bf8b-e40116d00c77"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d22d8f90-ab09-41b7-9aef-79593f3c1684"
+      },
+      "hex": "#67785A",
+      "id": "qidi-tech-pla-cf-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "943f3507-9f1e-43b6-803e-7de5c5174bfb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PA6/cf_pa6",
+    "ofd_uuid": "14aab69b-3592-4b61-a6e4-bab5fca59b5e"
+  },
+  "id": "3dxtech-pa6-cf",
+  "material_class": "PA6",
+  "name": "PA6 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "14aab69b-3592-4b61-a6e4-bab5fca59b5e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PA6/cf_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "67261a84-e588-47b2-bab4-2a15530c94f9"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pa6-cf-carbonx-nylon-6-plus-cf-black",
+      "name": "CarbonX Nylon 6+CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afd01dc3-6ba0-4e42-bbaf-1daa7fcfcb47"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7e36d2d-181b-47df-84e6-a8ca8ecc5fed"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pa6-cf-obsidian-plus-cf-black",
+      "name": "Obsidian +CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04e1dc4e-9732-4143-b9fd-cbd3408ffa4b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

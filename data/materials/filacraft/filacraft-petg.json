@@ -1,0 +1,61 @@
+{
+  "brand_id": "filacraft",
+  "external_ids": {
+    "ofd_path": "filacraft/PETG/petg",
+    "ofd_uuid": "c4c19968-bc51-4288-ace1-3755a55c9db4"
+  },
+  "id": "filacraft-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c4c19968-bc51-4288-ace1-3755a55c9db4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filacraft/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 213,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "183c01da-88c5-4ae9-90fd-fefd1478c854"
+      },
+      "hex": "#000000",
+      "id": "filacraft-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b95d5c8-015d-4add-bde2-9d04d4c56e92"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-175-1K-JUODAS",
+          "tare_weight_g": 213
+        }
+      ]
+    }
+  ]
+}

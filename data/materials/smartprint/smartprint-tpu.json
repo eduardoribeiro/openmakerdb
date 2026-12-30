@@ -1,0 +1,181 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/TPU/tpu",
+    "ofd_uuid": "c6e469d5-71fb-4e46-9463-4c7ce521200e"
+  },
+  "id": "smartprint-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c6e469d5-71fb-4e46-9463-4c7ce521200e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "29fcbffe-ed7d-46c6-bc04-3418f74a32f0"
+      },
+      "hex": "#000000",
+      "id": "smartprint-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd3f63d9-0e61-46c0-823c-283b17a608c0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54f87c79-0df9-4e73-b386-c104a4957b70"
+      },
+      "hex": "#0056D6",
+      "id": "smartprint-tpu-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b3528ef-b8a6-47a7-aa78-c765c7a8a155"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06421f05-df3a-498a-af81-7b265babe528"
+      },
+      "hex": "#7A7A7A",
+      "id": "smartprint-tpu-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7695dae4-986f-4d86-80b9-f9c1d1e283c8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f3f4d29-6c89-4ad8-981a-e1a84ae019e7"
+      },
+      "hex": "#00F900",
+      "id": "smartprint-tpu-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5387d6e-7422-4daf-b655-1aca30d2ec1e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80758300-ddd6-4dbc-816e-697cfa4aadd0"
+      },
+      "hex": "#FF9300",
+      "id": "smartprint-tpu-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1117c51-e4f9-4ace-99e0-8cc3eb01d0a1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28087394-a1f8-464e-9c72-bd47ba2e42df"
+      },
+      "hex": "#FF2600",
+      "id": "smartprint-tpu-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79ff6880-e6b7-4b08-be25-d8cdc0995b08"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "53658934-52d1-4295-9e6e-409e0db131bd"
+      },
+      "hex": "#FFFFFF",
+      "id": "smartprint-tpu-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6dd11aa3-3297-43c8-a7eb-c824a62d88c0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d197f95-e0ab-44b6-9fbb-08a2038c1d65"
+      },
+      "hex": "#FFFFFF",
+      "id": "smartprint-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2582a4a0-6491-4a29-b141-64fdcf6ddf94"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "brand_id": "cookiecad",
+  "external_ids": {
+    "ofd_path": "cookiecad/PLA/mermaid_purple",
+    "ofd_uuid": "8ce7ea9b-32e1-4d5e-ae66-25d8feef25fb"
+  },
+  "id": "cookiecad-pla-mermaid-purple",
+  "material_class": "PLA",
+  "name": "PLA Mermaid (purple",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8ce7ea9b-32e1-4d5e-ae66-25d8feef25fb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cookiecad/PLA/mermaid_purple"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "77d64d09-eb71-4156-a7cb-8697a55739bf"
+      },
+      "id": "cookiecad-pla-mermaid-purple-blue-and-green-pla",
+      "multi_color_hexes": [
+        "#BE2ED6",
+        "#39B9DB",
+        "#62E480"
+      ],
+      "name": "blue & green) PLA",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff234f59-0995-4746-a0c5-a00fe9ae9e35"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1644 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PET/reform_r_pet",
+    "ofd_uuid": "5a3f3dc8-3fe5-45c0-9692-d9df8c24c983"
+  },
+  "id": "formfutura-reform-rpet-pet",
+  "material_class": "PET",
+  "name": "ReForm - rPET",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5a3f3dc8-3fe5-45c0-9692-d9df8c24c983",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PET/reform_r_pet"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 165,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 705,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1ef8ee41-6ce8-4daa-ba5b-f5ebba0af3e9"
+      },
+      "hex": "#000000",
+      "id": "formfutura-reform-rpet-pet-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3481bbc2-5103-4605-a902-542ddd66db76"
+          },
+          "gtin": {
+            "spool": "8720574293302"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285BLCK-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ef45c12f-adbf-4520-b875-c9983fccb99f"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285BLCK-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf2c67af-a16f-488d-a0e9-6446f0324283"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175BLCK-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "afeef97e-02da-498f-a52e-d4c5aa520e1a"
+          },
+          "gtin": {
+            "spool": "8719956553264"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285BLCK-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af5043ec-bfb2-4ab2-92d4-de3822d8f581"
+          },
+          "gtin": {
+            "spool": "8720574293562"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175BLCK-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6bd073b6-1bf1-478d-97c4-f65875577b64"
+          },
+          "gtin": {
+            "spool": "8720574297249"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175BLCK-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7218e5d6-8b41-429e-a3a7-9eade877c939"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285BLCK-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "367e686e-4140-465e-b815-215bcaad0a7e"
+          },
+          "gtin": {
+            "spool": "8719956554513"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175BLCK-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "69c81488-554a-4526-90a3-6650a5e91597"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285BLCK-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a70393e0-bba2-416e-9d51-88eeec83edbb"
+      },
+      "hex": "#9A9BA0",
+      "id": "formfutura-reform-rpet-pet-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3fb6a46-055c-4d74-9977-1e7f3d0b7432"
+          },
+          "gtin": {
+            "spool": "8720574290608"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175CLEA-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "403470a2-30d3-4299-a694-2963bcb72291"
+          },
+          "gtin": {
+            "spool": "8720574290622"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285CLEA-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07543525-a3e9-4146-bb3d-6d5704b90291"
+          },
+          "gtin": {
+            "spool": "8720629063065"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175CLEA-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24ad69cf-953a-47bc-ac9b-bba7d6496133"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175CLEA-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93acc378-8d39-4fbf-a75c-70297394a10f"
+          },
+          "gtin": {
+            "spool": "8720629063102"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175CLEA-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bbcb4986-0556-4e49-a1ad-74cb5f444d11"
+          },
+          "gtin": {
+            "spool": "8720629063188"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285CLEA-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52b1df40-ba2d-4b3c-b92a-a580d98ba25a"
+      },
+      "hex": "#F6DFB7",
+      "id": "formfutura-reform-rpet-pet-cream-white",
+      "name": "Cream White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e2dc704-6c71-44db-a7b5-8891390ca19b"
+          },
+          "gtin": {
+            "spool": "8720574293395"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-175CWHT-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cbf93eb5-8852-4595-809f-c3399f6689ca"
+          },
+          "gtin": {
+            "spool": "8720574293401"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285CWHT-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b7f0a164-9fdc-4345-8b25-7ff4a3e1754e"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285CWHT-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd56c6d3-9909-4390-a0fd-63723d0e6e68"
+          },
+          "gtin": {
+            "spool": "8719956553417"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175CWHT-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "096ddc7b-c225-4677-9564-5e3ce2faf624"
+          },
+          "gtin": {
+            "spool": "8719956553424"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285CWHT-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5bb65651-ca91-4459-9ad3-9ef196a3c188"
+          },
+          "gtin": {
+            "spool": "8720574293555"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175CWHT-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "480b9db4-424c-4157-b588-46cc15c86636"
+          },
+          "gtin": {
+            "spool": "8720574293548"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285CWHT-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "767ad718-02b4-4d0d-a08d-3caf00900dff"
+      },
+      "hex": "#003287",
+      "id": "formfutura-reform-rpet-pet-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e98e27a1-aea9-419b-8cae-3d563af08292"
+          },
+          "gtin": {
+            "spool": "8718924470404"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285DBLU-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c73a514-53a2-412d-adb5-f821d31739bf"
+          },
+          "gtin": {
+            "spool": "8719956557255"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-175DBLU-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d84d93b0-f1f6-42ca-9824-2444b10372cc"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285DBLU-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd623dad-b79b-4075-a983-ec96f8840a56"
+          },
+          "gtin": {
+            "spool": "8718924479711"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175DBLU-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "620a4b6e-1574-49d9-8dea-bb78e0ff9952"
+          },
+          "gtin": {
+            "spool": "8718924478820"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285DBLU-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d198c66-7d63-4f1f-a559-921a4e173296"
+          },
+          "gtin": {
+            "spool": "8719956550966"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175DBLU-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "89927175-18bd-411e-bee2-31701bbc9643"
+          },
+          "gtin": {
+            "spool": "8719956550904"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285DBLU-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "145da5f7-e876-49c4-b83a-fb4f1f7a281a"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175DBLU-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8db4284c-4c3f-4dd4-8217-cb8d4a7f9c29"
+          },
+          "gtin": {
+            "spool": "8719956551062"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285DBLU-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ea1ddab-eb79-4b6a-ba11-bc42b0ea095b"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175DBLU-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c78b4c2c-50f5-498b-b1c2-7e3eaf4835ef"
+          },
+          "gtin": {
+            "spool": "8719956553639"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285DBLU-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "037279e3-c0f1-4482-92a6-d1f35cc982c7"
+      },
+      "hex": "#727376",
+      "id": "formfutura-reform-rpet-pet-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a82f675f-0ebe-4fed-b661-e9f8b7838a6a"
+          },
+          "gtin": {
+            "spool": "8720574293388"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285GREY-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a44fab0a-0b40-4fb2-9d01-49c58151d6ee"
+          },
+          "gtin": {
+            "spool": "8720574291667"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285GREY-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15faae7b-b4c1-4778-8c0f-8822d453978f"
+          },
+          "gtin": {
+            "spool": "8719956553295"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175GREY-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6d7c5eee-9d1e-4131-a885-8a540aa38b0e"
+          },
+          "gtin": {
+            "spool": "8719956553301"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285GREY-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8ce8d8c-0669-4a04-bf68-76bcb9a72b1e"
+          },
+          "gtin": {
+            "spool": "8720574293456"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175GREY-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "94e8839e-09e8-4205-b600-94a5dbe26855"
+          },
+          "gtin": {
+            "spool": "8720574293500"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285GREY-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57761e89-134c-4f01-962a-ef35bd20d9cd"
+          },
+          "gtin": {
+            "spool": "8720574297256"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175GREY-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "78a08179-5f24-4991-95a7-d0ed723f88df"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285GREY-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5f43d11-b53a-406a-aa9c-ad18d4d54797"
+          },
+          "gtin": {
+            "spool": "8720574290752"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175GREY-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "40f374a8-9999-4045-a0c5-f9294324a374"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285GREY-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afb6aaa8-b8ec-409b-87ae-0866e7146ac5"
+      },
+      "hex": "#005DA4",
+      "id": "formfutura-reform-rpet-pet-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b710a17d-5b40-4621-b08f-c52ed24a2a16"
+          },
+          "gtin": {
+            "spool": "8720574293425"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285LBLU-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88d4dd77-c6b6-4477-8b3e-d52fd1f4f2e1"
+          },
+          "gtin": {
+            "spool": "8719956554391"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-175LBLU-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dc262679-c563-4483-9739-853a406df172"
+          },
+          "gtin": {
+            "spool": "8720574291674"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285LBLU-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c9912e2-793c-4dd8-894c-1e9e85d852b6"
+          },
+          "gtin": {
+            "spool": "8719956553332"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175LBLU-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d3fe22e4-c809-4deb-ba8c-0b763cdb631c"
+          },
+          "gtin": {
+            "spool": "8719956553349"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285LBLU-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94737ee3-e90d-49d7-9045-864e63c58192"
+          },
+          "gtin": {
+            "spool": "8720574293586"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175LBLU-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8794f487-4c21-471b-9045-0f2a30305715"
+          },
+          "gtin": {
+            "spool": "8720574293524"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285LBLU-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53b7f58b-e5eb-4c80-a559-069c761daf98"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175LBLU-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "63b105cd-d4d9-42e2-9cac-3a893fa942c8"
+          },
+          "gtin": {
+            "spool": "8720574297447"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285LBLU-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34fc8b60-5902-4cff-b092-7c96111a448d"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175LBLU-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cc5490c4-cd2c-41b1-9365-7592ce14ee89"
+          },
+          "gtin": {
+            "spool": "8720574290783"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285LBLU-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4ac87a49-5f07-4f99-9fec-6e8af840a0cc"
+      },
+      "hex": "#91C500",
+      "id": "formfutura-reform-rpet-pet-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6bd3bf6b-0e3d-4984-9eb7-603e0f39003e"
+          },
+          "gtin": {
+            "spool": "8720574293357"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285LGRN-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5be5ac6f-b93a-43ec-908f-3fb9f85e896b"
+          },
+          "gtin": {
+            "spool": "8719956553370"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175LGRN-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8fad4cc1-804a-498d-a94c-e1994723a2dc"
+          },
+          "gtin": {
+            "spool": "8719956553387"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285LGRN-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6b83e32-7088-44d7-a13f-e690aec64aaf"
+          },
+          "gtin": {
+            "spool": "8720574293470"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175LGRN-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b6d6b93e-a495-41c1-bfed-f56d97249742"
+          },
+          "gtin": {
+            "spool": "8720574293517"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285LGRN-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d53980b4-56f7-4e95-93f0-0853e1556e96"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175LGRN-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "aad90ae0-28dc-44fd-be22-e098a6dd08ba"
+          },
+          "gtin": {
+            "spool": "8720574297454"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285LGRN-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2b2d800-4274-4d04-8bc1-6580b21b8f64"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175LGRN-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "409f8d86-f316-4633-bced-44162fdb148e"
+      },
+      "hex": "#FF7A33",
+      "id": "formfutura-reform-rpet-pet-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "74ca4af8-51ea-4bed-8dbd-fdbf8d8e06cb"
+          },
+          "gtin": {
+            "spool": "8720574293333"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285ORAN-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c69f9020-62d7-463a-ac95-53117850bc46"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285ORAN-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43272579-c1c1-4702-8c8b-157a013e4c3c"
+          },
+          "gtin": {
+            "spool": "8719956553455"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175ORAN-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "50368a01-e15b-4284-976e-3145a6f61e64"
+          },
+          "gtin": {
+            "spool": "8719956553462"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285ORAN-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58e49c0b-ddf8-45eb-9552-02ca6c0edeb7"
+          },
+          "gtin": {
+            "spool": "8720574293494"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175ORAN-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "aa5254c4-df77-4814-91fc-8b78546cd8be"
+          },
+          "gtin": {
+            "spool": "8720574293593"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285ORAN-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a709a7cb-9c75-482e-9bf4-8701c4c2332a"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175ORAN-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5a87cbec-fc09-46dd-987a-894aa54f11ba"
+          },
+          "gtin": {
+            "spool": "8720574297461"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285ORAN-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "068fae1f-68e6-4dfa-8ebf-bbe34a611ec7"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175ORAN-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "aa0e507e-8225-4352-b1f6-d5d3e3d8f93a"
+          },
+          "gtin": {
+            "spool": "8720574290813"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285ORAN-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6aa617a0-c81d-4b5d-ae4a-1be158fa5849"
+      },
+      "hex": "#E72F1D",
+      "id": "formfutura-reform-rpet-pet-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7abf1fa6-1aee-4c0d-9ac0-1b778bb102d8"
+          },
+          "gtin": {
+            "spool": "8720574293319"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285REDC-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "843714fc-9744-4d42-8e00-4aea2387dd4a"
+          },
+          "gtin": {
+            "spool": "8720629060347"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285REDC-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c495141-b610-436f-88d8-3fc45348b8d4"
+          },
+          "gtin": {
+            "spool": "8719956553493"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175REDC-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0718cf51-c9a0-47c2-9436-63c2def85f0f"
+          },
+          "gtin": {
+            "spool": "8719956553509"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285REDC-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca51aa5d-c9e6-4015-aa6a-959f68b45136"
+          },
+          "gtin": {
+            "spool": "8720574293463"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175REDC-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c486517d-46b3-416c-bc4c-80a1bc7e49fe"
+          },
+          "gtin": {
+            "spool": "8720574293449"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285REDC-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "117a6409-776b-4e1e-b8b1-1a1be8ce8449"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175REDC-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b15faa57-3053-42e8-a8ad-f9854fa7980d"
+          },
+          "gtin": {
+            "spool": "8720574297478"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285REDC-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "055d84bf-588d-4cde-a1a3-009c49f361bc"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175REDC-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6e1a9b66-45d2-4c0d-9bc0-dd06286d83b7"
+          },
+          "gtin": {
+            "spool": "8720574290837"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285REDC-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "743d5f15-9df7-4754-92c5-dcd6b9319377"
+      },
+      "hex": "#ABACB0",
+      "id": "formfutura-reform-rpet-pet-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "71ee60dd-2f08-4f64-9971-7e46c6b4690f"
+          },
+          "gtin": {
+            "spool": "8720574293296"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285SLVR-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "299df7da-2932-42ce-b5ba-32facc806ab0"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-175SLVR-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5a392f6c-bbe9-44b3-9585-c2d5ef005a72"
+          },
+          "gtin": {
+            "spool": "8720629060354"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285SLVR-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88c06bfd-31c7-4dbb-a8f6-29a2bf9f3aeb"
+          },
+          "gtin": {
+            "spool": "8719956553530"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175SLVR-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "51fbfa7f-175f-4d68-bbbd-1fd1e7f0e24c"
+          },
+          "gtin": {
+            "spool": "8719956553547"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285SLVR-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b808538-2e73-43b5-b69f-20d8aa217939"
+          },
+          "gtin": {
+            "spool": "8720574293531"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175SLVR-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e0a49799-9995-4426-9564-373db7ab23ac"
+          },
+          "gtin": {
+            "spool": "8720574293579"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285SLVR-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ae0d6f6-2414-4d93-9e58-ffcd0cef6cb7"
+          },
+          "gtin": {
+            "spool": "8720574297300"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175SLVR-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4dfb36da-042c-4eb1-a99f-2e0f9765f125"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285SLVR-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5121fd1-df74-4926-b67f-9a433e0bd4aa"
+          },
+          "gtin": {
+            "spool": "8719956555589"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175SLVR-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19cb7c48-78e3-46d6-bbc7-5d17aef41b3e"
+      },
+      "hex": "#A048F2",
+      "id": "formfutura-reform-rpet-pet-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3f8f4f0b-4b2b-405c-9d99-4b4763c12267"
+          },
+          "gtin": {
+            "spool": "8718924478790"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285VIOL-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cffe1f51-3d88-444b-a6e5-17c16fe79405"
+          },
+          "gtin": {
+            "spool": "8720629060385"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285VIOL-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34cd5d10-e75f-4a56-8cb0-87db4c3a1e41"
+          },
+          "gtin": {
+            "spool": "8718924479728"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175VIOL-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e9db2146-4c29-4827-b389-7da4f7634a71"
+          },
+          "gtin": {
+            "spool": "8718924479988"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285VIOL-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf932207-36fb-4759-a519-d99d7eb5e530"
+          },
+          "gtin": {
+            "spool": "8719956550980"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175VIOL-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c5718bab-24c8-41cd-9886-2895607c6689"
+          },
+          "gtin": {
+            "spool": "8719956550997"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-285VIOL-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fc204ba-ef14-4a1e-86c5-573d87fc619f"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175VIOL-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d027fcd8-0eef-4a07-b98b-9e99ab12bafc"
+          },
+          "gtin": {
+            "spool": "8719956553073"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285VIOL-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70b2bcf9-1b9e-4928-abea-aa4d18998add"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175VIOL-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "850df361-6676-49a9-8fd2-f1ed26796173"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-reform-rpet-pet-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7f8893f7-5a1c-4168-9fe1-680869f13ffa"
+          },
+          "gtin": {
+            "spool": "8719956557149"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285WHTE-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eae08c17-65d4-430e-8c5d-8d96aef7e712"
+          },
+          "gtin": {
+            "spool": "8719956557071"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175WHTE-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8779a732-fa39-4115-8c53-963fa9b673e5"
+          },
+          "gtin": {
+            "spool": "8719956557156"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285WHTE-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d348dd9-a307-4e9f-955c-561557c3ca26"
+          },
+          "gtin": {
+            "spool": "8719956557088"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175WHTE-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "caa7b23a-4402-4966-8484-87057c727b6d"
+          },
+          "gtin": {
+            "spool": "8719956557095"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175WHTE-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a404cd46-7590-40e3-a156-fe9b8fc22581"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285WHTE-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf7072d0-b037-4e9e-85a5-d1ba77e93690"
+          },
+          "gtin": {
+            "spool": "8719956557101"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175WHTE-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "31cc3729-4911-49e6-bb62-24738f28a65b"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285WHTE-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3ec3bf7-d289-41f5-9e38-1ca1ef311bab"
+      },
+      "hex": "#F3C102",
+      "id": "formfutura-reform-rpet-pet-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "070b473b-c4dc-4901-ba76-8407e6bae845"
+          },
+          "gtin": {
+            "spool": "8718924478806"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-175YLLW-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ac477ebd-8629-4eb9-9033-29da35dd49ce"
+          },
+          "gtin": {
+            "spool": "8718924478813"
+          },
+          "net_weight_g": 250,
+          "sku": "RPET-285YLLW-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7aeb9e83-9164-4d9c-9420-3b735a29b36f"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-175YLLW-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5b90762b-79de-4d26-973a-e2bc1ddc506d"
+          },
+          "gtin": {
+            "spool": "8720629060378"
+          },
+          "net_weight_g": 750,
+          "sku": "RPET-285YLLW-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4fb2759-99b5-48ee-837c-4b15b5feb6f2"
+          },
+          "gtin": {
+            "spool": "8719956550898"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-175YLLW-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6568cced-0573-4ee4-94a4-2602be795930"
+          },
+          "gtin": {
+            "spool": "8719956550881"
+          },
+          "net_weight_g": 1000,
+          "sku": "RPET-285YLLW-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5557fce1-735a-46ca-a76c-81b201ed686a"
+          },
+          "gtin": {
+            "spool": "8719956551031"
+          },
+          "net_weight_g": 2300,
+          "sku": "RPET-175YLLW-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be19669d-5c63-4279-a844-ada697e94dd3"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-175YLLW-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "48513cb9-fc03-44ac-be2e-520240b1ad38"
+          },
+          "gtin": {
+            "spool": "8719956553219"
+          },
+          "net_weight_g": 3500,
+          "sku": "RPET-285YLLW-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdc678b1-0674-4fad-8278-76e0cc114767"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-175YLLW-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1def70e7-b5e9-4c64-b719-6f4325dbaf9f"
+          },
+          "net_weight_g": 4500,
+          "sku": "RPET-285YLLW-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    }
+  ]
+}

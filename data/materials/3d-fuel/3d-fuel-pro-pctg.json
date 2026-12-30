@@ -1,0 +1,1685 @@
+{
+  "brand_id": "3d-fuel",
+  "external_ids": {
+    "ofd_path": "3d_fuel/PCTG/pro_pctg",
+    "ofd_uuid": "ab81b3f5-5d18-443c-9001-a481298da8ef"
+  },
+  "id": "3d-fuel-pro-pctg",
+  "material_class": "PCTG",
+  "name": "Pro PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ab81b3f5-5d18-443c-9001-a481298da8ef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3d_fuel/PCTG/pro_pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "933794f6-cbe6-495d-bae4-375db235b2da"
+      },
+      "hex": "#8BD8C5",
+      "id": "3d-fuel-pro-pctg-aquamarine",
+      "name": "Aquamarine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aaba6c99-9dbe-4e81-a4ee-e69874f34c65"
+          },
+          "gtin": {
+            "spool": "793897749366"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45P8"
+        }
+      ],
+      "transmission_distance_mm": 3.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6bb20c6b-168a-46ab-869b-f89a2af52e66"
+      },
+      "hex": "#FC8A3B",
+      "id": "3d-fuel-pro-pctg-bitcoin-orange",
+      "name": "Bitcoin Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a124d1dc-7c5b-4aa4-af3c-00f06c034043"
+          },
+          "gtin": {
+            "spool": "793897725575"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45E5"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0664cc6-8dcd-4c90-871e-88c8284ea02f"
+          },
+          "gtin": {
+            "spool": "793897605587"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47E5"
+        }
+      ],
+      "transmission_distance_mm": 3.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c87590d-e686-4cee-8eed-dafbd50b00bf"
+      },
+      "hex": "#EEDFC3",
+      "id": "3d-fuel-pro-pctg-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd04a754-2ed0-4bad-8f32-21d29c4c59d1"
+          },
+          "gtin": {
+            "spool": "793897705461"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45P3"
+        }
+      ],
+      "transmission_distance_mm": 3.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fd2aa53f-66cf-4fe7-804b-dac071dfdd7a"
+      },
+      "hex": "#E9EDF0",
+      "id": "3d-fuel-pro-pctg-brightest-white",
+      "name": "Brightest White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "013c81d0-35ff-4d6f-8696-f5a58f88bc1c"
+          },
+          "gtin": {
+            "spool": "5060665813013"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45E3"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eaacb7ec-5354-4782-b99c-9bb5a40bafca"
+          },
+          "gtin": {
+            "spool": "5060665813167"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47E3"
+        }
+      ],
+      "transmission_distance_mm": 3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "caa24e15-32b6-4c4f-a287-22437e587022"
+      },
+      "hex": "#F5ADB8",
+      "id": "3d-fuel-pro-pctg-bubblegum-pink",
+      "name": "Bubblegum Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "928a2e3d-fa3e-473c-ac9a-cdc1a0e8b0ee"
+          },
+          "gtin": {
+            "spool": "5060665813341"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45P4"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ea39f04-0eb3-4fd6-b75f-e2f23ae8b7ae"
+          },
+          "gtin": {
+            "spool": "5060665813464"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47P4"
+        }
+      ],
+      "transmission_distance_mm": 3.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf85e12d-8411-4503-b883-1192d424be00"
+      },
+      "hex": "#008DA1",
+      "id": "3d-fuel-pro-pctg-caribbean-blue",
+      "name": "Caribbean Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b429090-2e09-4823-a8c4-aa0b0e8d0978"
+          },
+          "gtin": {
+            "spool": "793897735703"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4510"
+        }
+      ],
+      "transmission_distance_mm": 1.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ed43208-3461-4186-a12f-e875de2296c2"
+      },
+      "hex": "#45494B",
+      "id": "3d-fuel-pro-pctg-charcoal-gray",
+      "name": "Charcoal Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a03e201-4a4b-4eea-b50c-eba6d75d8af6"
+          },
+          "gtin": {
+            "spool": "5060665812924"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45A2"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0502925-22fc-4d4c-a23f-3ded6896c583"
+          },
+          "gtin": {
+            "spool": "5060665813143"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47A2"
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f07c582-bd5a-4e89-aa6e-b6e1ee48967d"
+      },
+      "hex": "#51413D",
+      "id": "3d-fuel-pro-pctg-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4822bd0-8db9-44d5-ac24-a31360818bc1"
+          },
+          "gtin": {
+            "spool": "5060665813358"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45A1"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a68a109-a3be-42ec-a5ef-8b85268e8935"
+          },
+          "gtin": {
+            "spool": "5060665813471"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47A1"
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e63de57-c6d1-43de-a39d-d6723d451070"
+      },
+      "hex": "#18549B",
+      "id": "3d-fuel-pro-pctg-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "645208af-b061-46ae-971b-7caa2f5065b0"
+          },
+          "gtin": {
+            "spool": "5060665812986"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45A8"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d79c77c6-4330-46c9-9c53-0eb0c0af9df9"
+          },
+          "gtin": {
+            "spool": "5060665813150"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47A8"
+        }
+      ],
+      "transmission_distance_mm": 3.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20856e8b-a05d-4a47-9bcd-c7d394694fca"
+      },
+      "hex": "#7F5B3B",
+      "id": "3d-fuel-pro-pctg-coyote-brown",
+      "name": "Coyote Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e268b064-5463-4f17-9a38-6aa46a66b4c9"
+          },
+          "gtin": {
+            "spool": "793897667479"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4511"
+        }
+      ],
+      "transmission_distance_mm": 4.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1bd3c9d-283a-4669-9dc2-cc8ef61baa33"
+      },
+      "hex": "#FABE3C",
+      "id": "3d-fuel-pro-pctg-daffodil-yellow",
+      "name": "Daffodil Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66830df5-9080-4f2c-a5ee-836afb634e5c"
+          },
+          "gtin": {
+            "spool": "5060665812955"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4506"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3a76941-a9cd-4692-826b-6ec5e570cad1"
+          },
+          "gtin": {
+            "spool": "5060665813112"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4706"
+        }
+      ],
+      "transmission_distance_mm": 4.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "330eda33-03e4-4adf-8507-4d2943647321"
+      },
+      "hex": "#BBA794",
+      "id": "3d-fuel-pro-pctg-desert-tan",
+      "name": "Desert Tan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1adc608b-a8d8-45b9-9cb1-e13885ccc0d0"
+          },
+          "gtin": {
+            "spool": "5060665813327"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4523"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b65e085c-7048-46f9-89b6-bd9c1048375d"
+          },
+          "gtin": {
+            "spool": "5060665813440"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4723"
+        }
+      ],
+      "transmission_distance_mm": 1.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9718428e-a4a1-4978-86f7-0d581d35bb14"
+      },
+      "hex": "#E95691",
+      "id": "3d-fuel-pro-pctg-electric-pink",
+      "name": "Electric Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6b29a03-c765-447d-8aed-6d33f737e118"
+          },
+          "gtin": {
+            "spool": "793897654271"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45E4"
+        }
+      ],
+      "transmission_distance_mm": 2.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f0936d6-da1f-4113-8bbe-38d7395ea383"
+      },
+      "hex": "#00B3B4",
+      "id": "3d-fuel-pro-pctg-electric-teal",
+      "name": "Electric Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e3edf3d-70e0-4c8b-91d4-8a56e34cc63a"
+          },
+          "gtin": {
+            "spool": "793897644777"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4528"
+        }
+      ],
+      "transmission_distance_mm": 1.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d67a3461-7f53-438b-aaf5-42972d856eda"
+      },
+      "hex": "#76695C",
+      "id": "3d-fuel-pro-pctg-fde-v2",
+      "name": "FDE V2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "268ec37a-eea0-4ca7-bfab-6c65a8ea15d3"
+          },
+          "gtin": {
+            "spool": "793897624960"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4531"
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21305ab3-67e5-4b5d-b442-4b8e4853a6a9"
+      },
+      "hex": "#C43438",
+      "id": "3d-fuel-pro-pctg-fire-engine-red",
+      "name": "Fire Engine Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56f93242-9cb8-4bce-ae1e-5999270efff0"
+          },
+          "gtin": {
+            "spool": "5060665812948"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4504"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6883f29a-d8fe-4d7a-a535-d0160d767665"
+          },
+          "gtin": {
+            "spool": "5060665813105"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4704"
+        }
+      ],
+      "transmission_distance_mm": 3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "043c738b-eae7-4177-b1b1-785a1da1f9dd"
+      },
+      "hex": "#8E7265",
+      "id": "3d-fuel-pro-pctg-flat-dark-earth",
+      "name": "Flat Dark Earth",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48c40970-9001-4a3c-9ac5-8e58fc4da974"
+          },
+          "gtin": {
+            "spool": "5060665813310"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4521"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5a1d6a3-e7c5-490d-9247-7ac1a599d0e9"
+          },
+          "gtin": {
+            "spool": "5060665813433"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4721"
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "63c14e56-f5d3-440c-a236-ea759975320d"
+      },
+      "hex": "#E77863",
+      "id": "3d-fuel-pro-pctg-fluorescent-orange",
+      "name": "Fluorescent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12d44b08-2fe9-41e2-a0e6-b0269d2f0ee2"
+          },
+          "gtin": {
+            "spool": "5060665813365"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45F5"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdd61b57-cf49-4965-a726-43a2ad0c9980"
+          },
+          "gtin": {
+            "spool": "5060665813488"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47F5"
+        }
+      ],
+      "transmission_distance_mm": 9.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16a579fb-b1c8-4862-bab0-92177e698b3a"
+      },
+      "hex": "#3C3C3B",
+      "id": "3d-fuel-pro-pctg-galaxy-black",
+      "name": "Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b8624dd-743c-4c3a-9708-fc3efe29ec42"
+          },
+          "gtin": {
+            "spool": "793897755480"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45G1"
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45a92491-4353-4a37-8c75-dd28c496d28b"
+      },
+      "hex": "#60538D",
+      "id": "3d-fuel-pro-pctg-grape-purple",
+      "name": "Grape Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ddbc545-a7ad-4b7e-b785-e322646bc483"
+          },
+          "gtin": {
+            "spool": "5060665813280"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4509"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68948d1e-1bf6-4240-94bb-e51bbd6de5df"
+          },
+          "gtin": {
+            "spool": "5060665813402"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4709"
+        }
+      ],
+      "transmission_distance_mm": 2.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d988498-f4d1-462a-af76-c3c9db9761ae"
+      },
+      "hex": "#469854",
+      "id": "3d-fuel-pro-pctg-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae8cc747-e542-415c-bebf-6a58b301d0d9"
+          },
+          "gtin": {
+            "spool": "5060665813334"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4507"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "10abce02-ac31-4aad-932d-b57b5cbadb86"
+          },
+          "gtin": {
+            "spool": "5060665813457"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4707"
+        }
+      ],
+      "transmission_distance_mm": 1.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6942197-1ac5-451c-b14a-9fd76321dfb5"
+      },
+      "hex": "#7D8487",
+      "id": "3d-fuel-pro-pctg-industrial-gray",
+      "name": "Industrial Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c05a92f6-587b-4352-810a-fb3c3dcb8994"
+          },
+          "gtin": {
+            "spool": "5060665812917"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4502"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c2e287c-2488-454c-85ac-a4de102fc3b4"
+          },
+          "gtin": {
+            "spool": "5060665813082"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4702"
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd95f6ba-e578-47f2-b258-6100939b32b4"
+      },
+      "hex": "#8E3338",
+      "id": "3d-fuel-pro-pctg-iron-red",
+      "name": "Iron Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed0e0529-e5b8-431d-bdcf-22b568de9334"
+          },
+          "gtin": {
+            "spool": "5060665813297"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45A3"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8032feeb-a5a7-431b-8658-be5c47df2eb1"
+          },
+          "gtin": {
+            "spool": "5060665813419"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47A3"
+        }
+      ],
+      "transmission_distance_mm": 2.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9df0807-e182-4652-888a-0bd49efd2823"
+      },
+      "hex": "#60A52D",
+      "id": "3d-fuel-pro-pctg-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9782f02-9ced-489d-8587-19773266a516"
+          },
+          "gtin": {
+            "spool": "793897641059"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4537"
+        }
+      ],
+      "transmission_distance_mm": 4.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e8734a6-56e5-401e-b86d-75de00be86ba"
+      },
+      "hex": "#BAC21B",
+      "id": "3d-fuel-pro-pctg-lulzbot-green",
+      "name": "LulzBot Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6aeec94-8807-451c-bc96-483cb8bcd593"
+          },
+          "gtin": {
+            "spool": "5060665812962"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45E7"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2626175-d697-4988-a438-d2f0f0db3172"
+          },
+          "gtin": {
+            "spool": "5060665813174"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47E7"
+        }
+      ],
+      "transmission_distance_mm": 6.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39ca34fd-88a6-460f-9c62-1237250eac5e"
+      },
+      "finish": "matte",
+      "hex": "#434443",
+      "id": "3d-fuel-pro-pctg-matte-black",
+      "name": "Matte Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "620cbd8e-28b8-4145-939e-91d3117058c9"
+          },
+          "gtin": {
+            "spool": "5060665813006"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45M1"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbb58a2d-4238-4203-b944-b24d5dca2538"
+          },
+          "gtin": {
+            "spool": "5060665813181"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47M1"
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74217657-041c-49ca-82ba-5c22a9893cbf"
+      },
+      "hex": "#8E5244",
+      "id": "3d-fuel-pro-pctg-metallic-copper",
+      "name": "Metallic Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "654ea10b-5748-4ab2-9454-29f4db109ff5"
+          },
+          "gtin": {
+            "spool": "5060665813266"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45MC"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39e6a17e-a4e9-431d-a57f-ee9f573b2453"
+          },
+          "gtin": {
+            "spool": "5060665813389"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47MC"
+        }
+      ],
+      "transmission_distance_mm": 5.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "057aeca9-3d85-47f7-9ba7-6c92780ce5df"
+      },
+      "hex": "#B99A45",
+      "id": "3d-fuel-pro-pctg-metallic-gold",
+      "name": "Metallic Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6787a6f6-34d7-49f3-9617-7f8da9f7d0e4"
+          },
+          "gtin": {
+            "spool": "5060665813273"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45MG"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63977f1a-3e50-4412-8d13-7bfc954febfc"
+          },
+          "gtin": {
+            "spool": "5060665813396"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47MG"
+        }
+      ],
+      "transmission_distance_mm": 5.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d86efa30-ece8-4a02-b520-988996227f67"
+      },
+      "hex": "#838787",
+      "id": "3d-fuel-pro-pctg-metallic-silver",
+      "name": "Metallic Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3ea4ddc-f1c8-448b-af0b-a40ce8024934"
+          },
+          "gtin": {
+            "spool": "5060665813259"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45MS"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b74144b-eac1-42c6-96ed-cb7c10c2a4ef"
+          },
+          "gtin": {
+            "spool": "5060665813372"
+          },
+          "net_weight_g": 4000,
+          "sku": "E47MS"
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1be0eb75-0dbb-45c8-b269-99c806c17593"
+      },
+      "hex": "#383737",
+      "id": "3d-fuel-pro-pctg-midnight-black",
+      "name": "Midnight Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "976d5928-a6fd-4c28-ae92-4b0b15a4c3d1"
+          },
+          "gtin": {
+            "spool": "5060665812894"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4501"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8fbbc6c-11ed-4f51-bf2f-63f4b846a022"
+          },
+          "gtin": {
+            "spool": "5060665813075"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4701"
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c060fbc-d7bb-43ea-89c7-f79910b22de1"
+      },
+      "hex": "#A9A9A6",
+      "id": "3d-fuel-pro-pctg-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77d0b478-1faa-4a5f-8b95-113299cd810b"
+          },
+          "gtin": {
+            "spool": "5060665812993"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4500"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "955af43e-8ae2-4f62-ab5e-59f3597bfdb6"
+          },
+          "gtin": {
+            "spool": "793897782547"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4600"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c95fbf5-ae9e-46e9-b2e6-8a04b028ec50"
+          },
+          "gtin": {
+            "spool": "5060665813242"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4700"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 100
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb5b4609-e433-4524-9346-cb7e28d2c2d8"
+      },
+      "hex": "#353E4F",
+      "id": "3d-fuel-pro-pctg-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78354046-013b-44bd-87e3-3ddb0a95a4f6"
+          },
+          "gtin": {
+            "spool": "793897609622"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4538"
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "08f28bfc-0a69-4011-a662-9d3ad55b8966"
+      },
+      "hex": "#0266BB",
+      "id": "3d-fuel-pro-pctg-ocean-blue",
+      "name": "Ocean Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "516e7c6d-cbad-4839-959b-5d9204049e40"
+          },
+          "gtin": {
+            "spool": "5060665812979"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4508"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd942f5c-1f39-4dfa-ba37-be162a5fb140"
+          },
+          "gtin": {
+            "spool": "5060665813129"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4708"
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe60b565-20c1-4ced-9525-e3c1bc3598c6"
+      },
+      "hex": "#4F5245",
+      "id": "3d-fuel-pro-pctg-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "652d7247-54a6-4ba9-b264-28fc235afb0b"
+          },
+          "gtin": {
+            "spool": "5060665812931"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4517"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8f54cb8-ed80-4f73-bf6d-be9362792c1d"
+          },
+          "gtin": {
+            "spool": "5060665813136"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4717"
+        }
+      ],
+      "transmission_distance_mm": 1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8934010e-bdc6-4498-ae5b-192479df67a7"
+      },
+      "hex": "#4B454F",
+      "id": "3d-fuel-pro-pctg-royal-plum",
+      "name": "Royal Plum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63d2e745-69d3-4ddf-a2d5-243f562b38ff"
+          },
+          "gtin": {
+            "spool": "793897663839"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45A9"
+        }
+      ],
+      "transmission_distance_mm": 2.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f184e03-b6ad-417f-8a60-be5770c65f23"
+      },
+      "hex": "#EEF2EF",
+      "id": "3d-fuel-pro-pctg-snow-white",
+      "name": "Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efae1137-c560-44ce-9872-90eb52735457"
+          },
+          "gtin": {
+            "spool": "5060665812900"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4503"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2675e6e-b5f1-41d5-8733-a6312bf158cf"
+          },
+          "gtin": {
+            "spool": "5060665813099"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4703"
+        }
+      ],
+      "transmission_distance_mm": 3.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f286897b-601f-4eb2-a464-4818a6e887aa"
+      },
+      "hex": "#F16A47",
+      "id": "3d-fuel-pro-pctg-tangerine-orange",
+      "name": "Tangerine Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8279a35-f55b-4ade-969a-de2c09f6fd44"
+          },
+          "gtin": {
+            "spool": "5060665813303"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4505"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55f96410-9b18-4ea2-95a2-5d783e9d2846"
+          },
+          "gtin": {
+            "spool": "5060665813426"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4705"
+        }
+      ],
+      "transmission_distance_mm": 3.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "221a5bf9-448e-4cdc-9c8b-5bcbe3cc643f"
+      },
+      "hex": "#264C7F",
+      "id": "3d-fuel-pro-pctg-toolbox-blue",
+      "name": "Toolbox Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fb2c6b8-91b1-4fa9-9b22-d99f863fa34e"
+          },
+          "gtin": {
+            "spool": "793897632873"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4548"
+        }
+      ],
+      "transmission_distance_mm": 1.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97351288-c6dc-46ca-bb4f-5d505a5e011e"
+      },
+      "hex": "#385E47",
+      "id": "3d-fuel-pro-pctg-toolbox-forest-green",
+      "name": "Toolbox Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c6a168d-94c0-45e2-96d2-5a7cef581ae4"
+          },
+          "gtin": {
+            "spool": "793897601596"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4567"
+        }
+      ],
+      "transmission_distance_mm": 1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9a9114c-0648-4a32-81cf-f2ac4f30d6b5"
+      },
+      "hex": "#CEBD60",
+      "id": "3d-fuel-pro-pctg-toolbox-green",
+      "name": "Toolbox Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11df920f-e6bd-455e-8e28-2d7dc0f83fdd"
+          },
+          "gtin": {
+            "spool": "793897734799"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4527",
+          "tare_weight_g": 250
+        }
+      ],
+      "transmission_distance_mm": 1.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c55aef4-8de1-4c2d-ab67-3740d89f0212"
+      },
+      "hex": "#384E56",
+      "id": "3d-fuel-pro-pctg-toolbox-gunmetal-blue",
+      "name": "Toolbox Gunmetal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e1c85a7-68a8-40f1-bc07-fa2dc9a51df5"
+          },
+          "gtin": {
+            "spool": "793897737523"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4568"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db15f313-2657-4e00-847b-f7736636f54e"
+          },
+          "gtin": {
+            "spool": "793897745238"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4768"
+        }
+      ],
+      "transmission_distance_mm": 0.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3727af8a-edd4-4216-8cc5-4f64da89cdc4"
+      },
+      "hex": "#195D96",
+      "id": "3d-fuel-pro-pctg-toolbox-jig-blue",
+      "name": "Toolbox Jig Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5eaac653-ddaf-4792-b20c-1c4c9e6c3057"
+          },
+          "gtin": {
+            "spool": "793897646979"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4558"
+        }
+      ],
+      "transmission_distance_mm": 1.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6bf59c15-d7f1-4db8-914e-882253f01388"
+      },
+      "hex": "#87BB4A",
+      "id": "3d-fuel-pro-pctg-toolbox-lime",
+      "name": "Toolbox Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad0b56f1-3c82-4e49-8696-d91f23cc43ee"
+          },
+          "gtin": {
+            "spool": "793897787634"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4557"
+        }
+      ],
+      "transmission_distance_mm": 3.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3a54e92-143e-4338-85ba-22fd3134b9f3"
+      },
+      "hex": "#C86744",
+      "id": "3d-fuel-pro-pctg-toolbox-orange",
+      "name": "Toolbox Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee2b0c25-95bc-444c-b32f-8a713cc6079a"
+          },
+          "gtin": {
+            "spool": "793897608083"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4535",
+          "tare_weight_g": 250
+        }
+      ],
+      "transmission_distance_mm": 2.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c825f08-9e0f-4408-ac51-e8ccf15eaab8"
+      },
+      "hex": "#A74031",
+      "id": "3d-fuel-pro-pctg-toolbox-red",
+      "name": "Toolbox Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94862539-40f5-487f-95bd-c28e4540a80e"
+          },
+          "gtin": {
+            "spool": "793897675627"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4534"
+        }
+      ],
+      "transmission_distance_mm": 3.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "272dcde9-1fab-4fe5-a730-52a01ab64148"
+      },
+      "hex": "#367073",
+      "id": "3d-fuel-pro-pctg-toolbox-teal",
+      "name": "Toolbox Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73c66867-ef34-4095-b2b5-ac12534d42e8"
+          },
+          "gtin": {
+            "spool": "793897784411"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4547"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3466cf8-321b-4eef-a381-2dc5a8cbafea"
+          },
+          "gtin": {
+            "spool": "793897712179"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4747"
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1333c427-fcb4-4baa-ad39-02d2bae70eff"
+      },
+      "hex": "#FFB347",
+      "id": "3d-fuel-pro-pctg-toolbox-yellow",
+      "name": "Toolbox Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "373fd2a0-918b-4bf9-9c81-af25a9cdd313"
+          },
+          "gtin": {
+            "spool": "793897607444"
+          },
+          "net_weight_g": 1000,
+          "sku": "E4536"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfc87e3a-1557-4290-8f25-fa7878c065a7"
+          },
+          "net_weight_g": 4000,
+          "sku": "E4736"
+        }
+      ],
+      "transmission_distance_mm": 3.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "63770bd3-f7a8-4bee-8dbf-2eaa63e38f71"
+      },
+      "hex": "#353536",
+      "id": "3d-fuel-pro-pctg-translucent-black",
+      "name": "Translucent Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20c549c9-993f-4c4b-9e7f-e34201ff7360"
+          },
+          "gtin": {
+            "spool": "793897772944"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45C1"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 1.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "202479bb-1193-42e3-bf53-58f60aecf3b2"
+      },
+      "hex": "#0094BE",
+      "id": "3d-fuel-pro-pctg-translucent-cyan",
+      "name": "Translucent Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91bc411a-060a-42ad-8ba4-397b6d6655ff"
+          },
+          "gtin": {
+            "spool": "793897745368"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45C8"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 5.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "911d1b92-365a-4e60-89b6-cb807ebce513"
+      },
+      "hex": "#993F67",
+      "id": "3d-fuel-pro-pctg-translucent-magenta",
+      "name": "Translucent Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "497aa885-b6b8-4f45-82d9-ce6a08658893"
+          },
+          "gtin": {
+            "spool": "793897744095"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45C4"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 7.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6089dd94-0f56-4b2e-a1f9-b871a69a2811"
+      },
+      "hex": "#D5D9DC",
+      "id": "3d-fuel-pro-pctg-translucent-white",
+      "name": "Translucent White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b9cc696-2392-483b-bdda-b15dd343e7ba"
+          },
+          "gtin": {
+            "spool": "793897698558"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45C3"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 7.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e90ca21-8c7f-4ef1-8206-3b7257b1486e"
+      },
+      "hex": "#E1C54B",
+      "id": "3d-fuel-pro-pctg-translucent-yellow",
+      "name": "Translucent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8bb57e6-516d-42d3-85cd-fa5b7bfe4e4b"
+          },
+          "gtin": {
+            "spool": "793897740073"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45C6"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 6.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1525423-4749-455a-8580-467dac6009d1"
+      },
+      "hex": "#967B9F",
+      "id": "3d-fuel-pro-pctg-transparent-atomic-purple",
+      "name": "Transparent Atomic Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbd71e93-eb24-4c2d-ad68-c435cd7e2172"
+          },
+          "gtin": {
+            "spool": "793897657913"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45T9"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 66.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0342246-c330-45fe-9540-2288ec43c925"
+      },
+      "hex": "#6EB5BE",
+      "id": "3d-fuel-pro-pctg-transparent-ice-blue",
+      "name": "Transparent Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87622bf2-cd87-4bb8-bc57-dc17410037e6"
+          },
+          "gtin": {
+            "spool": "793897746198"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45T0"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 100
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7e4b315-44fa-4adc-a6e5-866b95d3406d"
+      },
+      "hex": "#96A22A",
+      "id": "3d-fuel-pro-pctg-transparent-lime-green",
+      "name": "Transparent Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "620db12b-2666-4d0b-8b89-b933b2e971cf"
+          },
+          "gtin": {
+            "spool": "793897609073"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45T7"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 96.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "349392aa-42c0-42e5-a27b-20dc3bc83cca"
+      },
+      "hex": "#6E2C34",
+      "id": "3d-fuel-pro-pctg-transparent-ruby-red",
+      "name": "Transparent Ruby Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9421f7c-2913-4726-b53e-89a089b746ac"
+          },
+          "gtin": {
+            "spool": "793897766233"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45T4"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 11.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be5ff4b1-b96f-4d20-8d47-40969049febe"
+      },
+      "hex": "#B94E2C",
+      "id": "3d-fuel-pro-pctg-transparent-signal-orange",
+      "name": "Transparent Signal Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42ec30ed-5a41-49b5-b0be-819a83672ef6"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45T5"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 32.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8ef6108-2417-44ac-baf5-fa0f74aab1d3"
+      },
+      "hex": "#4A4542",
+      "id": "3d-fuel-pro-pctg-transparent-smoke-black",
+      "name": "Transparent Smoke Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78e2dd5c-a840-421f-9ee3-51a8a7dbfbff"
+          },
+          "gtin": {
+            "spool": "793897787023"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45T1"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 16
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90db6781-fc06-4948-87ac-e672fca166eb"
+      },
+      "hex": "#143661",
+      "id": "3d-fuel-pro-pctg-transparent-ultramarine-blue",
+      "name": "Transparent Ultramarine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cde96c79-d6d3-4f7c-aab6-0053cc35c04f"
+          },
+          "gtin": {
+            "spool": "793897634013"
+          },
+          "net_weight_g": 1000,
+          "sku": "E45T8"
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 15.1
+    }
+  ]
+}

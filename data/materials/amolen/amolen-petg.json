@@ -1,0 +1,260 @@
+{
+  "brand_id": "amolen",
+  "external_ids": {
+    "ofd_path": "amolen/PETG/petg",
+    "ofd_uuid": "da30254a-9254-4a67-83f2-91057907c84e"
+  },
+  "id": "amolen-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "da30254a-9254-4a67-83f2-91057907c84e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/amolen/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 30
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8a59c897-871b-4069-bf80-2afe6b4121cb"
+      },
+      "hex": "#000000",
+      "id": "amolen-petg-basic-black",
+      "name": "Basic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0443f0b-a809-419f-9d3f-3fc7cb7c1bfc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b5fa84e2-25fc-4c92-be49-eac8607b13c9"
+      },
+      "hex": "#0095FF",
+      "id": "amolen-petg-basic-blue",
+      "name": "Basic Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68aba338-c96c-4c58-af4a-63ca1c88c255"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "60214d5a-6341-428a-b064-9e8e042c6208"
+      },
+      "hex": "#D6D7D8",
+      "id": "amolen-petg-basic-grey",
+      "name": "Basic Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d33592e-36ee-4d57-b66d-90de139e7736"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3783de48-7ddc-459b-9dff-c98e3b62d376"
+      },
+      "id": "amolen-petg-basic-multicolor-rainbow",
+      "multi_color_hexes": [
+        "#00CC00",
+        "#6802BC",
+        "#FFBF00",
+        "#FA7F1B",
+        "#B7293E"
+      ],
+      "name": "Basic Multicolor Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d07fe151-c835-4750-9b72-1b137526be10"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80fd80e0-35be-4bdd-93f7-17026bf17407"
+      },
+      "hex": "#ED2602",
+      "id": "amolen-petg-basic-red",
+      "name": "Basic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "379fc90c-7241-4f8f-80d0-78e7a08410b0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f3d415f-ee2d-49ff-ab67-ae116c0e38a1"
+      },
+      "hex": "#FFFFFF",
+      "id": "amolen-petg-basic-white",
+      "name": "Basic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f4f7dee-cc71-4381-8dfc-f26d2098b02b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a4ff32d-c456-40c4-92e3-10312e952f1d"
+      },
+      "hex": "#9A9BA0",
+      "id": "amolen-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4513f025-6543-42db-bbd7-7668f3018e51"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61f68837-6228-4ba8-855f-d5e7f191bb44"
+      },
+      "hex": "#11784F",
+      "id": "amolen-petg-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dca0c11-224b-498e-9d11-0f769f34a498"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0913e31d-7527-48d2-a0dd-b3341dd410eb"
+      },
+      "id": "amolen-petg-transparent-multicolor-rainbow",
+      "multi_color_hexes": [
+        "#0095FF",
+        "#00CC00",
+        "#FF8400",
+        "#FFFB00",
+        "#ED2602"
+      ],
+      "name": "Transparent Multicolor Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "595ced03-eec9-4291-9d93-6b2bed930804"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f46c6e6-3bb2-4301-926e-6fce26b7ccb5"
+      },
+      "hex": "#FF8400",
+      "id": "amolen-petg-transparent-orange",
+      "name": "Transparent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f197242-8fe4-4f6b-a8d9-f49cb369b8e2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fd82e9e5-f8a2-4956-8085-bf27e3131f7f"
+      },
+      "hex": "#F2A3B7",
+      "id": "amolen-petg-transparent-pink",
+      "name": "Transparent Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b182237-3727-449b-a878-4c62a709ab14"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20821dcb-41e0-4957-ad35-f97d4edbaf1e"
+      },
+      "hex": "#99B2DE",
+      "id": "amolen-petg-transparent-sky-blue",
+      "name": "Transparent Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c468b000-f2bd-408d-a84e-44b1778fd500"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

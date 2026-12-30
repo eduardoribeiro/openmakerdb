@@ -1,0 +1,145 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ABS/abs",
+    "ofd_uuid": "d148ccc1-4ebf-448d-86d9-bef28a3322d3"
+  },
+  "id": "formfutura-abspro-abs",
+  "material_class": "ABS",
+  "name": "ABSpro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d148ccc1-4ebf-448d-86d9-bef28a3322d3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9e589c91-760a-4116-ad97-c74a7917fa99"
+      },
+      "hex": "#000000",
+      "id": "formfutura-abspro-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2c8699e2-0d4e-42ea-8039-2c733bd91ac5"
+          },
+          "gtin": {
+            "spool": "8720574297799"
+          },
+          "net_weight_g": 250,
+          "sku": "APRO-285BLCK-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83ebdab8-b59a-41f3-a05e-a98ee2f1a1a0"
+          },
+          "net_weight_g": 500,
+          "sku": "APRO-175BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "797dcd14-20ba-44a8-a452-3d0de163b616"
+          },
+          "gtin": {
+            "spool": "8719956555350"
+          },
+          "net_weight_g": 2300,
+          "sku": "APRO-175BLCK-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "99e372f6-24e3-46ed-a916-09b0faebe1d1"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-abspro-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c7280252-00e1-4bf1-8d40-f3aa31e8d485"
+          },
+          "gtin": {
+            "spool": "8720574297782"
+          },
+          "net_weight_g": 250,
+          "sku": "APRO-285WHTE-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2b53923-d0c6-4ca6-9e64-5206e2c800b7"
+          },
+          "gtin": {
+            "spool": "8718924471418"
+          },
+          "net_weight_g": 500,
+          "sku": "APRO-175WHTE-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b0e81731-c45b-4bfc-860f-d6019fedf1be"
+          },
+          "gtin": {
+            "spool": "8718924471432"
+          },
+          "net_weight_g": 500,
+          "sku": "APRO-285WHTE-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d49823a5-1cad-4097-bbdf-6972ac928313"
+          },
+          "gtin": {
+            "spool": "8718924476888"
+          },
+          "net_weight_g": 2300,
+          "sku": "APRO-175WHTE-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

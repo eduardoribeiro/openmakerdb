@@ -1,0 +1,116 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/ABS/abs_pro",
+    "ofd_uuid": "9eeabb6b-bf1d-414c-902c-61e5566c554f",
+    "spoolmandb_id": "tinmorry/pro/abs"
+  },
+  "id": "tinmorry-abs-pro",
+  "material_class": "ABS",
+  "name": "ABS Pro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9eeabb6b-bf1d-414c-902c-61e5566c554f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/ABS/abs_pro"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/pro/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 95,
+      "min": 95
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "aa1f53d3-cd12-4452-8ecb-8d619e22a3d4",
+        "spoolmandb_id": "tinmorry/pro/abs/black"
+      },
+      "hex": "#000000",
+      "id": "tinmorry-abs-pro-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6612d025-dbab-43ad-85cd-49eec0c0a6d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7a8383d-b311-47a6-a3dd-6a492258db33",
+        "spoolmandb_id": "tinmorry/pro/abs/gray"
+      },
+      "hex": "#808080",
+      "id": "tinmorry-abs-pro-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42ce065d-e6bc-4631-a36f-c501c2a165a7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50b8962b-afa8-4ad6-b1ea-e99b3519452f",
+        "spoolmandb_id": "tinmorry/pro/abs/red"
+      },
+      "hex": "#FF0000",
+      "id": "tinmorry-abs-pro-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f1c7cef-8db3-41a8-9707-920a49c6e439"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c480f606-4ccb-4051-be82-c03de1c6b068",
+        "spoolmandb_id": "tinmorry/pro/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tinmorry-abs-pro-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e93b2585-13dd-4549-a6c0-421e3b63874b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

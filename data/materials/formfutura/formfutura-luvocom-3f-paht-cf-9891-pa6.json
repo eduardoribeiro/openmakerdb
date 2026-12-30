@@ -1,0 +1,124 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PA6/luvocom_3f_paht_cf_9891",
+    "ofd_uuid": "18d6d3a3-71ce-43c7-a805-32a59e868840"
+  },
+  "id": "formfutura-luvocom-3f-paht-cf-9891-pa6",
+  "material_class": "PA6",
+  "name": "LUVOCOM 3F PAHT CF 9891",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "18d6d3a3-71ce-43c7-a805-32a59e868840",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PA6/luvocom_3f_paht_cf_9891"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 100,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1492e5ef-1f9d-422f-ad75-a61316cd87fc"
+      },
+      "hex": "#000000",
+      "id": "formfutura-luvocom-3f-paht-cf-9891-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4130a9d3-ff29-425a-bcb0-f43d8f94445a"
+          },
+          "gtin": {
+            "spool": "8720574297690"
+          },
+          "net_weight_g": 200,
+          "sku": "PHCF-285BLCK-00200",
+          "tare_weight_g": 100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e8a3c15-403e-422f-9173-82fb83f5cad7"
+          },
+          "gtin": {
+            "spool": "8720574297706"
+          },
+          "net_weight_g": 500,
+          "sku": "PHCF-175BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "75045ebf-99de-4f79-a66b-4d5b60182b74"
+          },
+          "gtin": {
+            "spool": "8720574297713"
+          },
+          "net_weight_g": 500,
+          "sku": "PHCF-285BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44eef386-0899-405a-83d1-3d7d92db9efe"
+          },
+          "gtin": {
+            "spool": "8718924470428"
+          },
+          "net_weight_g": 1000,
+          "sku": "PHCF-175BLCK-01000",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8172702f-e420-40de-816c-4a649b881e67"
+          },
+          "gtin": {
+            "spool": "8718924470442"
+          },
+          "net_weight_g": 2300,
+          "sku": "PHCF-175BLCK-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

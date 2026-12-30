@@ -1,0 +1,53 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/TPU/cf_tpu",
+    "ofd_uuid": "3e22b7e5-6a61-43a4-a955-3dbb6efc6c7d"
+  },
+  "id": "smart-materials-3d-tpu-cf",
+  "material_class": "TPU",
+  "name": "TPU CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3e22b7e5-6a61-43a4-a955-3dbb6efc6c7d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/TPU/cf_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 45
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7d93f09d-c6de-4c58-b84c-2c299084eeff"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-tpu-cf-innovatefil-cf-natural-black",
+      "name": "INNOVATEFIL® CF Natural (Black)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a00fcf2-e223-4b12-91d9-cdf84ea78d4c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

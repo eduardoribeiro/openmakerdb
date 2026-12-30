@@ -1,0 +1,54 @@
+{
+  "brand_id": "polar-filament",
+  "external_ids": {
+    "ofd_path": "polar_filament/PA12/pa12",
+    "ofd_uuid": "0b6048cd-15fc-42e3-a70f-6154654e1d04"
+  },
+  "id": "polar-filament-pa12",
+  "material_class": "PA12",
+  "name": "PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0b6048cd-15fc-42e3-a70f-6154654e1d04",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polar_filament/PA12/pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "289912d6-e8e3-43d3-9fe0-91a3faaf5e35"
+      },
+      "hex": "#DFDFD3",
+      "id": "polar-filament-pa12-natural-nylon",
+      "name": "Natural Nylon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d98aef04-0f3f-4633-a78f-e88367afe01e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

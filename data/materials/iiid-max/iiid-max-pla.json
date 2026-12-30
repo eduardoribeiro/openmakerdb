@@ -1,0 +1,163 @@
+{
+  "brand_id": "iiid-max",
+  "external_ids": {
+    "ofd_path": "iiid_max/PLA/pla",
+    "ofd_uuid": "4ab9629e-a73e-4354-868f-6fb3f9b6b086"
+  },
+  "id": "iiid-max-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4ab9629e-a73e-4354-868f-6fb3f9b6b086",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iiid_max/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c7288abc-90d2-40ce-b2f0-3e5de1a88264"
+      },
+      "hex": "#000000",
+      "id": "iiid-max-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "879375ac-83cb-4e51-8e5f-1a5fba1f6726"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "56321c55-9f4a-4dec-8aa7-9d1f85dc24bb"
+      },
+      "hex": "#E4E7E5",
+      "id": "iiid-max-pla-crystal-clear",
+      "name": "Crystal Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50a64973-0291-4c61-b1a5-8f63a33bf6bf"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88e29be1-1121-43df-99c2-1a1710c55b79"
+      },
+      "hex": "#9D00B1",
+      "id": "iiid-max-pla-mystic-purple",
+      "name": "Mystic Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba5c935b-c671-4380-a184-97ad6e5695c8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc482bb4-3053-4ce8-8a93-5434b087694b"
+      },
+      "hex": "#ABACB0",
+      "id": "iiid-max-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "864988f1-1be8-46e0-9082-69d80480c936"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4da6e768-d32d-4a5e-a5cd-3eafcf4b7201"
+      },
+      "hex": "#808080",
+      "id": "iiid-max-pla-space-gray",
+      "name": "Space Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57a97510-7f33-44ca-89e4-35a90575e438"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3595ada6-3790-45d7-9ca1-40937f8a015c"
+      },
+      "hex": "#FFFFFF",
+      "id": "iiid-max-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9362641f-6c76-4bb0-9cc8-9e9d96adf213"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e7aba89-cdde-4b76-8800-82d32aa4faca"
+      },
+      "hex": "#FFC946",
+      "id": "iiid-max-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e146c8b-0314-4df0-941e-7c4c8254bfb1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

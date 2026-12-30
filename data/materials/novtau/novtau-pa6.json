@@ -1,0 +1,301 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PA6/pa6",
+    "ofd_uuid": "4faf5c2b-0a09-4ba8-ab4e-43422f479e16",
+    "spoolmandb_id": "novtau/pa6/pa6"
+  },
+  "id": "novtau-pa6",
+  "material_class": "PA6",
+  "name": "PA6",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4faf5c2b-0a09-4ba8-ab4e-43422f479e16",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PA6/pa6"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/pa6/pa6",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a52e520e-2373-4407-a7f3-7ed851fc07ab",
+        "spoolmandb_id": "novtau/pa6/pa6/black"
+      },
+      "hex": "#303030",
+      "id": "novtau-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f79884f3-7f19-41d7-a923-075b649be4a0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f55f5b74-29a6-45f2-8b5f-e52a5add1d5f",
+        "spoolmandb_id": "novtau/pa6/pa6/bronze"
+      },
+      "hex": "#968C67",
+      "id": "novtau-pa6-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00151749-e65f-429d-afef-032b2c52172e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90102b35-236b-4d22-8d96-fb2f9c143ae8",
+        "spoolmandb_id": "novtau/pa6/pa6/brown"
+      },
+      "hex": "#6E4642",
+      "id": "novtau-pa6-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46ed3151-2363-4e82-bb2d-cb0f3f4553b1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e871bff5-f310-42c1-8619-8bf145f56c7f",
+        "spoolmandb_id": "novtau/pa6/pa6/deep-blue"
+      },
+      "hex": "#3455B3",
+      "id": "novtau-pa6-deep-blue",
+      "name": "Deep Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39ea5e32-39d0-4918-99da-75192324ae49"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9260be12-0443-408f-993a-382c9f0b7de3",
+        "spoolmandb_id": "novtau/pa6/pa6/gold"
+      },
+      "hex": "#DAA04B",
+      "id": "novtau-pa6-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "229d5d19-d2be-410b-b62b-6b7fc81be00b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0149c10b-0a46-44e6-afea-a95f6eaebc73",
+        "spoolmandb_id": "novtau/pa6/pa6/natural"
+      },
+      "hex": "#F0E7D4",
+      "id": "novtau-pa6-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25164d11-0190-440b-b5ec-657dbea3f2a4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5780d4c0-5804-4d2b-85ff-9bcb83276e2f",
+        "spoolmandb_id": "novtau/pa6/pa6/natural-clear"
+      },
+      "hex": "#F6F5F0",
+      "id": "novtau-pa6-natural-clear",
+      "name": "Natural Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31c33486-0745-4f7a-bb17-fac7ad113ac7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c20c49e-7bd1-4d00-b7ff-0a5dc736183b",
+        "spoolmandb_id": "novtau/pa6/pa6/pale-blue"
+      },
+      "hex": "#80DACE",
+      "id": "novtau-pa6-pale-blue",
+      "name": "Pale Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1aa3ac5a-2392-4135-8a9e-9d9ed4b3664d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e6b76d0-ca2f-4769-84c5-0ad45c01652a",
+        "spoolmandb_id": "novtau/pa6/pa6/red"
+      },
+      "hex": "#B13439",
+      "id": "novtau-pa6-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02e7091f-dd8b-42de-b615-639e7f6ca704"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77007634-066d-46f6-a445-b2ad311fcb4e",
+        "spoolmandb_id": "novtau/pa6/pa6/skin-tone"
+      },
+      "hex": "#EBC69E",
+      "id": "novtau-pa6-skin-tone",
+      "name": "Skin Tone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e48af80-a866-4255-9fdf-61dcacb157dc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7caf867d-18ca-444e-b6df-4fd9da12d74f",
+        "spoolmandb_id": "novtau/pa6/pa6/sky-blue"
+      },
+      "hex": "#34BDE3",
+      "id": "novtau-pa6-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f53e2a41-6257-42a9-a948-3f809ad3d564"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41d1c098-bc64-49d0-8b87-9e47dbe508ff",
+        "spoolmandb_id": "novtau/pa6/pa6/wood-tone"
+      },
+      "hex": "#C3A582",
+      "id": "novtau-pa6-wood-tone",
+      "name": "Wood Tone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0340348b-18ad-4965-be85-4c2ca7580b35"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/PLA/hd_pla",
+    "ofd_uuid": "e49feaf2-5cde-473a-a1d5-f340c0a8463f",
+    "spoolmandb_id": "winkle/hd/pla"
+  },
+  "id": "winkle-hd-pla",
+  "material_class": "PLA",
+  "name": "HD PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e49feaf2-5cde-473a-a1d5-f340c0a8463f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/PLA/hd_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "winkle/hd/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/winkle.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "db40c3a0-09de-4a56-a45c-6fd6fff63463",
+        "spoolmandb_id": "winkle/hd/pla/acacia-brown"
+      },
+      "hex": "#875117",
+      "id": "winkle-hd-pla-acacia-brown",
+      "name": "Acacia Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78ed23a4-beff-47ae-bf13-17be040403f9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fdac187-1e5b-4dfb-b682-b2595ff97030",
+        "spoolmandb_id": "winkle/hd/pla/ash-gray"
+      },
+      "hex": "#9C9D9D",
+      "id": "winkle-hd-pla-ash-gray",
+      "name": "Ash Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc82ae51-e1d5-4a7b-9050-2ab1f494896b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0880930e-13d1-41b2-bf05-9768da8eb734",
+        "spoolmandb_id": "winkle/hd/pla/avocado-green"
+      },
+      "hex": "#26A648",
+      "id": "winkle-hd-pla-avocado-green",
+      "name": "Avocado Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ddfa00e-6185-411b-98d6-1e0d2f1c3861"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a1b9ee53-c0f1-47e3-89f1-2a8113d45f38",
+        "spoolmandb_id": "winkle/hd/pla/beige"
+      },
+      "hex": "#E3B899",
+      "id": "winkle-hd-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e2a48ca-e956-4379-822e-6c572fbb4c33"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c89e5b04-7bf6-488a-83f6-8082628510f7",
+        "spoolmandb_id": "winkle/hd/pla/bubblegum-pink"
+      },
+      "hex": "#FC6D8E",
+      "id": "winkle-hd-pla-bubblegum-pink",
+      "name": "Bubblegum Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "641e743b-9095-4ebb-894b-51261403a053"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c5dd51e-b8a6-4c26-bda2-d7916ce2c99e",
+        "spoolmandb_id": "winkle/hd/pla/canary-yellow"
+      },
+      "hex": "#F2B70A",
+      "id": "winkle-hd-pla-canary-yellow",
+      "name": "Canary Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c039cc5f-1bb4-4943-99f6-2f479e232d27"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d1a2a8c-9b0a-4eac-a277-8d966722d93f",
+        "spoolmandb_id": "winkle/hd/pla/copper"
+      },
+      "hex": "#845239",
+      "id": "winkle-hd-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15a09f73-1c65-4b76-8fdc-0c6c2d9b02ca"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ff22ebf-a632-4852-bd30-bc7d9f03781c",
+        "spoolmandb_id": "winkle/hd/pla/devil-red"
+      },
+      "hex": "#EC0000",
+      "id": "winkle-hd-pla-devil-red",
+      "name": "Devil Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b394eb8-5998-4955-a1e9-37f3d13de003"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f663444-32c3-4a42-8a48-61350d8cfce8",
+        "spoolmandb_id": "winkle/hd/pla/ebony-brown"
+      },
+      "hex": "#543C27",
+      "id": "winkle-hd-pla-ebony-brown",
+      "name": "Ebony Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e205d459-a0fd-4962-9a3f-d26a2f970e39"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e1282c0-4404-4ae9-ad96-679f970a8ab5",
+        "spoolmandb_id": "winkle/hd/pla/ecotisa-green"
+      },
+      "hex": "#9AED51",
+      "id": "winkle-hd-pla-ecotisa-green",
+      "name": "Ecotisa Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c699ba0-cda1-4e14-ad6a-2334951f55d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f62cb9b6-d642-44c7-a568-7e68fb4c5b0a",
+        "spoolmandb_id": "winkle/hd/pla/fluorescent-electric-green"
+      },
+      "hex": "#70FA00",
+      "id": "winkle-hd-pla-fluorescent-electric-green",
+      "name": "Fluorescent Electric Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7761b0f-6a30-4d7e-af57-7ff0ecc9a045"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0b62c87-724f-4760-bf62-1083055b176c",
+        "spoolmandb_id": "winkle/hd/pla/fluorescent-electric-orange"
+      },
+      "hex": "#FF5F2E",
+      "id": "winkle-hd-pla-fluorescent-electric-orange",
+      "name": "Fluorescent Electric Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c720816f-6ed6-4a89-aaa4-3ecbde4d818f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bff43976-ae0c-4971-b35a-1945be008c47",
+        "spoolmandb_id": "winkle/hd/pla/fluorescent-electric-pink"
+      },
+      "hex": "#FF5786",
+      "id": "winkle-hd-pla-fluorescent-electric-pink",
+      "name": "Fluorescent Electric Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "128cd32e-088b-414c-8dab-fa1842817e16"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e7b54c7-f563-468d-97df-15a15aa48c4c",
+        "spoolmandb_id": "winkle/hd/pla/fluorescent-electric-yellow"
+      },
+      "hex": "#E4FF33",
+      "id": "winkle-hd-pla-fluorescent-electric-yellow",
+      "name": "Fluorescent Electric Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef0cb1d2-6ea3-4686-afcb-41a29c8ba1dc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69f26d7d-034c-45d7-9f1d-840d4e2bf81b",
+        "spoolmandb_id": "winkle/hd/pla/glacier-white"
+      },
+      "hex": "#FFFFFF",
+      "id": "winkle-hd-pla-glacier-white",
+      "name": "Glacier White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0161cb0-c2c4-4906-8418-e42518ceb281"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c42d3c8-a4e0-435b-a767-b3f2ff891f8b",
+        "spoolmandb_id": "winkle/hd/pla/glitter-coral"
+      },
+      "hex": "#D33D3D",
+      "id": "winkle-hd-pla-glitter-coral",
+      "name": "Glitter Coral",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1146d1ad-938d-4772-b4e3-fec0b7d776f5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fbfc370f-bc14-47b9-91f3-032d625b3a65",
+        "spoolmandb_id": "winkle/hd/pla/glitter-galaxy-black"
+      },
+      "hex": "#3E413F",
+      "id": "winkle-hd-pla-glitter-galaxy-black",
+      "name": "Glitter Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3fc22a86-ae26-4a43-8130-2d5aa1e0df43"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e10f49e2-9380-4b7d-ac1b-8894bd8aea2b",
+        "spoolmandb_id": "winkle/hd/pla/glitter-midnight-blue"
+      },
+      "hex": "#324485",
+      "id": "winkle-hd-pla-glitter-midnight-blue",
+      "name": "Glitter Midnight Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35994600-7b8f-4078-ac76-6b2c1ad5bd84"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ef91138-8a7c-4c21-86ee-333777c6fc6a",
+        "spoolmandb_id": "winkle/hd/pla/glitter-military-green"
+      },
+      "hex": "#6E8451",
+      "id": "winkle-hd-pla-glitter-military-green",
+      "name": "Glitter Military Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01a06526-f26b-42d1-a5c3-b7124bb7d121"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "043076cb-6e0c-4775-bfe3-12302fbddd48",
+        "spoolmandb_id": "winkle/hd/pla/glitter-purple"
+      },
+      "hex": "#453A72",
+      "id": "winkle-hd-pla-glitter-purple",
+      "name": "Glitter Purple",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "256f92e2-92b2-4768-b344-def2b833847d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "916fd17d-cc8a-4870-88bd-4481342c430b",
+        "spoolmandb_id": "winkle/hd/pla/gold"
+      },
+      "hex": "#CE9F2E",
+      "id": "winkle-hd-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0010c974-0891-4f86-ad7e-67c48454ce90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "01474570-8a6c-4f14-b3d8-c51d655693c1",
+        "spoolmandb_id": "winkle/hd/pla/interference-agate-violet"
+      },
+      "hex": "#71577E",
+      "id": "winkle-hd-pla-interference-agate-violet",
+      "name": "Interference Agate Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08c0993e-c2f5-49dc-b26b-1887ddf32336"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6d17ec6-9ad1-4790-ad20-86549b5d1713",
+        "spoolmandb_id": "winkle/hd/pla/interference-dark-bronze"
+      },
+      "hex": "#573F35",
+      "id": "winkle-hd-pla-interference-dark-bronze",
+      "name": "Interference Dark Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8caf6443-67d4-473d-99a4-ce913196bc9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e68400f3-801f-497a-b296-9e720bbd0fdc",
+        "spoolmandb_id": "winkle/hd/pla/interference-emerald-green"
+      },
+      "hex": "#5F7967",
+      "id": "winkle-hd-pla-interference-emerald-green",
+      "name": "Interference Emerald Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b963b19-5485-4fe7-a9c8-c01ed1eef7bc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6712db70-52e7-4b29-bb52-abba06a0b5e7",
+        "spoolmandb_id": "winkle/hd/pla/interference-galaxy-blue"
+      },
+      "hex": "#1E2C73",
+      "id": "winkle-hd-pla-interference-galaxy-blue",
+      "name": "Interference Galaxy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0fb049c-4b92-4d81-8239-dfe279dc5ca0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1224cd35-ef6e-44eb-9a53-96e2e965a4d4",
+        "spoolmandb_id": "winkle/hd/pla/jet-black"
+      },
+      "hex": "#292824",
+      "id": "winkle-hd-pla-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "033c5a6d-92a0-4a7b-ac2a-9abe068dd085"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a6c63d2-f16c-4c1e-92c8-98e97fa08afe",
+        "spoolmandb_id": "winkle/hd/pla/mahogany-brown"
+      },
+      "hex": "#9F2F0D",
+      "id": "winkle-hd-pla-mahogany-brown",
+      "name": "Mahogany Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "756f98d7-eaa8-4006-8aa0-0edb056a452b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4dd1c92-8415-404b-afb5-6a1c906e1531",
+        "spoolmandb_id": "winkle/hd/pla/mauve"
+      },
+      "hex": "#B33174",
+      "id": "winkle-hd-pla-mauve",
+      "name": "Mauve",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38ca3da7-c845-4cdf-ad43-b21c025b12e1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41beddc7-58fc-43d8-bb9b-b7c2a35b22a3",
+        "spoolmandb_id": "winkle/hd/pla/nemo-orange"
+      },
+      "hex": "#FF5F2E",
+      "id": "winkle-hd-pla-nemo-orange",
+      "name": "Nemo Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "edc0b415-f483-4d40-8b32-6be057b5e329"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "413888a0-b962-492c-8c35-a2038e773c0b",
+        "spoolmandb_id": "winkle/hd/pla/pacific-blue"
+      },
+      "hex": "#0066D9",
+      "id": "winkle-hd-pla-pacific-blue",
+      "name": "Pacific Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b65efd26-a03c-44fd-bbb0-21e2a55fc880"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c6f87a7e-6db3-469a-85af-7030fdd60490",
+        "spoolmandb_id": "winkle/hd/pla/pastel-banana-yellow"
+      },
+      "hex": "#FCE575",
+      "id": "winkle-hd-pla-pastel-banana-yellow",
+      "name": "Pastel Banana Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6fc2027-06ba-4a73-b343-627cb11e48d3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd32ad16-0f57-4d7b-a8d0-34687600f802",
+        "spoolmandb_id": "winkle/hd/pla/pastel-cloud-blue"
+      },
+      "hex": "#94D0C0",
+      "id": "winkle-hd-pla-pastel-cloud-blue",
+      "name": "Pastel Cloud Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fcd168ac-3d5a-40c6-aa24-ad12f94a3ade"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aca73653-fe6e-4ac3-aefc-a426812caff0",
+        "spoolmandb_id": "winkle/hd/pla/pastel-cotton-candy-pink"
+      },
+      "hex": "#EAC2B7",
+      "id": "winkle-hd-pla-pastel-cotton-candy-pink",
+      "name": "Pastel Cotton Candy Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f34b108-f434-4a69-a944-8dd8bf843422"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d40a8251-92ae-41d7-a355-e786f9ae7df8",
+        "spoolmandb_id": "winkle/hd/pla/pastel-soft-lilac"
+      },
+      "hex": "#DABCC8",
+      "id": "winkle-hd-pla-pastel-soft-lilac",
+      "name": "Pastel Soft Lilac",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4b84d1e-c5e4-4f3e-8445-7876dbdebda9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c646cbc-4ac5-478e-96ec-d32784f75e56",
+        "spoolmandb_id": "winkle/hd/pla/pastel-turmeric-yellow"
+      },
+      "hex": "#F2B70A",
+      "id": "winkle-hd-pla-pastel-turmeric-yellow",
+      "name": "Pastel Turmeric Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19dbaa61-d4f6-4f51-96f4-69929476d251"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c2bb6d2-40f9-485a-b871-65f845060132",
+        "spoolmandb_id": "winkle/hd/pla/pastel-turquoise-blue"
+      },
+      "hex": "#96D8C5",
+      "id": "winkle-hd-pla-pastel-turquoise-blue",
+      "name": "Pastel Turquoise Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1fd658a-9355-4a84-b563-c54e6eb7e1fe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c68fc9ca-7317-47a5-836a-aabad300d37c",
+        "spoolmandb_id": "winkle/hd/pla/pearl"
+      },
+      "hex": "#E8E8E6",
+      "id": "winkle-hd-pla-pearl",
+      "name": "Pearl",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed1d6bd1-e2e4-4061-a818-1ad0e429497d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f099d9c-5bad-4604-b0b7-3664dc3ffe3c",
+        "spoolmandb_id": "winkle/hd/pla/phantom-white"
+      },
+      "hex": "#EFEFEF",
+      "id": "winkle-hd-pla-phantom-white",
+      "name": "Phantom White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b079c1a-9142-47b0-ba09-f1d18e354239"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3c5c797-b475-42b8-b98c-bd0e6ba6bd0a",
+        "spoolmandb_id": "winkle/hd/pla/purple"
+      },
+      "hex": "#A368BB",
+      "id": "winkle-hd-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3486623f-f254-48a2-af7e-f6e2e8864ed7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c93d9049-9359-452b-b791-847f6fac0da8",
+        "spoolmandb_id": "winkle/hd/pla/royal-blue"
+      },
+      "hex": "#2C3294",
+      "id": "winkle-hd-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf6c29f7-f9dc-4df1-895d-89e98287b954"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "857dd683-333a-4547-b90e-2daf63a8112b",
+        "spoolmandb_id": "winkle/hd/pla/silver"
+      },
+      "hex": "#9C9D9D",
+      "id": "winkle-hd-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "742fdd6b-505e-4a23-a957-370356598a95"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a2828d43-7632-42da-85a1-1a68add487ab",
+        "spoolmandb_id": "winkle/hd/pla/sky-blue"
+      },
+      "hex": "#0099E6",
+      "id": "winkle-hd-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5185e242-ffe0-4ebb-851d-ec831f0f88bb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "53c2e502-2e6a-426c-9a90-ebc85e5ac7b7",
+        "spoolmandb_id": "winkle/hd/pla/texture-marble"
+      },
+      "hex": "#ECEFED",
+      "id": "winkle-hd-pla-texture-marble",
+      "name": "Texture Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b93b656e-a58a-4abe-b19c-a3d55ae98d84"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db68e120-f0f9-49b5-9679-9df66e76891a",
+        "spoolmandb_id": "winkle/hd/pla/texture-sand"
+      },
+      "hex": "#E0DABB",
+      "id": "winkle-hd-pla-texture-sand",
+      "name": "Texture Sand",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3663dd54-9545-4103-91e8-feafcec7fb36"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "854c50a9-969a-4f9a-8419-cdd1baf85065",
+        "spoolmandb_id": "winkle/hd/pla/transparent"
+      },
+      "hex": "#F2ECE9",
+      "id": "winkle-hd-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b3f2e8b-6fc0-4c17-a4a0-cdf73b23cc5a"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

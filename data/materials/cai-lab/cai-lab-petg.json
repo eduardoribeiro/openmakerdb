@@ -1,0 +1,589 @@
+{
+  "brand_id": "cai-lab",
+  "external_ids": {
+    "ofd_path": "cai_lab/PETG/petg",
+    "ofd_uuid": "4866f865-e216-47ff-b381-def8e0395d59"
+  },
+  "id": "cai-lab-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4866f865-e216-47ff-b381-def8e0395d59",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cai_lab/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fc1c9c4f-033e-4f17-8ed9-e72f95d46fd3"
+      },
+      "hex": "#D8C8A8",
+      "id": "cai-lab-petg-beige-g155",
+      "name": "Beige G155",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bcef300c-d5aa-410b-92c4-95f3b58bb186"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ecb67d76-6e1b-441c-a11f-1d335cd011a2"
+      },
+      "hex": "#000000",
+      "id": "cai-lab-petg-black-g419",
+      "name": "Black G419",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc119a2c-da86-49e3-8805-5b87a63110a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29f79288-23c7-400f-9987-714a31e20800"
+      },
+      "hex": "#2266CC",
+      "id": "cai-lab-petg-blue-g2145",
+      "name": "Blue G2145",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd004d55-7f46-40b3-8d97-e61a43516ff7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27abb4b0-386e-4b16-8aea-04106542eb50"
+      },
+      "hex": "#7B4B2A",
+      "id": "cai-lab-petg-brown-g2317",
+      "name": "Brown G2317",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1eac8ac6-8f6d-4287-bdca-e7d6efa28504"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30f42b59-456c-45d8-8e34-6ab349dbf8b9"
+      },
+      "hex": "#6F4E37",
+      "id": "cai-lab-petg-coffee-g2469",
+      "name": "Coffee G2469",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df02e17f-b701-4433-b10c-ec2e8afcf01b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6910cb7f-ca26-4756-8b92-d66feac8f5c2"
+      },
+      "hex": "#8B4513",
+      "id": "cai-lab-petg-cola-jelly-g6",
+      "name": "Cola Jelly G6",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b1b67ee-3c90-4520-bdba-516bce6c0367"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4342732b-fb11-4f3a-b860-7bb73a01b128"
+      },
+      "hex": "#20B8C8",
+      "id": "cai-lab-petg-cyan-g2925",
+      "name": "Cyan G2925",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd3967f7-11cb-444a-a15b-940ddd43a7e2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21a37c93-84d8-4724-ba54-c198f156cea3"
+      },
+      "hex": "#1F3A7A",
+      "id": "cai-lab-petg-dark-blue-g2369",
+      "name": "Dark Blue G2369",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ff30c8a-050a-4776-b9a5-5615301a5eae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2dbedb0-7afb-48f5-952e-11f718e71233"
+      },
+      "hex": "#D9A62E",
+      "id": "cai-lab-petg-golden-g6005",
+      "name": "Golden G6005",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04c86ff1-e91f-4397-80d3-26cc32a6589c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec81c2ca-f93d-41de-80fb-0fff071af2de"
+      },
+      "hex": "#45A845",
+      "id": "cai-lab-petg-grass-green-g2421",
+      "name": "Grass Green G2421",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc1c0907-616c-4a4a-8d76-e72f6d996a60"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "484561d1-7f45-4fa7-88b3-29bcfa974c80"
+      },
+      "hex": "#808080",
+      "id": "cai-lab-petg-gray-g11",
+      "name": "Gray G11",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9acb7677-19a5-42ac-b888-7837a7ffdd50"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "68cc64a0-023b-4223-ac73-8dfc849f73c8"
+      },
+      "hex": "#2FA84F",
+      "id": "cai-lab-petg-green-g2420",
+      "name": "Green G2420",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9a4148f-f04d-4e62-a0b9-29123d4f4629"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d400986-4185-47f3-8afa-3ab0e2842357"
+      },
+      "hex": "#23553A",
+      "id": "cai-lab-petg-hunter-green-g2265",
+      "name": "Hunter Green G2265",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "235291fd-cf12-4f9a-b74b-4caed1b1bcb0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ff1dbc7-2343-409e-a188-23414a87f85e"
+      },
+      "hex": "#A8D8E8",
+      "id": "cai-lab-petg-ice-blue-g635",
+      "name": "Ice Blue G635",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6f3f460-736c-429f-b939-bda8d0f1e1a5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "814bf04e-a033-494c-a740-14991a957492"
+      },
+      "hex": "#C0C0C0",
+      "id": "cai-lab-petg-light-gray-g421",
+      "name": "Light Gray G421",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62df9a5c-cbe0-4b63-ad74-6346199ec2e6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ad10b59-00b4-4e5b-9036-1b56732f4e3f"
+      },
+      "hex": "#6B8E23",
+      "id": "cai-lab-petg-olive-green-g2306",
+      "name": "Olive Green G2306",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9db00280-e077-4cb4-8b1d-a491d8a99441"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2868090a-4646-429a-a2fc-4826b642cc09"
+      },
+      "hex": "#E87220",
+      "id": "cai-lab-petg-orange-g021",
+      "name": "Orange G021",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1e7c75b-f0b6-4b0d-9c87-e4fd919bb048"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e23acca-826a-47df-b747-f5693377d920"
+      },
+      "hex": "#F5D5B8",
+      "id": "cai-lab-petg-peach-cream-g6023",
+      "name": "Peach Cream G6023",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "671f90f4-4ab7-43a1-9667-5fd923df8899"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a34542f-66dd-40d3-8a4f-4f430827aad8"
+      },
+      "hex": "#F58CB8",
+      "id": "cai-lab-petg-pink-g6050",
+      "name": "Pink G6050",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "324f678e-0d5e-467b-9f89-e6ccc58b6ab5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5daf876b-fc44-4620-ad16-6429fe215743"
+      },
+      "hex": "#8A4FA8",
+      "id": "cai-lab-petg-purple-g2725",
+      "name": "Purple G2725",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f10f4061-77a5-4cba-8555-c997f2b8508a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74ae7332-8cc8-4553-a671-48b0ee336b47"
+      },
+      "hex": "#C82020",
+      "id": "cai-lab-petg-red-g199",
+      "name": "Red G199",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9175b2b-d6f4-4414-af4e-fb4eeb2e41f5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6bfeb4f2-143b-4a4b-8a2c-e0e039bb44e3"
+      },
+      "hex": "#B8B8B8",
+      "id": "cai-lab-petg-silver-g422",
+      "name": "Silver G422",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e4a81c2-cebe-44b6-8f5b-cf9fc25befb8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4081913c-8f04-49c6-9dcf-a533a414cd1c"
+      },
+      "hex": "#E87A8A",
+      "id": "cai-lab-petg-strawberry-jelly-g221",
+      "name": "Strawberry Jelly G221",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff68ec3b-c97b-4fd7-8149-c90930458e86"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25948c71-14cf-468f-afee-392a1c375584"
+      },
+      "hex": "#7AA8D8",
+      "id": "cai-lab-petg-translucent-blue-g637",
+      "name": "Translucent Blue G637",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11d38937-dded-4057-890b-f16eaeaca198"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f3bf6b18-ccb4-4ac0-b2c6-b2ebed5f9228"
+      },
+      "hex": "#A87B5A",
+      "id": "cai-lab-petg-translucent-brown-g728",
+      "name": "Translucent Brown G728",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8cf2208-73f3-432c-88d2-378e91d21104"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4552851b-aa01-45ce-8843-80b4bfe91630"
+      },
+      "hex": "#C8C8C8",
+      "id": "cai-lab-petg-translucent-gcl",
+      "name": "Translucent GCL",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9653ca9a-2fd0-4c9c-81ce-4df37990f075"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d80a5be4-e178-41b6-a213-25f85aab839c"
+      },
+      "hex": "#7BC88A",
+      "id": "cai-lab-petg-translucent-green-g6142",
+      "name": "Translucent Green G6142",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc71aaf7-1357-4059-b913-6d6547611ba1"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f071a28-7fc3-4d45-8e63-4e5443b806b3"
+      },
+      "hex": "#EBA868",
+      "id": "cai-lab-petg-translucent-orange-g1375",
+      "name": "Translucent Orange G1375",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7bce37b-2d9b-4768-a0cf-bf2fd1099a17"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3080b607-8614-4466-bd34-a73a423bdbfa"
+      },
+      "hex": "#F0A8C8",
+      "id": "cai-lab-petg-translucent-pink-g176",
+      "name": "Translucent Pink G176",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "929c1949-39b1-4014-84c4-a08eea95a382"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96e385ab-06a7-437b-afaa-931caa1761f7"
+      },
+      "hex": "#EAD87A",
+      "id": "cai-lab-petg-translucent-yellow-g6192",
+      "name": "Translucent Yellow G6192",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8a6ec9f-5ae1-45ca-813f-eacbd26b803a"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7973ae1b-009c-4eec-a96c-3434b7927ff9"
+      },
+      "hex": "#FFFFFF",
+      "id": "cai-lab-petg-white-g9003",
+      "name": "White G9003",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e3f9d73-2a8a-4e46-8b6b-0e4ebe68bf52"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbb166d6-4e1a-4f62-ba82-6e61c6c58aa5"
+      },
+      "hex": "#F2C800",
+      "id": "cai-lab-petg-yellow-g107",
+      "name": "Yellow G107",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "494f8850-7576-4640-bd2a-07da88df91b6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/PLA/metal",
+    "ofd_uuid": "677f450a-e209-4efa-985f-a3aa69bc3b02"
+  },
+  "id": "hatchbox-pla-metal",
+  "material_class": "PLA",
+  "name": "PLA Metal",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "677f450a-e209-4efa-985f-a3aa69bc3b02",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/PLA/metal"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 244,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6c5a4a6c-e726-44d4-bebb-f7c59fb240cb"
+      },
+      "hex": "#D8A14B",
+      "id": "hatchbox-pla-metal-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbeb9ff0-e335-44ce-beba-3d1b21e04729"
+          },
+          "gtin": {
+            "spool": "191314034451"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 244
+        }
+      ]
+    }
+  ]
+}

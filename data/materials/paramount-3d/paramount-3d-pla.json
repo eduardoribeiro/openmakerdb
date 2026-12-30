@@ -1,0 +1,841 @@
+{
+  "brand_id": "paramount-3d",
+  "external_ids": {
+    "ofd_path": "paramount_3d/PLA/pla",
+    "ofd_uuid": "9a0c6bd1-f2c1-49e9-8405-6fd19c9f447a"
+  },
+  "id": "paramount-3d-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9a0c6bd1-f2c1-49e9-8405-6fd19c9f447a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/paramount_3d/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "da4f83bd-946d-40e9-af92-b941060d301f"
+      },
+      "hex": "#2941BD",
+      "id": "paramount-3d-pla-autobot-blue",
+      "name": "(Autobot Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf8d3d61-67a8-45ca-9548-76434cad19d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba187943-7d8f-43a2-aa41-6edd0155963b"
+      },
+      "hex": "#7D8EAA",
+      "id": "paramount-3d-pla-battleship-gray",
+      "name": "(Battleship Gray)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e1dd9b0-0e3b-4284-95d7-8d425ffc35ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6243fdb5-b63c-43a4-ac30-01d552535774"
+      },
+      "hex": "#000000",
+      "id": "paramount-3d-pla-black",
+      "name": "(Black)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c046fe1d-51b9-4012-945b-ad1f541ab9ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "943a3740-6dcf-4716-b569-f324945b64fc"
+      },
+      "hex": "#76232F",
+      "id": "paramount-3d-pla-black-cherry",
+      "name": "(Black Cherry)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca479fb1-10cd-4800-aaff-a0668628cdef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da55fd96-e809-4aa8-8831-688c461ffeeb"
+      },
+      "id": "paramount-3d-pla-blue-to-white-color-changing-filament",
+      "multi_color_hexes": [
+        "#0066D9",
+        "#FFFFFF"
+      ],
+      "name": "(Blue to White) Color Changing Filament",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7db9b898-f2ed-4670-8750-42a7c024d659"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a2f9334-4f23-49ab-b58a-4c4f7760d16c"
+      },
+      "hex": "#1E5A4F",
+      "id": "paramount-3d-pla-british-racing-green",
+      "name": "(British Racing Green)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e4f08b5-8298-40ac-8b6f-322e274738b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3715e2c5-58d0-4ea8-84d6-ef9bd19fc336"
+      },
+      "hex": "#375680",
+      "id": "paramount-3d-pla-cadet-blue",
+      "name": "(Cadet Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7d3dd9e-31b3-48d3-8b67-097e4918afc3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44529ba5-caaa-4728-8b43-4584a2a78570"
+      },
+      "hex": "#D56B56",
+      "id": "paramount-3d-pla-caribbean-coral",
+      "name": "(Caribbean Coral)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "99f0b0d9-b19f-4d7d-a6a4-d0c4e94bd52d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70e4e789-97d2-434c-97f5-8fbe6973d47c"
+      },
+      "hex": "#A9A8A0",
+      "id": "paramount-3d-pla-castle-limestone-gray",
+      "name": "(Castle Limestone Gray)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f07dbfd7-7760-4c83-9289-c6a6a5bfec31"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1dab2fa4-efee-4d39-b56b-e6238aef319e"
+      },
+      "hex": "#EAECF5",
+      "id": "paramount-3d-pla-cool-white",
+      "name": "Cool White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61d0ee68-da69-4179-a5b0-f8582f2a9d27"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b7849ada-f278-4823-8664-32e575caea7e"
+      },
+      "hex": "#431E33",
+      "id": "paramount-3d-pla-decepticon-purple",
+      "name": "(Decepticon Purple)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a333db59-e243-4576-9373-71b506c59afe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e67146f-2a2c-41d5-943c-aacd60267c23"
+      },
+      "hex": "#FF9A14",
+      "id": "paramount-3d-pla-egg-yolk-yellow",
+      "name": "(Egg Yolk Yellow)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "693d80f4-9776-4abc-9f28-1a38fb0ca7c7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "692b1af8-234b-4547-815d-17922969bcef"
+      },
+      "hex": "#FC496D",
+      "id": "paramount-3d-pla-enzo-red",
+      "name": "(Enzo Red)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5ebebf0-a4a6-45c1-a997-cad4d7d484ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "12ca8875-6e9a-49e8-9f2f-6f05bf63b84c"
+      },
+      "hex": "#55657C",
+      "id": "paramount-3d-pla-fighter-jet-blue",
+      "name": "(Fighter Jet Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a0bff91-c31f-4982-9834-f2da9364079c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27042ab6-fc6a-4c79-a0f9-eb64b2c54586"
+      },
+      "hex": "#B2B8B8",
+      "id": "paramount-3d-pla-game-cartridge-gray",
+      "name": "(Game Cartridge Gray)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ad3c352-c801-4dcd-bc97-b2a7b4b0fd1e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "731f86b5-2895-4e8b-8df6-8e442680d168"
+      },
+      "hex": "#3E413F",
+      "id": "paramount-3d-pla-geode-black",
+      "name": "(Geode Black)",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47b18278-225c-4737-9058-bb789cffeffc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d47e0fd0-10e0-44ce-bfca-9e4c625c901d"
+      },
+      "hex": "#F3BC00",
+      "id": "paramount-3d-pla-gold-krugerrand",
+      "name": "(Gold Krugerrand)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c54d1251-5933-441d-a1c7-186e3b58866a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a124f9ef-a41c-4d1f-a4b5-9e28441db1e7"
+      },
+      "hex": "#55657C",
+      "id": "paramount-3d-pla-graphite-gray",
+      "name": "(Graphite Gray)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ad22092-155d-48e5-a1e1-b348cab9644a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34ae6455-d15a-4b4f-9eef-a079b0f7a641"
+      },
+      "hex": "#B0C799",
+      "id": "paramount-3d-pla-great-depression-jadeite",
+      "name": "(Great Depression Jadeite)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b662b2ad-54ed-4a8e-86af-18d05eca25b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0925ef1f-87b2-40de-907d-310f8917c027"
+      },
+      "hex": "#8B3A3A",
+      "id": "paramount-3d-pla-hannibal-red",
+      "name": "(Hannibal Red)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be90ce08-ed98-4cfe-ac66-7204bcdfbadc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c66e3889-a302-4470-bfe0-3b846739a180"
+      },
+      "hex": "#FD64B3",
+      "id": "paramount-3d-pla-harajuku-pink",
+      "name": "(Harajuku Pink)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19bf0bed-2f85-4be6-83d6-a249f24a58ba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bbb3ff4-6fd1-44b8-a4c0-83bdc89c00d2"
+      },
+      "hex": "#932721",
+      "id": "paramount-3d-pla-iron-red",
+      "name": "(Iron Red)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08c0b61f-3aac-4bdb-a689-3aa74f3478db"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ef7fcc4-c361-444b-a9ed-75db1480568c"
+      },
+      "hex": "#FBE9B8",
+      "id": "paramount-3d-pla-ivory",
+      "name": "(Ivory)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e836e2b-5f07-4cb2-a756-8f750f4798be"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58349301-453d-49f3-8313-19ec77c7ac26"
+      },
+      "hex": "#C6AD74",
+      "id": "paramount-3d-pla-karnak-sandstone",
+      "name": "(Karnak Sandstone)",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d651aa22-7e9e-4d4e-8c84-3cbfb1350adf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfc872fc-0969-4439-87bd-ea80e0c43253"
+      },
+      "hex": "#244852",
+      "id": "paramount-3d-pla-leviathan-blue-green",
+      "name": "(Leviathan Blue Green)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08b2f019-dd5c-4d37-86db-7f4450ad435d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9947c430-f1cc-47f0-a140-8eab6f534f85"
+      },
+      "hex": "#FA8423",
+      "id": "paramount-3d-pla-mclaren-orange",
+      "name": "(McLaren Orange)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4eddede8-d500-48ec-9a83-276511bdc8f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90572a0b-5f48-4b78-8de2-32fdd303ffe5"
+      },
+      "hex": "#C3C199",
+      "id": "paramount-3d-pla-medusa-stone-gray",
+      "name": "(Medusa Stone Gray)",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59c189a5-d48c-4385-976e-6268d65f99aa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11fbae17-1f82-4035-a6fd-170f7045ae85"
+      },
+      "hex": "#63D6D6",
+      "id": "paramount-3d-pla-mid-century-teal",
+      "name": "(Mid Century Teal)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0dc5e89e-2614-42f3-b79b-2a523c9c9cea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1741ac1-b9ab-4dab-be16-3ca3bbc77674"
+      },
+      "hex": "#6E8451",
+      "id": "paramount-3d-pla-military-green",
+      "name": "(Military Green)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ba32695-0d0f-43d4-af90-e3dde08fac40"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "850437f0-747b-43e4-9caa-5b5907ec156c"
+      },
+      "hex": "#AE9D7E",
+      "id": "paramount-3d-pla-military-khaki",
+      "name": "(Military Khaki)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "602c92dd-a2d1-4e38-8180-85530da6abbc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49c6a3e2-219d-4e24-9d7b-abc869f97eae"
+      },
+      "hex": "#C6AD74",
+      "id": "paramount-3d-pla-military-mbt-brown",
+      "name": "(Military MBT Brown)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6587225d-b190-499d-a072-7a15e5a041c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1773d50a-b0e4-44f2-ab59-d5d0006877af"
+      },
+      "hex": "#AE9D7E",
+      "id": "paramount-3d-pla-primordial-earth",
+      "name": "(Primordial Earth)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ce93675-a71b-462d-af20-61e606169ac9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e29cf3d-a34f-429d-a426-a9026e7e4864"
+      },
+      "hex": "#D6D7D8",
+      "id": "paramount-3d-pla-prototype-gray",
+      "name": "(Prototype Gray)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20797c17-656a-406f-9082-23b06fd416c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "279f8b97-df28-460e-a012-dfcaf58d9613"
+      },
+      "hex": "#878DA2",
+      "id": "paramount-3d-pla-silver-dollar",
+      "name": "(Silver Dollar)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65de83e6-e1db-4284-9921-cdb5e9acf551"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9315f81b-0c2a-4b50-92af-f67524fbb6dc"
+      },
+      "hex": "#FADB24",
+      "id": "paramount-3d-pla-simpson-yellow",
+      "name": "(Simpson Yellow)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "849428c4-cee1-4f2a-8706-acbfb817b393"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d7c9a62-cc80-4113-9317-ea9a31ea6e13"
+      },
+      "hex": "#C0894D",
+      "id": "paramount-3d-pla-skin-dark-complexion",
+      "name": "(Skin - Dark Complexion)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a684d0f7-6dee-4d92-b5bf-263c58702a60"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b37facbb-1c18-4f67-9eb6-0ab7cd298343"
+      },
+      "hex": "#8C7547",
+      "id": "paramount-3d-pla-skin-deep-complexion",
+      "name": "(Skin - Deep Complexion)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6f39aae-8f73-412d-b7c9-1483bcf69ceb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21ee0a2c-f0d2-4474-aadf-bc3cbc65bf01"
+      },
+      "hex": "#F0DDC2",
+      "id": "paramount-3d-pla-skin-fair-complexion",
+      "name": "(Skin - Fair Complexion)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7399c68-143e-44c8-b271-7ab5dd6494df"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "606e6f37-3f26-4958-a69f-bc62ef9e4280"
+      },
+      "hex": "#E9CB9B",
+      "id": "paramount-3d-pla-skin-universal-beige",
+      "name": "(Skin - Universal Beige)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8564261-8155-469b-a523-05dfbfa3182e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7c38e3a-e3c6-402a-a53e-362e85d1df8c"
+      },
+      "hex": "#446B20",
+      "id": "paramount-3d-pla-st-andrews-green",
+      "name": "(St Andrews Green)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ff41d7d-9c74-4e30-8356-e5b176e8e607"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb0eb572-68bc-4361-8b57-7b3ca5ff050a"
+      },
+      "hex": "#616469",
+      "id": "paramount-3d-pla-stealth-gray",
+      "name": "(Stealth Gray)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "caba8dd9-769f-40fb-a135-4f519d3f3a9a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "789900d5-b583-45e9-b727-1459e9df0f5d"
+      },
+      "hex": "#818FA0",
+      "id": "paramount-3d-pla-steel-gray",
+      "name": "(Steel Gray)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b70c3ad5-ede6-4844-8574-a8863687ce5d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91b02fee-3de3-40ed-b767-6f09d56f7444"
+      },
+      "hex": "#C88582",
+      "id": "paramount-3d-pla-terra-copper",
+      "name": "(Terra Copper)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91ea0595-e48b-4ed6-bc68-e0a86ced81c5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d094a83b-b68b-4abc-8779-3a930b4320fe"
+      },
+      "hex": "#D99773",
+      "id": "paramount-3d-pla-terra-cotta",
+      "name": "(Terra Cotta)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25f7453a-e41f-479e-bebc-becdc8ca0ce5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5b1ea82-ee19-4b39-b6f5-370f73cc95b4"
+      },
+      "hex": "#1E2C73",
+      "id": "paramount-3d-pla-tuxedo-midnight-blue",
+      "name": "(Tuxedo Midnight Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e79774e-8990-4b6f-bb81-ba122c16d5f1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9c31733-cd40-4d4b-b7cb-e64e66fa6549"
+      },
+      "hex": "#E0493E",
+      "id": "paramount-3d-pla-volcano-orange",
+      "name": "(Volcano Orange)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "743d947e-0a15-494e-a834-89c48ae7b95f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "614a4422-481a-467a-8d31-f30624b8869c"
+      },
+      "hex": "#FFFFFF",
+      "id": "paramount-3d-pla-white",
+      "name": "(White)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8554937e-348c-4d96-93b4-cb963fb6c035"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

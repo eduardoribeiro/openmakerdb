@@ -1,0 +1,48 @@
+{
+  "brand_id": "esun",
+  "external_ids": {
+    "spoolmandb_id": "esun/chameleon/pla"
+  },
+  "id": "esun-chameleon-pla",
+  "material_class": "PLA",
+  "name": "Chameleon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "esun/chameleon/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/esun.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 167,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "esun/chameleon/pla/polaris"
+      },
+      "hex": "#026423",
+      "id": "esun-chameleon-pla-polaris",
+      "name": "Polaris",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 167
+        }
+      ]
+    }
+  ]
+}

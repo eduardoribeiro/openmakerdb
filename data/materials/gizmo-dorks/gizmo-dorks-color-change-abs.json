@@ -1,0 +1,116 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/ABS/color_change_abs",
+    "ofd_uuid": "a4c4e005-9e18-44ce-8dfd-a8ee9fdf132c"
+  },
+  "id": "gizmo-dorks-color-change-abs",
+  "material_class": "ABS",
+  "name": "Color Change ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a4c4e005-9e18-44ce-8dfd-a8ee9fdf132c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/ABS/color_change_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 110
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8c61f88b-4862-43a2-9bdb-39366ff7bf77"
+      },
+      "id": "gizmo-dorks-color-change-abs-blue-to-white",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#2E56F1"
+      ],
+      "name": "Blue to White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "955d2db1-e4ca-423f-9a64-ed8992ffb68d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1072bdd-1a22-4c32-adf5-d1634dea127f"
+      },
+      "id": "gizmo-dorks-color-change-abs-green-to-yellow",
+      "multi_color_hexes": [
+        "#FBE200",
+        "#7AB352"
+      ],
+      "name": "Green to Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12f22ba6-1051-4523-af33-9235ea4cd716"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4069c29c-82b0-4ee4-8a1e-383577eb4622"
+      },
+      "id": "gizmo-dorks-color-change-abs-grey-to-white",
+      "multi_color_hexes": [
+        "#727376",
+        "#FFFFFF"
+      ],
+      "name": "Grey to White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c2ce6b5-ab6d-4354-a55e-8526a09103bf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6211699-d7f5-4352-8f2b-7e6c4dd6c0d8"
+      },
+      "id": "gizmo-dorks-color-change-abs-purple-to-pink",
+      "multi_color_hexes": [
+        "#C80181",
+        "#6C47B2"
+      ],
+      "name": "Purple to Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f90c69d-8198-47ec-b482-0ce2a8e879a3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

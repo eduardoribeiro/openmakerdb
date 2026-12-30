@@ -1,0 +1,146 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ASA/apollox_foaming",
+    "ofd_uuid": "0f7d6322-80a4-447a-b585-e8ca56a4e864"
+  },
+  "id": "formfutura-asa-apollox-foaming",
+  "material_class": "ASA",
+  "name": "ASA ApolloX Foaming",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0f7d6322-80a4-447a-b585-e8ca56a4e864",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ASA/apollox_foaming"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 50
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 285,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "83c67d07-3b41-4420-806d-b79fd84a4cff"
+      },
+      "hex": "#000000",
+      "id": "formfutura-asa-apollox-foaming-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa02c5c5-ddd2-4749-8eab-f947f82ac0d6"
+          },
+          "gtin": {
+            "refill": "8720847069955"
+          },
+          "net_weight_g": 500,
+          "sku": "AXFO-175BLCK-B0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2afd8973-0efb-4669-a807-c37fb78770a6"
+          },
+          "gtin": {
+            "refill": "8720847069948"
+          },
+          "net_weight_g": 1000,
+          "sku": "AXFO-175BLCK-B1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3eda8c2d-ce04-41d5-b9a3-4043bb4f21a8"
+          },
+          "gtin": {
+            "spool": "8720847069962"
+          },
+          "net_weight_g": 2300,
+          "sku": "AXFO-175BLCK-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62bca546-82a8-4258-9e66-354373f9b754"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-asa-apollox-foaming-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03e152ab-f852-45fb-a354-e19bdade0e0a"
+          },
+          "gtin": {
+            "refill": "8720847069924"
+          },
+          "net_weight_g": 500,
+          "sku": "AXFO-175WHTE-B0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c743b22-a220-4e48-9180-ef55d1533321"
+          },
+          "gtin": {
+            "refill": "8720847069917"
+          },
+          "net_weight_g": 1000,
+          "sku": "AXFO-175WHTE-B1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "deae0cca-4e22-4ecc-8ad6-51c94c8fca84"
+          },
+          "gtin": {
+            "spool": "8720847069931"
+          },
+          "net_weight_g": 2300,
+          "sku": "AXFO-175WHTE-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

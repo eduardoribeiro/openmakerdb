@@ -1,0 +1,64 @@
+{
+  "brand_id": "yoopai",
+  "external_ids": {
+    "ofd_path": "yoopai/PLA/matte_pla",
+    "ofd_uuid": "a1054c23-9ed3-4792-87e6-7f4a6300e854"
+  },
+  "id": "yoopai-matte-pla-plus",
+  "material_class": "PLA",
+  "name": "Matte PLA+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a1054c23-9ed3-4792-87e6-7f4a6300e854",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/yoopai/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "abf60b52-912b-41e5-93a9-c1299235e3fb"
+      },
+      "finish": "matte",
+      "hex": "#A183C0",
+      "id": "yoopai-matte-pla-plus-lilac-purple",
+      "name": "Lilac Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85f7198b-fb70-425f-9e99-e2465e47650c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

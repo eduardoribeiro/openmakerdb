@@ -1,0 +1,170 @@
+{
+  "brand_id": "verbatim",
+  "external_ids": {
+    "ofd_path": "verbatim/PLA/pla",
+    "ofd_uuid": "b3d769eb-868c-4a9f-a2d3-df40a1eae097",
+    "spoolmandb_id": "verbatim/pla/pla"
+  },
+  "id": "verbatim-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b3d769eb-868c-4a9f-a2d3-df40a1eae097",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/verbatim/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "verbatim/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/verbatim.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "45065221-15b0-4322-8819-68e87daa62a5",
+        "spoolmandb_id": "verbatim/pla/pla/aluminium-grey"
+      },
+      "hex": "#9F9F9F",
+      "id": "verbatim-pla-aluminium-grey",
+      "name": "Aluminium Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc35637f-85f5-43c8-803b-5fa7d8c12d15"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76a80b48-e63d-454c-931c-a439604f69d2",
+        "spoolmandb_id": "verbatim/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "verbatim-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db5089e7-78e1-4508-bdee-8577cce7dd9a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ab06bda-bd23-4f06-a72d-cb6b2180e6d8",
+        "spoolmandb_id": "verbatim/pla/pla/blue"
+      },
+      "hex": "#2C3294",
+      "id": "verbatim-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b70f58e6-ee6b-4447-9e91-c5704415b531"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ada2b31-ae7c-41af-9a84-eab00061dc01",
+        "spoolmandb_id": "verbatim/pla/pla/green"
+      },
+      "hex": "#739549",
+      "id": "verbatim-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a654bc70-cce0-4b5a-bbce-0958991dfa50"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f1fdf1d-8038-4778-9640-90166bc35b80",
+        "spoolmandb_id": "verbatim/pla/pla/natural-transparent"
+      },
+      "hex": "#DFDFD3",
+      "id": "verbatim-pla-natural-transparent",
+      "name": "Natural/Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba18b8ae-cb10-4901-99f0-d8584925421a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4d715370-3c1b-4918-a59c-ddd84cf770eb",
+        "spoolmandb_id": "verbatim/pla/pla/red"
+      },
+      "hex": "#E60000",
+      "id": "verbatim-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0363d48f-22da-4934-a2ed-5ca191c40521"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e6ca6d6-d49b-4207-bd1d-1e2602bad39f",
+        "spoolmandb_id": "verbatim/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "verbatim-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1dc393c-3b73-4d13-944b-1f41b40060de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

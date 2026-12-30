@@ -1,0 +1,72 @@
+{
+  "brand_id": "econofil",
+  "external_ids": {
+    "ofd_path": "econofil/PLA/matte_pla",
+    "ofd_uuid": "50a61b8e-53d7-4f6f-8cfc-9032f2ebe21d"
+  },
+  "id": "econofil-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "50a61b8e-53d7-4f6f-8cfc-9032f2ebe21d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/econofil/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5df8d40f-8853-4916-a258-16e945076c0e"
+      },
+      "finish": "matte",
+      "hex": "#373737",
+      "id": "econofil-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21a75ef4-b91b-4652-ab1b-e36e9e73e8a5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7984ffac-a9e8-444d-bcec-5907faf515e9"
+      },
+      "finish": "matte",
+      "hex": "#F5F5F5",
+      "id": "econofil-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e042ae8-e99f-40a0-810c-79555488e9bf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

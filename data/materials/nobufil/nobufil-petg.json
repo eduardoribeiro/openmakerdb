@@ -1,0 +1,704 @@
+{
+  "brand_id": "nobufil",
+  "external_ids": {
+    "ofd_path": "nobufil/PETG/petg",
+    "ofd_uuid": "81a0415b-83ba-41ca-a971-ef53e64bb226",
+    "spoolmandb_id": "nobufil/petg/petg"
+  },
+  "id": "nobufil-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "81a0415b-83ba-41ca-a971-ef53e64bb226",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/nobufil/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "nobufil/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/nobufil.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 85,
+      "min": 65
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 225
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 234,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b7d94d4b-38c8-4866-a2d9-93da41e2a304"
+      },
+      "hex": "#A9A8A0",
+      "id": "nobufil-petg-alu-grey",
+      "name": "Alu Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0696d2ff-4b87-4544-8249-5e0bf9a99cbd"
+          },
+          "gtin": {
+            "spool": "9180010460467"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-751-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "33eee9d7-600f-44b9-913c-22bcb542e22d"
+      },
+      "hex": "#000000",
+      "id": "nobufil-petg-astro-black",
+      "name": "Astro Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3617d49-6bd5-4fe8-9a71-963605513c1e"
+          },
+          "gtin": {
+            "spool": "9180010460573"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-B-901-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7976c87a-d5f3-459b-a4ad-0cfdbbe1124e"
+      },
+      "hex": "#949A9E",
+      "id": "nobufil-petg-astro-gray",
+      "name": "Astro Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8af2a11-5981-4e28-8297-80877bc76f87"
+          },
+          "gtin": {
+            "spool": "9180010460580"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-B-752-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29663064-f4f9-478b-948b-0f6f0ffeeadb",
+        "spoolmandb_id": "nobufil/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "nobufil-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa2c19c1-e8d7-49f3-b419-052d1090027e"
+          },
+          "gtin": {
+            "spool": "9180010460023"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-901-1-010",
+          "tare_weight_g": 234
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e5430b8-97c0-4121-9d0f-912bbcdbbc78",
+        "spoolmandb_id": "nobufil/petg/petg/blue"
+      },
+      "hex": "#0078BF",
+      "id": "nobufil-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46979929-755f-49f3-b534-234534517f55"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 234
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23decf43-31e0-4c62-bc79-aa99ba2910fc"
+      },
+      "hex": "#DB3FA9",
+      "id": "nobufil-petg-bright-magenta",
+      "name": "Bright Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a78f4cf8-64ae-45e4-bc78-ec4d9b160e1a"
+          },
+          "gtin": {
+            "spool": "9180010461181"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "nobufil/petg/petg/brown"
+      },
+      "hex": "#A52A2A",
+      "id": "nobufil-petg-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 234
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "339dbfc5-6da1-405a-a040-f144412e0daa"
+      },
+      "hex": "#2C3294",
+      "id": "nobufil-petg-candy-blue",
+      "name": "Candy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f42e7d80-19e3-48db-bd61-efe8fa8d1dd9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8af4613-a7fd-47fc-b59f-643c4ec19184"
+      },
+      "hex": "#217165",
+      "id": "nobufil-petg-candy-green",
+      "name": "Candy Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0e973d5-61d6-486e-ac68-b5e8b22442cd"
+          },
+          "gtin": {
+            "spool": "9180010461044"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-C-601-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3008ca49-d9be-4af8-b70b-56bf83dc2280"
+      },
+      "hex": "#AA0101",
+      "id": "nobufil-petg-candy-red",
+      "name": "Candy Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f71605d-813b-4834-ab33-e93087f3b516"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "nobufil/petg/petg/classic-grey"
+      },
+      "hex": "#E9E9E9",
+      "id": "nobufil-petg-classic-grey",
+      "name": "Classic Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 234
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4e78c88-8a2d-45d9-a166-85dc9e02df41"
+      },
+      "hex": "#E4E7E5",
+      "id": "nobufil-petg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b68d69b-2d1f-4d54-b5c8-f641040b11ac"
+          },
+          "gtin": {
+            "spool": "9180010460030"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-001-1-010"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3bcc278b-cce5-4d37-93e1-fb1e9c399726"
+      },
+      "hex": "#6802BC",
+      "id": "nobufil-petg-dark-purple",
+      "name": "Dark Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3ab38c1-458a-4b74-b345-082dd198b0c9"
+          },
+          "gtin": {
+            "spool": "9180010461495"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-405-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8c201e2-12f6-4360-ab3c-dbbc7130109d",
+        "spoolmandb_id": "nobufil/petg/petg/green"
+      },
+      "hex": "#317C2E",
+      "id": "nobufil-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fc65020-ec7b-4a50-9179-f588f41da3c8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 234
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97db4801-fa74-4fcb-a89e-473a5a4af202"
+      },
+      "hex": "#0E21AE",
+      "id": "nobufil-petg-industrial-blue",
+      "name": "Industrial Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70819543-19f4-4940-92aa-774e6e1b290f"
+          },
+          "gtin": {
+            "spool": "9180010461259"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-502-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d75aae0b-eba7-4344-9b15-f0142b7a94c5"
+      },
+      "hex": "#50311E",
+      "id": "nobufil-petg-industrial-brown",
+      "name": "Industrial Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1b0f9e9-6927-45e2-8d75-7bbf04e0455f"
+          },
+          "gtin": {
+            "spool": "9180010461464"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-801-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "nobufil/petg/petg/industrial-dark-grey"
+      },
+      "hex": "#909090",
+      "id": "nobufil-petg-industrial-dark-grey",
+      "name": "Industrial Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 234
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aabed67d-62b6-4fb6-ba12-e74719c09a1a"
+      },
+      "hex": "#06B100",
+      "id": "nobufil-petg-industrial-light-green",
+      "name": "Industrial Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5098877-d9ac-4a94-8e2b-7a50328292a7"
+          },
+          "gtin": {
+            "spool": "9180010461341"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-605-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8cd9e61-4963-448b-9988-ddbbb5ae88b0"
+      },
+      "hex": "#F67405",
+      "id": "nobufil-petg-industrial-orange",
+      "name": "Industrial Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e62abc60-8a5f-405e-ab08-d2ef2bc0ae27"
+          },
+          "gtin": {
+            "spool": "9180010461242"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-203-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c5ad04f-41fa-4ac2-91f2-cc70ed65e58e"
+      },
+      "hex": "#3292B2",
+      "id": "nobufil-petg-industrial-teal",
+      "name": "Industrial Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0180cf71-69a1-400b-bce4-207f5deb1173"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07574dbf-eb08-4944-9006-b6f778d1645a"
+      },
+      "hex": "#00A594",
+      "id": "nobufil-petg-industrial-turquoise",
+      "name": "Industrial Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de325322-3d23-40dc-a280-81ee8e0bc84d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "653d7ef2-b611-4ef3-89eb-57bca0bdd868"
+      },
+      "hex": "#7FE200",
+      "id": "nobufil-petg-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b9655ea-4f80-45d8-aa0d-3ddfaf8985ec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70f1777a-fb93-44ba-a881-260ef4f07a3c"
+      },
+      "hex": "#EDF0F2",
+      "id": "nobufil-petg-marble-white",
+      "name": "Marble White",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e78a8703-ec47-466d-9959-96069997afaa"
+          },
+          "gtin": {
+            "spool": "9180010460795"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-952-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0822c629-154a-4594-a1e1-d1d703f41b36"
+      },
+      "hex": "#FF5F2E",
+      "id": "nobufil-petg-neon-orange",
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b85a423-3f03-429b-ab80-7875a9afac45"
+          },
+          "gtin": {
+            "spool": "9180010460764"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-202-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d35e62e-1979-4996-b35f-3c461eeb32bd"
+      },
+      "hex": "#F54053",
+      "id": "nobufil-petg-neon-pink",
+      "name": "Neon Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1821778-7814-4eb2-80ef-0187f914f5a6"
+          },
+          "gtin": {
+            "spool": "9180010461174"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-403-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de4e59da-c9ef-4cce-93bc-530c867aa1c4"
+      },
+      "hex": "#E4FF33",
+      "id": "nobufil-petg-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5b75c58-b8f3-47b5-b14d-fbe7695645e9"
+          },
+          "gtin": {
+            "spool": "9180010460757"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-102-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ce1d7aa-ad3d-4559-870f-ba43048300eb"
+      },
+      "hex": "#FF8400",
+      "id": "nobufil-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22e01d07-abf6-4cf3-afdc-c93a4523575f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "402eddc2-1eb3-4fca-99fe-1d8ac152d9c4"
+      },
+      "hex": "#EAECF5",
+      "id": "nobufil-petg-pearl-white",
+      "name": "Pearl White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c0441bb-074a-48d3-8f43-c2da8aa83707"
+          },
+          "gtin": {
+            "spool": "9180010460856"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-P-954-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "57012e22-b03f-43f1-90d0-bc92796b8c8b"
+      },
+      "hex": "#DE1619",
+      "id": "nobufil-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8d43c24-43a0-4ffc-b8b7-d6342fa505e9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ceae7e52-0ae7-4ba7-b2ac-c2633186cddb"
+      },
+      "hex": "#A8B0BD",
+      "id": "nobufil-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfad5227-115f-4206-992b-251baed68b2a"
+          },
+          "gtin": {
+            "spool": "9180010461099"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-710-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc88647d-e238-4507-9207-7961ffe0ba74"
+      },
+      "hex": "#545F67",
+      "id": "nobufil-petg-stainless-steel",
+      "name": "Stainless Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c85863a-c2ca-4f39-81b3-20c522376e6c"
+          },
+          "gtin": {
+            "spool": "9180010460771"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-711-1-010"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "648acfcd-c07b-4899-9e68-c1f4c16393c7",
+        "spoolmandb_id": "nobufil/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "nobufil-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8500ff70-10e6-4853-b620-071b4c9b8271"
+          },
+          "gtin": {
+            "spool": "9180010460016"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-951-1-010",
+          "tare_weight_g": 234
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4af90d2c-4556-499e-927c-ca54e023b275",
+        "spoolmandb_id": "nobufil/petg/petg/yellow"
+      },
+      "hex": "#FFD342",
+      "id": "nobufil-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3fcf182-bbc8-481e-b6e1-fcae96f89258"
+          },
+          "gtin": {
+            "spool": "9180010460061"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-R-101-1-010",
+          "tare_weight_g": 234
+        }
+      ]
+    }
+  ]
+}

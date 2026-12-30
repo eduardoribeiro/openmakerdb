@@ -1,0 +1,53 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PA12/cf_pa12",
+    "ofd_uuid": "7c073295-2e40-456c-b40c-d8fd5910325f"
+  },
+  "id": "fiberlogy-pa12-cf",
+  "material_class": "PA12",
+  "name": "PA12 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7c073295-2e40-456c-b40c-d8fd5910325f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PA12/cf_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "39af9027-a0b7-44f6-b3a2-d900e6fe1d16"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-pa12-cf-nylon-plus-cf15-black",
+      "name": "Nylon + CF15 black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17972513-c524-49ac-bd21-5724a8c57508"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

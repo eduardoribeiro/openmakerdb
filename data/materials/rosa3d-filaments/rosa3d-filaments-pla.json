@@ -1,0 +1,132 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/pla",
+    "ofd_uuid": "51a142cb-1f50-42a6-99d9-181e090a6b7f"
+  },
+  "id": "rosa3d-filaments-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "51a142cb-1f50-42a6-99d9-181e090a6b7f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3f1e50e6-a3b2-47f5-b8d0-ae9915fe114c"
+      },
+      "hex": "#F5F5F5",
+      "id": "rosa3d-filaments-pla-lw-areo-white",
+      "name": "LW AREO White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6780897c-8816-4c4c-9512-a57ef97f6d59"
+          },
+          "gtin": {
+            "spool": "5907753137265"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e6ddc31-1f83-4e37-8132-de31e1fdb04c"
+          },
+          "gtin": {
+            "spool": "5907753137272"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9b94e0c9-99bf-4388-b63e-2147df74c959"
+      },
+      "hex": "#292824",
+      "id": "rosa3d-filaments-pla-r-black",
+      "name": "R- BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2aab183a-f1ad-484e-82ff-bad4cde9284b"
+          },
+          "gtin": {
+            "spool": "5907753137432"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7fbd7b64-c70a-416d-92bc-b805a67c427e"
+          },
+          "gtin": {
+            "spool": "5907753132185"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "020c9785-ed58-4690-a273-48915f162f34"
+      },
+      "id": "rosa3d-filaments-pla-rainbow-pastel",
+      "multi_color_hexes": [
+        "#FBD1A7",
+        "#FCE575",
+        "#DABCC8",
+        "#9BE0E5"
+      ],
+      "name": "Rainbow Pastel",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "363dd570-eb32-4874-a675-90935d9ce826"
+          },
+          "gtin": {
+            "spool": "5907753135148"
+          },
+          "net_weight_g": 300
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec523fa4-3058-47f5-aacd-d40ec7893cdf"
+          },
+          "gtin": {
+            "spool": "5907753135131"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

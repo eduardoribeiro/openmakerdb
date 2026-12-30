@@ -1,0 +1,54 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PETG/petg_ls",
+    "ofd_uuid": "03b5b297-36c8-49b9-8379-5a55f1472f6a"
+  },
+  "id": "bavaria-filaments-petg-ls",
+  "material_class": "PETG",
+  "name": "PETG LS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "03b5b297-36c8-49b9-8379-5a55f1472f6a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PETG/petg_ls"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cffec4d3-206e-4ee7-a3e9-53bf2b79b368"
+      },
+      "hex": "#E4E7E5",
+      "id": "bavaria-filaments-petg-ls-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03b2be89-281d-4c15-9c50-d6479081cf09"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

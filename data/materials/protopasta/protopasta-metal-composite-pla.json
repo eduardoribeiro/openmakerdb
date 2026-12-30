@@ -1,0 +1,129 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/metal_composite_pla",
+    "ofd_uuid": "a823f355-251d-4820-9358-ae7254f6fffc"
+  },
+  "id": "protopasta-metal-composite-pla",
+  "material_class": "PLA",
+  "name": "Metal Composite PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a823f355-251d-4820-9358-ae7254f6fffc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/metal_composite_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 55
+    },
+    "density_g_cm3": 2.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 200,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1c03b597-9102-4be1-9740-3cace13a250a"
+      },
+      "hex": "#8F7846",
+      "id": "protopasta-metal-composite-pla-brass",
+      "name": "Brass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c9d1860-26b2-4727-9636-090934c49530"
+          },
+          "net_weight_g": 100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57f519e8-cce4-4a09-87ae-b17e3f4b1601"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b01eab3-9a5e-48c0-a7af-e629ea587966"
+          },
+          "net_weight_g": 1500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44425051-6fee-41ea-9123-c7d0bf5bd692"
+      },
+      "hex": "#624C3E",
+      "id": "protopasta-metal-composite-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28979e73-24f8-4a47-99e7-0e714c3b2f71"
+          },
+          "net_weight_g": 100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94c224ab-cc47-423a-b190-259b6f151512"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf3ab900-9609-4be5-89bd-c02ff7beeb9d"
+          },
+          "net_weight_g": 1500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14ca3b7f-5a83-407a-8198-4d1a3d761494"
+      },
+      "hex": "#995A49",
+      "id": "protopasta-metal-composite-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57b60499-c580-4fe2-a371-1304049968d0"
+          },
+          "net_weight_g": 100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6803125-9628-43f8-8b5a-b4c74103e0e4"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4d6b4aa-22f1-48fc-a1a3-9dc8065c38da"
+          },
+          "net_weight_g": 1500
+        }
+      ]
+    }
+  ]
+}

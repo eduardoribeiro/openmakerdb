@@ -1,0 +1,87 @@
+{
+  "brand_id": "cc3d",
+  "external_ids": {
+    "ofd_path": "cc3d/TPE/tpe",
+    "ofd_uuid": "70dcae8e-e800-479e-bbf6-e837d840768c"
+  },
+  "id": "cc3d-tpe",
+  "material_class": "TPE",
+  "name": "TPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "70dcae8e-e800-479e-bbf6-e837d840768c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cc3d/TPE/tpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "db468bbd-7d67-4c9f-880a-58ef18010f50"
+      },
+      "hex": "#000000",
+      "id": "cc3d-tpe-flexible-39d-black",
+      "name": "Flexible 39D Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49832273-ae1d-4981-81a3-9f983096f49f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c492ad6e-6959-4942-a5fb-f26c88d8e954"
+      },
+      "hex": "#F0EBE5",
+      "id": "cc3d-tpe-flexible-55d-white",
+      "name": "Flexible 55D White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c82d190-00e7-48f6-8be6-e6194c2e77e9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae390049-722a-4935-ae0a-60d94d1e472f"
+      },
+      "hex": "#F0EBE5",
+      "id": "cc3d-tpe-natural-white-flexible-39d",
+      "name": "Natural White Flexible 39D",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "145a9c3d-7be6-4571-aa2e-c746fd12dd95"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

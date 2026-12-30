@@ -1,0 +1,140 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PLA/muted_panchroma_matte_pla",
+    "ofd_uuid": "fde7dd33-719b-4928-b90a-9ffe2efebea7"
+  },
+  "id": "polymaker-muted-panchroma-matte-pla",
+  "material_class": "PLA",
+  "name": "Muted Panchroma Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fde7dd33-719b-4928-b90a-9ffe2efebea7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PLA/muted_panchroma_matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8eda5dc1-ffa9-4bfb-8b02-7331d70e5865"
+      },
+      "finish": "matte",
+      "hex": "#5F778E",
+      "id": "polymaker-muted-panchroma-matte-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce17dcce-5981-4869-9ad5-a2f7d226d831"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6cf703ff-f9dd-4539-a8b1-b40faed79b8f"
+      },
+      "finish": "matte",
+      "hex": "#777E71",
+      "id": "polymaker-muted-panchroma-matte-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b7de622-cb4a-4940-8ffd-e9862ee4525d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac002e73-f10a-4c9a-9c9c-2b4fb201f0b2"
+      },
+      "finish": "matte",
+      "hex": "#7C5C78",
+      "id": "polymaker-muted-panchroma-matte-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4ccc0d8-3b14-4e34-ad22-28c22087587f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7eafb095-27d1-4813-9ab7-e08fe8d61b47"
+      },
+      "finish": "matte",
+      "hex": "#D84B2E",
+      "id": "polymaker-muted-panchroma-matte-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59b8aafc-c079-4b41-9178-a284ef1a65b6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "transmission_distance_mm": 1.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a43d4d16-eb84-4ec3-97e6-1691e668b63b"
+      },
+      "finish": "matte",
+      "hex": "#BBADA4",
+      "id": "polymaker-muted-panchroma-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e30061d-e5d1-4097-87c3-7791db0ac2f6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "transmission_distance_mm": 0.7
+    }
+  ]
+}

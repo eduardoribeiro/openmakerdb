@@ -1,0 +1,51 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "spoolmandb_id": "tinmorry/pa6-cf/pa6-cf"
+  },
+  "id": "tinmorry-pa6-cf-pa6-cf",
+  "material_class": "PA6-CF",
+  "name": "PA6-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/pa6-cf/pa6-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pa6-cf/pa6-cf/nylon-black"
+      },
+      "hex": "#1D1D1D",
+      "id": "tinmorry-pa6-cf-pa6-cf-nylon-black",
+      "name": "Nylon Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PPS/pps_am230",
+    "ofd_uuid": "4db3b665-efae-45f3-97ac-c9d982e5e4b2"
+  },
+  "id": "spectrum-pps-am230",
+  "material_class": "PPS",
+  "name": "PPS AM230",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4db3b665-efae-45f3-97ac-c9d982e5e4b2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PPS/pps_am230"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 90
+    },
+    "density_g_cm3": 1.33,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 3,
+      "temp_c": 90
+    },
+    "nozzle_temp_c": {
+      "max": 330,
+      "min": 300
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e84d3cb2-bbe8-4424-9a29-e22f222078aa"
+      },
+      "hex": "#38312B",
+      "id": "spectrum-pps-am230-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2e81525-837f-415a-8e0b-303214f420a7"
+          },
+          "gtin": {
+            "spool": "5903175653703"
+          },
+          "net_weight_g": 750,
+          "sku": "80723"
+        }
+      ]
+    }
+  ]
+}

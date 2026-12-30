@@ -1,0 +1,71 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/TPU/flex_tpu_64d",
+    "ofd_uuid": "03e1ea87-7d85-4742-b6f8-e02b95b0fa27"
+  },
+  "id": "siraya-tech-flex-tpu-64d",
+  "material_class": "TPU",
+  "name": "Flex TPU 64D",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "03e1ea87-7d85-4742-b6f8-e02b95b0fa27",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/TPU/flex_tpu_64d"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 45
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "shore_hardness": "64D"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "83207f84-ef9c-4d86-9b29-700a74dd6389"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-flex-tpu-64d-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a9043c3-0645-4f4d-98e4-12cd083ca128"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf0d072c-9e14-45b9-a2a7-a7f1ae49785e"
+      },
+      "hex": "#FFFFFF",
+      "id": "siraya-tech-flex-tpu-64d-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "abbb6141-7dff-4a48-8fb9-3b94b8b7b18b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

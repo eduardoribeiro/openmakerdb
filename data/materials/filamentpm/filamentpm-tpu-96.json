@@ -1,0 +1,88 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/TPU/96",
+    "ofd_uuid": "73c67d26-ef92-4f53-8633-c00520feed4a"
+  },
+  "id": "filamentpm-tpu-96",
+  "material_class": "TPU",
+  "name": "TPU 96",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "73c67d26-ef92-4f53-8633-c00520feed4a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/TPU/96"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e95e0aca-7cc4-43b1-9887-8de225e258a1"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-tpu-96-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef5297dc-3287-4c5c-8b23-6754a5c43a6c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "303706c6-9434-4931-804a-ef45193f99d8"
+      },
+      "hex": "#DFDFD3",
+      "id": "filamentpm-tpu-96-natur",
+      "name": "Natur",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06d4e716-d96e-480e-85aa-304249c4ae0e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a18d971-fb60-4dba-bd22-d7f7d129d7ca"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentpm-tpu-96-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06347a37-bb65-4b18-9d44-c1a8982a51d1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

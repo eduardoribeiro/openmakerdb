@@ -1,0 +1,121 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/ASA/asa",
+    "ofd_uuid": "0eaf7f83-4aca-4969-9ce3-15bd72a2c143"
+  },
+  "id": "eolas-prints-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0eaf7f83-4aca-4969-9ce3-15bd72a2c143",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "80ea1df0-9fae-45c9-b2f9-898083ac347b"
+      },
+      "hex": "#000000",
+      "id": "eolas-prints-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55b6fd59-050f-4cef-9e57-407429133b69"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2d3f27c-80c4-4bb8-9886-ea5db5b6e27b"
+      },
+      "hex": "#0099E6",
+      "id": "eolas-prints-asa-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4216274c-76c4-4675-9bcf-8a2bd7b61816"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d9678dc-1dd5-43e1-b784-28493cfe23aa"
+      },
+      "hex": "#B8BAB8",
+      "id": "eolas-prints-asa-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66e4ebcc-a77e-4afb-b1c2-8975e010b72e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6d00b22-df7a-4ad7-ab2c-e7106bf3be36"
+      },
+      "hex": "#F55928",
+      "id": "eolas-prints-asa-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45f2ea1c-56d1-4441-95f3-a90f62e6326a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "26d6524a-c2e2-464f-8fdc-13728e2edd71"
+      },
+      "hex": "#F5F5F5",
+      "id": "eolas-prints-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fedc1ca-ea69-416c-9797-290bc9d8779a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

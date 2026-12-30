@@ -1,0 +1,54 @@
+{
+  "brand_id": "arianeplast",
+  "external_ids": {
+    "ofd_path": "arianeplast/PLA/glow_pla",
+    "ofd_uuid": "24188424-ff0b-4c75-9610-77608eb3a734"
+  },
+  "id": "arianeplast-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "24188424-ff0b-4c75-9610-77608eb3a734",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/arianeplast/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "578b32e0-7641-4d02-885c-a809e208d7e1"
+      },
+      "glow": true,
+      "hex": "#62E480",
+      "id": "arianeplast-glow-pla-phosphorescent",
+      "name": "Phosphorescent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f44a378f-66bb-4ab0-bb85-a85b4161ff71"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

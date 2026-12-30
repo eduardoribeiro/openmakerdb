@@ -1,0 +1,82 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla_lw",
+    "ofd_uuid": "b960da81-b47c-4936-91a1-0f80c57a0743"
+  },
+  "id": "esun-3d-pla-lw",
+  "material_class": "PLA",
+  "name": "PLA-LW",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b960da81-b47c-4936-91a1-0f80c57a0743",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla_lw"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b9cccd0c-6818-4fe1-8a1c-e67b388fccba"
+      },
+      "hex": "#090909",
+      "id": "esun-3d-pla-lw-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97da1869-4efe-409f-9cba-d7b55349fa84"
+          },
+          "gtin": {
+            "spool": "6922572201491"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-LW175B1P1",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7907c0c-54c1-453c-8c92-d4e07f0a9f8c"
+      },
+      "hex": "#BDBAAF",
+      "id": "esun-3d-pla-lw-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f86a08f7-8b07-45a1-ab72-d77bc78458d3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "brand_id": "ldo",
+  "external_ids": {
+    "ofd_path": "ldo/ABS/abs",
+    "ofd_uuid": "f27e57e1-80f7-4fe5-bb8d-d38e39fa0c69",
+    "spoolmandb_id": "ldo/abs/abs"
+  },
+  "id": "ldo-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f27e57e1-80f7-4fe5-bb8d-d38e39fa0c69",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ldo/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ldo/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ldo.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6fa2d408-c0c3-4668-a9f5-853e142a6d25",
+        "spoolmandb_id": "ldo/abs/abs/black"
+      },
+      "hex": "#2D2926",
+      "id": "ldo-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66128248-8617-4f90-a3c4-d8303ed0120f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66cde34c-23a4-4f11-a35e-897c3cbb5a8a",
+        "spoolmandb_id": "ldo/abs/abs/dark-teal"
+      },
+      "hex": "#00677F",
+      "id": "ldo-abs-dark-teal",
+      "name": "Dark Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca3e8eeb-e910-4ad8-9edf-e52b09b5a5ec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "055bf516-f620-440a-a9b7-d287e5e90fcc",
+        "spoolmandb_id": "ldo/abs/abs/ldo-blue"
+      },
+      "hex": "#0086D6",
+      "id": "ldo-abs-ldo-blue",
+      "name": "LDO Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f4bf09f-8ce7-4100-99e3-03e7aa0f8ea9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97c9658d-9ad0-4bea-997c-3322873702b6",
+        "spoolmandb_id": "ldo/abs/abs/lemon-lime"
+      },
+      "hex": "#D6E865",
+      "id": "ldo-abs-lemon-lime",
+      "name": "Lemon Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4cf0d6b3-7f3b-4922-9ed3-80590d32742b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec356911-61f4-4339-bb4c-484970546e05",
+        "spoolmandb_id": "ldo/abs/abs/light-blue"
+      },
+      "hex": "#6AD1E3",
+      "id": "ldo-abs-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7054f957-d739-4c95-8191-bd3f72a4242f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b9791b5-67df-418e-9b39-69f74fbbba29",
+        "spoolmandb_id": "ldo/abs/abs/purple"
+      },
+      "hex": "#5F259F",
+      "id": "ldo-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2d39cb0-372d-4c9b-aa24-58634b41ac76"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5ebd2f6-8178-49f4-8b70-cc701ea9d877",
+        "spoolmandb_id": "ldo/abs/abs/red"
+      },
+      "hex": "#C8102E",
+      "id": "ldo-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e01c691-d088-4538-9ed0-5df20fd5e6fe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f40c1a6-df65-4608-aeea-79eaf2c450a8",
+        "spoolmandb_id": "ldo/abs/abs/smoke-gray"
+      },
+      "hex": "#75787B",
+      "id": "ldo-abs-smoke-gray",
+      "name": "Smoke Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb9c8405-a4eb-43d2-b438-929a73176761"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9fef8741-5f16-4b17-82f4-8435c13b013d",
+        "spoolmandb_id": "ldo/abs/abs/stardust-gray"
+      },
+      "hex": "#75787B",
+      "id": "ldo-abs-stardust-gray",
+      "name": "Stardust Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "664dd26e-6114-4918-9c1c-9eea68f7bb30"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "728566fc-e8c1-40d8-8b74-515f60930145",
+        "spoolmandb_id": "ldo/abs/abs/white"
+      },
+      "hex": "#F7F9EF",
+      "id": "ldo-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2828d3e-933c-4f4a-90ce-94e59ce398a7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

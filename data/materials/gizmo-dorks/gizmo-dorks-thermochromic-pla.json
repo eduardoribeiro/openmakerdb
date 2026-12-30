@@ -1,0 +1,116 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/PLA/thermochromic_pla",
+    "ofd_uuid": "aa795e56-fde5-47fb-9674-463838620441"
+  },
+  "id": "gizmo-dorks-thermochromic-pla",
+  "material_class": "PLA",
+  "name": "Thermochromic PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aa795e56-fde5-47fb-9674-463838620441",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/PLA/thermochromic_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "501d47df-71da-437e-b416-4fd8684a1e2f"
+      },
+      "id": "gizmo-dorks-thermochromic-pla-blue-to-white",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#0078BF"
+      ],
+      "name": "Blue to White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1c793c8-23a8-4faf-b393-ba1e7da158ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2dd61f12-4794-4b64-aa50-fe6bb0105e5c"
+      },
+      "id": "gizmo-dorks-thermochromic-pla-gray-to-white",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#808080"
+      ],
+      "name": "Gray to White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "516ffa23-d3f8-4d51-808d-1ecbb64f885d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38b51cd2-05d7-4047-88ea-4c587e0e20b6"
+      },
+      "id": "gizmo-dorks-thermochromic-pla-green-to-yellow",
+      "multi_color_hexes": [
+        "#91C500",
+        "#FBE200"
+      ],
+      "name": "Green to Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cb09357-ee61-4eb8-9d8d-c32bb1e07d75"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fcb8420b-6f00-4362-894c-160f7de6167f"
+      },
+      "id": "gizmo-dorks-thermochromic-pla-purple-to-pink",
+      "multi_color_hexes": [
+        "#6C47B2",
+        "#FF72B6"
+      ],
+      "name": "Purple to Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db401cf7-941d-49ee-92e7-ba3d5fa032f7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

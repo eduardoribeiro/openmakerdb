@@ -1,0 +1,306 @@
+{
+  "brand_id": "printedsolid",
+  "external_ids": {
+    "ofd_path": "printedsolid/PLA/pla",
+    "ofd_uuid": "1bfe5c6f-dd9a-48b7-8451-7271c669b607"
+  },
+  "id": "printedsolid-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1bfe5c6f-dd9a-48b7-8451-7271c669b607",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/printedsolid/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3a47b8b2-6460-4c16-8e09-c3f62ec3dc21"
+      },
+      "id": "printedsolid-pla-rainbow",
+      "multi_color_hexes": [
+        "#C7BCF8",
+        "#B645A9",
+        "#EBFF57",
+        "#00A594",
+        "#0353BA"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "742e0ce3-826b-4b38-95bf-363fb632103a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8cb57995-8849-4f4e-a305-f559f837ca3e"
+      },
+      "id": "printedsolid-pla-rainbow-forest-series",
+      "multi_color_hexes": [
+        "#95D05C",
+        "#40E0D0",
+        "#EBFF57",
+        "#A38496"
+      ],
+      "name": "Rainbow Forest Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7dc6698c-c9ab-4c08-95bc-80f05836ec52"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50db9edd-d93d-4df2-a1fe-86da388637ff"
+      },
+      "id": "printedsolid-pla-rainbow-luminous-rainbow-white",
+      "multi_color_hexes": [
+        "#EBFF57",
+        "#0CCF81",
+        "#39B9DB",
+        "#F092B3",
+        "#FFFFFF"
+      ],
+      "name": "Rainbow Luminous Rainbow-White",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a74aea0-9b0e-45f3-adaf-8767663a1856"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10fc57d3-524d-41a4-8195-40be06022078"
+      },
+      "id": "printedsolid-pla-rainbow-macaron-series",
+      "multi_color_hexes": [
+        "#FBE200",
+        "#D0E68C",
+        "#F3C102",
+        "#C75072",
+        "#39B9DB"
+      ],
+      "name": "Rainbow Macaron Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b15cc05-78c3-44ff-8d95-ed9c37239554"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aee1eedc-872d-4ced-8263-8ead0310aa51"
+      },
+      "id": "printedsolid-pla-rainbow-star-series",
+      "multi_color_hexes": [
+        "#41A840",
+        "#DB3FA9",
+        "#FBE200",
+        "#0099E6"
+      ],
+      "name": "Rainbow Star Series",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aec404ad-d4dd-4c6e-9f35-da34d43f1dc9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3916b5c0-d562-4e8b-9c78-82dbd2945aa6"
+      },
+      "id": "printedsolid-pla-shiny-gradient-blue-black",
+      "multi_color_hexes": [
+        "#033877",
+        "#000000"
+      ],
+      "name": "Shiny Gradient-Blue-Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aae3d69f-cf47-44bb-9de7-d0489b25c7eb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49be5f32-5a33-48c1-a9fa-76e9e462f89c"
+      },
+      "hex": "#8E5850",
+      "id": "printedsolid-pla-special-series-wood",
+      "name": "Special Series- Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a94229e8-964c-4a73-be11-d967c4808e78"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a62957f-edb4-4c6f-9719-92bce438a277"
+      },
+      "hex": "#545252",
+      "id": "printedsolid-pla-starry-sky-color-star-black",
+      "name": "Starry Sky Color-Star Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1bc6384a-b0e4-471d-a93e-cf616ad0c0c2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "876206b9-edd5-477b-a8ed-ae3b04506f84"
+      },
+      "hex": "#144F3B",
+      "id": "printedsolid-pla-starry-sky-color-star-blackish-green",
+      "name": "Starry Sky Color-Star Blackish Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfe3b196-54b3-410a-85ef-436fe75d618a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4ba92fab-46f7-4d8b-8900-faf5e5e84a90"
+      },
+      "hex": "#1E2F5A",
+      "id": "printedsolid-pla-starry-sky-color-star-blue",
+      "name": "Starry Sky Color-Star Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5754546-127a-43ff-8555-5291a24db834"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4b0db9d-746f-47e6-b0c2-07aaa8490316"
+      },
+      "hex": "#3D9441",
+      "id": "printedsolid-pla-starry-sky-color-star-green",
+      "name": "Starry Sky Color-Star Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "820190c8-8333-40da-ac26-d651dd7722b6"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed94f7f5-a798-41ff-8fd2-fc970b3ce92c"
+      },
+      "hex": "#C63DBA",
+      "id": "printedsolid-pla-starry-sky-color-star-pink",
+      "name": "Starry Sky Color-Star Pink",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48d7c08c-7e92-496e-a881-f0b0bd89c3b6"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "775b058f-7d8b-4df4-ba8f-6ed92c806376"
+      },
+      "hex": "#372B74",
+      "id": "printedsolid-pla-starry-sky-color-star-purple",
+      "name": "Starry Sky Color-Star Purple",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bd443db-07c0-4c27-b393-16f84fc14cea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

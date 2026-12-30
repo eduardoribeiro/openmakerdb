@@ -1,0 +1,151 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/PCTG/pctg",
+    "ofd_uuid": "efdffe25-e385-4261-ba10-b3e063dea003",
+    "spoolmandb_id": "azurefilm/pctg/pctg"
+  },
+  "id": "azurefilm-pctg",
+  "material_class": "PCTG",
+  "name": "PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "efdffe25-e385-4261-ba10-b3e063dea003",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/PCTG/pctg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/pctg/pctg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b818c163-f0b2-477b-a48c-590dfe2df3dc",
+        "spoolmandb_id": "azurefilm/pctg/pctg/black"
+      },
+      "hex": "#3D3D3D",
+      "id": "azurefilm-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b8c4ac1-0bb6-4b3f-b0ef-74b44c4f40e9"
+          },
+          "gtin": {
+            "refill": "3830063546248",
+            "spool": "3830063542714"
+          },
+          "net_weight_g": 1000,
+          "sku": "FCR171-9005",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa67b813-837e-49e8-8428-0c6bea0ab16f",
+        "spoolmandb_id": "azurefilm/pctg/pctg/grey"
+      },
+      "hex": "#757470",
+      "id": "azurefilm-pctg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b69f9a5-4a00-4df8-95d6-7f513bd0a4bd"
+          },
+          "gtin": {
+            "refill": "3830063544770",
+            "spool": "3830063545357"
+          },
+          "net_weight_g": 1000,
+          "sku": "FCR171-7001",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4611b00-48d4-4e82-a006-3d101a9cd008",
+        "spoolmandb_id": "azurefilm/pctg/pctg/transparent"
+      },
+      "hex": "#D5D4DA",
+      "id": "azurefilm-pctg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c76159da-8e1a-48d4-b82d-d66fe52b3d16"
+          },
+          "gtin": {
+            "refill": "3830063542660",
+            "spool": "3830063542127"
+          },
+          "net_weight_g": 1000,
+          "sku": "FCR171-0000",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5094c84-95d5-4bc6-b5e9-cf7a05629d38",
+        "spoolmandb_id": "azurefilm/pctg/pctg/white"
+      },
+      "hex": "#E8E8E8",
+      "id": "azurefilm-pctg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2ac37f6-21f2-4c60-9ac6-a09a5926ab57"
+          },
+          "gtin": {
+            "refill": "3830063543674",
+            "spool": "3830063544305"
+          },
+          "net_weight_g": 1000,
+          "sku": "FCR171-9010",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    }
+  ]
+}

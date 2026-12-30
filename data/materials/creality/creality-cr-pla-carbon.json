@@ -1,0 +1,67 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/PLA/cr_pla_carbon",
+    "ofd_uuid": "c01ed474-bdfa-4604-b67a-1dcd412cefe6"
+  },
+  "id": "creality-cr-pla-carbon",
+  "material_class": "PLA",
+  "name": "CR-PLA Carbon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c01ed474-bdfa-4604-b67a-1dcd412cefe6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/PLA/cr_pla_carbon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "415d664a-70cc-49d0-bb19-8c04ad46192f"
+      },
+      "hex": "#232323",
+      "id": "creality-cr-pla-carbon-carbon",
+      "name": "Carbon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9b96f0e-2419-4e5a-98dc-3a716b232f01"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe39ad90-12d0-4ce8-854e-d319ba920555"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15f70a95-09bd-4e8d-9a21-53aac8c605f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "brand_id": "recyclingfabrik",
+  "external_ids": {
+    "ofd_path": "recyclingfabrik/PLA/silk_pla",
+    "ofd_uuid": "3c31a300-efa2-4eff-b1ec-f8f6cb66cfa8"
+  },
+  "id": "recyclingfabrik-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3c31a300-efa2-4eff-b1ec-f8f6cb66cfa8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/recyclingfabrik/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2577dea3-8f86-4dcf-9ed7-aef535c47d1d"
+      },
+      "finish": "silk",
+      "hex": "#E4E7E5",
+      "id": "recyclingfabrik-silk-pla-polished-glass-transparent",
+      "name": "Polished Glass (Transparent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2157af1b-bb11-4ec5-9942-561f6c5b6d6e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

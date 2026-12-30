@@ -1,0 +1,58 @@
+{
+  "brand_id": "precision-3d-filament",
+  "external_ids": {
+    "ofd_path": "precision_3d_filament/PLA/glow_pla",
+    "ofd_uuid": "19adbcc0-74f2-4af0-afb9-8d7768cdf583"
+  },
+  "id": "precision-3d-filament-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "19adbcc0-74f2-4af0-afb9-8d7768cdf583",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/precision_3d_filament/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "17d8c468-1a72-4ea3-9c6e-a547ecc6c099"
+      },
+      "glow": true,
+      "id": "precision-3d-filament-glow-pla-in-the-dark-translucent",
+      "multi_color_hexes": [
+        "#06B100",
+        "#DFDFD3"
+      ],
+      "name": "In The Dark [Translucent]",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7530462-b307-45c8-b5f3-667f07b67e95"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

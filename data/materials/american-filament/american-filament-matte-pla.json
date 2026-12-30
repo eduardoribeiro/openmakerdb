@@ -1,0 +1,54 @@
+{
+  "brand_id": "american-filament",
+  "external_ids": {
+    "ofd_path": "american_filament/PLA/matte_pla",
+    "ofd_uuid": "9d6bad9c-0a7f-4a8e-b876-e47265199457"
+  },
+  "id": "american-filament-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9d6bad9c-0a7f-4a8e-b876-e47265199457",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/american_filament/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4e915d86-4126-4c84-b3e1-57b74b29a451"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "american-filament-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e572e99-de3f-4d2e-89d6-952cd8b034df"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

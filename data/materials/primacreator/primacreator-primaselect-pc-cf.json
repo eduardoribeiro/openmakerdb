@@ -1,0 +1,53 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PC/primaselect_cf_pc",
+    "ofd_uuid": "f6a505dc-a80a-4b38-9a3c-dda2acf7cc04"
+  },
+  "id": "primacreator-primaselect-pc-cf",
+  "material_class": "PC",
+  "name": "Primaselect PC CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f6a505dc-a80a-4b38-9a3c-dda2acf7cc04",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PC/primaselect_cf_pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 70
+    },
+    "density_g_cm3": 1.32,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5a46ad30-1d1a-4062-afb8-2ecd7a8cfb7c"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primaselect-pc-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f83bb862-7db7-49a5-b7bd-6acc4721ed93"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

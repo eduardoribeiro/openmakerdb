@@ -1,0 +1,69 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PC/abs_fr",
+    "ofd_uuid": "c4f4c04e-fb6b-49fc-90a5-6a309bb07dc3",
+    "spoolmandb_id": "qidi-tech/abs-fr/pc"
+  },
+  "id": "qidi-tech-pc-abs-fr",
+  "material_class": "PC",
+  "name": "PC/ABS-FR",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c4f4c04e-fb6b-49fc-90a5-6a309bb07dc3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PC/abs_fr"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/abs-fr/pc",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "19b186de-5e02-4174-8763-b25e0cad147c",
+        "spoolmandb_id": "qidi-tech/abs-fr/pc/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-pc-abs-fr-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f795e284-dda5-4ba7-9bd4-54b7ac2c4359"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

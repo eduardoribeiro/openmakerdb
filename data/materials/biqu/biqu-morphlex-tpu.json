@@ -1,0 +1,65 @@
+{
+  "brand_id": "biqu",
+  "external_ids": {
+    "ofd_path": "biqu/TPU/morphlex",
+    "ofd_uuid": "e8405edf-9ea3-4d06-a91d-2e6b55db5cf6"
+  },
+  "id": "biqu-morphlex-tpu",
+  "material_class": "TPU",
+  "name": "MorPhlex",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e8405edf-9ea3-4d06-a91d-2e6b55db5cf6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/biqu/TPU/morphlex"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 5,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 225
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b699287c-d59d-41b1-9f7e-68ff6446537f"
+      },
+      "hex": "#3D3D3D",
+      "id": "biqu-morphlex-tpu-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13c0a840-c55c-4f92-95f5-de5accfa01d0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

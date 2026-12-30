@@ -1,0 +1,292 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_wood",
+    "ofd_uuid": "48303cfd-e786-460b-910f-7d93322cc08f",
+    "spoolmandb_id": "novtau/wood/pla"
+  },
+  "id": "novtau-pla-wood",
+  "material_class": "PLA",
+  "name": "PLA Wood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "48303cfd-e786-460b-910f-7d93322cc08f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_wood"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/wood/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "flags": [
+      "wood-fill"
+    ],
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "278dfc5a-b9c7-4d25-9dc2-c5b91641b2ad",
+        "spoolmandb_id": "novtau/wood/pla/black-walnut"
+      },
+      "hex": "#49322A",
+      "id": "novtau-pla-wood-black-walnut",
+      "name": "Black Walnut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1185d406-cb31-4075-8899-248cf17facad"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54c62b83-8fb4-4348-a1d8-1968387fb633",
+        "spoolmandb_id": "novtau/wood/pla/black"
+      },
+      "hex": "#404040",
+      "id": "novtau-pla-wood-black-wood",
+      "name": "Black Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5075817-3956-4446-993c-293015118a71"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a190bc59-eebe-42a7-a626-d9ee39f0714a",
+        "spoolmandb_id": "novtau/wood/pla/cherry"
+      },
+      "hex": "#774737",
+      "id": "novtau-pla-wood-cherry-wood",
+      "name": "Cherry Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcff381d-9ac5-4923-8a19-0dc5cf70928c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39a1e1c4-a7d3-4f0e-8560-aec5ee64e3c3",
+        "spoolmandb_id": "novtau/wood/pla/classic-birch"
+      },
+      "hex": "#BB9979",
+      "id": "novtau-pla-wood-classic-birch",
+      "name": "Classic Birch",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f519cd6c-1749-453d-8ef1-8a71a37469e6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09e22dcb-c890-4d72-9bf1-9c3fd930d592",
+        "spoolmandb_id": "novtau/wood/pla/light"
+      },
+      "hex": "#C6AA89",
+      "id": "novtau-pla-wood-light-wood",
+      "name": "Light Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3bf01df5-bf2d-40ba-8006-1a32ba930b12"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f16209bd-9a59-40f6-8d13-4034fb7a4be9",
+        "spoolmandb_id": "novtau/wood/pla/mahogany"
+      },
+      "hex": "#C16C5D",
+      "id": "novtau-pla-wood-mahogany",
+      "name": "Mahogany",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae42334f-14fd-4aec-bc11-df6636d59be8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4946b479-6071-48de-872e-40b60caf21aa",
+        "spoolmandb_id": "novtau/wood/pla/olive"
+      },
+      "hex": "#706D50",
+      "id": "novtau-pla-wood-olive-wood",
+      "name": "Olive Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed78c493-b123-4afd-9e7c-88e2b28b31ad"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da57cba2-91cb-445a-904b-3d94f8529193",
+        "spoolmandb_id": "novtau/wood/pla/rosewood"
+      },
+      "hex": "#7A5243",
+      "id": "novtau-pla-wood-rosewood",
+      "name": "Rosewood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16c4ca98-39f1-4d09-ae3a-e4d79d051bc1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0f9d38e-7b8a-495a-8f44-bfdc665fb3f7",
+        "spoolmandb_id": "novtau/wood/pla/rust-brown"
+      },
+      "hex": "#B46031",
+      "id": "novtau-pla-wood-rust-brown",
+      "name": "Rust Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa907189-0ec0-4904-a58c-64e2bf8f0046"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c95f68fe-565b-40f7-a81a-b17a5b818b3e",
+        "spoolmandb_id": "novtau/wood/pla/white-pine"
+      },
+      "hex": "#B49E82",
+      "id": "novtau-pla-wood-white-pine",
+      "name": "White Pine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f285bc12-d7ff-4ca1-9f72-88df03270175"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3528c4d2-45c4-4b01-9a35-6582de21462c",
+        "spoolmandb_id": "novtau/wood/pla/tone"
+      },
+      "hex": "#B99677",
+      "id": "novtau-pla-wood-wood-tone",
+      "name": "Wood Tone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70b0ce98-0625-45a6-bc23-6e78f0c9d622"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a72044e5-3129-43cb-b59c-5e2d906d3b09",
+        "spoolmandb_id": "novtau/wood/pla/yellow-rosewood"
+      },
+      "hex": "#C28D5D",
+      "id": "novtau-pla-wood-yellow-rosewood",
+      "name": "Yellow Rosewood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8948adf1-3111-484b-a619-c6a082dca3ae"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "brand_id": "ameleis",
+  "external_ids": {
+    "ofd_path": "ameleis/PLA/pla",
+    "ofd_uuid": "ffb319a1-0f89-4e61-915b-0319b42c6d6c",
+    "spoolmandb_id": "ameleis/pla/pla"
+  },
+  "id": "ameleis-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ffb319a1-0f89-4e61-915b-0319b42c6d6c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ameleis/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ameleis/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ameleis.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "51db8e17-e78f-4757-ae57-d78da24c66e6",
+        "spoolmandb_id": "ameleis/pla/pla/brick-red"
+      },
+      "hex": "#AA524D",
+      "id": "ameleis-pla-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "244398e6-058a-48e6-a51d-d46ab65ac2b3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb297135-bd83-437b-a501-1bff6d7660a8",
+        "spoolmandb_id": "ameleis/pla/pla/pastel-blue"
+      },
+      "hex": "#A7C7E7",
+      "id": "ameleis-pla-pastel-blue",
+      "name": "Pastel Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "529638f0-2023-4a4c-b539-deeb29d5b3b3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "373753bc-bc07-4b26-9b82-9a6fc7097501",
+        "spoolmandb_id": "ameleis/pla/pla/pastel-mint"
+      },
+      "hex": "#C2E5D3",
+      "id": "ameleis-pla-pastel-mint",
+      "name": "Pastel Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81899d1a-ea61-4a51-9303-d2e43be3fbd9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e3267dd-85c7-4356-a082-f085f33715bf",
+        "spoolmandb_id": "ameleis/pla/pla/pastel-pink"
+      },
+      "hex": "#FFB3DE",
+      "id": "ameleis-pla-pastel-pink",
+      "name": "Pastel Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fd159da-f366-43bf-9636-3c7f297151b0"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f039795-09d0-4054-a871-f3400e3d12c8",
+        "spoolmandb_id": "ameleis/pla/pla/pastel-purple"
+      },
+      "hex": "#B19CD9",
+      "id": "ameleis-pla-pastel-purple",
+      "name": "Pastel Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d86544c5-29b5-4ce6-8b69-a485a14af63b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5f09c3b-f83f-42aa-8272-dbe4510aa708",
+        "spoolmandb_id": "ameleis/pla/pla/peach"
+      },
+      "hex": "#FFF0DB",
+      "id": "ameleis-pla-peach",
+      "name": "Peach",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3eeed130-a5b7-4371-9daf-c8e86d44294f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

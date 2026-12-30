@@ -1,0 +1,692 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/high_speed_pla",
+    "ofd_uuid": "d5fa458e-45eb-42d9-b13d-91f8dd4755f1"
+  },
+  "id": "spectrum-high-speed-pla",
+  "material_class": "PLA",
+  "name": "High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d5fa458e-45eb-42d9-b13d-91f8dd4755f1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/high_speed_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "16098f3e-8e07-49bc-bde6-5983d1762364"
+      },
+      "hex": "#FFFFFF",
+      "id": "spectrum-high-speed-pla-arctic-white",
+      "name": "Arctic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45a81a59-c308-48c4-b2fd-9f3e0661c3ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0af50cff-89bf-41b4-a444-1c914f70eae0"
+      },
+      "hex": "#39B9DB",
+      "id": "spectrum-high-speed-pla-baby-blue",
+      "name": "Baby Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0dd376f2-4e92-4a48-94ee-ea055976fb4e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a308ed2-bd32-4599-9a62-b1c0c18a6054"
+      },
+      "hex": "#932721",
+      "id": "spectrum-high-speed-pla-crimson-red",
+      "name": "Crimson Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc51e491-f688-4089-b401-5775947ba2ac"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef3c0fed-d14a-465c-8a45-c81d899fb53b"
+      },
+      "hex": "#5A696C",
+      "id": "spectrum-high-speed-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba957c05-ee31-4460-a65f-615d25b35ffb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90b505b5-4c69-4819-b526-f7199a5bd601"
+      },
+      "hex": "#000000",
+      "id": "spectrum-high-speed-pla-deep-black",
+      "name": "Deep Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a09f70d-7839-44ae-8d7a-13a14e278559"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1503e907-1df0-4ffb-a23e-c758a24a46fd"
+      },
+      "hex": "#A6884C",
+      "id": "spectrum-high-speed-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e5655e3-5676-44bb-9094-cae48afa24f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b6cd3c6-ef84-4909-9508-7933b64457f7"
+      },
+      "hex": "#5A696C",
+      "id": "spectrum-high-speed-pla-granite-grey",
+      "name": "Granite Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "747aac98-7099-4ddc-b9fa-23a4d4d246b5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a665f056-97f0-4fd6-bd6b-faaac3038fa6"
+      },
+      "hex": "#26A648",
+      "id": "spectrum-high-speed-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2693ed8-028f-4a0d-8f7f-0038183b7775"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8737ccf8-e950-47da-a8f5-52aaa2ddbd91"
+      },
+      "hex": "#6AC4CD",
+      "id": "spectrum-high-speed-pla-iceland-blue",
+      "name": "Iceland Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f590f3a1-b9f7-4ece-8460-42972b4b8dae"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e1f4f7c-3c09-4d11-9ac1-fed20b2f309f"
+      },
+      "hex": "#D8C094",
+      "id": "spectrum-high-speed-pla-latte-beige",
+      "name": "Latte Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "05201e30-4ef0-4bbe-a8b5-e55b9730499e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1b3ae6c-0007-4277-8b2e-43821b106da0"
+      },
+      "hex": "#3D9441",
+      "id": "spectrum-high-speed-pla-leaf-green",
+      "name": "Leaf Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e102866c-535e-4ef5-84d4-48c9b38dd50c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a32058d-a6b3-4c42-9423-5e7b11b9ca53"
+      },
+      "hex": "#B4E657",
+      "id": "spectrum-high-speed-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e94caca-db7d-4796-bdc2-3a45c169dc25"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69cfde3d-65ce-48d2-a205-f8796ed8090c"
+      },
+      "hex": "#FD9106",
+      "id": "spectrum-high-speed-pla-lion-orange",
+      "name": "Lion Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84a1dbc5-e558-480b-bfda-515cc39b35e9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30c3f9a9-113e-4e4f-be13-7b013bc851a1"
+      },
+      "hex": "#0353BA",
+      "id": "spectrum-high-speed-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "512711cd-360b-480f-8f9f-7ae353efdef0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e7d7226-2c75-438c-b08a-87e536457417"
+      },
+      "hex": "#FF4F4D",
+      "id": "spectrum-high-speed-pla-neo-red",
+      "name": "Neo Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ce4976f-3983-41c8-8d46-adc98d1b6789"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1fbc95cf-f414-4e81-b523-e6de9adec002"
+      },
+      "id": "spectrum-high-speed-pla-neon-green-uv",
+      "multi_color_hexes": [
+        "#9FEC41",
+        "#386DFF"
+      ],
+      "name": "Neon Green UV",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e46ddc0e-fafe-4997-9aa8-293b0e1fb20e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a980f5a-2cdb-4c0b-a931-c489bb125cd0"
+      },
+      "id": "spectrum-high-speed-pla-neon-orange-uv",
+      "multi_color_hexes": [
+        "#FA8423",
+        "#386DFF"
+      ],
+      "name": "Neon Orange UV",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d074c2a-76d5-4011-94d1-d4f9c85b34b2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0006c7e-20d1-4550-957b-6648cbd7c0b0"
+      },
+      "id": "spectrum-high-speed-pla-neon-transparent",
+      "multi_color_hexes": [
+        "#DFDFD3",
+        "#386DFF"
+      ],
+      "name": "Neon Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7b687e7-2584-493d-876c-532c0467737a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f639d171-4043-4597-ae16-34708eb75c6d"
+      },
+      "hex": "#0099E6",
+      "id": "spectrum-high-speed-pla-pacific-blue",
+      "name": "Pacific Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4088b2d0-21b7-4dde-8af1-d0ea5beead2a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6982d57b-2697-41c2-b8f8-3d62543ac0d8"
+      },
+      "hex": "#FF5786",
+      "id": "spectrum-high-speed-pla-pink-panther",
+      "name": "Pink Panther",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f3f8afc-c858-4a29-a2a2-712d22df8c60"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6cc9d451-65a8-4458-93b3-eecef6eceb18"
+      },
+      "hex": "#EFEFEF",
+      "id": "spectrum-high-speed-pla-signal-white",
+      "name": "Signal White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7eeafb3b-bac1-4be6-9bf3-43794a7fc588"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b30cd7fd-f55e-426d-9a63-46a01aa05934"
+      },
+      "hex": "#959FA1",
+      "id": "spectrum-high-speed-pla-silver-star",
+      "name": "Silver Star",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8cc7be5-4fc1-4c5d-b90b-c943266ebbf2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c08068f-5770-4234-a384-11ccce3209ad"
+      },
+      "hex": "#000000",
+      "id": "spectrum-high-speed-pla-telegrey",
+      "name": "Telegrey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8169ca6-8266-4ccc-882a-171ed7dc60c7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de399693-076a-4776-be77-a1b66ab49584"
+      },
+      "hex": "#9AED51",
+      "id": "spectrum-high-speed-pla-the-filament-hs-energy-green",
+      "name": "The Filament HS Energy Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fadd74d-9ef0-4ab3-bedb-fe8e7dd85db7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "575c6c12-b610-43b0-bf47-c2cfe44e93e5"
+      },
+      "hex": "#F00C00",
+      "id": "spectrum-high-speed-pla-the-filament-hs-fire-red",
+      "name": "The Filament HS Fire Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbd75b32-ca1a-41e7-97ec-bc575e1ff42c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b4b9d53f-f2f5-4211-8631-2027b34e200a"
+      },
+      "hex": "#F1E6B2",
+      "id": "spectrum-high-speed-pla-the-filament-hs-grid-beige",
+      "name": "The Filament HS Grid Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92101c43-95bc-485b-ab32-58eed8e3ab4f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b39e758b-9e1a-4d26-8849-daef8b1b1e28"
+      },
+      "hex": "#000000",
+      "id": "spectrum-high-speed-pla-the-filament-hs-midnight-black",
+      "name": "The Filament HS Midnight Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e98c3fc-8bec-4ed6-9834-3b3a5c802e36"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6cfe6ab1-64ed-4535-8a14-2b6bd4f79dda"
+      },
+      "hex": "#D6D7D8",
+      "id": "spectrum-high-speed-pla-the-filament-hs-mirage-grey",
+      "name": "The Filament HS Mirage Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e9558c3-5d82-4c02-9a96-4330c5204661"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e3c7c73-ed7e-4eed-b5be-8a1f24d89caf"
+      },
+      "hex": "#1E5A4F",
+      "id": "spectrum-high-speed-pla-the-filament-hs-moss-green",
+      "name": "The Filament HS Moss Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82a18ca9-00b0-4d34-8897-15e0b960eeaa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3e86554-e5d8-4705-8cee-d1ec4abcd7b3"
+      },
+      "hex": "#595959",
+      "id": "spectrum-high-speed-pla-the-filament-hs-moss-grey",
+      "name": "The Filament HS Moss Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ddd703e-3bd2-454c-bff4-cffe51894d9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "013a3b9a-2101-41ea-b2b4-98d5c82bee71"
+      },
+      "hex": "#FA8423",
+      "id": "spectrum-high-speed-pla-the-filament-hs-pure-orange",
+      "name": "The Filament HS Pure Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51212c5b-7b82-4b95-9b31-1f1072b61121"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d604e20a-6b0d-43a8-8377-f58553807f74"
+      },
+      "hex": "#E23288",
+      "id": "spectrum-high-speed-pla-the-filament-hs-quantum-purple",
+      "name": "The Filament HS Quantum Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cad59936-8933-4ffe-8b17-d450cb219865"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7863b93b-bd0a-4ccf-aaf1-68861f92c7f3"
+      },
+      "hex": "#FFFFFF",
+      "id": "spectrum-high-speed-pla-the-filament-hs-traffic-white",
+      "name": "The Filament HS Traffic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c8dadf5-9811-4717-8a90-5ea6c61145c3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6315dfbb-1069-4432-9c6c-f86e5e522e20"
+      },
+      "hex": "#F2DE00",
+      "id": "spectrum-high-speed-pla-the-filament-hs-tuscany-yellow",
+      "name": "The Filament HS Tuscany Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b9dc56f-37eb-4d80-a834-1e5f9fae1ec9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "710d5b3a-395c-481d-b92d-09fe67d86022"
+      },
+      "hex": "#0378D0",
+      "id": "spectrum-high-speed-pla-the-filament-hs-winter-blue",
+      "name": "The Filament HS Winter Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "753a3db9-c1d4-42ea-afe4-540ac9874cdd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "03f4e50e-f691-4241-9ef8-857147cd0fda"
+      },
+      "hex": "#E60000",
+      "id": "spectrum-high-speed-pla-traffic-red",
+      "name": "Traffic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59f8b934-e61b-4e0a-99ff-3fd0dfe16832"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20f19931-397a-41ce-807b-f81588f9af01"
+      },
+      "hex": "#FAD61B",
+      "id": "spectrum-high-speed-pla-true-yellow",
+      "name": "True Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d136839-cc38-4335-b2ce-1abec1dd63a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf9a8e8a-697e-412a-b877-e4a453075ac1"
+      },
+      "hex": "#55331A",
+      "id": "spectrum-high-speed-pla-walnut-brown",
+      "name": "Walnut Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4f6a673-692f-4afb-a6a3-ab9deb0ad87c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

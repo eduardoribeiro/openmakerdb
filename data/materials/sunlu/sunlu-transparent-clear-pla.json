@@ -1,0 +1,87 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/transparent_clear_pla",
+    "ofd_uuid": "e9e109ec-1358-413e-85bd-5936273decdf"
+  },
+  "id": "sunlu-transparent-clear-pla",
+  "material_class": "PLA",
+  "name": "Transparent Clear PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e9e109ec-1358-413e-85bd-5936273decdf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/transparent_clear_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "61e0f27f-6e41-4cc1-a5b6-68d67c449cab"
+      },
+      "hex": "#2F6EF0",
+      "id": "sunlu-transparent-clear-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26b2e9e6-8d07-42f2-b422-682b4fd3685d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0819c69d-071e-4051-a455-a8186bbede31"
+      },
+      "hex": "#43A844",
+      "id": "sunlu-transparent-clear-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04161e28-010e-4924-bb5f-5c97dedfa60b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a198c12b-72ee-46f7-98e8-de41993e662c"
+      },
+      "hex": "#B21E1F",
+      "id": "sunlu-transparent-clear-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f7f53a8-5f72-41f4-aabe-a8e985be4f4d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

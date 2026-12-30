@@ -1,0 +1,87 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PLA/metalfil_pla",
+    "ofd_uuid": "732b714c-cad1-4692-bbd8-ed0b3ba9c39d"
+  },
+  "id": "formfutura-metalfil-pla",
+  "material_class": "PLA",
+  "name": "MetalFil PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "732b714c-cad1-4692-bbd8-ed0b3ba9c39d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PLA/metalfil_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "889e5376-5873-4d62-9309-16c145e2cb3d"
+      },
+      "hex": "#8C7354",
+      "id": "formfutura-metalfil-pla-ancient-bronze",
+      "name": "Ancient Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "472e6311-b584-4054-80b2-a61c0be4e311"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2be32988-6de5-485f-a0d4-24e3e9096536"
+      },
+      "hex": "#998D58",
+      "id": "formfutura-metalfil-pla-brass",
+      "name": "Brass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e72ed64-9822-4345-9e12-0e71c5438515"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d26476c-219e-4f4d-8f10-fa627fdf314e"
+      },
+      "hex": "#8D5D4F",
+      "id": "formfutura-metalfil-pla-classic-copper-natural",
+      "name": "Classic Copper Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dcb6b56-1402-41a5-b9f0-a8314453290d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

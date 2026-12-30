@@ -1,0 +1,114 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ASA/apollox_flame_retardant",
+    "ofd_uuid": "0d348685-269c-4de9-a67b-2d6f23cb35a5"
+  },
+  "id": "formfutura-asa-apollox-flame-retardant",
+  "material_class": "ASA",
+  "name": "ASA ApolloX Flame Retardant",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0d348685-269c-4de9-a67b-2d6f23cb35a5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ASA/apollox_flame_retardant"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "99759ff8-0f96-4f82-8348-13800994fe89"
+      },
+      "hex": "#000000",
+      "id": "formfutura-asa-apollox-flame-retardant-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d067f33c-fdda-4d05-8cf9-21c500d6ac7b"
+          },
+          "gtin": {
+            "refill": "8720629068251"
+          },
+          "net_weight_g": 500,
+          "sku": "AXFR-175TBLK-C0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "111a4058-b62c-432c-b195-3d18764684fe"
+          },
+          "gtin": {
+            "refill": "8720629068244"
+          },
+          "net_weight_g": 1000,
+          "sku": "AXFR-175TBLK-B1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f08695e9-ed64-4a0a-85ba-831cfc62393d"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-asa-apollox-flame-retardant-traffic-white",
+      "name": "Traffic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb08e128-2d25-433c-8212-047f0c6dce34"
+          },
+          "gtin": {
+            "refill": "8720629068275"
+          },
+          "net_weight_g": 500,
+          "sku": "AXFR-175TWHT-C0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04e11685-4ab6-4725-af61-24928591e0e7"
+          },
+          "gtin": {
+            "refill": "8720629068268"
+          },
+          "net_weight_g": 1000,
+          "sku": "AXFR-175TWHT-B1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        }
+      ]
+    }
+  ]
+}

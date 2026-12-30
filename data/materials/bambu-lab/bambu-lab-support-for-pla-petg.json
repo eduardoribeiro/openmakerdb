@@ -1,0 +1,62 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "spoolmandb_id": "bambu-lab/support-for-pla-petg/pla"
+  },
+  "id": "bambu-lab-support-for-pla-petg",
+  "material_class": "PLA",
+  "name": "Support for PLA/PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/support-for-pla-petg/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.28,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/support-for-pla-petg/pla/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-support-for-pla-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/support-for-pla-petg/pla/nature"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-support-for-pla-petg-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

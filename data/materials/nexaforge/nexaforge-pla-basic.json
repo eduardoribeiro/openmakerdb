@@ -1,0 +1,63 @@
+{
+  "brand_id": "nexaforge",
+  "external_ids": {
+    "ofd_path": "nexaforge/PLA/pla_basic",
+    "ofd_uuid": "41a3a1ff-19de-4f27-af7e-bb1a6c3cec4e"
+  },
+  "id": "nexaforge-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "41a3a1ff-19de-4f27-af7e-bb1a6c3cec4e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/nexaforge/PLA/pla_basic"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0f5c2fa5-922a-468f-8ed4-0d786fe94331"
+      },
+      "hex": "#FFFFFF",
+      "id": "nexaforge-pla-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6faf21f-3c5c-4072-8f52-59a9e478d672"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

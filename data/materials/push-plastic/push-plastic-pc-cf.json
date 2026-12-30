@@ -1,0 +1,53 @@
+{
+  "brand_id": "push-plastic",
+  "external_ids": {
+    "ofd_path": "push_plastic/PC/cf_pc",
+    "ofd_uuid": "d71ffede-fc17-4814-ac86-ef17ca3bfb00"
+  },
+  "id": "push-plastic-pc-cf",
+  "material_class": "PC",
+  "name": "PC CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d71ffede-fc17-4814-ac86-ef17ca3bfb00",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/push_plastic/PC/cf_pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8da7d6f5-71ed-4b81-b592-eef98a7ae084"
+      },
+      "hex": "#000000",
+      "id": "push-plastic-pc-cf-pbt-black",
+      "name": "PBT Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cc5f5df-ae52-480f-89da-26ecb14086d5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

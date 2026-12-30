@@ -1,0 +1,141 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/TPU/85a",
+    "ofd_uuid": "74140b25-f211-46fc-8b2e-8152eeae5173"
+  },
+  "id": "bambu-lab-tpu-85a",
+  "material_class": "TPU",
+  "name": "TPU 85A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "74140b25-f211-46fc-8b2e-8152eeae5173",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/TPU/85a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 35,
+      "min": 30
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 200
+    },
+    "shore_hardness": "85A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "74df1ad2-5b76-420f-ac1b-3f0dc6e4860b"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-tpu-85a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef76ca2a-0fa9-4839-9f3d-94e1fbd2b405"
+          },
+          "net_weight_g": 1000,
+          "sku": "51107"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a4c85701-4e5c-403e-a8ba-d90f0ceeb5f0"
+      },
+      "hex": "#C2EFE8",
+      "id": "bambu-lab-tpu-85a-light-cyan",
+      "name": "Light Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f5378db-3f5a-4d63-9559-4241b071dd6d"
+          },
+          "gtin": {
+            "spool": "6977252428507"
+          },
+          "net_weight_g": 1000,
+          "sku": "51500"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "917067f5-ed78-419b-a99c-cc4d6fc459ed"
+      },
+      "hex": "#CDEA80",
+      "id": "bambu-lab-tpu-85a-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "038bd92a-034f-4b40-a137-382419be7c95"
+          },
+          "net_weight_g": 1000,
+          "sku": "51501"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39ede584-8544-46a5-8cb1-2ecc15019522"
+      },
+      "hex": "#FA8423",
+      "id": "bambu-lab-tpu-85a-neon-orange",
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b585a9b8-852c-4f56-af85-bf123cc4b29b"
+          },
+          "gtin": {
+            "spool": "6937285500762"
+          },
+          "net_weight_g": 1000,
+          "sku": "51305"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "08c0be10-3d9a-4aab-9ccd-100e84262e25"
+      },
+      "hex": "#F3CFB2",
+      "id": "bambu-lab-tpu-85a-rose-beige-flesh",
+      "name": "Rose Beige/Flesh",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00f3b33e-e041-46db-8317-7f881863d762"
+          },
+          "net_weight_g": 1000,
+          "sku": "51201"
+        }
+      ]
+    }
+  ]
+}

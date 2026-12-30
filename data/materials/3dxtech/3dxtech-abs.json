@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/ABS/abs",
+    "ofd_uuid": "a20c81aa-17a1-4fe4-8e88-ad68d63adf76"
+  },
+  "id": "3dxtech-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a20c81aa-17a1-4fe4-8e88-ad68d63adf76",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bea8d264-cfcc-4323-b7e9-507245ee5e47"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-abs-firewire-fr-black",
+      "name": "Firewire FR- Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e1617a2-e5cd-4a56-a916-fadba5335c81"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

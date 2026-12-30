@@ -1,0 +1,78 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/PLA/pla_silk_rainbow",
+    "ofd_uuid": "d27cb332-2f59-4b27-ae87-53e974c12b56"
+  },
+  "id": "inland-pla-silk-rainbow",
+  "material_class": "PLA",
+  "name": "Pla Silk Rainbow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d27cb332-2f59-4b27-ae87-53e974c12b56",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/PLA/pla_silk_rainbow"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "62a7d678-8bc8-4857-9f3c-b6a406e5307b"
+      },
+      "finish": "silk",
+      "hex": "#CD7F32",
+      "id": "inland-pla-silk-rainbow-bronze",
+      "name": "Bronze",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95f02f05-0474-4928-9e9c-7d6868b18545"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec820065-1e7e-4457-b0cc-30f5d28ca04e"
+      },
+      "finish": "silk",
+      "id": "inland-pla-silk-rainbow-teal-yellow",
+      "multi_color_hexes": [
+        "#00B4BC",
+        "#D8BA64",
+        "#875117"
+      ],
+      "name": "Teal, Yellow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "423a6e6a-63da-4ab7-9021-374b799bc9c9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

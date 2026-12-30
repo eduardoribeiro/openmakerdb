@@ -1,0 +1,681 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/opaque_pla",
+    "ofd_uuid": "ad7d7b64-8382-4454-afb1-5ca26dd29650",
+    "spoolmandb_id": "protopasta/opaque/pla"
+  },
+  "id": "protopasta-opaque-pla",
+  "material_class": "PLA",
+  "name": "Opaque PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ad7d7b64-8382-4454-afb1-5ca26dd29650",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/opaque_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/opaque/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "955f0be1-1a5e-41a2-af24-9735f0c81e36",
+        "spoolmandb_id": "protopasta/opaque/pla/atikam-teal"
+      },
+      "hex": "#00686D",
+      "id": "protopasta-opaque-pla-atikam-teal",
+      "name": "Atikam Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b13b941-1d3c-44e1-a8ce-b4edaa4cbb42"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81d83442-7062-4932-921c-3f2b6f9e03a6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4db26aea-546a-438e-a49d-7b24e4fa79ca"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "defa94d5-dc55-4700-9ed7-b99a6a64d95e",
+        "spoolmandb_id": "protopasta/opaque/pla/beach-bum-beige"
+      },
+      "hex": "#E4CEB2",
+      "id": "protopasta-opaque-pla-beach-bum-beige",
+      "name": "Beach Bum Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f1ea817-827e-4ca3-90d5-f7fe20d5e5c1"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0087894a-96ae-44e6-b819-31b878bb3005"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73dcba8e-32fd-4852-8bc3-c5adec07a822"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21bf4fd2-db55-41aa-bd48-39c7b8809b42",
+        "spoolmandb_id": "protopasta/opaque/pla/black"
+      },
+      "finish": "glossy",
+      "hex": "#010204",
+      "id": "protopasta-opaque-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34557305-a0ce-46dd-8b3d-a02ea2fd1304"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8c23d03-e307-41f7-99da-97c4c98b3c49"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f70a7406-3c1c-4eca-b736-9c63c5c21d94"
+          },
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15383271-8d0e-4b9b-8693-c36897105a4e",
+        "spoolmandb_id": "protopasta/opaque/pla/blue"
+      },
+      "finish": "glossy",
+      "hex": "#003BA9",
+      "id": "protopasta-opaque-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "622fe959-2da9-49f6-92f1-1bca0d535034"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2de4cdae-d777-474d-bec3-40ba01a04632"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f76daa98-e133-4be3-a850-eb0b1357b39c"
+          },
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2d43996-ff5e-4a57-ad94-31d687e79031",
+        "spoolmandb_id": "protopasta/opaque/pla/bluish-purple"
+      },
+      "hex": "#3C448F",
+      "id": "protopasta-opaque-pla-bluish-purple",
+      "name": "Bluish Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da28e7bc-bb3f-4c5f-b5c7-43e5809f8592"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbeaf3e2-dead-47e2-b30f-97bd262e8836"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "438c4de6-2165-4d76-ab12-d8a4c77dc19f"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6256c3dc-62fd-415b-a9cc-a576bc779762",
+        "spoolmandb_id": "protopasta/opaque/pla/caution-yellow"
+      },
+      "hex": "#FAC414",
+      "id": "protopasta-opaque-pla-caution-yellow",
+      "name": "Caution Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e5aa55e-fbcf-4615-9d32-9e00d66f214e"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22af0087-f31d-4b26-ab7b-ec5216b09f29"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ebf5c87-5874-4c8d-8ab2-dc844c734fef"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fbd321da-0cea-4332-ae88-f5383c150bf5",
+        "spoolmandb_id": "protopasta/opaque/pla/derek-s-olive-drab"
+      },
+      "hex": "#7E7957",
+      "id": "protopasta-opaque-pla-derek-s-olive-drab",
+      "name": "Derek's Olive Drab",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a69f050-78fe-43bc-83a6-c8484f8390a2"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a8ef059-f2f2-4e0a-9211-6430e5377f6e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e88615e1-aa06-480f-8c22-d26bcea80728"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "893f21ae-6769-4b7a-99d9-8c01d176df12",
+        "spoolmandb_id": "protopasta/opaque/pla/good-old-gray"
+      },
+      "hex": "#7F919D",
+      "id": "protopasta-opaque-pla-good-old-gray",
+      "name": "Good Old Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb148665-9e57-440f-90c6-531fd0391631"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8ca55b3-eaa5-483f-9936-7ccfb5e4379e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22827af6-bf36-4fb8-bf96-939ad6563a57"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "235b33dd-8808-42ae-80fa-7c8e972ab8a1",
+        "spoolmandb_id": "protopasta/opaque/pla/lab-coat-white"
+      },
+      "hex": "#E0DEDF",
+      "id": "protopasta-opaque-pla-lab-coat-white",
+      "name": "Lab Coat White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e0e2f90-06be-45fd-b03f-0747160105e3"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c58e44c-98dc-44e4-87fa-c4f1f6c14406"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66797c99-28d8-4988-80e7-7355bd6dc4cf"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c08d551f-13bc-42c5-a20f-e1ac675a41b7",
+        "spoolmandb_id": "protopasta/opaque/pla/lootsef-green"
+      },
+      "hex": "#7FD14A",
+      "id": "protopasta-opaque-pla-lootsef-green",
+      "name": "Lootsef Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f881abc1-681e-4377-9f6d-ecf2e424b3a2"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1dd0f871-7eea-4db0-9d90-77f43c666e0a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "543fbe68-0285-4767-8261-faae74d07e8d"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d4723eb-d2fb-4ece-b8d3-6f41b2df2499",
+        "spoolmandb_id": "protopasta/opaque/pla/natural"
+      },
+      "finish": "glossy",
+      "hex": "#FFFFFF",
+      "id": "protopasta-opaque-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29f76d4f-1297-4478-af2b-5da818d6202f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1b56ee1-cb88-4bee-abe5-8a3e1e7b7e5a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28eb9399-bac3-48e9-b4eb-fd575a6eade9"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f808119-acb0-4a12-b00c-4e12196fd2f6",
+        "spoolmandb_id": "protopasta/opaque/pla/nice-n-navy"
+      },
+      "hex": "#22212F",
+      "id": "protopasta-opaque-pla-nice-n-navy",
+      "name": "Nice 'N Navy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "784f2681-bf83-4ab4-9555-5f5391680bd2"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ee2e9a4-5267-4db1-b459-76ef9dfa52ba"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0886f780-71d0-4d61-b438-652ca5c30e44"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad3daf79-5b3d-4d28-a739-fb17e497b8eb",
+        "spoolmandb_id": "protopasta/opaque/pla/out-of-darts-orange"
+      },
+      "hex": "#FE872A",
+      "id": "protopasta-opaque-pla-out-of-darts-orange",
+      "name": "Out of Darts Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dfa025f-3d58-4c84-9849-8606752e2c8b"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7809af0a-651e-4aae-a11d-d309fd63ea17"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40c1a822-7852-4517-8f6a-fd3b87fae6f7"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ade064a-2fa8-43e0-9381-9fe0e3d05204",
+        "spoolmandb_id": "protopasta/opaque/pla/red"
+      },
+      "finish": "glossy",
+      "hex": "#DD0021",
+      "id": "protopasta-opaque-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4dc65824-30ac-421d-8322-7d7750db8825"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc294348-8c61-47a2-ab7f-1db2701bd363"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5343f14-ac70-4c01-96c3-c51dcb3c1c6b"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "733c51a5-c8f0-4de0-aa04-0616e8cd70c8",
+        "spoolmandb_id": "protopasta/opaque/pla/sophy-s-aqua-phresh"
+      },
+      "hex": "#AEE4DC",
+      "id": "protopasta-opaque-pla-sophy-s-aqua-phresh",
+      "name": "Sophy's Aqua Phresh",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7741f43b-4d28-4864-8528-948253e1befd"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6cdbae52-b326-4d8a-a196-264fc2a65904"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c38656c2-f1a1-40fe-8c6f-921af11251ad"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa558cab-4634-4277-b6fc-ed6f18c71186",
+        "spoolmandb_id": "protopasta/opaque/pla/tropical-palm-green"
+      },
+      "hex": "#026E37",
+      "id": "protopasta-opaque-pla-tropical-palm-green",
+      "name": "Tropical Palm Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a5ed11b-30e3-49ea-9254-2d411973e981"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46e37995-dc2d-45c8-a85b-ceed18b2e954"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4d596c2-94bf-49c3-a179-c830b1f12aa3"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce43af00-6728-47f3-8e9b-f558997df2cc",
+        "spoolmandb_id": "protopasta/opaque/pla/white"
+      },
+      "finish": "glossy",
+      "hex": "#F7F7F7",
+      "id": "protopasta-opaque-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e81a231-f371-4dc1-8353-5a4d765f02f5"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "196d8abd-121d-4460-997a-ce58a7dbdfd2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46cb5d9b-f365-4a1e-aa39-6cac26b1bef7"
+          },
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

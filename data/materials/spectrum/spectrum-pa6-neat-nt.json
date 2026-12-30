@@ -1,0 +1,61 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PA6/pa6_neat_nt",
+    "ofd_uuid": "60ce3c03-ccfa-4313-950a-7e797493ecbb"
+  },
+  "id": "spectrum-pa6-neat-nt",
+  "material_class": "PA6",
+  "name": "Pa6 Neat Nt",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "60ce3c03-ccfa-4313-950a-7e797493ecbb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PA6/pa6_neat_nt"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1fb77083-fd8a-4555-a772-75d4075558d1"
+      },
+      "hex": "#EBEBE1",
+      "id": "spectrum-pa6-neat-nt-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2cdc6324-5e8a-40c3-9626-8db6ed6dca10"
+          },
+          "gtin": {
+            "spool": "5903175653727"
+          },
+          "net_weight_g": 750,
+          "sku": "80583"
+        }
+      ]
+    }
+  ]
+}

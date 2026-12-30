@@ -1,0 +1,79 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/recycled_pla",
+    "ofd_uuid": "7b23a55c-d772-406c-9739-97bb80af1f47",
+    "spoolmandb_id": "protopasta/recycled/pla"
+  },
+  "id": "protopasta-recycled-pla",
+  "material_class": "PLA",
+  "name": "Recycled PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7b23a55c-d772-406c-9739-97bb80af1f47",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/recycled_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/recycled/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cc950609-4dd5-437c-a7c2-48a6371dfe9c",
+        "spoolmandb_id": "protopasta/recycled/pla/black"
+      },
+      "hex": "#000000",
+      "id": "protopasta-recycled-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85eb1921-4fe3-470e-86da-4cc79cd00eb5"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b50ebc5-f3a9-4fb5-90a3-5bf6ccbc63df"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PETG/petg_magnetite",
+    "ofd_uuid": "0c278afc-d32b-43a3-a27d-eef1e9fd31d6"
+  },
+  "id": "prusament-petg-magnetite",
+  "material_class": "PETG",
+  "name": "PETG Magnetite",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0c278afc-d32b-43a3-a27d-eef1e9fd31d6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PETG/petg_magnetite"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.82,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 265
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9c98efbe-bee1-4c81-916b-01ebc536df86"
+      },
+      "hex": "#2D2D2D",
+      "id": "prusament-petg-magnetite-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa428704-dcf9-41a3-9338-a897c80eec1e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

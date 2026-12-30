@@ -1,0 +1,58 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PVA/polysupport_for_pa12",
+    "ofd_uuid": "97df3219-7c53-494e-b585-974f31afcf9b"
+  },
+  "id": "polymaker-pva-polysupport-for-pa12",
+  "material_class": "PVA",
+  "name": "PVA PolySupport for PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "97df3219-7c53-494e-b585-974f31afcf9b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PVA/polysupport_for_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 50
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "37c4cbb2-4e2b-4820-9f69-c753a86763f9"
+      },
+      "hex": "#ACE063",
+      "id": "polymaker-pva-polysupport-for-pa12-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46a54834-7785-42d4-a19c-d7e790e08b59"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

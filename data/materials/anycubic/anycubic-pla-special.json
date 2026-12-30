@@ -1,0 +1,113 @@
+{
+  "brand_id": "anycubic",
+  "external_ids": {
+    "ofd_path": "anycubic/PLA/pla_special",
+    "ofd_uuid": "53cd09ee-cb6c-40b6-a0b5-85c0b33d1a3e"
+  },
+  "id": "anycubic-pla-special",
+  "material_class": "PLA",
+  "name": "PLA Special",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "53cd09ee-cb6c-40b6-a0b5-85c0b33d1a3e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/anycubic/PLA/pla_special"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0dd81730-b89f-49ec-8b44-6ea08838d421"
+      },
+      "hex": "#5B618F",
+      "id": "anycubic-pla-special-interstellar-violet",
+      "name": "Interstellar Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b791cd8-4ea2-48b4-8154-45751310491c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a19feb9b-2934-4936-ab65-9705202f6e33"
+      },
+      "hex": "#FFC196",
+      "id": "anycubic-pla-special-peach-pink",
+      "name": "Peach Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb848938-a1f8-40fa-8a0a-e09627517c84"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c09a29d-2ebb-4316-a423-a1bafefb5982"
+      },
+      "hex": "#89A84F",
+      "id": "anycubic-pla-special-spring-leaf",
+      "name": "Spring Leaf",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f1bdcc0-a40e-4925-bae4-fe9b6e5a94db"
+          },
+          "gtin": {
+            "spool": "6974662351135"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a549340c-935f-465e-b31e-0293e04deded"
+      },
+      "hex": "#009CBD",
+      "id": "anycubic-pla-special-tropical-turquoise",
+      "name": "Tropical Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c2b12fe-4d91-4f50-984c-cdeaf2e9571c"
+          },
+          "gtin": {
+            "spool": "6974662351128"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

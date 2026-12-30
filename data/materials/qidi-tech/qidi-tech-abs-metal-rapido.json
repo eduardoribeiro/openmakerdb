@@ -1,0 +1,107 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/ABS/metal_rapido",
+    "ofd_uuid": "ffd0f819-ec0a-42f8-afa0-ab02e07d5f8c",
+    "spoolmandb_id": "qidi-tech/metal-rapido/abs"
+  },
+  "id": "qidi-tech-abs-metal-rapido",
+  "material_class": "ABS",
+  "name": "ABS Metal Rapido",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ffd0f819-ec0a-42f8-afa0-ab02e07d5f8c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/ABS/metal_rapido"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/metal-rapido/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9f7bd6cb-1bf1-41d8-85c1-7064cbad916d",
+        "spoolmandb_id": "qidi-tech/metal-rapido/abs/champagne-gold"
+      },
+      "hex": "#C9C6A5",
+      "id": "qidi-tech-abs-metal-rapido-champagne-gold",
+      "name": "Champagne Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "839a04db-9301-4588-a3b4-19c1fdd5aba5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7a21bc0-264e-4f60-80c6-641dc6a5586a",
+        "spoolmandb_id": "qidi-tech/metal-rapido/abs/midnight-green"
+      },
+      "hex": "#40746D",
+      "id": "qidi-tech-abs-metal-rapido-midnight-green",
+      "name": "Midnight Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab2ad9cb-79ef-43fa-bc73-91572d207d17"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7dac7d16-700c-49a2-85c5-5b386e5dd140",
+        "spoolmandb_id": "qidi-tech/metal-rapido/abs/silver"
+      },
+      "hex": "#ADADAD",
+      "id": "qidi-tech-abs-metal-rapido-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ad4a5dd-e22f-4e3d-b76e-76d8edca7af5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

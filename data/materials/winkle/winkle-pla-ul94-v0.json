@@ -1,0 +1,98 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/PLA/ul94_v0",
+    "ofd_uuid": "859de317-9c41-40c9-8ce9-e5f07937ef00",
+    "spoolmandb_id": "winkle/ul94-v0/pla"
+  },
+  "id": "winkle-pla-ul94-v0",
+  "material_class": "PLA",
+  "name": "PLA UL94 V0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "859de317-9c41-40c9-8ce9-e5f07937ef00",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/PLA/ul94_v0"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "winkle/ul94-v0/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/winkle.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f1716d82-6bf7-4954-a33a-b71a9db15199",
+        "spoolmandb_id": "winkle/ul94-v0/pla/black"
+      },
+      "hex": "#3E413F",
+      "id": "winkle-pla-ul94-v0-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5051917-8084-4689-b6a3-3f3513cd3486"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d29aace-0de9-4c9e-a9b2-0afde1a67071",
+        "spoolmandb_id": "winkle/ul94-v0/pla/grey"
+      },
+      "hex": "#BDC8C8",
+      "id": "winkle-pla-ul94-v0-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16c96274-2fc4-4b35-a14e-611c038388a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f5c3319-2cad-40e8-bc90-8e4f2aa870b7",
+        "spoolmandb_id": "winkle/ul94-v0/pla/white"
+      },
+      "hex": "#F5F5F5",
+      "id": "winkle-pla-ul94-v0-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "942e182a-c93e-4aca-8e34-9d8f792c0de7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

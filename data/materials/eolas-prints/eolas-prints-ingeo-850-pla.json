@@ -1,0 +1,87 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/PLA/ingeo_850_pla",
+    "ofd_uuid": "a0228422-073c-459c-a129-a4d06bcf0149"
+  },
+  "id": "eolas-prints-ingeo-850-pla",
+  "material_class": "PLA",
+  "name": "Ingeo 850 PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a0228422-073c-459c-a129-a4d06bcf0149",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/PLA/ingeo_850_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "235d3d83-616b-443a-8a07-14368f45e3c2"
+      },
+      "hex": "#000000",
+      "id": "eolas-prints-ingeo-850-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "129e59e6-2c53-45c4-a263-9a564e2503d3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "772daf59-9cac-4164-be8f-ffe1da41605c"
+      },
+      "hex": "#9C9D9D",
+      "id": "eolas-prints-ingeo-850-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22e7b564-5cd5-4520-ac84-cba744721075"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5242e9e7-0c34-4f31-bc8b-615c5cd8309a"
+      },
+      "hex": "#F5F5F5",
+      "id": "eolas-prints-ingeo-850-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9d9b3d0-0088-44f1-9d0c-bc1788be24dd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

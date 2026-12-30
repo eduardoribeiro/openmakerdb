@@ -1,0 +1,54 @@
+{
+  "brand_id": "colorfabb",
+  "external_ids": {
+    "ofd_path": "colorfabb/PLA/silk_pla",
+    "ofd_uuid": "0206fe40-8d26-4802-918a-bf58944c43ee"
+  },
+  "id": "colorfabb-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0206fe40-8d26-4802-918a-bf58944c43ee",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/colorfabb/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 225
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cd068d84-6ffb-448f-9711-8e01d11abd5c"
+      },
+      "finish": "silk",
+      "hex": "#7D3C55",
+      "id": "colorfabb-silk-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9bd8d51-22ea-4c25-a4aa-7eabfd2ee9d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

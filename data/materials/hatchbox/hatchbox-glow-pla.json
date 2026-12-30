@@ -1,0 +1,102 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/PLA/glow_pla",
+    "ofd_uuid": "f56b66f4-1033-4499-a82e-3ab92a0b20c4"
+  },
+  "id": "hatchbox-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f56b66f4-1033-4499-a82e-3ab92a0b20c4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 180
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0bd146e4-a477-4a95-82b5-ba8429807700"
+      },
+      "glow": true,
+      "id": "hatchbox-glow-pla-blue",
+      "multi_color_hexes": [
+        "#0095FF",
+        "#99F1FF"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "419aa06c-0b14-485d-8baf-a6a3bd401011"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b2819060-b17f-4fc5-b586-a0f24dbe0ba6"
+      },
+      "glow": true,
+      "id": "hatchbox-glow-pla-filament",
+      "multi_color_hexes": [
+        "#F5F5F4",
+        "#089A45"
+      ],
+      "name": "Filament",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9eb4b048-9300-431a-82ad-b61059687965"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4532772-e574-4de9-bb59-1cb25a1fbf77"
+      },
+      "hex": "#97D3C4",
+      "id": "hatchbox-glow-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfb79035-a969-4f8f-8830-d906bdf09a6d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/TPU/tpu_80a",
+    "ofd_uuid": "1be38bc6-f9f3-432a-9012-f32ef9137e38"
+  },
+  "id": "novtau-tpu-80a",
+  "material_class": "TPU",
+  "name": "TPU 80A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1be38bc6-f9f3-432a-9012-f32ef9137e38",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/TPU/tpu_80a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5434b636-175b-4cce-830a-1e01a7aaea84"
+      },
+      "hex": "#2C2C2C",
+      "id": "novtau-tpu-80a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6ba3eb3-7ab9-4a2a-ae66-c3150f7c13e5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef52dc62-af7d-41dc-9566-8eeed13b15d1"
+      },
+      "hex": "#F67D3E",
+      "id": "novtau-tpu-80a-orange-red",
+      "name": "Orange Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27140192-31e3-4152-856f-3cc24d1088a7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f31740f5-2c5a-4096-acaa-f86f8a9f7fbd"
+      },
+      "hex": "#0F5BE8",
+      "id": "novtau-tpu-80a-translucent-blue",
+      "name": "Translucent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab1cae47-1ce5-4b78-8887-8d7ccf76e025"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83c31a3e-3200-47b7-98ad-46b23870c588"
+      },
+      "hex": "#F0EFEC",
+      "id": "novtau-tpu-80a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20bc9e64-a76f-43b4-b2a0-37d116d4299e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

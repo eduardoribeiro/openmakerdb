@@ -1,0 +1,70 @@
+{
+  "brand_id": "coex-3d",
+  "external_ids": {
+    "ofd_path": "coex_3d/TPU/hytrel_3d4000fl_tpu",
+    "ofd_uuid": "226f662d-5352-4fd8-a7bc-b35ff034b1f6"
+  },
+  "id": "coex-3d-hytrel-3d4000fl-tpu",
+  "material_class": "TPU",
+  "name": "Hytrel 3D4000FL TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "226f662d-5352-4fd8-a7bc-b35ff034b1f6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/coex_3d/TPU/hytrel_3d4000fl_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "41e73a44-0c63-404d-ae28-66526e232b90"
+      },
+      "hex": "#000000",
+      "id": "coex-3d-hytrel-3d4000fl-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94bbc4ae-e21e-4069-afe5-f4d7e8058646"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2244fe4b-2cc1-44bb-a0ec-487c297a4eb3"
+      },
+      "hex": "#DFDFD3",
+      "id": "coex-3d-hytrel-3d4000fl-tpu-nc010-40d",
+      "name": "NC010 40D",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16e246cb-7afe-4c16-ba3e-02f9ad123e49"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ABS/reform_rtitan_abs",
+    "ofd_uuid": "71cb5214-37bb-40b0-bec6-c0c6369350ac"
+  },
+  "id": "formfutura-reform-rtitan-abs",
+  "material_class": "ABS",
+  "name": "ReForm - rTitan",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "71cb5214-37bb-40b0-bec6-c0c6369350ac",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ABS/reform_rtitan_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 80
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 705,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "324f8c09-488d-4d6b-8a73-9a7863a5467a"
+      },
+      "hex": "#3F4647",
+      "id": "formfutura-reform-rtitan-abs-anthracite-grey",
+      "name": "Anthracite Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7249a287-2f01-42a9-9f7f-35fa6f0fe0b9"
+          },
+          "gtin": {
+            "spool": "8720629060897"
+          },
+          "net_weight_g": 250,
+          "sku": "RTIT-175ATGY-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0b9078f6-e0d5-4001-9c60-55d23c816ebd"
+          },
+          "gtin": {
+            "spool": "8720629060903"
+          },
+          "net_weight_g": 250,
+          "sku": "RTIT-285ATGY-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27d818c7-d23a-4367-bcea-a7fe1eee8d94"
+          },
+          "gtin": {
+            "spool": "8720629060910"
+          },
+          "net_weight_g": 1000,
+          "sku": "RTIT-175ATGY-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b24ee463-e521-4d5e-a1ba-7bfdf7f75ac2"
+          },
+          "gtin": {
+            "spool": "8720629060927"
+          },
+          "net_weight_g": 1000,
+          "sku": "RTIT-285ATGY-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "931e062d-32dc-48fb-be00-2591203581db"
+          },
+          "gtin": {
+            "spool": "8720629060934"
+          },
+          "net_weight_g": 2300,
+          "sku": "RTIT-175ATGY-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49e33ee0-bf1f-400a-918d-71e74f2a9f9a"
+          },
+          "gtin": {
+            "spool": "8720629060972"
+          },
+          "net_weight_g": 3500,
+          "sku": "RTIT-175ATGY-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d611c637-835b-4cdb-a676-7720a4a5bb80"
+          },
+          "gtin": {
+            "spool": "8720629060996"
+          },
+          "net_weight_g": 4500,
+          "sku": "RTIT-175ATGY-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "23d6a9bb-c618-404f-a491-db37587d8ec5"
+          },
+          "gtin": {
+            "spool": "8720629061023"
+          },
+          "net_weight_g": 4500,
+          "sku": "RTIT-285ATGY-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4054837f-ce6d-45a6-a514-ab65838d2b21"
+      },
+      "hex": "#000000",
+      "id": "formfutura-reform-rtitan-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aef107e9-45fa-43ef-a6f8-e9fb69219eba"
+          },
+          "gtin": {
+            "spool": "8718924478622"
+          },
+          "net_weight_g": 1000,
+          "sku": "RTIT-175BLCK-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7cfc8cf2-dea7-4355-9d62-3594f2baf8c5"
+          },
+          "gtin": {
+            "spool": "8720574290899"
+          },
+          "net_weight_g": 2300,
+          "sku": "RTIT-175BLCK-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f261ca6-6931-4061-9834-da33cf128416"
+          },
+          "gtin": {
+            "spool": "8720574297409"
+          },
+          "net_weight_g": 3500,
+          "sku": "RTIT-175BLCK-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab52e8e4-b6e7-425a-9ef8-cf35f7ebedb8"
+          },
+          "gtin": {
+            "spool": "8720574290905"
+          },
+          "net_weight_g": 4500,
+          "sku": "RTIT-175BLCK-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b6fabfaf-e326-41a0-a045-f1f01c992652"
+          },
+          "gtin": {
+            "spool": "8720574290936"
+          },
+          "net_weight_g": 4500,
+          "sku": "RTIT-285BLCK-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc860886-10a7-49bf-876f-78793e4654f6"
+      },
+      "hex": "#F5F5F4",
+      "id": "formfutura-reform-rtitan-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b455853c-4d61-401e-bd0a-9eaafca5082e"
+          },
+          "gtin": {
+            "spool": "8720574293913"
+          },
+          "net_weight_g": 250,
+          "sku": "RTIT-285WHTE-00250",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "505e36d9-40a7-49e4-a314-0e18911e5596"
+          },
+          "gtin": {
+            "spool": "8718924470503"
+          },
+          "net_weight_g": 1000,
+          "sku": "RTIT-175WHTE-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e6bd0de4-722d-4647-a1b5-856d62e92ecc"
+          },
+          "gtin": {
+            "spool": "8718924470510"
+          },
+          "net_weight_g": 1000,
+          "sku": "RTIT-285WHTE-01000",
+          "spool_type": "cardboard",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1bb3b1ae-8c15-4b4c-9c68-a09ed947e4b6"
+          },
+          "gtin": {
+            "spool": "8720574290950"
+          },
+          "net_weight_g": 2300,
+          "sku": "RTIT-175WHTE-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18af4979-18da-4d5b-9ebb-c158094d33aa"
+          },
+          "gtin": {
+            "spool": "8720574297416"
+          },
+          "net_weight_g": 3500,
+          "sku": "RTIT-175WHTE-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "89649e2c-a5a3-411f-a289-df62d78b5e35"
+          },
+          "gtin": {
+            "spool": "8720574297591"
+          },
+          "net_weight_g": 3500,
+          "sku": "RTIT-285WHTE-03500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 705
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f841df9e-4e87-4767-a8a9-ae2a8021521d"
+          },
+          "gtin": {
+            "spool": "8720574290967"
+          },
+          "net_weight_g": 4500,
+          "sku": "RTIT-175WHTE-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "76670812-9508-4577-b9d3-e60e0386ce5c"
+          },
+          "gtin": {
+            "spool": "8720574290998"
+          },
+          "net_weight_g": 4500,
+          "sku": "RTIT-285WHTE-04500",
+          "spool_type": "cardboard",
+          "tare_weight_g": 785
+        }
+      ]
+    }
+  ]
+}

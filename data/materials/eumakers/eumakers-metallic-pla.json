@@ -1,0 +1,104 @@
+{
+  "brand_id": "eumakers",
+  "external_ids": {
+    "ofd_path": "eumakers/PLA/metallic_pla",
+    "ofd_uuid": "07c7a5d2-321f-4334-ba0a-fb0caa7cab75"
+  },
+  "id": "eumakers-metallic-pla",
+  "material_class": "PLA",
+  "name": "Metallic PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "07c7a5d2-321f-4334-ba0a-fb0caa7cab75",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eumakers/PLA/metallic_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "836ca4ee-154d-456e-885e-b2d801110aab"
+      },
+      "hex": "#3375A7",
+      "id": "eumakers-metallic-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "574eef4d-6a59-419d-b1fc-5801d34a64ba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e416d0d1-5b8e-4612-b2f1-df86db98d54f"
+      },
+      "hex": "#DC857A",
+      "id": "eumakers-metallic-pla-dark-antique-pink",
+      "name": "Dark Antique Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35a83b83-f371-4c45-bfe4-2cf4f3b19b7c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d1e5392-6309-402d-af97-ee0b126327f9"
+      },
+      "hex": "#79A191",
+      "id": "eumakers-metallic-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8469951-bde4-4318-971a-3e69b267c3a2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cf184a3b-7267-4852-a98b-29f058c383ef"
+      },
+      "hex": "#FFFFBC",
+      "id": "eumakers-metallic-pla-sand-yellow",
+      "name": "Sand Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcd82035-b5a4-4f09-9417-6c2b000f6b63"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

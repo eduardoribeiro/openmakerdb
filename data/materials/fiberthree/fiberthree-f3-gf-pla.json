@@ -1,0 +1,54 @@
+{
+  "brand_id": "fiberthree",
+  "discontinued": true,
+  "external_ids": {
+    "ofd_path": "fiberthree/PLA/f3_gf",
+    "ofd_uuid": "391a3d46-15a0-4d36-ae16-5344b10293b4"
+  },
+  "id": "fiberthree-f3-gf-pla",
+  "material_class": "PLA",
+  "name": "F3 GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "391a3d46-15a0-4d36-ae16-5344b10293b4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberthree/PLA/f3_gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 60
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "486785b8-1954-45dd-beea-7fcb569f3122"
+      },
+      "hex": "#000000",
+      "id": "fiberthree-f3-gf-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f905f1f2-9d33-434d-8885-5c25c89e89fc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

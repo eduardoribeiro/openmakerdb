@@ -1,0 +1,529 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/PLA/pla",
+    "ofd_uuid": "27c5cabd-69e0-4bca-89c4-ecbca4bbb153"
+  },
+  "id": "smartprint-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "27c5cabd-69e0-4bca-89c4-ecbca4bbb153",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "544004b8-d633-4774-96c6-f29b85bcc46c"
+      },
+      "hex": "#00F900",
+      "id": "smartprint-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88595815-ee8e-4091-bcec-84130b695478"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e82e94b3-19e9-4f36-88e9-6ed61b562c97"
+      },
+      "hex": "#000000",
+      "id": "smartprint-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b23df773-a980-48ec-aff0-ca43e012ad00"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de288f3a-8194-4711-8fef-e98fa4091522"
+      },
+      "hex": "#3A88FE",
+      "id": "smartprint-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7b61797-53d8-4c9f-8507-1acd4db08d0a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "323aa7e6-267c-4c3b-b9a4-44d6125b60fd"
+      },
+      "hex": "#AA7942",
+      "id": "smartprint-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02d64603-011f-403b-8acd-b004ddecaeb1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "48b991c7-feb1-470e-b56c-a6f89a8be5cf"
+      },
+      "hex": "#831100",
+      "id": "smartprint-pla-chocolate",
+      "name": "Chocolate",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72bb1baf-9b5e-4fb7-9940-c8e4cca0ed42"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cabb830b-288c-4d0c-9be9-839337fb95d9"
+      },
+      "hex": "#7F1734",
+      "id": "smartprint-pla-claret",
+      "name": "Claret",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f822ba96-ee00-4ad0-acf3-2097df16687d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23407f43-42e0-410b-9d3e-d2d8e2169ed1"
+      },
+      "hex": "#00FDFF",
+      "id": "smartprint-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c19b4ead-5b61-4b2c-85b0-514e70ee4262"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc087574-03b7-4474-ac6c-bac392763653"
+      },
+      "id": "smartprint-pla-gradient",
+      "multi_color_hexes": [
+        "#00C7FC",
+        "#96D35F",
+        "#FFFC41",
+        "#FFAA00"
+      ],
+      "name": "Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4c31245-6ac3-4cde-94bf-83f91284924e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1bc185a-6e11-4fb3-ae57-1214ddbec77e"
+      },
+      "hex": "#B1DD8C",
+      "id": "smartprint-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ec9f75a-7993-4f63-9d4b-5fe0d73e8960"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "93d87da0-517b-4896-83ac-80c1115fd7ca"
+      },
+      "hex": "#AAAAAA",
+      "id": "smartprint-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da8a30d9-8d8b-4ea2-9a4b-b3537c057139"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3713fadb-1d29-43f7-ab9c-3aa3b1498838"
+      },
+      "hex": "#669C35",
+      "id": "smartprint-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b2c06c4-2e5e-4846-8a65-94228f52a8d7"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4cbb253e-34b9-4b46-9b61-872ce767e7d0"
+      },
+      "hex": "#AA7942",
+      "id": "smartprint-pla-light-brown",
+      "name": "Light brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d600e63-89d3-43ac-b740-b49094ab9438"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d56d8eb-cd44-4264-98f3-b180dfdd5364"
+      },
+      "hex": "#FF40FF",
+      "id": "smartprint-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17b39ce7-b5b2-4a32-9bb0-c8960e049123"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9f66655-15bb-46b8-a2d7-557983dbda3e"
+      },
+      "hex": "#000080",
+      "id": "smartprint-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b0faf8f-4a0c-4e0b-9966-efc77f46bc38"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e7ce377-e6ce-467d-905f-d0bc9911191a"
+      },
+      "hex": "#F9D3E0",
+      "id": "smartprint-pla-new-pink",
+      "name": "New Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0986e1bc-6f26-4e85-afb6-ae5492972c4e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "114ad65b-8a54-45b8-be54-2ade3db8ada2"
+      },
+      "hex": "#6F7608",
+      "id": "smartprint-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4735d81-b9b9-4349-93cb-7ead9e2bcb9e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de6bccff-e70a-44fc-9a62-33f0d5ba9a92"
+      },
+      "hex": "#FFB43F",
+      "id": "smartprint-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0929ef5-64d9-41e6-8b2e-b13fe126444d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64d44e79-ef5e-47ae-abd2-ce9c76e62226"
+      },
+      "hex": "#AEC6E8",
+      "id": "smartprint-pla-pastel-blue",
+      "name": "Pastel blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b8b83db-902f-43ab-9953-38374522dce2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f290e3f9-47d4-497b-8414-ab53dc2769be"
+      },
+      "hex": "#8E4585",
+      "id": "smartprint-pla-plum",
+      "name": "Plum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84759d11-76ca-4b7e-b216-17a0076b3b0d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec0829a7-d692-46c3-add5-e13c9e133a6e"
+      },
+      "hex": "#9929BD",
+      "id": "smartprint-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fdcddb5-440d-49a6-a7b3-539dcfc94aa9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc98b7d8-8bc7-482f-bd8c-5b33a8c4a242"
+      },
+      "hex": "#C72C48",
+      "id": "smartprint-pla-raspberry",
+      "name": "Raspberry",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a258088-b455-47bd-b1d7-0070ebcd5387"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70463f4a-5b7d-4b0a-8410-8762fbf4cb52"
+      },
+      "hex": "#FF2600",
+      "id": "smartprint-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "020e7354-f0c2-41c3-b8af-17a0a777512a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9e05146-bb04-4421-b1ce-e12b60d57100"
+      },
+      "hex": "#C0C0C0",
+      "id": "smartprint-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2cf6c899-e7e8-4427-8293-f472f80c4421"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ffe1753d-cdc5-4cfc-a275-b5d51e8f37f2"
+      },
+      "hex": "#F2C9AC",
+      "id": "smartprint-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cccd1bd9-2501-4c8c-8f65-139de5f326f1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86fac61a-8a07-47c6-99d7-49e1db67755e"
+      },
+      "hex": "#FFFFFF",
+      "id": "smartprint-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d7a8d70-a32b-4e16-abf3-19c97a2cc43c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a87a8382-86d6-42c3-bb51-90071246a176"
+      },
+      "hex": "#FFFFFF",
+      "id": "smartprint-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7f147a8-8e6b-4f75-8839-8c4e6e69095d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0bb7cb9d-a254-4199-936b-7a085737d614"
+      },
+      "hex": "#F5EC00",
+      "id": "smartprint-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4da476c-a817-4a3e-b29c-7e4a75eb57a6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

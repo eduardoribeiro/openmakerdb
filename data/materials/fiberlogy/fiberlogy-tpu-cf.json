@@ -1,0 +1,53 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/TPU/cf_tpu",
+    "ofd_uuid": "442bdb2b-f647-4062-b633-20bf2e4a9b95"
+  },
+  "id": "fiberlogy-tpu-cf",
+  "material_class": "TPU",
+  "name": "TPU CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "442bdb2b-f647-4062-b633-20bf2e4a9b95",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/TPU/cf_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "175dcfae-f90f-4d7d-a7b4-68a49329f419"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-tpu-cf-fiberflex-cf-black",
+      "name": "FiberFlex CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1477bfb7-1700-4bdf-bfc5-5d0e55565005"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

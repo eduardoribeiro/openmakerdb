@@ -1,0 +1,72 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/TPU/flexible_95a_matte_tpu",
+    "ofd_uuid": "f3644437-4dd3-4d17-a40e-ef1901519b61"
+  },
+  "id": "sainsmart-flexible-95a-matte-tpu",
+  "material_class": "TPU",
+  "name": "Flexible 95A Matte TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f3644437-4dd3-4d17-a40e-ef1901519b61",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/TPU/flexible_95a_matte_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f8c836e1-49e7-4cd4-8c1c-e9c50e5a3632"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "sainsmart-flexible-95a-matte-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8f1be82-4976-4d92-8abf-cfdb4054198f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fc5b6067-5e09-4422-aa46-b3ff84488d51"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "sainsmart-flexible-95a-matte-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98ec049a-c7dc-4529-953a-78d988212dfe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

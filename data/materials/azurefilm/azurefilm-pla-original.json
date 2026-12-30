@@ -1,0 +1,98 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/PLA/pla_original",
+    "ofd_uuid": "466ff18e-74ea-4c44-9c89-c66f95345da5"
+  },
+  "id": "azurefilm-pla-original",
+  "material_class": "PLA",
+  "name": "PLA Original",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "466ff18e-74ea-4c44-9c89-c66f95345da5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/PLA/pla_original"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "chamber_temp_c": {
+      "max": 36,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cd4547ec-e92c-4065-8485-121513a60a16"
+      },
+      "hex": "#9FD2F6",
+      "id": "azurefilm-pla-original-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3811131-5a7c-46d2-b775-2ae8dc4ec58c"
+          },
+          "gtin": {
+            "refill": "3830063544862"
+          },
+          "net_weight_g": 1000,
+          "sku": "FPR171-5010",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4cca0c98-d380-4593-8866-96123f1a7303"
+      },
+      "hex": "#E4FE00",
+      "id": "azurefilm-pla-original-neon-lime",
+      "name": "Neon Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac00b66a-f18f-4d27-991f-aec89f161709"
+          },
+          "gtin": {
+            "spool": "3830063543636"
+          },
+          "net_weight_g": 1000,
+          "sku": "FP171-1028",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

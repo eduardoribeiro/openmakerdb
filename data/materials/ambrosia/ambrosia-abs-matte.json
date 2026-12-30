@@ -1,0 +1,181 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/ABS/matte",
+    "ofd_uuid": "a1189c69-af03-41c6-b38f-eabf61a6abbb",
+    "spoolmandb_id": "ambrosia/matte/abs"
+  },
+  "id": "ambrosia-abs-matte",
+  "material_class": "ABS",
+  "name": "ABS Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a1189c69-af03-41c6-b38f-eabf61a6abbb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/ABS/matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/matte/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 75
+    },
+    "density_g_cm3": 1.03,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "09b5397b-e187-4ec6-baab-ffc00eeda745",
+        "spoolmandb_id": "ambrosia/matte/abs/black"
+      },
+      "finish": "matte",
+      "hex": "#25282A",
+      "id": "ambrosia-abs-matte-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39ad5600-46b2-4ab4-b957-069ef5f43f68"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89793357-e013-4cdb-b737-12ce73d52978",
+        "spoolmandb_id": "ambrosia/matte/abs/british-racing-green"
+      },
+      "finish": "matte",
+      "hex": "#2D6467",
+      "id": "ambrosia-abs-matte-british-racing-green",
+      "name": "British Racing Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a524a00-33f0-42b7-924f-0405b625b08a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06045d5e-b1c6-4a56-9fd0-468c132b164d",
+        "spoolmandb_id": "ambrosia/matte/abs/galactic-black"
+      },
+      "finish": "matte",
+      "hex": "#454546",
+      "id": "ambrosia-abs-matte-galactic-black",
+      "name": "Galactic Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "379ee4ca-91e1-4402-aa94-d7f647ff38a4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1e93137-142d-4782-afa9-3d14afa8e01e",
+        "spoolmandb_id": "ambrosia/matte/abs/grey-abyss"
+      },
+      "finish": "matte",
+      "hex": "#4B4747",
+      "id": "ambrosia-abs-matte-grey-abyss",
+      "name": "Grey Abyss",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26f5211a-60f9-4e35-9fd4-b4672b78d58d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06b51007-6e9d-4849-990a-52f20e3eba8c",
+        "spoolmandb_id": "ambrosia/matte/abs/hot-pink"
+      },
+      "finish": "matte",
+      "hex": "#FA008A",
+      "id": "ambrosia-abs-matte-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af48382d-1d63-4926-a6c4-b9a0802c67c4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5637d28-aa04-4808-85c0-5316eca1fc26",
+        "spoolmandb_id": "ambrosia/matte/abs/voron-red"
+      },
+      "finish": "matte",
+      "hex": "#A12336",
+      "id": "ambrosia-abs-matte-voron-red",
+      "name": "Voron Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c70bdaf0-b14a-4a31-b60d-91f4ade8ef0a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

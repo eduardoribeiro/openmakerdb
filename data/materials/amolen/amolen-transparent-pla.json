@@ -1,0 +1,127 @@
+{
+  "brand_id": "amolen",
+  "external_ids": {
+    "ofd_path": "amolen/PLA/transparent_pla",
+    "ofd_uuid": "073656e8-aa3e-451f-80b9-ec6f81eb3d8a"
+  },
+  "id": "amolen-transparent-pla",
+  "material_class": "PLA",
+  "name": "Transparent PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "073656e8-aa3e-451f-80b9-ec6f81eb3d8a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/amolen/PLA/transparent_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0d6e1a74-5ed4-41e6-8b9a-fec536bf129f"
+      },
+      "id": "amolen-transparent-pla-blue-green",
+      "multi_color_hexes": [
+        "#5AEB90",
+        "#5FEFF9"
+      ],
+      "name": "Blue Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07e323a8-df46-4162-9ea2-016b1ad4e157"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc7cecd5-8fe0-453a-843c-60077ad89efe"
+      },
+      "id": "amolen-transparent-pla-blue-purple",
+      "multi_color_hexes": [
+        "#AE00FF",
+        "#0353BA"
+      ],
+      "name": "Blue Purple",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf94504e-f63f-4584-bfa0-c9357fc691de"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af7d282c-c8e5-4e61-a3f8-c3896a810429"
+      },
+      "id": "amolen-transparent-pla-blue-white",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#1ADAFB"
+      ],
+      "name": "Blue White",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bde7b4f4-612f-47a7-b16b-4e6d8889815e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a021efac-3020-4dd9-a7db-1ffd16c6158f"
+      },
+      "id": "amolen-transparent-pla-yellow-green-red",
+      "multi_color_hexes": [
+        "#00A594",
+        "#00CC00",
+        "#ED2602",
+        "#FFBF00",
+        "#611A1F"
+      ],
+      "name": "Yellow Green Red",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9977c3b-2522-4d60-a258-49d4bec99671"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

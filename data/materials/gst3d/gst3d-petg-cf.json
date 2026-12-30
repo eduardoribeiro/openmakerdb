@@ -1,0 +1,59 @@
+{
+  "brand_id": "gst3d",
+  "external_ids": {
+    "ofd_path": "gst3d/PETG/petg_cf",
+    "ofd_uuid": "806cc811-1ef3-4434-b0ad-714b297bccc7"
+  },
+  "id": "gst3d-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "806cc811-1ef3-4434-b0ad-714b297bccc7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gst3d/PETG/petg_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "67ea89b6-47de-4782-9dd9-dc889fbfa23e"
+      },
+      "hex": "#010406",
+      "id": "gst3d-petg-cf-carbon-fiber",
+      "name": "Carbon fiber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4bc1664-8651-4547-b899-9fe87c7b14ee"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c9c83d3-6bab-4814-b0e6-ef0f63b425c6"
+          },
+          "net_weight_g": 3500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8974b72-b35d-4086-b612-8089e15f8155"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

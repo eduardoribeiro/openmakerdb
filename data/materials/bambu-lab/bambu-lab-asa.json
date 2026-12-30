@@ -1,0 +1,222 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/ASA/asa",
+    "ofd_uuid": "e3e4334e-4303-4924-9118-72b07e27ed48",
+    "spoolmandb_id": "bambu-lab/asa/asa"
+  },
+  "id": "bambu-lab-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e3e4334e-4303-4924-9118-72b07e27ed48",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "chamber_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8b92fc98-422b-421a-9d8e-f18b3372f4cd"
+      },
+      "hex": "#F0EBE5",
+      "id": "bambu-lab-asa-aero-white-2",
+      "name": "Aero White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98765e69-552a-49af-843a-28da2eb0312d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "723f3e66-7d24-491d-b7bf-9d04181cebec",
+        "spoolmandb_id": "bambu-lab/asa/asa/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c74cbcd-9d43-4feb-ad62-07d1a939653f"
+          },
+          "gtin": {
+            "spool": "6975337032915"
+          },
+          "net_weight_g": 1000,
+          "sku": "45101",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1309dcc2-c277-4dde-8e38-de311dc08309",
+        "spoolmandb_id": "bambu-lab/asa/asa/blue"
+      },
+      "hex": "#2140B4",
+      "id": "bambu-lab-asa-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6012d5b-d538-4194-b060-9310be3d89bc"
+          },
+          "net_weight_g": 1000,
+          "sku": "45600",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1019286-405e-405c-9713-97fa0157a4af",
+        "spoolmandb_id": "bambu-lab/asa/asa/gray"
+      },
+      "hex": "#8A949E",
+      "id": "bambu-lab-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed2f56dc-a940-4b86-a89f-310572db2ba7"
+          },
+          "gtin": {
+            "spool": "6975337032939"
+          },
+          "net_weight_g": 1000,
+          "sku": "45102",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "449a16fd-764f-40c1-844c-5c538358263c",
+        "spoolmandb_id": "bambu-lab/asa/asa/green"
+      },
+      "hex": "#00A6A0",
+      "id": "bambu-lab-asa-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79831b2f-36eb-40b8-8057-b9d1b8c0169d"
+          },
+          "gtin": {
+            "spool": "6975337032953"
+          },
+          "net_weight_g": 1000,
+          "sku": "45500",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db070595-5b69-4810-9e41-d34d1b53c09b",
+        "spoolmandb_id": "bambu-lab/asa/asa/red"
+      },
+      "hex": "#E02928",
+      "id": "bambu-lab-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d15114ad-be7e-4201-b255-dd1caf13612d"
+          },
+          "net_weight_g": 1000,
+          "sku": "45200",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "268916a4-9873-47ed-9efd-46e7366e4b08",
+        "spoolmandb_id": "bambu-lab/asa/asa/white"
+      },
+      "hex": "#FFFAF2",
+      "id": "bambu-lab-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d204f04-0d50-4893-b805-d3790370a5b8"
+          },
+          "gtin": {
+            "spool": "6975337032922"
+          },
+          "net_weight_g": 1000,
+          "sku": "45100",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/asa/asa/white-aero"
+      },
+      "hex": "#F5F1DD",
+      "id": "bambu-lab-asa-white-aero",
+      "name": "White Aero",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

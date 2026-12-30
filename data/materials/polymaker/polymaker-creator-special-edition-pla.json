@@ -1,0 +1,94 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PLA/creator_special_edition_pla",
+    "ofd_uuid": "301064a6-730c-4945-9bb0-2bf619436fd2"
+  },
+  "id": "polymaker-creator-special-edition-pla",
+  "material_class": "PLA",
+  "name": "Creator Special Edition PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "301064a6-730c-4945-9bb0-2bf619436fd2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PLA/creator_special_edition_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "80d5d3a1-5b92-4b56-aa9a-ecb6bb787b65"
+      },
+      "hex": "#C3C199",
+      "id": "polymaker-creator-special-edition-pla-3d-print-general",
+      "name": "3D Print General",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b3eff82-d554-48b0-b204-7ffa286eb19e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bed2719c-1039-4a3c-8876-9ecbf895bb1c"
+      },
+      "hex": "#EC0000",
+      "id": "polymaker-creator-special-edition-pla-hedgehog-makes-galaxy-red",
+      "name": "Hedgehog Makes Galaxy Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ed3d86e-3cd6-4eab-ae2f-ab62468a73e9"
+          },
+          "gtin": {
+            "spool": "6938936716204"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA02106",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0e2509d-2e64-4a65-87bc-b8a5b153278b"
+      },
+      "hex": "#434D43",
+      "id": "polymaker-creator-special-edition-pla-the-lm-show",
+      "name": "The Lm Show",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac59ba26-4cb4-4441-bffe-be673f149ea2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

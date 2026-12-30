@@ -1,0 +1,560 @@
+{
+  "brand_id": "siddament",
+  "discontinued": true,
+  "external_ids": {
+    "ofd_path": "siddament/ABS/abs",
+    "ofd_uuid": "8de6f4b1-024e-457d-bdf5-a8b25dc2425c",
+    "spoolmandb_id": "siddament/abs/abs"
+  },
+  "id": "siddament-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8de6f4b1-024e-457d-bdf5-a8b25dc2425c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "siddament/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/siddament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 160,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/arctic-teal"
+      },
+      "hex": "#5D928A",
+      "id": "siddament-abs-arctic-teal",
+      "name": "Arctic Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/army-blue"
+      },
+      "hex": "#062B4D",
+      "id": "siddament-abs-army-blue",
+      "name": "Army Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/army-green"
+      },
+      "hex": "#515234",
+      "id": "siddament-abs-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/ash-grey"
+      },
+      "hex": "#454343",
+      "id": "siddament-abs-ash-grey",
+      "name": "Ash Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "af33b735-6844-43af-8c83-0df0c48c99c1",
+        "spoolmandb_id": "siddament/abs/abs/black"
+      },
+      "hex": "#0E0E10",
+      "id": "siddament-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f4a69bfa-a447-44c8-8e25-42623a8bc933"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.029",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "2d99e2ac-3eda-43eb-8b83-c70ecaf5a7dc",
+        "spoolmandb_id": "siddament/abs/abs/blue"
+      },
+      "hex": "#00387B",
+      "id": "siddament-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "73b81298-a339-4385-b40c-c4251f56ad04"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.035",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/earth-brown"
+      },
+      "hex": "#623E2A",
+      "id": "siddament-abs-earth-brown",
+      "name": "Earth Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/fossil-grey"
+      },
+      "hex": "#6F727E",
+      "id": "siddament-abs-fossil-grey",
+      "name": "Fossil Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "2794a67f-cc76-490e-8419-0462d8547fe9",
+        "spoolmandb_id": "siddament/abs/abs/green"
+      },
+      "hex": "#61993B",
+      "id": "siddament-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "7030ccec-2bc3-48d9-8f89-3b3cfa7db29b"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.037",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "aa41818f-d88d-4b33-a60d-50db074f63c3"
+      },
+      "hex": "#C5C7C4",
+      "id": "siddament-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "faa7cc19-2599-4695-b005-d102af4f9861"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.031",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/lava-red"
+      },
+      "hex": "#DE1619",
+      "id": "siddament-abs-lava-red",
+      "name": "Lava Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/lime-green"
+      },
+      "hex": "#D0E740",
+      "id": "siddament-abs-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/mint-green"
+      },
+      "hex": "#BEC9A5",
+      "id": "siddament-abs-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/muted-blue"
+      },
+      "hex": "#4E6A84",
+      "id": "siddament-abs-muted-blue",
+      "name": "Muted Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/muted-purple"
+      },
+      "hex": "#7C5577",
+      "id": "siddament-abs-muted-purple",
+      "name": "Muted Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/muted-white"
+      },
+      "hex": "#AFA198",
+      "id": "siddament-abs-muted-white",
+      "name": "Muted White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/orange"
+      },
+      "hex": "#FF4D06",
+      "id": "siddament-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/pastel-peanut"
+      },
+      "hex": "#C29572",
+      "id": "siddament-abs-pastel-peanut",
+      "name": "Pastel Peanut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/pastel-watermelon"
+      },
+      "hex": "#E93A3F",
+      "id": "siddament-abs-pastel-watermelon",
+      "name": "Pastel Watermelon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "6fadde05-97f9-41f4-859b-41c346fa4268",
+        "spoolmandb_id": "siddament/abs/abs/pink"
+      },
+      "hex": "#D99CA4",
+      "id": "siddament-abs-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "069221b8-6f09-43ee-b9c5-898ed938e9c7"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.070",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "d760a1e5-4110-4849-a306-873f7cb3b6b4",
+        "spoolmandb_id": "siddament/abs/abs/purple"
+      },
+      "hex": "#694482",
+      "id": "siddament-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c64c997c-2e5a-4006-8aac-ddce17b509d4"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.036",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/red"
+      },
+      "hex": "#CF0000",
+      "id": "siddament-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/sakura-pink"
+      },
+      "hex": "#E0A8BB",
+      "id": "siddament-abs-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/savannah-yellow"
+      },
+      "hex": "#F0BE02",
+      "id": "siddament-abs-savannah-yellow",
+      "name": "Savannah Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/silver"
+      },
+      "hex": "#A7A7A7",
+      "id": "siddament-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/abs/abs/sunrise-orange"
+      },
+      "hex": "#F78E0E",
+      "id": "siddament-abs-sunrise-orange",
+      "name": "Sunrise Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "cfd6426a-934b-494e-ad5d-b2994c8e3ece",
+        "spoolmandb_id": "siddament/abs/abs/white"
+      },
+      "hex": "#F1F0EA",
+      "id": "siddament-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "77249cb1-ec6f-46c4-9115-31d2b8e4b729"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.030",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "2a2fc680-adba-401a-b543-accb03786c9b",
+        "spoolmandb_id": "siddament/abs/abs/yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "siddament-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "13465f6c-c8bc-4587-8fea-9688a40338b9"
+          },
+          "net_weight_g": 1000,
+          "sku": "3.034",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

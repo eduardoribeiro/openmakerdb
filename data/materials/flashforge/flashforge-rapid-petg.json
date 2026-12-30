@@ -1,0 +1,147 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PETG/rapid_petg",
+    "ofd_uuid": "bcbfcca9-8f36-4aab-bd23-1f9e5f4e6b68"
+  },
+  "id": "flashforge-rapid-petg",
+  "material_class": "PETG",
+  "name": "Rapid PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bcbfcca9-8f36-4aab-bd23-1f9e5f4e6b68",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PETG/rapid_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e5187502-0123-4dad-a103-df3ff5f8cfe9"
+      },
+      "hex": "#000000",
+      "id": "flashforge-rapid-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec995d8c-36b7-4016-aebc-514827589ea3"
+          },
+          "gtin": {
+            "spool": "6937120318309"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85935a0c-e2f9-415d-8e2c-2767a88b0089"
+      },
+      "id": "flashforge-rapid-petg-burnt-titanium",
+      "multi_color_hexes": [
+        "#663D7E",
+        "#0E304F"
+      ],
+      "name": "Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c1f2ce0-1753-4acd-a4fe-6f768dd14a82"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50785df5-5a36-4e54-ad4c-55fe0255f42a"
+      },
+      "hex": "#40719A",
+      "id": "flashforge-rapid-petg-metallic-blue",
+      "name": "Metallic Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac31b7c7-16ba-4610-bfb6-5d07341029d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f5438ce-b8d3-41ff-b82a-eed2457e93e3"
+      },
+      "hex": "#E3B145",
+      "id": "flashforge-rapid-petg-metallic-bright-gold",
+      "name": "Metallic Bright Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30a3281b-f437-4ce8-b319-a5743638dbde"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8c3063c-33e4-44b4-942d-01f7c047a69a"
+      },
+      "hex": "#F2EFE9",
+      "id": "flashforge-rapid-petg-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e4bacc9-f4a9-4e5f-8494-1e3271856fb4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77132a9d-b36c-47b2-94ea-16bda05946e8"
+      },
+      "hex": "#FFFFFF",
+      "id": "flashforge-rapid-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06f9ee87-3eca-4cb2-8bda-f33f9d1ff7fc"
+          },
+          "gtin": {
+            "spool": "6937120318316"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

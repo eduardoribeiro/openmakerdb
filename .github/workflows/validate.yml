@@ -9,8 +9,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: npm install
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
       - run: npm run build
       # Publish dist/v1 so apps (e.g. Stockroom) can fetch https://<owner>.github.io/openmakerdb/v1/index.json
       - if: github.event_name == 'push'

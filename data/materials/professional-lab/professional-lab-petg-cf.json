@@ -1,0 +1,137 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/PETG/petg_cf",
+    "ofd_uuid": "06370239-b498-49d4-aebe-857b9a5d47a2"
+  },
+  "id": "professional-lab-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "06370239-b498-49d4-aebe-857b9a5d47a2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/PETG/petg_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "chamber_temp_c": {
+      "max": 50,
+      "min": 35
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "902a909b-9e7c-42cd-9768-03411833d570"
+      },
+      "hex": "#000000",
+      "id": "professional-lab-petg-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a86adab-83dd-478e-bcce-ec75f198bc7e"
+          },
+          "gtin": {
+            "spool": "5903707923915"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P208-E1",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea8badd3-696e-4c57-a39a-3d01ef41c618"
+      },
+      "hex": "#323C5D",
+      "id": "professional-lab-petg-cf-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "541ebbfb-b0fb-4a25-afba-4f820737a13b"
+          },
+          "gtin": {
+            "spool": "5903707923922"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P209-E1",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "108b4b60-af12-4980-a2b7-73abaa5b1779"
+      },
+      "hex": "#538685",
+      "id": "professional-lab-petg-cf-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ec0bdb3-3a97-4fd3-918d-a2cd27642869"
+          },
+          "gtin": {
+            "spool": "5903707923953"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P212-E1",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e0e8dcd-4c5d-4199-a595-31c0cef1e622"
+      },
+      "hex": "#6F7074",
+      "id": "professional-lab-petg-cf-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfbd54ed-02b3-4c4b-b77a-fdf228c736e1"
+          },
+          "gtin": {
+            "spool": "5903707923946"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P211-E1",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

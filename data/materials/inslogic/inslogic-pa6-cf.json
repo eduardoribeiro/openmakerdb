@@ -1,0 +1,57 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PA6/pa6_cf",
+    "ofd_uuid": "690fdb01-4dc9-4654-a71f-5e6d85834f66"
+  },
+  "id": "inslogic-pa6-cf",
+  "material_class": "PA6",
+  "name": "PA6-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "690fdb01-4dc9-4654-a71f-5e6d85834f66",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PA6/pa6_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 90
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "24c81de5-04e8-4d22-848a-670badc0278c"
+      },
+      "hex": "#1A1A1A",
+      "id": "inslogic-pa6-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "727c7f65-e250-48fe-962f-ac49f58904da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

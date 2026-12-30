@@ -1,0 +1,57 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PA6/pa6_gf25",
+    "ofd_uuid": "73c84a80-39ac-4d8c-8393-359e84d3fb34"
+  },
+  "id": "inslogic-pa6-gf25",
+  "material_class": "PA6",
+  "name": "PA6-GF25",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "73c84a80-39ac-4d8c-8393-359e84d3fb34",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PA6/pa6_gf25"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 110
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fd6b1d8d-aedd-4561-ae7c-770f8c44704a"
+      },
+      "hex": "#F5F5DC",
+      "id": "inslogic-pa6-gf25-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6edbe203-0ef3-4033-8e5c-06b7ecc2bcd7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PEBA/95a",
+    "ofd_uuid": "87341de8-4473-4b0b-8ca5-172c93cd7edf",
+    "spoolmandb_id": "qidi-tech/95a/peba"
+  },
+  "id": "qidi-tech-peba-95a",
+  "material_class": "PEBA",
+  "name": "PEBA 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "87341de8-4473-4b0b-8ca5-172c93cd7edf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PEBA/95a"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/95a/peba",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 35
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f9aac067-d324-450c-9381-ae872a8e062b",
+        "spoolmandb_id": "qidi-tech/95a/peba/black"
+      },
+      "hex": "#070809",
+      "id": "qidi-tech-peba-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95ebf981-5785-40bd-94cc-b9c25e8eaac1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/TPU/95a_hf",
+    "ofd_uuid": "10f2a7f1-c97e-434b-8d44-9315b026d111"
+  },
+  "id": "bambu-lab-tpu-95a-hf",
+  "material_class": "TPU",
+  "name": "TPU 95A HF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "10f2a7f1-c97e-434b-8d44-9315b026d111",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/TPU/95a_hf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 35,
+      "min": 30
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3aaa4bf9-4559-4f17-b1f9-8bc64365adf5"
+      },
+      "hex": "#101820",
+      "id": "bambu-lab-tpu-95a-hf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f5fe371-6521-4b8c-ad82-45594622b47d"
+          },
+          "gtin": {
+            "spool": "6975337033493"
+          },
+          "net_weight_g": 1000,
+          "sku": "51100"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ecf482e4-9cbf-4f02-80fa-11806a4ed049"
+      },
+      "hex": "#0072CE",
+      "id": "bambu-lab-tpu-95a-hf-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc6db278-2b5b-495e-a75a-18e47943347d"
+          },
+          "gtin": {
+            "spool": "6975337033486"
+          },
+          "net_weight_g": 1000,
+          "sku": "51600"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d4b6f21-b322-4fa2-bb09-3c5693929577"
+      },
+      "hex": "#898D8D",
+      "id": "bambu-lab-tpu-95a-hf-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d8b6c17-f8b4-4c5f-b155-0260212b9f88"
+          },
+          "gtin": {
+            "spool": "6975337033462"
+          },
+          "net_weight_g": 1000,
+          "sku": "51101"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c72e459-0338-4a45-aaa2-62538d2e4bf2"
+      },
+      "hex": "#C8102E",
+      "id": "bambu-lab-tpu-95a-hf-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "421fe7c4-a3c4-4887-a2fb-4caf41be39cf"
+          },
+          "gtin": {
+            "spool": "6975337034858"
+          },
+          "net_weight_g": 1000,
+          "sku": "51200"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "24cdb014-47a1-4896-95e5-7be5d1927276"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-tpu-95a-hf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46722aed-3387-42f5-bbc5-7c4d8cfc87c8"
+          },
+          "gtin": {
+            "spool": "6975337034865"
+          },
+          "net_weight_g": 1000,
+          "sku": "51102"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c3a47e9-efd5-4b02-b20d-7b83d8aad32f"
+      },
+      "hex": "#F3E600",
+      "id": "bambu-lab-tpu-95a-hf-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53ea29f1-c301-4c5d-a80b-98e680a41aa3"
+          },
+          "gtin": {
+            "spool": "6975337033479"
+          },
+          "net_weight_g": 1000,
+          "sku": "51400"
+        }
+      ]
+    }
+  ]
+}

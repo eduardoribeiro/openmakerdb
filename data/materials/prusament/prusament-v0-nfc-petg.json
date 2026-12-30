@@ -1,0 +1,72 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/v0-nfc/petg"
+  },
+  "id": "prusament-v0-nfc-petg",
+  "material_class": "PETG",
+  "name": "V0 (NFC)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/v0-nfc/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 278,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/v0-nfc/petg/jet-black"
+      },
+      "hex": "#363331",
+      "id": "prusament-v0-nfc-petg-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/v0-nfc/petg/natural"
+      },
+      "hex": "#DEE2D8",
+      "id": "prusament-v0-nfc-petg-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    }
+  ]
+}

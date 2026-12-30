@@ -1,0 +1,878 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_matte_multi_color",
+    "ofd_uuid": "bc01f3f6-2d9a-40e6-bdbf-27807a168ec4",
+    "spoolmandb_id": "novtau/matte-multi-color/pla"
+  },
+  "id": "novtau-pla-matte-multi-color",
+  "material_class": "PLA",
+  "name": "PLA Matte Multi-Color",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bc01f3f6-2d9a-40e6-bdbf-27807a168ec4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_matte_multi_color"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/matte-multi-color/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dopamine"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dopamine",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#AEC7E1",
+        "#8987A4"
+      ],
+      "name": "Dopamine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d424ef31-e184-41f4-9be3-7d0c7cd68a5c",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-black-blue"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-black-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#222428",
+        "#1650AC"
+      ],
+      "name": "Dual Black-Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e671581e-f98c-467e-81c4-6093b37701a2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "173172f4-f992-4509-91ff-3071a4056e6f",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-black-green"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-black-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#222428",
+        "#257757"
+      ],
+      "name": "Dual Black-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ca8fe3d-8f89-449f-a5ce-4e5ca72ed337"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bcf822c6-e556-4dad-a1a8-e49126b9b6e2",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-black-orange"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-black-orange",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#222428",
+        "#CC6925"
+      ],
+      "name": "Dual Black-Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c56fb04d-f1dc-4a1a-98d5-e1cd50efc35b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a17140f-7096-454a-a73e-a0886d069464",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-black-purple"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-black-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#222428",
+        "#813590"
+      ],
+      "name": "Dual Black-Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81d7d964-48f4-4d65-b7e9-bc4dc92c2260"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "115b3551-e609-4427-a9c0-5c99079aa0b6",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-black-red"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-black-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#222428",
+        "#B12C23"
+      ],
+      "name": "Dual Black-Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "570e73d1-7c84-488d-9fd2-2c6161375829"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ebed7509-28c9-4f9b-949a-75d0ef841748",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-blue-red"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-blue-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#165FC6",
+        "#C33E42"
+      ],
+      "name": "Dual Blue-Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1559c55a-ed1d-47ee-9a58-018735c8b72e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40364b6d-4ad6-4cc8-adc9-04e04bd97cd8",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-green-magenta"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-green-magenta",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#6BB66E",
+        "#A96596"
+      ],
+      "name": "Dual Green-Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4e4dc18-b970-4703-9b0b-4d88c996e771"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65dbc933-42a8-4072-9db5-060bdd622c6f",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-pink-yellow"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-pink-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EA6E83",
+        "#F2C880"
+      ],
+      "name": "Dual Pink-Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bca06196-201a-4a8e-b628-ec70da39b0d1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d95cedaf-624a-493d-9fad-f73c3590f6dd",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-purple-green"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-purple-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#6D5895",
+        "#69B875"
+      ],
+      "name": "Dual Purple-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1164731-7111-4cc1-b85f-1aa3f77fdeda"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da9a2b55-754e-4fe3-a4b1-d8291dcd0e5f",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-purple-yellow"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-purple-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E3B653",
+        "#63428C"
+      ],
+      "name": "Dual Purple-Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e3dd522-2cc6-4c49-b3ea-6d092873f933"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "716c7300-26f4-40ab-a734-b52ddb3ea1fd",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-sky-blue-pink"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-sky-blue-pink",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#DB8BA9",
+        "#78A2DC"
+      ],
+      "name": "Dual Sky Blue-Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47314836-06a7-40b5-ae5c-51ef661a06f6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80ea5c80-0714-45b9-b965-bb8d1311442f",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/dual-sky-blue-purple"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-dual-sky-blue-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#5E8DC9",
+        "#9B6CBB"
+      ],
+      "name": "Dual Sky Blue-Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49c7d1a6-941b-4dba-8888-ed33361c3bb9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/matte-multi-color/pla/macaron"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-macaron",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#DCCFA5",
+        "#83CEBD"
+      ],
+      "name": "Macaron",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dcec7b3d-2154-49bf-98d9-10067d431823"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-matte-dopamine",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#87C9EA",
+        "#D7A0B3"
+      ],
+      "name": "Matte Dopamine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6525eb6-5b2d-45ae-9947-7d1bf08de421"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1635e6cc-16fa-444e-918b-187c22afc350"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-matte-macaron",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E1C08D",
+        "#6ACFC9"
+      ],
+      "name": "Matte Macaron",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22987b51-7313-49b4-a991-47760a51fcf1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2432bc55-213b-4ed7-8a38-614c5a83a7e3",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/peach-cream"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-peach-cream",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EDC7B3",
+        "#B47963"
+      ],
+      "name": "Peach Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70c25241-8af1-4faa-836f-67e81778a257"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d39dcaca-246e-4f8d-96a8-4700ae487f45",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-apple"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-apple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E478A2",
+        "#65C5A1",
+        "#CDDA71",
+        "#AD89C3"
+      ],
+      "name": "Rainbow Apple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88329712-105b-4e54-a78b-3879ec233c90"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6671fc5-df26-431f-95a0-84c005b31535",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-cotton-candy"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-cotton-candy",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EBAC83",
+        "#88BCDA",
+        "#A972B2",
+        "#E186A7"
+      ],
+      "name": "Rainbow Cotton Candy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd7cbc39-c056-445b-85a2-47f3be7a85b1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c5b076b-457d-4c0d-90cd-14290c0c3362",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-deep-sea"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-deep-sea",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0AADC7",
+        "#8B70C0",
+        "#2662AC"
+      ],
+      "name": "Rainbow Deep Sea",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8e7dd06-bef6-4e49-bc15-2fa4002a3102"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d978321-bb24-4f55-882c-45b9c4db2019",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-dream"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-dream",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#7DE1D4",
+        "#C5678C",
+        "#E8DBA6"
+      ],
+      "name": "Rainbow Dream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48d17f85-e133-49fd-ae23-6508842f8f08"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c717573e-f420-44a3-a5f4-1896544e611e",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-fruit-candy"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-fruit-candy",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0459C4",
+        "#DB5784",
+        "#763F99"
+      ],
+      "name": "Rainbow Fruit Candy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5109e77-54db-468b-b821-3e71b0fdabb8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55b3c9ed-8963-48f7-b5b2-317825cb5aaa",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-ice-cream"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-ice-cream",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#91D8D5",
+        "#C8979C",
+        "#82ACA0"
+      ],
+      "name": "Rainbow Ice Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "daf5ab98-e983-402c-8759-e03c0ba63e16"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4becbabc-2ea5-4b30-b1eb-93d1a7bbd149",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-lollipop"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-lollipop",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EAA479",
+        "#94CBC3",
+        "#A1B37A"
+      ],
+      "name": "Rainbow Lollipop",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e3d9336-7cf3-4d62-a932-a6aa5dd8ac0c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d6601ea-b73c-4071-a06e-f765857df5ba",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-peach"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-peach",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F59560",
+        "#36C4B3",
+        "#96CF74"
+      ],
+      "name": "Rainbow Peach",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aeedb482-394d-42cd-83dc-978b84d930d2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c3d5367a-75d9-4311-8bd1-077b7b9aa5e7",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-red-blue"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-red-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#66BDEB",
+        "#DF7EAB"
+      ],
+      "name": "Rainbow Red-Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "712336a4-b9bc-4e0d-9b97-8b402f4e1cfc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0e3af38-3ded-4c8e-bfac-a27bb70ecd1d",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-rice-field"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-rice-field",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#95C446",
+        "#45C291",
+        "#E0D353"
+      ],
+      "name": "Rainbow Rice Field",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f94e4d48-d0bf-415c-b17d-2fd2b4d7e916"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "760f5192-2ab2-44c6-9ce1-4d4ab688cb97",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-sunrise"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-sunrise",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EE803E",
+        "#4D9FB4",
+        "#C1C87A"
+      ],
+      "name": "Rainbow Sunrise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31629d08-3ffc-4ad1-9857-bd21b0ce4afe"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0e49343-5d3a-4de0-a3f5-84bf677988da",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/rainbow-yellow-green"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-rainbow-yellow-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D7EB1B",
+        "#07C4AA"
+      ],
+      "name": "Rainbow Yellow-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2aa4849-8660-432d-bfc4-96c683a59cae"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06c94f8e-a7b1-4a42-8f96-e87c4f8bc566",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/spring-bloom"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-spring-bloom",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C7DD99",
+        "#8DAD62"
+      ],
+      "name": "Spring Bloom",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "502d065b-e942-423b-899a-d69fe60237e7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "700ca4f2-7c51-4f63-906d-3cf84da56615",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/starlit-dream"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-starlit-dream",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#B2D0DF",
+        "#7E98AF"
+      ],
+      "name": "Starlit Dream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9857909c-80df-47b3-b7a8-2c7d59b29352"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0b247e9-054b-4872-94f1-4d4a356d7003",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/tri-pink-yellow-blue"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-tri-pink-yellow-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E3CD6C",
+        "#6AB9E9",
+        "#E38292"
+      ],
+      "name": "Tri Pink-Yellow-Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91c372a2-65d3-467b-b60f-eb7615c4bb66"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e31425fc-8b70-4aa2-a45a-8de7066d298f",
+        "spoolmandb_id": "novtau/matte-multi-color/pla/tri-red-yellow-blue"
+      },
+      "finish": "matte",
+      "id": "novtau-pla-matte-multi-color-tri-red-yellow-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E83523",
+        "#1E65D1",
+        "#E0C051"
+      ],
+      "name": "Tri Red-Yellow-Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71d7c6ef-4453-44b1-a563-6f473fb06424"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

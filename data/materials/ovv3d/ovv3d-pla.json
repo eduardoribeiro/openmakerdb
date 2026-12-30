@@ -1,0 +1,70 @@
+{
+  "brand_id": "ovv3d",
+  "external_ids": {
+    "ofd_path": "ovv3d/PLA/pla",
+    "ofd_uuid": "60023d0e-e785-4ec3-a869-8f7a11b1fa47"
+  },
+  "id": "ovv3d-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "60023d0e-e785-4ec3-a869-8f7a11b1fa47",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ovv3d/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "45adf992-2462-4539-a95b-0569d6cd2c76"
+      },
+      "hex": "#C9D0D4",
+      "id": "ovv3d-pla-metal-silver",
+      "name": "Metal Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afb788a4-ad3b-483a-a2bf-964d67881706"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5279c746-e79f-462e-93be-997c76fc2d0d"
+      },
+      "hex": "#81615D",
+      "id": "ovv3d-pla-walnut-wood",
+      "name": "Walnut Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "980e118f-ae48-4829-9b36-0d9f1718d653"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

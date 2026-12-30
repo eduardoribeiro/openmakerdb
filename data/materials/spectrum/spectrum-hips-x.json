@@ -1,0 +1,120 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/HIPS/hips_x",
+    "ofd_uuid": "cfcc4aa4-54d5-4735-806a-b1ef64db2368"
+  },
+  "id": "spectrum-hips-x",
+  "material_class": "HIPS",
+  "name": "HIPS-X",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cfcc4aa4-54d5-4735-806a-b1ef64db2368",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/HIPS/hips_x"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a6b47cb2-87d2-49ca-b693-95a39b464f58"
+      },
+      "hex": "#FAD455",
+      "id": "spectrum-hips-x-bahama-yellow",
+      "name": "Bahama Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49ee2111-9327-4f96-996d-b31554491964"
+          },
+          "gtin": {
+            "spool": "5903175658029"
+          },
+          "net_weight_g": 1000,
+          "sku": "80076"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e79a691f-237c-4c96-9552-52b07fbd3b5c"
+      },
+      "hex": "#323335",
+      "id": "spectrum-hips-x-deep-black",
+      "name": "Deep Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48a6314c-6c8d-404b-85a5-6516d4b704e3"
+          },
+          "gtin": {
+            "spool": "5903175658043"
+          },
+          "net_weight_g": 1000,
+          "sku": "80078"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2b4de55-8a12-4abb-9b6d-101c8cad3e30"
+      },
+      "hex": "#B84B51",
+      "id": "spectrum-hips-x-dragon-red",
+      "name": "Dragon Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4787270-ecde-4f9f-9f4b-9fcb1b2972d9"
+          },
+          "gtin": {
+            "spool": "5903175658036"
+          },
+          "net_weight_g": 1000,
+          "sku": "80077"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bfaf6c6c-d340-482c-96b3-38fb71fb3f93"
+      },
+      "hex": "#E7E8E3",
+      "id": "spectrum-hips-x-gypsum-white",
+      "name": "Gypsum White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "316370e8-14c7-4508-b628-1fc4c6bd6f9c"
+          },
+          "gtin": {
+            "spool": "5903175658012"
+          },
+          "net_weight_g": 1000,
+          "sku": "80075"
+        }
+      ]
+    }
+  ]
+}

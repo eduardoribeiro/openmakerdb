@@ -1,0 +1,134 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/ABS/aura_abs",
+    "ofd_uuid": "87d46fa3-1eb3-4664-b4bf-a4a1b1188229",
+    "spoolmandb_id": "tectonic-3d/aura/abs"
+  },
+  "id": "tectonic-3d-aura-abs",
+  "material_class": "ABS",
+  "name": "Aura ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "87d46fa3-1eb3-4664-b4bf-a4a1b1188229",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/ABS/aura_abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/aura/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4586e455-4bcf-4041-abeb-d0e85d3f0f24",
+        "spoolmandb_id": "tectonic-3d/aura/abs/black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-aura-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46a9d447-c556-4874-af0d-1a76f6b9cb90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7df939f-cdb3-4a4b-a970-c977cc7058ad",
+        "spoolmandb_id": "tectonic-3d/aura/abs/ec-black-ral9011"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-aura-abs-ec-black-ral9011",
+      "name": "EC Black (RAL9011)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "250e5edb-46a7-4230-af90-bffa3cdcb258"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c422377-fa11-44e5-bdf4-4f9a16c0e826",
+        "spoolmandb_id": "tectonic-3d/aura/abs/ec-red-ral3001"
+      },
+      "hex": "#EC0000",
+      "id": "tectonic-3d-aura-abs-ec-red-ral3001",
+      "name": "EC Red (RAL3001)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37e9fbc5-f3bd-4a9e-99e2-db9c09dc3c5e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b17558ab-3a43-4403-88aa-9635f0c94332",
+        "spoolmandb_id": "tectonic-3d/aura/abs/natural"
+      },
+      "hex": "#D9D8DE",
+      "id": "tectonic-3d-aura-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5d96b32-d6e7-4c93-ab69-d003e7397dab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fe7937b-1a3e-48ee-ba74-8b9b57958899",
+        "spoolmandb_id": "tectonic-3d/aura/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tectonic-3d-aura-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1457d42c-dd50-4b21-a64b-f816bb1459b5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

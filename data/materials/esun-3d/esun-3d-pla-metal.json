@@ -1,0 +1,85 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla_metal",
+    "ofd_uuid": "35b7b0db-481c-41fe-bbad-3f20b2695611"
+  },
+  "id": "esun-3d-pla-metal",
+  "material_class": "PLA",
+  "name": "PLA-Metal",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "35b7b0db-481c-41fe-bbad-3f20b2695611",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla_metal"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 45
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7b322672-d298-4179-8bd7-a5eee715f019"
+      },
+      "hex": "#795C43",
+      "id": "esun-3d-pla-metal-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85a4f18d-a803-42dd-801d-3f3b0f17eb0e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf24d75a-835c-4fdc-8718-1a0310712701"
+      },
+      "hex": "#7C4828",
+      "id": "esun-3d-pla-metal-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69b22f6f-8bfe-4c43-8ede-068e085ecd6f"
+          },
+          "gtin": {
+            "spool": "6922572202771"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-Metal175J1P1",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

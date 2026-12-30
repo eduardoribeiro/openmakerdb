@@ -1,0 +1,244 @@
+{
+  "brand_id": "cc3d",
+  "external_ids": {
+    "ofd_path": "cc3d/PETG/petg",
+    "ofd_uuid": "6e34dbf1-0ee5-43be-8db1-a05912bb5e4e",
+    "spoolmandb_id": "cc3d/petg/petg"
+  },
+  "id": "cc3d-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6e34dbf1-0ee5-43be-8db1-a05912bb5e4e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cc3d/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "cc3d/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/cc3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "917c4c84-62c9-4092-966a-1fe24acd7cdd"
+      },
+      "hex": "#000000",
+      "id": "cc3d-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1082fb8e-e8a2-43d4-8db4-3567096e18e0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bf93c0d-db5d-428a-b6a6-1a54e637b6df"
+      },
+      "hex": "#26272B",
+      "id": "cc3d-petg-burnt-titanimu",
+      "name": "Burnt Titanimu",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "239fa9de-9a3a-449c-8249-72f8bc7a3294"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "cc3d/petg/petg/glow-in-the-dark-green"
+      },
+      "glow": true,
+      "hex": "#68FD9A",
+      "id": "cc3d-petg-glow-in-the-dark-green",
+      "name": "Glow in the Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39e5547e-b514-4425-9669-77ffd664e9d9"
+      },
+      "hex": "#BCBFC2",
+      "id": "cc3d-petg-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfec29a9-d457-4c7e-b2fb-89b2754a1928"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ac583f7-301e-4eb4-ba4c-7df306f11bc1"
+      },
+      "hex": "#000000",
+      "id": "cc3d-petg-newfilament",
+      "name": "NewFilament",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3282f281-7616-4936-b868-90792b298cfc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ed942c5-9e41-4b68-b76a-2f633e8cbaad",
+        "spoolmandb_id": "cc3d/petg/petg/transparent"
+      },
+      "hex": "#FFFFFF",
+      "id": "cc3d-petg-plus-white",
+      "name": "Plus White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "05d1d51a-c01d-486f-9f65-a28043364533"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0b28f708-1232-49a1-b6a3-c3500fab4e43"
+      },
+      "hex": "#FFFFFF",
+      "id": "cc3d-petg-standard-white",
+      "name": "Standard White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "627f58f4-2881-4e41-9904-64aedf9f93fd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb584200-ecf2-4d81-b5ee-7ab85b309bde"
+      },
+      "hex": "#41A840",
+      "id": "cc3d-petg-translucen-grass-green",
+      "name": "Translucen Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d847deff-e66e-4de3-a303-2e31e79045f6"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4fa18fb4-db4a-477a-812c-f9e3e2d26dd4"
+      },
+      "hex": "#E4E7E5",
+      "id": "cc3d-petg-transparent-clear",
+      "name": "Transparent Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2c13158-7740-4906-b48b-4342af28269f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8d6fbb1-e8da-4eda-b010-6eb979e8aba1"
+      },
+      "hex": "#FFFFFF",
+      "id": "cc3d-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3253a5e7-50a9-4c02-a03d-7d716d6af19d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87396bf6-87db-4201-bc98-01583f2eddd8"
+      },
+      "hex": "#E6B535",
+      "id": "cc3d-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "737236af-10fb-40c8-b563-fe2f4f4a5381"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

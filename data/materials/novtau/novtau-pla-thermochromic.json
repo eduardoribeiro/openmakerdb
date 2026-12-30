@@ -1,0 +1,232 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_thermochromic",
+    "ofd_uuid": "92931c40-d0bc-48bf-b769-7582a7a66645",
+    "spoolmandb_id": "novtau/thermochromic/pla"
+  },
+  "id": "novtau-pla-thermochromic",
+  "material_class": "PLA",
+  "name": "PLA Thermochromic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "92931c40-d0bc-48bf-b769-7582a7a66645",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_thermochromic"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/thermochromic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5ad15dae-ee76-4ea7-97a8-4b01059ea8b3",
+        "spoolmandb_id": "novtau/thermochromic/pla/blue-to-purple"
+      },
+      "hex": "#786CC8",
+      "id": "novtau-pla-thermochromic-blue-to-purple",
+      "multi_color_hexes": [
+        "#3762B4",
+        "#8F53BB"
+      ],
+      "name": "Blue to Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7edf0765-f3c8-4fa0-b9f7-ed7dfd1817e6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cdcd7272-54fe-4cd6-9785-8f594aa4b3aa",
+        "spoolmandb_id": "novtau/thermochromic/pla/dual-purple-green-to-pink-yellow"
+      },
+      "hex": "#EEB78A",
+      "id": "novtau-pla-thermochromic-dual-purple-green-to-pink-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#8548B8",
+        "#6EC468",
+        "#DE688D",
+        "#E9D66B"
+      ],
+      "name": "Dual Purple-Green to Pink-Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "435f2053-c56e-41b3-b8b0-25946fa6b449"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c278da73-cf6c-453e-8dd2-65420cc4bab8",
+        "spoolmandb_id": "novtau/thermochromic/pla/green-to-yellow"
+      },
+      "hex": "#A0C65C",
+      "id": "novtau-pla-thermochromic-green-to-yellow",
+      "multi_color_hexes": [
+        "#88AD44",
+        "#D3CC37"
+      ],
+      "name": "Green to Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9687c06f-5679-4b3a-936c-49056c84505d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ed2d894-8d20-4882-8e63-cabf22fe9bde",
+        "spoolmandb_id": "novtau/thermochromic/pla/orange-to-yellow"
+      },
+      "hex": "#E8AF51",
+      "id": "novtau-pla-thermochromic-orange-to-yellow",
+      "multi_color_hexes": [
+        "#E77A3B",
+        "#E1C545"
+      ],
+      "name": "Orange to Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dee97e5-4a6e-441f-a6a0-7f599447d6a9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e985368-5ad4-402f-a7be-51de2afcdf72",
+        "spoolmandb_id": "novtau/thermochromic/pla/purple-to-blue"
+      },
+      "hex": "#4F62C0",
+      "id": "novtau-pla-thermochromic-purple-to-blue",
+      "multi_color_hexes": [
+        "#3258B5",
+        "#65378C"
+      ],
+      "name": "Purple to Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22456ccb-7dd6-4fc3-975c-b0bd0a064a83"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd3daaf9-b7b1-4e83-b144-ba12e0354b92",
+        "spoolmandb_id": "novtau/thermochromic/pla/purple-to-pink"
+      },
+      "hex": "#C366BF",
+      "id": "novtau-pla-thermochromic-purple-to-pink",
+      "multi_color_hexes": [
+        "#8A45B9",
+        "#D96DAE"
+      ],
+      "name": "Purple to Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd32e39b-6fca-4ab0-94a8-66a4bda9d469"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61f1c8ca-eea3-4a20-b22a-27313560cefc",
+        "spoolmandb_id": "novtau/thermochromic/pla/yellow-to-green"
+      },
+      "hex": "#8BC03D",
+      "id": "novtau-pla-thermochromic-yellow-to-green",
+      "multi_color_hexes": [
+        "#DCE342",
+        "#6FB830"
+      ],
+      "name": "Yellow to Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58ef3444-44bb-4df9-b020-6f885487678f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

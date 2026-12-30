@@ -1,0 +1,87 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PA12/nylonpower_glass_primaselect_gf_pa12",
+    "ofd_uuid": "a3d78fce-36b9-4d2f-95f0-28d59d39985a"
+  },
+  "id": "primacreator-nylonpower-glass-primaselect-gf-pa12",
+  "material_class": "PA12",
+  "name": "Nylonpower Glass Primaselect GF PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a3d78fce-36b9-4d2f-95f0-28d59d39985a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PA12/nylonpower_glass_primaselect_gf_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d53829bb-8ff6-45bc-b4da-85e8a5286da6"
+      },
+      "hex": "#DFDFD3",
+      "id": "primacreator-nylonpower-glass-primaselect-gf-pa12-fibre",
+      "name": "Fibre",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12c79626-d28a-4e21-8e85-f269bf7b5464"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10456b2e-c9cc-4965-b175-cfaf512993a9"
+      },
+      "hex": "#000000",
+      "id": "primacreator-nylonpower-glass-primaselect-gf-pa12-fibre-black",
+      "name": "Fibre Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcebe728-923b-42a9-a1b4-8e0bc76e1326"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61e4c3c7-fd3c-460d-a690-f0d4de984f13"
+      },
+      "hex": "#DFDFD3",
+      "id": "primacreator-nylonpower-glass-primaselect-gf-pa12-fibre-natural",
+      "name": "Fibre Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af947e98-8707-4ccf-90c9-2125213d9826"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

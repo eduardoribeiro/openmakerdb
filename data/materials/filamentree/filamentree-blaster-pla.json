@@ -1,0 +1,88 @@
+{
+  "brand_id": "filamentree",
+  "external_ids": {
+    "ofd_path": "filamentree/PLA/blaster_pla",
+    "ofd_uuid": "72e7311a-04bf-412f-8f6b-d8f63a5a10f9"
+  },
+  "id": "filamentree-blaster-pla",
+  "material_class": "PLA",
+  "name": "Blaster PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "72e7311a-04bf-412f-8f6b-d8f63a5a10f9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentree/PLA/blaster_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b6a5358c-026d-48cb-934f-a468f3e5c09b"
+      },
+      "hex": "#55555E",
+      "id": "filamentree-blaster-pla-anthracite-grey",
+      "name": "Anthracite Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7db4a742-fe7d-4062-a539-8f1f78dc7a4a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c199018-8f3e-4268-827d-b05c7636959e"
+      },
+      "hex": "#EFEFEF",
+      "id": "filamentree-blaster-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24ecaf1f-65a4-479f-b6ed-60754c38735f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96c0ab5d-4675-456a-b7a1-66e89b8c8a78"
+      },
+      "hex": "#BDC8C8",
+      "id": "filamentree-blaster-pla-window-grey",
+      "name": "Window Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f69c6d23-1a19-44eb-b4a7-cf7fd51c81bb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

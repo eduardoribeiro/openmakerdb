@@ -1,0 +1,55 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/PA12/pa12_cf15",
+    "ofd_uuid": "568d74b5-580a-4dda-a2cd-1dc3e34b2624"
+  },
+  "id": "smartprint-pa12-cf15",
+  "material_class": "PA12",
+  "name": "PA12-CF15",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "568d74b5-580a-4dda-a2cd-1dc3e34b2624",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/PA12/pa12_cf15"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 65
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d8c56976-3a51-4849-9abc-e99cb383621f"
+      },
+      "hex": "#000000",
+      "id": "smartprint-pa12-cf15-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa03d4a6-19a6-4243-8602-e4d06e3c2021"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

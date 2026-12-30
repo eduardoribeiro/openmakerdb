@@ -1,0 +1,543 @@
+{
+  "brand_id": "anycubic",
+  "external_ids": {
+    "ofd_path": "anycubic/PLA/pla_matte",
+    "ofd_uuid": "47290fc1-f65f-4ab4-b83b-764d784abb0d",
+    "spoolmandb_id": "anycubic/matte/pla"
+  },
+  "id": "anycubic-pla-matte",
+  "material_class": "PLA",
+  "name": "PLA Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "47290fc1-f65f-4ab4-b83b-764d784abb0d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/anycubic/PLA/pla_matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "anycubic/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/anycubic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 125,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0733bb25-fded-4f85-b7ca-eb3f2f670f2f"
+      },
+      "finish": "matte",
+      "hex": "#B9E972",
+      "id": "anycubic-pla-matte-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6872b628-305a-4d0c-bb10-aebd55d5df7a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09c0fc70-58ed-44bc-9b64-2e013895cca5",
+        "spoolmandb_id": "anycubic/matte/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#484A49",
+      "id": "anycubic-pla-matte-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38af288f-431e-49ad-967a-09ef7ccb01dd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bea25f01-c311-4e4d-9be1-aa747ac4d4a2",
+        "spoolmandb_id": "anycubic/matte/pla/blue"
+      },
+      "finish": "matte",
+      "hex": "#1366A0",
+      "id": "anycubic-pla-matte-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c55fa93d-cb66-4c80-8faf-ca22e6902dce"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c06630ce-af85-488e-91b9-94525a7a6f3b"
+      },
+      "finish": "matte",
+      "hex": "#EFEDE3",
+      "id": "anycubic-pla-matte-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bab8c04c-9e7d-4fc3-826a-660150884fd8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "13f84bbe-81df-4395-93d8-9b53f8e51825"
+      },
+      "finish": "matte",
+      "hex": "#C4A981",
+      "id": "anycubic-pla-matte-caramel",
+      "name": "Caramel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32ab2cec-2eba-4c94-ad13-cc87ea121377"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b866888-9616-44a1-a562-168c4b0eb557"
+      },
+      "finish": "matte",
+      "hex": "#746759",
+      "id": "anycubic-pla-matte-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a066fd6a-ef39-4d42-beca-472acfcd6f06"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1882e1f7-4cdc-4371-a431-28190ff3b4bf"
+      },
+      "finish": "matte",
+      "hex": "#375172",
+      "id": "anycubic-pla-matte-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0bb119ba-1157-4575-a4a3-ea4e22fa757d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4089bc87-77de-4545-a4bb-aee71e27db9d"
+      },
+      "finish": "matte",
+      "hex": "#A38E80",
+      "id": "anycubic-pla-matte-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65d29119-2bda-476c-bb59-ffcd6514d2ee"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f33f2b14-a4eb-4c7b-8c02-69ed089b0c67"
+      },
+      "finish": "matte",
+      "hex": "#68724D",
+      "id": "anycubic-pla-matte-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "563cb531-a20b-4e60-bc0d-208193e3de17"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41b2e0fd-c64e-4788-8806-89f3aea01b62"
+      },
+      "finish": "matte",
+      "hex": "#DCCAA9",
+      "id": "anycubic-pla-matte-desert-tan",
+      "name": "Desert Tan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca2c6b29-8d26-41a2-a8b8-03da3e5de618"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "937a47e7-c469-49b3-87ce-09a245218ac1",
+        "spoolmandb_id": "anycubic/matte/pla/green"
+      },
+      "finish": "matte",
+      "hex": "#71C973",
+      "id": "anycubic-pla-matte-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a84a6cc-4572-4a84-8b3d-d9bb4499a0d8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "anycubic/matte/pla/green-brown"
+      },
+      "finish": "matte",
+      "id": "anycubic-pla-matte-green-brown",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#744E10",
+        "#009639"
+      ],
+      "name": "Green-Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f9a693d-c7b2-4b39-8313-f894af9ad4ba",
+        "spoolmandb_id": "anycubic/matte/pla/grey"
+      },
+      "finish": "matte",
+      "hex": "#8E939B",
+      "id": "anycubic-pla-matte-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f7d7ef5-be71-4d37-9b80-41c217b1ec78"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44ae7377-00f9-4644-b847-ab2d5d417902",
+        "spoolmandb_id": "anycubic/matte/pla/ice-blue"
+      },
+      "finish": "matte",
+      "hex": "#8AD8ED",
+      "id": "anycubic-pla-matte-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c5cd535-007d-411f-bd50-01d5fdfea4aa"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8b2f2c9-6a8d-4a31-b046-01243bbc2ef6"
+      },
+      "finish": "matte",
+      "hex": "#E2C6A5",
+      "id": "anycubic-pla-matte-latte-brown",
+      "name": "Latte Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20397014-4154-407e-abe1-94e96c97cb4d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ede5ffb3-2665-45e8-b5cd-eae407e81ce9"
+      },
+      "finish": "matte",
+      "hex": "#898B8E",
+      "id": "anycubic-pla-matte-nardo-grey",
+      "name": "Nardo Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3762c145-d19c-417c-a787-6ea4bc5b18eb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "974d7843-ca81-4ba1-b0e3-5a7df1b4b7ce",
+        "spoolmandb_id": "anycubic/matte/pla/orange"
+      },
+      "finish": "matte",
+      "hex": "#FF9351",
+      "id": "anycubic-pla-matte-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aac8b9aa-30bb-410e-baea-fce6635997ec"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1547220d-c218-438e-8c85-15770768a81a",
+        "spoolmandb_id": "anycubic/matte/pla/purple"
+      },
+      "finish": "matte",
+      "hex": "#AE96D4",
+      "id": "anycubic-pla-matte-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc4c989b-e528-4eb1-b39d-ad9c48c95b03"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c20d9852-29fe-4c42-9e41-9e0374e58330",
+        "spoolmandb_id": "anycubic/matte/pla/red"
+      },
+      "finish": "matte",
+      "hex": "#FF0000",
+      "id": "anycubic-pla-matte-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73ec986f-a826-400c-9fbf-44462367624f"
+          },
+          "net_weight_g": 1000,
+          "sku": "hygre-102",
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba564cb7-fb04-4076-b6ee-ba04b8932220",
+        "spoolmandb_id": "anycubic/matte/pla/red-blue"
+      },
+      "finish": "matte",
+      "hex": "#633B45",
+      "id": "anycubic-pla-matte-red-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C8102E",
+        "#0047BB"
+      ],
+      "name": "Red Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e03b7333-8ec6-4093-9f48-1647369face5"
+          },
+          "net_weight_g": 1000,
+          "sku": "hygrb-102",
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e4540dd-72af-44b4-b73a-e67e63f75bb3",
+        "spoolmandb_id": "anycubic/matte/pla/sakura-pink"
+      },
+      "finish": "matte",
+      "hex": "#F4C1E1",
+      "id": "anycubic-pla-matte-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3ed5f67-5ad8-41fe-ae80-a32f9f1d02be"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e014ea3-89a6-479e-bdde-29be78803c62"
+      },
+      "finish": "matte",
+      "hex": "#7ECCEE",
+      "id": "anycubic-pla-matte-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75d912ad-f330-41de-bf42-9d04cef637f4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d7854335-3f4b-4c84-a04f-1e0f87cfaa1f",
+        "spoolmandb_id": "anycubic/matte/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#F1F0ED",
+      "id": "anycubic-pla-matte-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2666c99e-4e37-45da-8d64-e4e72250812d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28cd5b5a-b43e-40b5-8239-c2434280cdeb",
+        "spoolmandb_id": "anycubic/matte/pla/yellow"
+      },
+      "finish": "matte",
+      "hex": "#FFE17F",
+      "id": "anycubic-pla-matte-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0bed9f9c-1370-4475-a84a-056bf48953a7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/pla_pure",
+    "ofd_uuid": "36d64880-f25b-4337-b1cf-0202ff302b5b",
+    "spoolmandb_id": "bambu-lab/pure/pla"
+  },
+  "id": "bambu-lab-pla-pure",
+  "material_class": "PLA",
+  "name": "PLA Pure",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "36d64880-f25b-4337-b1cf-0202ff302b5b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/pla_pure"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/pure/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 40,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ec8b3964-747c-4acf-9058-528d26d78a30",
+        "spoolmandb_id": "bambu-lab/pure/pla/absolute-black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-pla-pure-absolute-black",
+      "name": "Absolute Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83efd930-2417-44e3-a5fc-e06c986c13de"
+          },
+          "gtin": {
+            "refill": "6937285512550",
+            "spool": "6937285512543"
+          },
+          "net_weight_g": 1000,
+          "sku": "17101",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8273ee3-9c4a-4102-829a-59e6db7101f9",
+        "spoolmandb_id": "bambu-lab/pure/pla/apricot"
+      },
+      "hex": "#FFB673",
+      "id": "bambu-lab-pla-pure-apricot",
+      "name": "Apricot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1b2ce3d-cbb2-47de-ac05-a098804f7e0a"
+          },
+          "gtin": {
+            "refill": "6937285512611",
+            "spool": "6937285512604"
+          },
+          "net_weight_g": 1000,
+          "sku": "17300",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b67be3e-96f2-4e4a-bbd3-8e8543d194fc",
+        "spoolmandb_id": "bambu-lab/pure/pla/baby-blue"
+      },
+      "hex": "#A4DBE8",
+      "id": "bambu-lab-pla-pure-baby-blue",
+      "name": "Baby Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2deac598-cdca-49eb-8a91-d2dbca569b68"
+          },
+          "gtin": {
+            "refill": "6937285512598",
+            "spool": "6937285512581"
+          },
+          "net_weight_g": 1000,
+          "sku": "17600",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2da80445-858a-41dd-b08f-6c7381aa8ae0",
+        "spoolmandb_id": "bambu-lab/pure/pla/milky-pink"
+      },
+      "hex": "#F7CED7",
+      "id": "bambu-lab-pla-pure-milky-pink",
+      "name": "Milky Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d53eb517-7038-47c2-a277-ee8d074967cc"
+          },
+          "gtin": {
+            "refill": "6937285512574",
+            "spool": "6937285512567"
+          },
+          "net_weight_g": 1000,
+          "sku": "17200",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d1f07ea-e177-4739-9066-c3659fc29a77",
+        "spoolmandb_id": "bambu-lab/pure/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-pla-pure-pure-white",
+      "name": "Pure White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ce5d94b-ddc5-4e93-b47e-fdabf18e5921"
+          },
+          "gtin": {
+            "refill": "6937285512536",
+            "spool": "6937285512529"
+          },
+          "net_weight_g": 1000,
+          "sku": "17100",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

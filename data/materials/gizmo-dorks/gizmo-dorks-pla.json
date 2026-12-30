@@ -1,0 +1,622 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/PLA/pla",
+    "ofd_uuid": "b260de13-bac9-4892-8690-346efd6128e6"
+  },
+  "id": "gizmo-dorks-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b260de13-bac9-4892-8690-346efd6128e6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bca6c69a-e71a-4a05-9cc9-a1cb069648de"
+      },
+      "hex": "#E2C077",
+      "id": "gizmo-dorks-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63310c10-4405-4210-a097-6143860a5f06"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae54b027-e70a-4e8e-8ac3-b76e26557e5b"
+      },
+      "hex": "#000000",
+      "id": "gizmo-dorks-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f6c4f67-494e-4f83-b2c8-328bedbc78c8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4e27802-5895-4a88-b12d-29a398210288"
+      },
+      "hex": "#2E56F1",
+      "id": "gizmo-dorks-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "99873e47-66ec-426c-9a68-de1107f5d70c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0a66f31-9161-49a4-a199-72c0e3a2333e"
+      },
+      "hex": "#2E56F1",
+      "id": "gizmo-dorks-pla-blue-transparent",
+      "name": "Blue (Transparent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52ee1f9d-e421-4072-a027-22b8ff6a0ef2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bf78a36-4765-45ad-a9ef-6e98c4672dcc"
+      },
+      "hex": "#A6662E",
+      "id": "gizmo-dorks-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e20d6161-ec20-4f97-839b-d16fed0ace79"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06705f20-0c20-41b8-9136-3fd7245a1a6c"
+      },
+      "hex": "#2C3294",
+      "id": "gizmo-dorks-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8e10776-485c-4859-aac4-c96bd1513e8f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "466dea2a-9f0b-4ab1-8074-47074d8dc9b4"
+      },
+      "hex": "#503529",
+      "id": "gizmo-dorks-pla-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54c858ac-8d04-4bf4-b29f-81c905ba3c06"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4829f94-c53c-4559-949b-b22a14abd895"
+      },
+      "hex": "#FFFFFF",
+      "id": "gizmo-dorks-pla-default",
+      "name": "Default",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81d542e6-6df2-463e-be5f-e96b763090e7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6149bded-9018-4dd4-a9e5-7d25d2e46cae"
+      },
+      "hex": "#E3B145",
+      "id": "gizmo-dorks-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0103bdac-6449-49ae-9734-8ba556b74c4f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "952c2cdd-1918-4381-b824-a131246bd13b"
+      },
+      "hex": "#26A648",
+      "id": "gizmo-dorks-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2605635c-fba8-4886-8ed4-0fc953ce92a1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fa39224-b8dc-41fe-8ef1-f6cea2755387"
+      },
+      "hex": "#58C91B",
+      "id": "gizmo-dorks-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8fbf163-fb5b-49db-97f2-da37abfb4bee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b271e86-3225-4c01-bfdd-e85fb45a419c"
+      },
+      "hex": "#58C91B",
+      "id": "gizmo-dorks-pla-green-translucent",
+      "name": "Green (Translucent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc850c21-11fb-4519-a396-cbc105af5948"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "255204a9-aee0-433b-b77b-c3169e8f72ff"
+      },
+      "hex": "#6A6C6E",
+      "id": "gizmo-dorks-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21f31c45-04fb-44c4-ac32-2c6c9f253947"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50a43159-9ce5-4bca-b3a6-484e090f84e8"
+      },
+      "hex": "#E4FF33",
+      "id": "gizmo-dorks-pla-light-yellow",
+      "name": "Light Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65f025d9-2f82-4eec-8e2e-b57d454affea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "986ee3dd-cf6a-42e0-bffe-956ef5834e39"
+      },
+      "hex": "#A98C4B",
+      "id": "gizmo-dorks-pla-metal-filled-bronze",
+      "name": "Metal Filled Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "225378f8-0fc2-4297-bae4-3325842bf002"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eeee2590-b037-4b3d-8ae5-ea7aa9834245"
+      },
+      "hex": "#FD9106",
+      "id": "gizmo-dorks-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0100d39e-0fb5-4eae-8703-a781712219db"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "145b9fdd-3312-4c12-bfe7-fe91350cdd93"
+      },
+      "hex": "#F67405",
+      "id": "gizmo-dorks-pla-orange-translucent",
+      "name": "Orange (Translucent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4701349-1226-4d11-989a-f366a5cc8a2d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b46764b-9489-493e-bc1b-0a651cd7a9c1"
+      },
+      "hex": "#FFC8C9",
+      "id": "gizmo-dorks-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11f86437-f785-48ef-b0d1-efe29b2ef3c2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ab8e1e8-91fc-40d7-baec-73c7bed76ff6"
+      },
+      "hex": "#C90D6E",
+      "id": "gizmo-dorks-pla-pink-rose",
+      "name": "Pink Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "403765d8-86f2-4a96-aa31-77fa9a4b077f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ffc0641-0043-41d3-8e0e-f09600668a08"
+      },
+      "hex": "#FF72B6",
+      "id": "gizmo-dorks-pla-pink-translucent",
+      "name": "Pink (Translucent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "771aa94c-f54f-4d8c-b7ee-baec8546ad0a"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40238c73-74f7-43ec-9a50-7878f14d62de"
+      },
+      "hex": "#F1E6B2",
+      "id": "gizmo-dorks-pla-plus-engineering-grade",
+      "name": "Plus Engineering Grade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4195dda4-812d-4baa-af6b-fb5bb469f70f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2dff203-06d1-423d-b47b-27b15227d458"
+      },
+      "hex": "#EFE8D8",
+      "id": "gizmo-dorks-pla-plus-filament-engineering-grade",
+      "name": "Plus Filament Engineering Grade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1884821b-0261-4c9c-bc4d-f688204f0678"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2431454-927d-4928-90e6-fae097a21fb4"
+      },
+      "hex": "#963877",
+      "id": "gizmo-dorks-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6070bae4-d3e4-4bfc-9146-8a8d4612af52"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4e953b59-8120-49ac-8bee-ac9578f17af9"
+      },
+      "hex": "#C80181",
+      "id": "gizmo-dorks-pla-purple-translucent",
+      "name": "Purple (Translucent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "715d6cf0-d6fe-4a54-b1c9-b31a6902a015"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0938daa-66dc-4b1d-bd46-bc4e351794c2"
+      },
+      "hex": "#E20010",
+      "id": "gizmo-dorks-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa4594fb-9d23-4a0e-925a-52934b55f574"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79cf89d0-3368-445a-8c85-04d703864d50"
+      },
+      "hex": "#DF3303",
+      "id": "gizmo-dorks-pla-red-lava",
+      "name": "Red Lava",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1c5456d-8943-40b5-b28d-c8a9f3cb4d63"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d60762e6-006e-4b0b-b6d7-a3b152d20d08"
+      },
+      "hex": "#C01616",
+      "id": "gizmo-dorks-pla-red-translucent",
+      "name": "Red (Translucent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4ec9a17-2d64-43d0-a9bf-aabc47905119"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c938665e-2aff-4a9b-9207-3e98363ab895"
+      },
+      "hex": "#818184",
+      "id": "gizmo-dorks-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3c84420-8a6b-40a2-a3f5-1a935cb6d3c6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae5244b2-cf44-456d-ad54-51c37ed440db"
+      },
+      "hex": "#E4E7E5",
+      "id": "gizmo-dorks-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71060426-6402-46da-aec4-d39aded3e596"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "35a17981-163a-4192-af84-b37fce908435"
+      },
+      "hex": "#D6ABFF",
+      "id": "gizmo-dorks-pla-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "601d7ba6-0f76-403a-b0dd-b96a43d42ccf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6e0caeb-055a-42d9-a25d-09729de2f0a2"
+      },
+      "hex": "#EFE8D8",
+      "id": "gizmo-dorks-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "acf03982-0e5f-4745-95f5-d53dba152c51"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "447fc403-9d66-49e5-aa07-2679176996d0"
+      },
+      "hex": "#CAAC78",
+      "id": "gizmo-dorks-pla-wood-filament",
+      "name": "Wood Filament",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "391c80ed-7fb9-404d-a55b-3d54a961b92c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af2b6820-d9a4-438b-b181-534d8a311f03"
+      },
+      "hex": "#CAAC78",
+      "id": "gizmo-dorks-pla-wood-filled",
+      "name": "Wood Filled",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed904e2f-ad7e-4474-bc58-997243bc3ed2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "57dca4ae-fa6b-4112-9e9e-67d472bc0a9e"
+      },
+      "hex": "#FBE200",
+      "id": "gizmo-dorks-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c52996a-63ee-40b8-bb51-4e6043f7c29b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

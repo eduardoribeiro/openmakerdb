@@ -1,0 +1,87 @@
+{
+  "brand_id": "sakata-3d",
+  "external_ids": {
+    "ofd_path": "sakata_3d/PLA/wood_pla",
+    "ofd_uuid": "63617367-331f-4e66-a18f-a690715d841e"
+  },
+  "id": "sakata-3d-wood-pla",
+  "material_class": "PLA",
+  "name": "Wood PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "63617367-331f-4e66-a18f-a690715d841e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sakata_3d/PLA/wood_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e7c6c839-744f-438f-a17a-ae27fd81755f"
+      },
+      "hex": "#EAD7B8",
+      "id": "sakata-3d-wood-pla-arce",
+      "name": "Arce",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6449b383-fc5a-4996-9c86-1450bdb0a0c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1c09db1-9036-4a97-b4e1-c0e41b8c1647"
+      },
+      "hex": "#C69581",
+      "id": "sakata-3d-wood-pla-oak",
+      "name": "Oak",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98d90da5-84bd-40ed-a55d-ea73304b6581"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e17c261-a0e8-404f-9d4c-602a2f037608"
+      },
+      "hex": "#E6DDDB",
+      "id": "sakata-3d-wood-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "322faca6-1c4d-4018-8d49-332ab433f97e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

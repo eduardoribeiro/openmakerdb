@@ -1,0 +1,107 @@
+{
+  "brand_id": "matterhackers",
+  "external_ids": {
+    "ofd_path": "matterhackers/CPE/cpe",
+    "ofd_uuid": "f74696d2-ae8c-4d32-9b26-3a86bed50646"
+  },
+  "id": "matterhackers-cpe",
+  "material_class": "CPE",
+  "name": "CPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f74696d2-ae8c-4d32-9b26-3a86bed50646",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/matterhackers/CPE/cpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 65
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e59f9ad3-30d0-4a45-bfdd-09884a544055"
+      },
+      "hex": "#000000",
+      "id": "matterhackers-cpe-black-series-ryno",
+      "name": "Black Series Ryno",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f80a6f4-6fcc-4a01-9030-10ed89c4d6bf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "680b5678-40db-4def-a14b-2cba78bf679f"
+      },
+      "hex": "#E4E7E5",
+      "id": "matterhackers-cpe-clear-series-ryno",
+      "name": "Clear Series Ryno",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4a36699-81dc-431e-baea-7b9b84025a1a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b54bef0-fedd-4023-9db1-87c25e081e21"
+      },
+      "hex": "#B8BAB8",
+      "id": "matterhackers-cpe-grey-series-ryno",
+      "name": "Grey Series Ryno",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90e33aca-e8da-4239-b88b-e35c3b8512f8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2763a3a-d489-4baa-a606-b7c6c5370ff3"
+      },
+      "hex": "#FFFFFF",
+      "id": "matterhackers-cpe-white-series-ryno",
+      "name": "White Series Ryno",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c30ae2f-b02c-4f16-88e4-3684f210810c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

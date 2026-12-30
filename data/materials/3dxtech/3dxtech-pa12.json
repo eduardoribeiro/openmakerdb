@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PA12/pa12",
+    "ofd_uuid": "f1e0dd26-8dae-4b30-8768-e7a97d54bf87"
+  },
+  "id": "3dxtech-pa12",
+  "material_class": "PA12",
+  "name": "PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f1e0dd26-8dae-4b30-8768-e7a97d54bf87",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PA12/pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 60
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 275
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2faba360-70d8-4a1c-b66e-583a97655847"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pa12-amidex-nylon-12-black",
+      "name": "AMIDEX™ Nylon 12 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "097c496c-c09f-4548-a1b0-a49de72be492"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

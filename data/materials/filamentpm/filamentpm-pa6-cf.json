@@ -1,0 +1,53 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/PA6/cf_pa6",
+    "ofd_uuid": "5e9e504f-2005-4d82-ae1c-265c0059e833"
+  },
+  "id": "filamentpm-pa6-cf",
+  "material_class": "PA6",
+  "name": "PA6 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5e9e504f-2005-4d82-ae1c-265c0059e833",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/PA6/cf_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "52e65c91-370a-429d-9e78-f53ab6f2a6f9"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-pa6-cf-0rca-nylon-plus-cf10",
+      "name": "0rCA® | Nylon + CF10",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f383f235-3041-4618-8a3f-a97817552535"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

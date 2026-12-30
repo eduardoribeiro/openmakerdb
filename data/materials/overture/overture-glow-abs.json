@@ -1,0 +1,57 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/ABS/abs_glow",
+    "ofd_uuid": "f1bb7c3b-4903-4a5d-8736-6d4fdace30ef"
+  },
+  "id": "overture-glow-abs",
+  "material_class": "ABS",
+  "name": "Glow ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f1bb7c3b-4903-4a5d-8736-6d4fdace30ef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/ABS/abs_glow"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 245
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c04822bc-cd0b-43aa-87cb-739e32e2a8e1"
+      },
+      "glow": true,
+      "id": "overture-glow-abs-green",
+      "multi_color_hexes": [
+        "#4DFF64",
+        "#F5F5F5"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f244b2e-393c-4ab2-ad88-de966db683e8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "spoolmandb_id": "protopasta/flexible/tpe"
+  },
+  "id": "protopasta-flexible-tpe",
+  "material_class": "TPE",
+  "name": "Flexible",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/flexible/tpe",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/flexible/tpe/black"
+      },
+      "finish": "glossy",
+      "hex": "#010204",
+      "id": "protopasta-flexible-tpe-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/flexible/tpe/clear"
+      },
+      "finish": "glossy",
+      "hex": "#FFFFFF",
+      "id": "protopasta-flexible-tpe-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

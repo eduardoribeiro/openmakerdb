@@ -1,0 +1,122 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/TPU/tpu",
+    "ofd_uuid": "0d682d0c-2237-4c45-bff0-a49544360b77"
+  },
+  "id": "gizmo-dorks-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0d682d0c-2237-4c45-bff0-a49544360b77",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e104544a-0b18-4374-a2a1-88d7f0658833"
+      },
+      "hex": "#000000",
+      "id": "gizmo-dorks-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c8fabcf-f583-4736-8dd9-7a6652e6ba4e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "01a24199-3119-4839-a2d9-a42b52b2e727"
+      },
+      "hex": "#2E56F1",
+      "id": "gizmo-dorks-tpu-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2366c4e4-55b5-4ed5-b802-4952c9576854"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1345bc46-4832-4314-b76f-cac6c36651aa"
+      },
+      "hex": "#E20010",
+      "id": "gizmo-dorks-tpu-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52c9e943-4ae5-4f92-936f-893a4d3280d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "73191a0c-f7eb-496f-8282-a2353c95726b"
+      },
+      "hex": "#F5F5F4",
+      "id": "gizmo-dorks-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1620d8d5-1901-4d65-ba5a-b7b62740b61a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43442b28-e79a-4f00-bb00-c1d93bf5ce95"
+      },
+      "hex": "#FBE200",
+      "id": "gizmo-dorks-tpu-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d3e1884-71d4-4a43-aa52-3a6673837bbf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

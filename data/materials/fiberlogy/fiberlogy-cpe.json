@@ -1,0 +1,70 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/CPE/cpe",
+    "ofd_uuid": "6624a910-74cf-4fef-9c63-bdc2e0e383db"
+  },
+  "id": "fiberlogy-cpe",
+  "material_class": "CPE",
+  "name": "CPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6624a910-74cf-4fef-9c63-bdc2e0e383db",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/CPE/cpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "113c1a07-b8f8-4d92-a139-86c6a8c3f148"
+      },
+      "hex": "#EADAC2",
+      "id": "fiberlogy-cpe-antibac-natural",
+      "name": "ANTIBAC Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe6c5ec6-ad91-42e6-a241-e3f3f8ba667f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dcbd0e29-2707-4e6f-8ef6-6c8177b589ad"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-cpe-ht-black",
+      "name": "HT Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59bfdd94-e38e-435f-84ae-0beb097be67e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "brand_id": "make-market",
+  "external_ids": {
+    "ofd_path": "make_market/PLA/silk_pla",
+    "ofd_uuid": "61464da9-8ad0-4e14-99b4-a2bf9c9fcc91"
+  },
+  "id": "make-market-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "61464da9-8ad0-4e14-99b4-a2bf9c9fcc91",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/make_market/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 50,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 171,
+        "type": "cardboard",
+        "width_mm": 62
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4b3a6104-9da7-4f0b-8959-5c185eb0d457"
+      },
+      "finish": "silk",
+      "hex": "#D4A017",
+      "id": "make-market-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "746c31df-10f1-4eb0-82db-e05deab1bc7c"
+          },
+          "gtin": {
+            "spool": "198973776012"
+          },
+          "net_weight_g": 1000,
+          "sku": "10821032",
+          "spool_type": "cardboard",
+          "tare_weight_g": 171
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "180f9395-2381-47c2-af37-dbbf24ada6ea"
+      },
+      "finish": "silk",
+      "hex": "#BDC5CF",
+      "id": "make-market-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d27a8e3-278f-4fb5-be5c-c92987d93f94"
+          },
+          "gtin": {
+            "spool": "198973775978"
+          },
+          "net_weight_g": 1000,
+          "sku": "10821025",
+          "spool_type": "cardboard",
+          "tare_weight_g": 171
+        }
+      ]
+    }
+  ]
+}

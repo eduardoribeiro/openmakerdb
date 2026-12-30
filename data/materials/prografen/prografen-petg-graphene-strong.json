@@ -1,0 +1,57 @@
+{
+  "brand_id": "prografen",
+  "external_ids": {
+    "ofd_path": "prografen/PETG/graphene_strong",
+    "ofd_uuid": "46680564-0dce-4225-b465-ff8e3be6ccf4"
+  },
+  "id": "prografen-petg-graphene-strong",
+  "material_class": "PETG",
+  "name": "PETG Graphene Strong",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "46680564-0dce-4225-b465-ff8e3be6ccf4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prografen/PETG/graphene_strong"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dbc233cd-8bb9-474b-ab25-13bc4f27f75c"
+      },
+      "hex": "#0C0C0E",
+      "id": "prografen-petg-graphene-strong-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2eab3dd-2c6d-49cd-8321-3ae54d8661c3"
+          },
+          "gtin": {
+            "spool": "5904433781350"
+          },
+          "net_weight_g": 1000,
+          "sku": "PG_5004"
+        }
+      ]
+    }
+  ]
+}

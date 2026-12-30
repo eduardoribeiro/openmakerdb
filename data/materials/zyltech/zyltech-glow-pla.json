@@ -1,0 +1,114 @@
+{
+  "brand_id": "zyltech",
+  "external_ids": {
+    "ofd_path": "zyltech/PLA/glow_pla",
+    "ofd_uuid": "fe701218-b415-4c44-a97c-08f3d51e2c82",
+    "spoolmandb_id": "zyltech/glow/pla"
+  },
+  "id": "zyltech-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fe701218-b415-4c44-a97c-08f3d51e2c82",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/zyltech/PLA/glow_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "zyltech/glow/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/zyltech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "41610935-6c1d-4adb-bf89-e9c66874fe76",
+        "spoolmandb_id": "zyltech/glow/pla/haunted-embor-glow-in-dark-luminous"
+      },
+      "glow": true,
+      "hex": "#FF9A14",
+      "id": "zyltech-glow-pla-haunted-embor-glow-in-dark-luminous",
+      "multi_color_hexes": [
+        "#FF9A14",
+        "#F0EBE5"
+      ],
+      "name": "Haunted Embor Glow in Dark Luminous",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d40a86f-0b84-46f8-99b3-4b816692d9df"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97890d19-3b04-4948-84a3-89f9ba9d6520",
+        "spoolmandb_id": "zyltech/glow/pla/rainbow-galaxy-glow-in-dark-luminous"
+      },
+      "glow": true,
+      "hex": "#F0EBE5",
+      "id": "zyltech-glow-pla-rainbow-galaxy-glow-in-dark-luminous",
+      "multi_color_hexes": [
+        "#F0EBE5",
+        "#8873C7",
+        "#39B9DB",
+        "#0353BA",
+        "#FF72B6"
+      ],
+      "name": "Rainbow Galaxy Glow in Dark Luminous",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73e19fe0-155f-4e34-a5a6-c41fe3f09236"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9e98486-cfa6-433c-99c8-af9981010acb",
+        "spoolmandb_id": "zyltech/glow/pla/stardust-glow-glow-in-dark-luminous"
+      },
+      "glow": true,
+      "hex": "#11784F",
+      "id": "zyltech-glow-pla-stardust-glow-glow-in-dark-luminous",
+      "name": "Stardust Glow Glow in Dark Luminous",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b91aa8f-4307-46c9-91b6-1ff5e27a871b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

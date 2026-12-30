@@ -1,0 +1,98 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/ASA/asa",
+    "ofd_uuid": "dda11c2f-79f2-4346-8545-f0d2ce03c826",
+    "spoolmandb_id": "winkle/asa/asa"
+  },
+  "id": "winkle-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dda11c2f-79f2-4346-8545-f0d2ce03c826",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "winkle/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/winkle.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "859a4310-6853-4bee-8e22-0e1681759920",
+        "spoolmandb_id": "winkle/asa/asa/ash-gray"
+      },
+      "hex": "#7A838E",
+      "id": "winkle-asa-ash-gray",
+      "name": "Ash Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a17657d4-9234-47c1-9fd0-a5e37f5acf9d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a52886d4-4c4e-443e-8a2e-52c5d93163ee",
+        "spoolmandb_id": "winkle/asa/asa/jet-black"
+      },
+      "hex": "#292824",
+      "id": "winkle-asa-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8c0d7d0-e724-4bea-8716-ccf3e6ae7c91"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "135e6a44-1890-47d4-ba0f-33e0863803f5",
+        "spoolmandb_id": "winkle/asa/asa/natural"
+      },
+      "hex": "#F9F3E5",
+      "id": "winkle-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "319bc95f-893e-4d5f-8535-0c31e9ddfa13"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ASA/asa",
+    "ofd_uuid": "6cdedbe7-8e8e-4b7c-bbea-2e86b3bfec13"
+  },
+  "id": "formfutura-asa-apollox",
+  "material_class": "ASA",
+  "name": "ASA ApolloX",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6cdedbe7-8e8e-4b7c-bbea-2e86b3bfec13",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "611ce715-7dce-4b3f-a1e1-bb7d93c64fd8"
+      },
+      "hex": "#000000",
+      "id": "formfutura-asa-apollox-apollox-kevlar",
+      "name": "ApolloX Kevlar",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f92de597-b846-485b-876d-3a476cd4c531"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "3fbfbdfc-a3d0-40ae-b69d-4aa4c9b64bdd"
+      },
+      "hex": "#DFDFD3",
+      "id": "formfutura-asa-apollox-apollox-kevlar-natural",
+      "name": "ApolloX Kevlar Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35f76352-d103-43a2-ad82-971241f3440a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "758702ca-af96-4f51-b98a-4bacc4c6ade4"
+      },
+      "hex": "#000000",
+      "id": "formfutura-asa-apollox-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7177410b-6dca-4003-864b-1ff9f1df0a24"
+          },
+          "gtin": {
+            "spool": "8720574297881"
+          },
+          "net_weight_g": 250,
+          "sku": "APOX-285BLCK-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eaf8c28e-268e-4673-919c-df723d5ec1e1"
+          },
+          "gtin": {
+            "spool": "8718924476277"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175BLCK-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8ca9f208-e08d-4e3b-af60-241a66b2abc5"
+          },
+          "gtin": {
+            "spool": "8718924476284"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-285BLCK-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0aabf170-8f30-4ce2-9ef2-b4da7c625f2d"
+          },
+          "gtin": {
+            "refill": "8720629068459"
+          },
+          "net_weight_g": 1000,
+          "sku": "APOX-175BLCK-B1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c19e0271-cd01-40f6-adc6-c04be1a59816"
+          },
+          "gtin": {
+            "spool": "8718924477694"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-175BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c308c785-d9e5-437c-aa46-b2904f223a5a"
+          },
+          "gtin": {
+            "spool": "8718924477700"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-285BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4bc77bb4-7f5f-4a37-b4fd-a3aa9279036a"
+          },
+          "gtin": {
+            "spool": "8718924477717"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-175BLCK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e6f0ff7d-0594-4e8f-932d-a0ea05bb990d"
+          },
+          "gtin": {
+            "spool": "8718924477724"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-285BLCK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cde8a7bf-8954-49ed-9cec-969fd31ef5e5"
+          },
+          "gtin": {
+            "spool": "8718924479445"
+          },
+          "net_weight_g": 8000,
+          "sku": "APOX-175BLCK-08000",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "eed81018-a80f-4c49-8cb7-b74bd430fd1e"
+          },
+          "gtin": {
+            "spool": "8718924479452"
+          },
+          "net_weight_g": 8000,
+          "sku": "APOX-285BLCK-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f55e6067-9c96-4c24-843a-2434e1e35d1d"
+      },
+      "hex": "#0266BB",
+      "id": "formfutura-asa-apollox-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "690c148b-75b9-4f4b-b15f-1256f2584c41"
+          },
+          "gtin": {
+            "spool": "8718924476390"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175DBLU-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6eff1fe2-2594-4378-ad0e-a39ab4d5fa77"
+          },
+          "gtin": {
+            "spool": "8718924479889"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-175DBLU-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80f59700-914f-4e6a-9a56-5f54e5694e08"
+      },
+      "hex": "#727376",
+      "id": "formfutura-asa-apollox-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1779c2e5-ccea-46c1-8e4e-542d274696cf"
+          },
+          "gtin": {
+            "spool": "8718924476338"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175GREY-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c9db0b2-85f9-4b44-b8ba-114cf96a84be"
+          },
+          "gtin": {
+            "spool": "8718924479858"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-175GREY-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b17d906b-069e-4fd9-959f-38ba1ba59a4c"
+          },
+          "gtin": {
+            "spool": "8719956554407"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-175GREY-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d20559a8-4c60-4fd3-a0db-e1e427289060"
+          },
+          "gtin": {
+            "spool": "8718924479483"
+          },
+          "net_weight_g": 8000,
+          "sku": "APOX-175GREY-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3297ddd6-ed62-4e38-b877-5ae313fb93aa"
+      },
+      "hex": "#C3CCD5",
+      "id": "formfutura-asa-apollox-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "373db98f-8179-49b3-ac00-c55d5e7e393f"
+          },
+          "gtin": {
+            "spool": "8718924476352"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175LGRY-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aefa7730-c282-49bc-bb6f-777e53b7a822"
+          },
+          "gtin": {
+            "spool": "8718924477731"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-175LGRY-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57acd9ec-62c3-4510-8bb4-38f3dded9b51"
+          },
+          "gtin": {
+            "spool": "8718924477755"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-175LGRY-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1f821cb-5de0-428f-9ad3-9657a1c85e3c"
+          },
+          "gtin": {
+            "spool": "8718924470374"
+          },
+          "net_weight_g": 8000,
+          "sku": "APOX-175LGRY-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1fb9fcc-d774-4577-91e1-a6123c1008c1"
+      },
+      "hex": "#F2EFE9",
+      "id": "formfutura-asa-apollox-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f80f0a6-7cc1-4c73-818a-6080254dcb13"
+          },
+          "gtin": {
+            "spool": "8718924476314"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175NTRL-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "07b008d8-de03-493c-840f-c8350a083412"
+          },
+          "gtin": {
+            "spool": "8718924476321"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-285NTRL-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39a86706-91b0-40e9-a126-c3503687f577"
+          },
+          "gtin": {
+            "spool": "8718924477991"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-175NTRL-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ae58a51c-2063-4cfe-a12f-a745687f1b56"
+          },
+          "gtin": {
+            "spool": "8718924478004"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-285NTRL-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14cdaa05-a7db-4013-b743-cf28fd62262c"
+          },
+          "gtin": {
+            "spool": "8718924478035"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-175NTRL-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8a6af68f-6bc1-473b-8ec7-56b2215d8122"
+          },
+          "gtin": {
+            "spool": "8718924478042"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-285NTRL-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09555784-3443-4359-9251-2e13f70f9069"
+          },
+          "gtin": {
+            "spool": "8719956550799"
+          },
+          "net_weight_g": 8000,
+          "sku": "APOX-175NTRL-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f5203e32-d430-43a8-ba6a-8fb633e9d6fb"
+      },
+      "hex": "#D33D3D",
+      "id": "formfutura-asa-apollox-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b98342e8-4bb8-4acf-aa89-4a11194231ae"
+          },
+          "gtin": {
+            "spool": "8718924476376"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175REDC-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3fff8b1-25c1-426d-800b-9361a245591a"
+          },
+          "gtin": {
+            "spool": "8718924479865"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-175REDC-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "e2731744-19c3-4e92-b692-0fcf124fa693"
+      },
+      "hex": "#000000",
+      "id": "formfutura-asa-apollox-reform-rapollo-black",
+      "name": "ReForm – rApollo Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f40708d-373a-4f17-9c7f-9adfd7b1835d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "e47d2a6a-5e8e-4dda-b221-6dbc4b143115"
+      },
+      "hex": "#45444A",
+      "id": "formfutura-asa-apollox-reform-rapollo-charcoal-grey",
+      "name": "ReForm – rApollo Charcoal Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "018c1b59-8bf0-4550-812f-f574b6d312ce"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "4565c0e9-53b4-43e6-9a9d-dd08d17cfcbe"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-asa-apollox-reform-rapollo-white",
+      "name": "ReForm – rApollo White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2217d17-76c9-480a-a022-f0a1f3df12f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6acde796-f562-487a-8706-4bd9d2617911"
+      },
+      "hex": "#FBE200",
+      "id": "formfutura-asa-apollox-traffic-yellow",
+      "name": "Traffic Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7b9c72e-1b3e-4eb5-906f-b4ab30a8da6f"
+          },
+          "gtin": {
+            "spool": "8720847060587"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175TYLW-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "65697d41-b2e7-40e3-8af1-0f8a1d0c532b"
+          },
+          "gtin": {
+            "spool": "8720847060686"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-285TYLW-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f84c8b8-36c4-42f3-a76e-003c1f04d29c"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-asa-apollox-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "80920dc6-0e79-4681-a0ec-680c1799081b"
+          },
+          "gtin": {
+            "spool": "8720574297836"
+          },
+          "net_weight_g": 250,
+          "sku": "APOX-285WHTE-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57d704dc-be79-4e98-bc56-d80c818b479c"
+          },
+          "gtin": {
+            "spool": "8718924476291"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-175WHTE-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4e3993d5-2620-4ea9-b6be-c2b8c818a95c"
+          },
+          "gtin": {
+            "spool": "8718924476307"
+          },
+          "net_weight_g": 750,
+          "sku": "APOX-285WHTE-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02c3a840-9ddc-4cf1-b45c-664fb1b1e0fe"
+          },
+          "gtin": {
+            "spool": "8718924477663"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-175WHTE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "25eab37a-a870-4ce5-b495-44698e41ed1e"
+          },
+          "gtin": {
+            "spool": "8718924477397"
+          },
+          "net_weight_g": 2300,
+          "sku": "APOX-285WHTE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52942423-6b0c-4a18-a85f-6e85662b2f8c"
+          },
+          "gtin": {
+            "spool": "8718924477687"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-175WHTE-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3e416f49-cb79-41be-8ed4-2e23acd3053f"
+          },
+          "gtin": {
+            "spool": "8718924477670"
+          },
+          "net_weight_g": 4500,
+          "sku": "APOX-285WHTE-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0aeb1bb-4d05-4c6d-aa72-d0efe4bf4f16"
+          },
+          "gtin": {
+            "spool": "8718924479476"
+          },
+          "net_weight_g": 8000,
+          "sku": "APOX-175WHTE-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    }
+  ]
+}

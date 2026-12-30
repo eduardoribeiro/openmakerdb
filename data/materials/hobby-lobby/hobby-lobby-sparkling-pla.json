@@ -1,0 +1,62 @@
+{
+  "brand_id": "hobby-lobby",
+  "external_ids": {
+    "ofd_path": "hobby_lobby/PLA/sparkling_pla",
+    "ofd_uuid": "88593d68-a737-42e6-a8da-df9d6ca5b2f1"
+  },
+  "id": "hobby-lobby-sparkling-pla",
+  "material_class": "PLA",
+  "name": "Sparkling PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "88593d68-a737-42e6-a8da-df9d6ca5b2f1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hobby_lobby/PLA/sparkling_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 172,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2d92f96c-4711-4dd4-b0d8-7bac41fdef4d"
+      },
+      "hex": "#002D33",
+      "id": "hobby-lobby-sparkling-pla-burnt-titanium",
+      "name": "Burnt Titanium",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98ac0a8a-621a-4dce-96b5-4dee664c272a"
+          },
+          "net_weight_g": 1000,
+          "sku": "2645422",
+          "tare_weight_g": 172
+        }
+      ]
+    }
+  ]
+}

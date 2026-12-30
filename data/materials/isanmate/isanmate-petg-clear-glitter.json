@@ -1,0 +1,68 @@
+{
+  "brand_id": "isanmate",
+  "external_ids": {
+    "ofd_path": "isanmate/PETG/clear_glitter_petg",
+    "ofd_uuid": "5ef8b632-9117-4f81-9505-3cd762d30f6b"
+  },
+  "id": "isanmate-petg-clear-glitter",
+  "material_class": "PETG",
+  "name": "PETG Clear Glitter",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5ef8b632-9117-4f81-9505-3cd762d30f6b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/isanmate/PETG/clear_glitter_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 143,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "31347be6-2fde-4b8c-9497-405246f81efc"
+      },
+      "id": "isanmate-petg-clear-glitter-strawberry-sweetie",
+      "multi_color_hexes": [
+        "#F0EDE6",
+        "#3D5A4A",
+        "#6E2E2C",
+        "#C98A8F",
+        "#C9B37A"
+      ],
+      "name": "Strawberry Sweetie",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f29f110-6100-4676-9e3e-949f75396916"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 143
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

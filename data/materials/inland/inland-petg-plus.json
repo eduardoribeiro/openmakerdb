@@ -1,0 +1,95 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/PETG/petg+",
+    "ofd_uuid": "e97b3fcf-4c09-4d59-bd2c-9bf3b69a520b"
+  },
+  "id": "inland-petg-plus",
+  "material_class": "PETG",
+  "name": "PETG+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e97b3fcf-4c09-4d59-bd2c-9bf3b69a520b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/PETG/petg+"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6d059bde-57b5-4b87-abd5-5ea7b0f8ac23"
+      },
+      "hex": "#000000",
+      "id": "inland-petg-plus-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e79bf6b-7ada-498b-b165-ef7145f15de4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89e8c709-18c3-4d15-b679-4bbf4e5cf005"
+      },
+      "hex": "#FFFFFF",
+      "id": "inland-petg-plus-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "203ae044-1d0c-4fd3-9c5b-1a9b0ba23b13"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed8cf81e-1450-4d3f-9f7d-a5fd3e2ad111"
+      },
+      "hex": "#0F4FA8",
+      "id": "inland-petg-plus-translucent-blue",
+      "name": "Translucent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19d23a94-b4b9-4775-9c53-273be47fec78"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PEI/ultem_primaselect_pei",
+    "ofd_uuid": "c3589730-0700-4818-ac02-4189e837012f"
+  },
+  "id": "primacreator-ultem-primaselect-pei",
+  "material_class": "PEI",
+  "name": "Ultem Primaselect PEI",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c3589730-0700-4818-ac02-4189e837012f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PEI/ultem_primaselect_pei"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 380,
+      "min": 340
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cf908156-7229-49a8-b2cc-98408abc2b13"
+      },
+      "hex": "#CE8D00",
+      "id": "primacreator-ultem-primaselect-pei-1010-natural",
+      "name": "1010 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43e92655-0432-408b-82c1-e4783172aa09"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "18f67f5e-82cf-4369-8354-d47843804627"
+      },
+      "hex": "#D9D8DE",
+      "id": "primacreator-ultem-primaselect-pei-9085-natural",
+      "name": "9085 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcb9e297-b2c1-4558-bfb7-96fcf0ba0282"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

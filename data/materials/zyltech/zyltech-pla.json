@@ -1,0 +1,621 @@
+{
+  "brand_id": "zyltech",
+  "external_ids": {
+    "ofd_path": "zyltech/PLA/pla",
+    "ofd_uuid": "a2c73bf8-f2db-4ed0-b956-4422bfe42c0f",
+    "spoolmandb_id": "zyltech/pla/pla"
+  },
+  "id": "zyltech-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a2c73bf8-f2db-4ed0-b956-4422bfe42c0f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/zyltech/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "zyltech/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/zyltech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "459eeee6-61d5-433b-a98a-e2ca4a5bb3e0",
+        "spoolmandb_id": "zyltech/pla/pla/army-green"
+      },
+      "hex": "#515234",
+      "id": "zyltech-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c607f734-50c1-4a37-b57d-21d9a883fd92"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d21a81f4-98bf-4c4e-9170-328468dc7d51",
+        "spoolmandb_id": "zyltech/pla/pla/bahama-blue"
+      },
+      "hex": "#00E3E2",
+      "id": "zyltech-pla-bahama-blue",
+      "name": "Bahama Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90283666-7a6c-4d8d-890e-72dd96dd4fb2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11165f8b-985a-4522-b709-2a7c337b3281",
+        "spoolmandb_id": "zyltech/pla/pla/ceramic-white"
+      },
+      "hex": "#EAECF5",
+      "id": "zyltech-pla-ceramic-white",
+      "name": "Ceramic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e69978f-53a1-42c1-af49-5dba40c31899"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6b5e89b-415e-4d76-b17c-b7b218b32ac0",
+        "spoolmandb_id": "zyltech/pla/pla/clear-natural"
+      },
+      "hex": "#EADAC2",
+      "id": "zyltech-pla-clear-natural",
+      "name": "Clear/Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87b237c6-c220-4051-86ed-39b41968a46d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe1e3eeb-9129-4710-b0f9-39d65398b92d",
+        "spoolmandb_id": "zyltech/pla/pla/cobalt-blue-metallic"
+      },
+      "hex": "#0353BA",
+      "id": "zyltech-pla-cobalt-blue-metallic",
+      "name": "Cobalt Blue Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "485dbc15-0262-404c-97bf-c9a46dcc27a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50f2bda1-7b34-4c6b-ab48-d54db0717a9b",
+        "spoolmandb_id": "zyltech/pla/pla/cocoa-brown"
+      },
+      "hex": "#A35A4B",
+      "id": "zyltech-pla-cocoa-brown",
+      "name": "Cocoa Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6bd1dc81-7f7d-4091-aedf-f46f898bc4d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "zyltech/pla/pla/composite"
+      },
+      "hex": "#000000",
+      "id": "zyltech-pla-composite",
+      "name": "Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1aa5fdb7-0294-44c0-b6ac-b8799d7b520e",
+        "spoolmandb_id": "zyltech/pla/pla/cookie-love-pink"
+      },
+      "hex": "#FB6066",
+      "id": "zyltech-pla-cookie-love-pink",
+      "name": "Cookie Love Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42076124-d9f1-4d49-bfb5-08b850e0aec5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1dc349c1-13fe-44db-8176-7ad5092b88bd",
+        "spoolmandb_id": "zyltech/pla/pla/cosmic-sparkle-clear-w-glitter-flakes"
+      },
+      "hex": "#E4E7E5",
+      "id": "zyltech-pla-cosmic-sparkle-clear-w-glitter-flakes",
+      "name": "Cosmic Sparkle (Clear w/ Glitter Flakes)",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "773530c3-a4f5-4bac-b21c-1d248e86fd22"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42f88851-e145-45dc-9c78-b3100390ceac",
+        "spoolmandb_id": "zyltech/pla/pla/dark-green"
+      },
+      "hex": "#018E63",
+      "id": "zyltech-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "128b763c-d655-4fdf-9702-c0aa9885129b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b980164d-25ae-4d8d-8eff-373c2ede53db",
+        "spoolmandb_id": "zyltech/pla/pla/deep-blue"
+      },
+      "hex": "#062B4D",
+      "id": "zyltech-pla-deep-blue",
+      "name": "Deep Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a2d7e07-cd5c-45aa-aea7-da3773e1d452"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c516334-af71-4e53-a2b0-b4c696bf594c",
+        "spoolmandb_id": "zyltech/pla/pla/fluorescent-blue"
+      },
+      "hex": "#386DFF",
+      "id": "zyltech-pla-fluorescent-blue",
+      "name": "Fluorescent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b145bd6-a18e-4498-b0af-f3b14b8edc09"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f754771-9478-43f6-9278-f969f774e783",
+        "spoolmandb_id": "zyltech/pla/pla/fluorescent-red-hot-pink"
+      },
+      "hex": "#FC496D",
+      "id": "zyltech-pla-fluorescent-red-hot-pink",
+      "name": "Fluorescent Red/Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9595fac-4b8d-4107-b1ab-7e85ff607768"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9eafe68-d3f4-4343-9baa-899cdefa39c6",
+        "spoolmandb_id": "zyltech/pla/pla/fortress-gray"
+      },
+      "hex": "#4C5051",
+      "id": "zyltech-pla-fortress-gray",
+      "name": "Fortress Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ebc67e5-97b5-4355-bb4d-a9d16b7b9d0a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c992638c-33f4-4248-b125-13e2f08ba720",
+        "spoolmandb_id": "zyltech/pla/pla/gray"
+      },
+      "hex": "#949A9E",
+      "id": "zyltech-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30a51dc3-303d-4fd5-9572-b953f3a133df"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3730ac24-826a-4eff-ab47-9b9b336a2990",
+        "spoolmandb_id": "zyltech/pla/pla/green"
+      },
+      "hex": "#70FA00",
+      "id": "zyltech-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8488fdd1-f163-4a0d-9167-d7f7160ab92c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c955b33a-61de-45ca-8924-ccb48cac36a5",
+        "spoolmandb_id": "zyltech/pla/pla/green-texas-size-spool"
+      },
+      "hex": "#06B100",
+      "id": "zyltech-pla-green-texas-size-spool",
+      "name": "Green Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d02f8d0f-b4b2-4db3-9e41-3c180cc13725"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b98ed79-fb20-4f16-90da-6d9e58e52528",
+        "spoolmandb_id": "zyltech/pla/pla/highlighter-fluorescent-green"
+      },
+      "hex": "#E4FF33",
+      "id": "zyltech-pla-highlighter-fluorescent-green",
+      "name": "Highlighter Fluorescent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57f70129-956a-46dc-9c09-c21f670085a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba475f07-18b6-44e9-bc0c-fece0cf8d488",
+        "spoolmandb_id": "zyltech/pla/pla/light-blue"
+      },
+      "hex": "#39B9DB",
+      "id": "zyltech-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fbde04d-38d8-43b4-8e7d-9e713d3c3e94"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4554c3e-d520-4380-b78c-d7c41ea8f0c7",
+        "spoolmandb_id": "zyltech/pla/pla/lipstick-red"
+      },
+      "hex": "#E60000",
+      "id": "zyltech-pla-lipstick-red",
+      "name": "Lipstick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82d4e523-5775-40a4-848e-b65765ceb769"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85a1f42f-ce60-413d-a88f-253583d05bd2",
+        "spoolmandb_id": "zyltech/pla/pla/majestic-purple"
+      },
+      "hex": "#6802BC",
+      "id": "zyltech-pla-majestic-purple",
+      "name": "Majestic Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ff6b261-8c16-4509-8951-b3f346756453"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10851776-2c8e-40ee-aa9c-2f31117e5fd7",
+        "spoolmandb_id": "zyltech/pla/pla/maroon"
+      },
+      "hex": "#8B3A3A",
+      "id": "zyltech-pla-maroon",
+      "name": "Maroon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e15bf17b-fdc1-4f7d-8319-a1a1ff5522a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43ae35c6-13cc-4afc-9543-da0c1ea0cc4b",
+        "spoolmandb_id": "zyltech/pla/pla/milky-white"
+      },
+      "hex": "#FFFFFF",
+      "id": "zyltech-pla-milky-white",
+      "name": "Milky White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8cb8a23-71d2-4db9-9847-38025937b22c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "08b00906-9032-4e20-9be5-da12193815b3",
+        "spoolmandb_id": "zyltech/pla/pla/orange"
+      },
+      "hex": "#FF8E24",
+      "id": "zyltech-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e195359d-4659-4c12-8a37-f1fcd1f11ec5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "542e28e1-9990-400e-bfaf-dbd52a5a82d3",
+        "spoolmandb_id": "zyltech/pla/pla/panhandle-khaki"
+      },
+      "hex": "#938E6D",
+      "id": "zyltech-pla-panhandle-khaki",
+      "name": "Panhandle Khaki",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32d13a2b-bcdb-4fb5-bc8a-3f1adc9ba285"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5cf5fb4e-cb51-4789-aeee-fd651417d8d9",
+        "spoolmandb_id": "zyltech/pla/pla/pink"
+      },
+      "hex": "#FFBDD1",
+      "id": "zyltech-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d6c0434-8569-49d3-95bd-eea9b252ab4c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "743c4677-7064-4728-9dc8-d0dc591bb33e",
+        "spoolmandb_id": "zyltech/pla/pla/pumpkin-spice"
+      },
+      "hex": "#FF7A33",
+      "id": "zyltech-pla-pumpkin-spice",
+      "name": "Pumpkin Spice",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93a5e6ef-b315-4567-b65a-067ba2520eaf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e552d740-a99a-47e0-98b8-90abca79b74d",
+        "spoolmandb_id": "zyltech/pla/pla/sea-glass-teal"
+      },
+      "hex": "#70F0F1",
+      "id": "zyltech-pla-sea-glass-teal",
+      "name": "Sea Glass Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38149c66-6696-4f7d-98bf-43a6b96e77ae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e6c6593-4731-4cab-b7b1-6fe0cdd05419",
+        "spoolmandb_id": "zyltech/pla/pla/taro-purple"
+      },
+      "hex": "#C7BCF8",
+      "id": "zyltech-pla-taro-purple",
+      "name": "Taro Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d647c672-7697-4043-aec7-5ca46bf61f0b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3d259db-f9ef-4ccc-8021-a8c13a621f38",
+        "spoolmandb_id": "zyltech/pla/pla/uncle-jessy-s-gun-metal-silver"
+      },
+      "hex": "#ABACB0",
+      "id": "zyltech-pla-uncle-jessy-s-gun-metal-silver",
+      "name": "Uncle Jessy's Gun Metal Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f135cd3-25d5-4a79-bf73-ea8a68cb5fd9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa12db2d-af9a-46a2-bbbe-2f80a3cd0a89",
+        "spoolmandb_id": "zyltech/pla/pla/wood-plus-composite"
+      },
+      "hex": "#CAAC78",
+      "id": "zyltech-pla-wood-plus-composite",
+      "name": "Wood+ Composite",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8a54d07-d107-4dfa-a4d6-758a6c565037"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91e30a54-4dba-46c3-9f47-0b91096b1a47",
+        "spoolmandb_id": "zyltech/pla/pla/yellow"
+      },
+      "hex": "#FFFB00",
+      "id": "zyltech-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfb195bd-97e1-4264-ab0f-dd6a30dcc605"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

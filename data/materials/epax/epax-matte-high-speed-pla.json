@@ -1,0 +1,54 @@
+{
+  "brand_id": "epax",
+  "external_ids": {
+    "ofd_path": "epax/PLA/matte_high_speed_pla",
+    "ofd_uuid": "6f75039d-5296-45d0-ac30-df9c4293220f"
+  },
+  "id": "epax-matte-high-speed-pla",
+  "material_class": "PLA",
+  "name": "Matte High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6f75039d-5296-45d0-ac30-df9c4293220f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/epax/PLA/matte_high_speed_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "87b8eda7-ef4f-4ad3-bb07-0a4d177743fc"
+      },
+      "finish": "matte",
+      "hex": "#24292A",
+      "id": "epax-matte-high-speed-pla-fast-plus-black",
+      "name": "Fast + Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f5dcaaa-7f76-41f6-b548-cecc96d97644"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

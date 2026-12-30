@@ -1,0 +1,54 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/PEBA/rebound_peba_air_95a",
+    "ofd_uuid": "1b944f15-616e-4866-bbc9-b1b9cd8c6eab"
+  },
+  "id": "siraya-tech-rebound-peba-air-95a",
+  "material_class": "PEBA",
+  "name": "Rebound PEBA Air 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1b944f15-616e-4866-bbc9-b1b9cd8c6eab",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/PEBA/rebound_peba_air_95a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 60
+    },
+    "density_g_cm3": 1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 230
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0eaca629-f382-459b-9b6c-2ae99d4b7cd4"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-rebound-peba-air-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c1ed4ad-ed55-467f-8dc7-aa565b2e3d39"
+          },
+          "net_weight_g": 800
+        }
+      ]
+    }
+  ]
+}

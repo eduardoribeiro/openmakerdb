@@ -1,0 +1,72 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/stone_age_pla",
+    "ofd_uuid": "60bf75e3-5e64-4f5f-9396-8ecc04774b90"
+  },
+  "id": "spectrum-stone-age-pla",
+  "material_class": "PLA",
+  "name": "Stone Age PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "60bf75e3-5e64-4f5f-9396-8ecc04774b90",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/stone_age_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 185
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "96e6918e-52b1-4ea0-978f-8d830854dc00"
+      },
+      "hex": "#E3E0D3",
+      "id": "spectrum-stone-age-pla-ace-light",
+      "name": "Ace Light",
+      "pattern": "stone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a33ce1db-ef94-4351-aa76-f55d170f3c4a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "815e982c-072a-485d-b1d6-f4a9fa682158"
+      },
+      "hex": "#A2AAAD",
+      "id": "spectrum-stone-age-pla-dark",
+      "name": "Dark",
+      "pattern": "stone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bbdd5b1a-c9f8-4fb5-8864-18e3e495c8b7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

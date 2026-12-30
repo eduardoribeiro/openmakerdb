@@ -1,0 +1,57 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/ABS/glow_abs",
+    "ofd_uuid": "6c814be8-85e7-4e94-9fd8-c57c7aff6cd9"
+  },
+  "id": "hatchbox-glow-abs",
+  "material_class": "ABS",
+  "name": "Glow ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6c814be8-85e7-4e94-9fd8-c57c7aff6cd9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/ABS/glow_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "50d2d10b-95f9-41e1-a47a-8c8aef3e398a"
+      },
+      "glow": true,
+      "id": "hatchbox-glow-abs-in-the-dark",
+      "multi_color_hexes": [
+        "#3D9441",
+        "#FFFFFF"
+      ],
+      "name": "In the Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b07b6182-24da-41b0-a489-7668a86eb872"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

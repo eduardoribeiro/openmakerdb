@@ -1,0 +1,99 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/TPU/tpu_silk",
+    "ofd_uuid": "3227055e-80f2-4d20-8e70-392f549cdac2",
+    "spoolmandb_id": "novtau/silk/tpu"
+  },
+  "id": "novtau-tpu-silk",
+  "material_class": "TPU",
+  "name": "TPU Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3227055e-80f2-4d20-8e70-392f549cdac2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/TPU/tpu_silk"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/silk/tpu",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 215
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "28734cc4-7ff5-4531-b68e-69e163babe57",
+        "spoolmandb_id": "novtau/silk/tpu/silk-cyan-blue"
+      },
+      "finish": "silk",
+      "hex": "#44DFE7",
+      "id": "novtau-tpu-silk-silk-cyan-blue",
+      "name": "Silk Cyan Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd494595-32f6-43e7-aaab-915bb998d8ad"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "422e5484-591d-4a63-b4bd-775972283c6a",
+        "spoolmandb_id": "novtau/silk/tpu/silk-light-silver"
+      },
+      "finish": "silk",
+      "hex": "#BEBDC1",
+      "id": "novtau-tpu-silk-silk-light-silver",
+      "name": "Silk Light Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "764d048c-28bb-45e3-886c-5ed7ea2fd1c7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

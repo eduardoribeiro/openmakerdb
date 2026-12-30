@@ -1,0 +1,72 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PA12/adura_x",
+    "ofd_uuid": "c2428024-9d9d-4e48-aefa-d5a08d83c3da"
+  },
+  "id": "add-north-pa12-adura-x",
+  "material_class": "PA12",
+  "name": "PA12 Adura X",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c2428024-9d9d-4e48-aefa-d5a08d83c3da",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PA12/adura_x"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 175,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "36e9d744-f8e6-49d1-9c51-82e1aeb62116"
+      },
+      "hex": "#000000",
+      "id": "add-north-pa12-adura-x-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4371a2f5-30b3-4403-9ec5-55ca018c8fb5"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81b92d57-545b-4ea7-892f-350c7bb5dc42"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

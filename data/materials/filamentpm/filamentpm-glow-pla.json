@@ -1,0 +1,57 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/PLA/glow_pla",
+    "ofd_uuid": "238522a0-b238-4964-a6da-f0c312a3f179"
+  },
+  "id": "filamentpm-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "238522a0-b238-4964-a6da-f0c312a3f179",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.1,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b9154aae-f0e1-46ed-9e4b-97eb1dc1ad90"
+      },
+      "glow": true,
+      "id": "filamentpm-glow-pla-glowjet-glowing-in-the-dark",
+      "multi_color_hexes": [
+        "#F1E6B2",
+        "#95D05C"
+      ],
+      "name": "GlowJet - glowing in the dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7fa80be5-8f4a-44a3-95f6-ec1da8f2e2cb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

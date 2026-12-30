@@ -1,0 +1,68 @@
+{
+  "brand_id": "primaselect",
+  "external_ids": {
+    "ofd_path": "primaselect/PLA/metal",
+    "ofd_uuid": "1a6d8bed-e94b-4e9d-9017-a083aa7b27b7"
+  },
+  "id": "primaselect-pla-metal",
+  "material_class": "PLA",
+  "name": "PLA METAL",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1a6d8bed-e94b-4e9d-9017-a083aa7b27b7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primaselect/PLA/metal"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 7.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dfe4f9cb-aa1b-4283-b12e-8d230b2cbea6"
+      },
+      "hex": "#CD7F32",
+      "id": "primaselect-pla-metal-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "525735a0-174a-4863-8c24-821e4321f799"
+          },
+          "gtin": {
+            "spool": "7340002102337"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3da14bfe-3d81-455d-8651-6cba14120388"
+      },
+      "hex": "#DD8343",
+      "id": "primaselect-pla-metal-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9221673e-b91c-4dbb-845e-e5edbedb18e5"
+          },
+          "gtin": {
+            "spool": "7340002102375"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

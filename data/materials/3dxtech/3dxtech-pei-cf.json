@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PEI/cf_pei",
+    "ofd_uuid": "35a81e0a-d70c-4898-b7ec-5d925f4b4428"
+  },
+  "id": "3dxtech-pei-cf",
+  "material_class": "PEI",
+  "name": "PEI CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "35a81e0a-d70c-4898-b7ec-5d925f4b4428",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PEI/cf_pei"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 140
+    },
+    "density_g_cm3": 1.39,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 390,
+      "min": 365
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8b2e4caa-9589-4960-bdc1-f4a2a98141cd"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pei-cf-carbonx-9085-plus-cf-black",
+      "name": "CarbonX™ 9085 + CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc032f01-fa91-466b-9273-27130e0bccfa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

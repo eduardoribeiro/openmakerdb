@@ -1,0 +1,48 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "spoolmandb_id": "flashforge/starter/pla"
+  },
+  "id": "flashforge-starter-pla",
+  "material_class": "PLA",
+  "name": "Starter",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "flashforge/starter/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/flashforge.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 142,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "flashforge/starter/pla/red"
+      },
+      "hex": "#D92818",
+      "id": "flashforge-starter-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "tare_weight_g": 142
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

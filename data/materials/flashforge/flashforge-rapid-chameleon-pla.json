@@ -1,0 +1,163 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PLA/rapid_chameleon_pla",
+    "ofd_uuid": "72d9e522-b644-4a75-b93b-04eaed986cb1"
+  },
+  "id": "flashforge-rapid-chameleon-pla",
+  "material_class": "PLA",
+  "name": "Rapid Chameleon PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "72d9e522-b644-4a75-b93b-04eaed986cb1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PLA/rapid_chameleon_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dcffd02a-6e26-453b-bf3a-340e6ff5f116"
+      },
+      "id": "flashforge-rapid-chameleon-pla-abyssal-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#332120",
+        "#663D7E"
+      ],
+      "name": "Abyssal Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f991a4d6-000f-43a1-80e5-10da2556054c"
+          },
+          "gtin": {
+            "spool": "6937120319177"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3448ed1c-e217-4bc3-94b2-4803a1b9e8b7"
+      },
+      "hex": "#771B6B",
+      "id": "flashforge-rapid-chameleon-pla-abyssal-rede",
+      "name": "Abyssal Rede",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46ee7ba7-3395-4267-b1e6-dcb2a4826158"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b849c9f0-6385-49d6-825a-0406861a38e1"
+      },
+      "id": "flashforge-rapid-chameleon-pla-burnt-titanium",
+      "multi_color_hexes": [
+        "#663D7E",
+        "#003287"
+      ],
+      "name": "Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1304d3a6-0bba-48c1-ad39-442a8e2dc3cc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2838887a-8d89-46c9-a085-512f07856717"
+      },
+      "id": "flashforge-rapid-chameleon-pla-burnt-titanium-abyssal-rede",
+      "multi_color_hexes": [
+        "#771B6B",
+        "#1E2F5A"
+      ],
+      "name": "Burnt Titanium Abyssal Rede",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8b26037-f571-446a-ac50-ee6418297efb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52d2cfa8-2bfa-4d74-9186-859fc3f2695d"
+      },
+      "id": "flashforge-rapid-chameleon-pla-burnt-titanium-nebula-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#663D7E",
+        "#003287"
+      ],
+      "name": "Burnt Titanium Nebula Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d7e9555-fbdd-42cc-93a1-c3902f80bec9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6d7d4b7-5cdb-4912-b32e-e9baaddc1bd4"
+      },
+      "id": "flashforge-rapid-chameleon-pla-nebula-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#663D7E",
+        "#09048E"
+      ],
+      "name": "Nebula Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd11ca1e-7aa4-4bb9-b8ab-aca3ca05eec9"
+          },
+          "gtin": {
+            "spool": "6937120318101"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

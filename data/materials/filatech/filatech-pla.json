@@ -1,0 +1,581 @@
+{
+  "brand_id": "filatech",
+  "external_ids": {
+    "ofd_path": "filatech/PLA/pla",
+    "ofd_uuid": "23047850-3961-4182-bb38-c1b0a7ef4310"
+  },
+  "id": "filatech-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "23047850-3961-4182-bb38-c1b0a7ef4310",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filatech/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "12516d95-aac2-4732-a94f-234d7b30e91c"
+      },
+      "hex": "#000000",
+      "id": "filatech-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf85f49d-2e15-43d8-b514-1c6dd0080b8d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1558a02-d223-4fd0-80b0-314b868d5c0a"
+      },
+      "hex": "#0066D9",
+      "id": "filatech-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51a4a63e-fb87-4708-9d7a-fb47812553ae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94618945-963b-44d1-a62f-dc4ba76995b2"
+      },
+      "hex": "#A45B27",
+      "id": "filatech-pla-choco-brown",
+      "name": "Choco Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39133c83-26d6-427d-a19c-84f416c7b71b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab5679d9-f12d-4e06-8ad8-0f66c13d5f81"
+      },
+      "hex": "#06B100",
+      "id": "filatech-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fecb51c8-c6c7-40e8-8b53-9dad31f1f33a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afa08f0d-56c6-4849-8b57-bccc699dd2b2"
+      },
+      "hex": "#595959",
+      "id": "filatech-pla-dark-metallic-grey",
+      "name": "Dark Metallic Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36682b47-5536-4b03-8060-a435f1091881"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "090e4d75-7096-4d88-8c22-c2bb307f8ba6"
+      },
+      "hex": "#F55928",
+      "id": "filatech-pla-dark-orange-luminous",
+      "name": "Dark Orange (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a4704ec-befa-4052-b660-3a44528f0fd6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5974edfc-43a0-46ee-82bf-c9cddee0781d"
+      },
+      "hex": "#6299DF",
+      "id": "filatech-pla-dark-sky-blue",
+      "name": "Dark Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6bc2873-d554-46b6-a564-ad7f344fbd37"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "75913fe0-a789-489e-bf7a-790efc096b66"
+      },
+      "hex": "#FADB24",
+      "id": "filatech-pla-dark-yellow",
+      "name": "Dark Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9df5268-20a6-4120-b814-b4e9228a74c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6519184-3022-450c-8388-3abd2a9bb89a"
+      },
+      "hex": "#61C680",
+      "id": "filatech-pla-green-luminous",
+      "name": "Green (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70b754f0-a66b-4fa2-8a3e-ca00d0387832"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9642c11-d8a1-4f1b-8a0b-03ced506b703"
+      },
+      "hex": "#D6D7D8",
+      "id": "filatech-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74168b3c-9fc9-4350-8b54-dce2874e9591"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77eaf98a-f037-4715-846b-195387fe84dc"
+      },
+      "hex": "#D48DBD",
+      "id": "filatech-pla-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f430b16e-6287-4707-9191-098aa1b5c1d9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f88fbb6-1b3e-4314-a0a8-18dc0a2fdc66"
+      },
+      "hex": "#000000",
+      "id": "filatech-pla-hyper-black",
+      "name": "Hyper Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "10b77516-5163-4bd0-b791-7eb2a6d3117e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bfcb3c9c-8d5e-48c6-8c01-dd77716f11b3"
+      },
+      "hex": "#6D6E4A",
+      "id": "filatech-pla-hyper-bronze-gold",
+      "name": "Hyper Bronze Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0e166b3-a06a-439c-ac63-80d3c6db2ccb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b25abac-86ff-411a-aa5b-b1dfa810a9ca"
+      },
+      "hex": "#FADB24",
+      "id": "filatech-pla-hyper-dark-yellow",
+      "name": "Hyper Dark Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eccd69e9-ef42-4fb8-a0f3-ca14d90eeb58"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "04923202-e4a6-4b2d-a8be-2babe020839c"
+      },
+      "hex": "#D6D7D8",
+      "id": "filatech-pla-hyper-grey",
+      "name": "Hyper Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b0a14bd-9067-41d3-bbf6-812d4403f523"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3aed5397-d9b6-41c7-a400-c324b17d920f"
+      },
+      "hex": "#DFDFD3",
+      "id": "filatech-pla-hyper-natural-transparent",
+      "name": "Hyper Natural Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63a47ff4-9129-4274-9417-219594061b1d"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1270843-db26-4612-9906-1774c81e80a1"
+      },
+      "hex": "#F2EFE9",
+      "id": "filatech-pla-hyper-natural-white",
+      "name": "Hyper Natural White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c3e5f6c-5bba-4fcb-917d-7dde94e559b1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7bba2f1f-1821-4dc4-b26e-25f47c4a0ba5"
+      },
+      "hex": "#EFEFEF",
+      "id": "filatech-pla-hyper-snow-white",
+      "name": "Hyper Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5907433-77e8-4005-9f53-45b22839cbe7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0560b63-1d26-4023-897a-d77b19263cb0"
+      },
+      "hex": "#FFE15B",
+      "id": "filatech-pla-hyper-yellow",
+      "name": "Hyper Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfb10388-e1de-4c59-9ed8-6f813be1670d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "84f496a7-8cd3-48cd-b785-f61fdd242067"
+      },
+      "hex": "#FBF942",
+      "id": "filatech-pla-hyper-yellow-luminous",
+      "name": "Hyper Yellow (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59ce8d49-2900-4302-a188-04f4c5112033"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7915e73a-5947-4e35-879c-3117005d2f25"
+      },
+      "hex": "#F2EFE9",
+      "id": "filatech-pla-natural-white",
+      "name": "Natural White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d22454f-ca14-46ed-9f2f-7bdff694408a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ddcd884f-2612-4fc7-9a37-72ff3d0c6462"
+      },
+      "hex": "#857C00",
+      "id": "filatech-pla-olive-gold",
+      "name": "Olive Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21d4ef8d-0a02-4ea1-b3f3-f222bb6750fd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f0f9424-3b8e-4e43-acd5-c28e91f4aec1"
+      },
+      "hex": "#FD9106",
+      "id": "filatech-pla-orange-luminous",
+      "name": "Orange (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1af2831-89f1-4585-986f-f8f851b680f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79004acc-3d27-4439-a96e-0648d24b6a0d"
+      },
+      "hex": "#D55D8C",
+      "id": "filatech-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e30eb257-9f76-4bc4-a643-59bf3d769c99"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "211fa1fb-e887-4ade-90b3-86ce0ecb4c26"
+      },
+      "hex": "#E03F26",
+      "id": "filatech-pla-red-luminous",
+      "name": "Red (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5316dea1-bae8-461a-8552-69061471f497"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d18fe8ea-fca2-4225-8a70-e707dc741103"
+      },
+      "hex": "#949597",
+      "id": "filatech-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7a42eb3-43d7-4c04-8bff-0386ba2d1c60"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4576265-368f-42cb-a2b8-54b305a6ed54"
+      },
+      "hex": "#EFEFEF",
+      "id": "filatech-pla-snow-white",
+      "name": "Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "745f38a3-cc19-4f66-b009-d039ceece441"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be2433c6-800a-46fd-8e0d-9cabc3eddffe"
+      },
+      "hex": "#C37C4F",
+      "id": "filatech-pla-terracotta-brown",
+      "name": "Terracotta Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "897cc125-6efa-44b5-b781-a50c360722d1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a182e95c-666a-4ec3-bbe2-c3f4c5e1c481"
+      },
+      "hex": "#F0F1EA",
+      "id": "filatech-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ccc09140-30ec-499d-a000-16c41ab6fbb1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87cf7c9d-d35e-4376-b493-c4b4c3618125"
+      },
+      "hex": "#FADB24",
+      "id": "filatech-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3e4bca9-4c30-4440-b679-2c94469f4fcb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f4005e3-846e-4c6b-b5e8-3b045eb5746b"
+      },
+      "hex": "#E4FF33",
+      "id": "filatech-pla-yellow-fluorescent",
+      "name": "Yellow (Fluorescent)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b99082bd-0848-4845-b624-f6389945169d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aebb1127-8b0d-4c56-8877-50cda1ca0b24"
+      },
+      "hex": "#FBF942",
+      "id": "filatech-pla-yellow-luminous",
+      "name": "Yellow (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f4de825-fd19-4d56-a61e-6a64d4d5be71"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

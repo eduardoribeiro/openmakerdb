@@ -1,0 +1,307 @@
+{
+  "brand_id": "devil-design",
+  "external_ids": {
+    "ofd_path": "devil_design/ASA/asa",
+    "ofd_uuid": "5c851b7e-5651-4756-b32c-e3dbf733f35b",
+    "spoolmandb_id": "devil-design/asa/asa"
+  },
+  "id": "devil-design-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5c851b7e-5651-4756-b32c-e3dbf733f35b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/devil_design/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "devil-design/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/devildesign.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "109d4f74-26aa-4e03-9b54-d5dd1136ee3c"
+      },
+      "hex": "#A2AAAD",
+      "id": "devil-design-asa-aluminium",
+      "name": "ALUMINIUM",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfaf2112-99d0-495a-a9ce-d7e89bb7d1c1"
+          },
+          "gtin": {
+            "spool": "5902280034131"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c310520-3eaa-4fa2-97fb-008c86dfbb77"
+          },
+          "gtin": {
+            "spool": "5902280031208"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "devil-design/asa/asa/aluminum"
+      },
+      "hex": "#9B9B9B",
+      "id": "devil-design-asa-aluminum",
+      "name": "Aluminum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ed44bcc-fad5-452b-8924-b9a0c691a6ba",
+        "spoolmandb_id": "devil-design/asa/asa/black"
+      },
+      "hex": "#292824",
+      "id": "devil-design-asa-black",
+      "name": "BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8cb2e50c-f9c0-455b-b6de-24902e06b3eb"
+          },
+          "gtin": {
+            "spool": "5902280034155"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eca9392c-beb3-4aaa-9af2-3e949f0e0ad6",
+        "spoolmandb_id": "devil-design/asa/asa/bright-orange"
+      },
+      "hex": "#E8BD00",
+      "id": "devil-design-asa-bright-orange",
+      "name": "BRIGHT ORANGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82fff441-d1f8-40da-959f-78ce8d2d9bfe"
+          },
+          "gtin": {
+            "spool": "5902280031833"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "091acee8-693c-43e2-b862-7affe01ea8c7",
+        "spoolmandb_id": "devil-design/asa/asa/dark-brown"
+      },
+      "hex": "#774B3F",
+      "id": "devil-design-asa-dark-brown",
+      "name": "DARK BROWN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7260374-206a-4d7e-aece-7a086f3bba9f"
+          },
+          "gtin": {
+            "spool": "5902280033363"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07741d54-0182-4e42-b738-ac584d23137b",
+        "spoolmandb_id": "devil-design/asa/asa/dark-gray"
+      },
+      "hex": "#6A6C6E",
+      "id": "devil-design-asa-dark-gray",
+      "name": "DARK GRAY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f932ef3a-909d-47c2-b35c-cd14893d6cff"
+          },
+          "gtin": {
+            "spool": "5902280033042"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "876d02ee-759b-41c8-9d07-27637e04ecd0",
+        "spoolmandb_id": "devil-design/asa/asa/light-gray"
+      },
+      "hex": "#C5C7C4",
+      "id": "devil-design-asa-light-gray",
+      "name": "LIGHT GRAY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0746b6e0-db15-4d49-8f4f-1e2362cfd263"
+          },
+          "gtin": {
+            "spool": "5902280033103"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41758b42-64ed-4235-88ec-4576cedeef98",
+        "spoolmandb_id": "devil-design/asa/asa/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "devil-design-asa-natural",
+      "name": "NATURAL",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6008e423-8533-4d63-b193-e539b57456c2"
+          },
+          "gtin": {
+            "spool": "5902280031147"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f38846ab-4014-4848-8ac8-a3bcbafbdd29",
+        "spoolmandb_id": "devil-design/asa/asa/olive-green"
+      },
+      "hex": "#748C45",
+      "id": "devil-design-asa-olive-green",
+      "name": "OLIVE GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29642d80-568a-4d22-874a-83394465f232"
+          },
+          "gtin": {
+            "spool": "5902280033356"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a4f568a5-5f65-44f0-b7f8-766d37cfb0d9",
+        "spoolmandb_id": "devil-design/asa/asa/race-green"
+      },
+      "hex": "#1E5A4F",
+      "id": "devil-design-asa-race-green",
+      "name": "RACE GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e7f0a0bb-affb-4ece-bb48-b8e3ee46b4da"
+          },
+          "gtin": {
+            "spool": "5902280032922"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "386b299c-01a6-4ccf-a73f-2e0eaf1ac134",
+        "spoolmandb_id": "devil-design/asa/asa/red"
+      },
+      "hex": "#EC0000",
+      "id": "devil-design-asa-red",
+      "name": "RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb7170c9-80a5-4465-b720-9d807401ec2c"
+          },
+          "gtin": {
+            "spool": "5902280034087"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "342376cb-4a8c-4824-8bb9-c9f540b584ad"
+          },
+          "gtin": {
+            "spool": "5902280031840"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    }
+  ]
+}

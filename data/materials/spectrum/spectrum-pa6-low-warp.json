@@ -1,0 +1,104 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PA6/pa6_low_warp",
+    "ofd_uuid": "0b643a9b-454e-47dc-8749-fb0c35b2164c"
+  },
+  "id": "spectrum-pa6-low-warp",
+  "material_class": "PA6",
+  "name": "PA6 Low Warp",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0b643a9b-454e-47dc-8749-fb0c35b2164c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PA6/pa6_low_warp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "409fe760-16c7-46a7-ac02-412192aa72a1"
+      },
+      "hex": "#262825",
+      "id": "spectrum-pa6-low-warp-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd1eb6f6-c64d-4a11-ab1b-1242a9ceced1"
+          },
+          "gtin": {
+            "spool": "5903175659521"
+          },
+          "net_weight_g": 500,
+          "sku": "80890"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d435dcac-f8a1-498c-8724-c130129cbac8"
+          },
+          "gtin": {
+            "spool": "5903175659538"
+          },
+          "net_weight_g": 1000,
+          "sku": "80891"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1756d853-0ffa-40d5-8b74-6f8d0250d822"
+      },
+      "hex": "#E8E2D2",
+      "id": "spectrum-pa6-low-warp-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe34649f-d520-461c-abb7-be7c367b8a69"
+          },
+          "gtin": {
+            "spool": "5903175651426"
+          },
+          "net_weight_g": 500,
+          "sku": "80173"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60ccd7cf-7961-45ae-a428-5dbb8684eace"
+          },
+          "gtin": {
+            "spool": "5903175651419"
+          },
+          "net_weight_g": 1000,
+          "sku": "80174"
+        }
+      ]
+    }
+  ]
+}

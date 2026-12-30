@@ -1,0 +1,196 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/TPU/tpu_glow",
+    "ofd_uuid": "ce16a120-e91b-43e1-946a-d07290a9dcc0",
+    "spoolmandb_id": "novtau/glow/tpu"
+  },
+  "id": "novtau-tpu-glow",
+  "material_class": "TPU",
+  "name": "TPU Glow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ce16a120-e91b-43e1-946a-d07290a9dcc0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/TPU/tpu_glow"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/glow/tpu",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bd81030e-404d-42a8-a480-bf05f3885d08",
+        "spoolmandb_id": "novtau/glow/tpu/glow-blue"
+      },
+      "glow": true,
+      "hex": "#F5F5F1",
+      "id": "novtau-tpu-glow-glow-blue",
+      "name": "Glow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a039da69-eac7-46fc-a677-e3d39901e064"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f448d4b1-ac6b-4f62-b143-bc3f3cd0e362",
+        "spoolmandb_id": "novtau/glow/tpu/glow-deep-blue"
+      },
+      "glow": true,
+      "hex": "#22B7F3",
+      "id": "novtau-tpu-glow-glow-deep-blue",
+      "name": "Glow Deep Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "634410cd-6e87-4ca3-b2d8-61935bec465a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "24bbcd06-914e-482f-aa93-0959bfce6056",
+        "spoolmandb_id": "novtau/glow/tpu/glow-green"
+      },
+      "glow": true,
+      "hex": "#F6F2E4",
+      "id": "novtau-tpu-glow-glow-green",
+      "name": "Glow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45ee9453-553f-4e23-836d-d470072aed6f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1486675a-ecd7-4dbd-9052-1f166a4a5dac",
+        "spoolmandb_id": "novtau/glow/tpu/glow-light-green"
+      },
+      "glow": true,
+      "hex": "#98F55F",
+      "id": "novtau-tpu-glow-glow-light-green",
+      "name": "Glow Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb4be6c5-1591-4665-a59f-beacf4b082c9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5507d24c-0635-4b43-aaf6-661552d513cd",
+        "spoolmandb_id": "novtau/glow/tpu/glow-pink"
+      },
+      "glow": true,
+      "hex": "#FAE2D8",
+      "id": "novtau-tpu-glow-glow-pink",
+      "name": "Glow Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9988360b-aef7-40a4-94d3-1c1c59eb56fa"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5a69c70-2cc4-49bb-a10c-f988a8aabc01",
+        "spoolmandb_id": "novtau/glow/tpu/glow-purple"
+      },
+      "glow": true,
+      "hex": "#D87AEC",
+      "id": "novtau-tpu-glow-glow-purple",
+      "name": "Glow Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e8ef2b6-2424-4d0c-bf1f-888c9a6c723d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7ca09d7-63e0-421e-8fc6-210b6dde3d5b",
+        "spoolmandb_id": "novtau/glow/tpu/glow-yellow"
+      },
+      "glow": true,
+      "hex": "#EFE9A7",
+      "id": "novtau-tpu-glow-glow-yellow",
+      "name": "Glow Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a365ed7-1360-4e95-9167-37c630c2bd0c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

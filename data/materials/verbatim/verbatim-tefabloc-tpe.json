@@ -1,0 +1,80 @@
+{
+  "brand_id": "verbatim",
+  "external_ids": {
+    "ofd_path": "verbatim/TPE/tefabloc_tpe",
+    "ofd_uuid": "86736622-769b-49c2-802a-3a0876e80c07",
+    "spoolmandb_id": "verbatim/tefabloc/tpe"
+  },
+  "id": "verbatim-tefabloc-tpe",
+  "material_class": "TPE",
+  "name": "Tefabloc TPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "86736622-769b-49c2-802a-3a0876e80c07",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/verbatim/TPE/tefabloc_tpe"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "verbatim/tefabloc/tpe",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/verbatim.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "961d214b-9e99-44f8-8b8e-9d4855885c30",
+        "spoolmandb_id": "verbatim/tefabloc/tpe/black"
+      },
+      "hex": "#000000",
+      "id": "verbatim-tefabloc-tpe-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c4f019a-0a47-4903-84fd-bf8a22219d52"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00d4feec-9d19-410e-8bd7-f4cd4ce43029",
+        "spoolmandb_id": "verbatim/tefabloc/tpe/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "verbatim-tefabloc-tpe-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e241228a-8638-4cb0-b69c-d46a2621e519"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

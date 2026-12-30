@@ -1,0 +1,87 @@
+{
+  "brand_id": "push-plastic",
+  "external_ids": {
+    "ofd_path": "push_plastic/PCTG/pctg",
+    "ofd_uuid": "a234a5d6-1c59-47d0-ab6d-362e9c1bf604"
+  },
+  "id": "push-plastic-pctg",
+  "material_class": "PCTG",
+  "name": "PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a234a5d6-1c59-47d0-ab6d-362e9c1bf604",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/push_plastic/PCTG/pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0e44afbf-6d5f-46af-af3f-934422415543"
+      },
+      "hex": "#000000",
+      "id": "push-plastic-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d5b72f6-22b5-464d-aff5-d5a59142d66d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9704dd58-9a4a-4bdd-9ed5-76175dbf5d11"
+      },
+      "hex": "#DFDFD3",
+      "id": "push-plastic-pctg-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44ac2bcb-088a-4dcd-b8dc-7e20e7096da6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c99dcc7-cf9c-48f2-ac0a-3022096253b9"
+      },
+      "hex": "#FFFFFF",
+      "id": "push-plastic-pctg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f1d0440-ec84-4c5d-89a4-c360316576da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PCL/pcl",
+    "ofd_uuid": "f062affb-495c-4e51-b2b2-24306ceff55e"
+  },
+  "id": "formfutura-biofil-pcl",
+  "material_class": "PCL",
+  "name": "BioFil - PCL",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f062affb-495c-4e51-b2b2-24306ceff55e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PCL/pcl"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 40
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 130,
+      "min": 95
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2cae8933-47fd-4b93-ab6c-b7cecf0f875f"
+      },
+      "hex": "#D9D8DE",
+      "id": "formfutura-biofil-pcl-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3e71133-d01a-4583-8c23-558d9a2406b2"
+          },
+          "gtin": {
+            "spool": "8720629067278"
+          },
+          "net_weight_g": 500,
+          "sku": "BPCL-175NTRL-00500",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

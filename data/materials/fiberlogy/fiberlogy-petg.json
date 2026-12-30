@@ -1,0 +1,87 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PETG/petg",
+    "ofd_uuid": "e723a2d3-8109-48d1-b1de-fb61cdce2b47"
+  },
+  "id": "fiberlogy-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e723a2d3-8109-48d1-b1de-fb61cdce2b47",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9dc6072c-e7bf-4916-9879-911c8098ff25"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-petg-pet-g-esd-black",
+      "name": "PET-G ESD Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4946bc7-8072-4124-bd1b-4e0ae7b74654"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f405f3a-1fd5-40dc-8dd7-2983b35632b0"
+      },
+      "hex": "#F5F5F4",
+      "id": "fiberlogy-petg-ptfe-natural",
+      "name": "PTFE Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c12199c9-608f-4c21-a0e0-1893520748a4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b31eb0c5-7008-48c9-9fdf-26aa00bdef91"
+      },
+      "hex": "#26272B",
+      "id": "fiberlogy-petg-r-pet-g-anthracite",
+      "name": "R PET-G Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa495291-3e5d-4de4-99a3-75975861c62c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

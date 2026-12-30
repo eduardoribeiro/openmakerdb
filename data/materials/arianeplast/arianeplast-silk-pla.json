@@ -1,0 +1,126 @@
+{
+  "brand_id": "arianeplast",
+  "external_ids": {
+    "ofd_path": "arianeplast/PLA/silk_pla",
+    "ofd_uuid": "0113d256-9258-45ff-b7f8-e9974c99f576"
+  },
+  "id": "arianeplast-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0113d256-9258-45ff-b7f8-e9974c99f576",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/arianeplast/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ee009ce7-470a-49ac-93f1-7454fcd20da1"
+      },
+      "finish": "silk",
+      "hex": "#545252",
+      "id": "arianeplast-silk-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "594b6b75-298f-49dd-a948-0d2c45a02de9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3cad2826-602b-4603-be85-10ad4971df59"
+      },
+      "finish": "silk",
+      "hex": "#0099E6",
+      "id": "arianeplast-silk-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ae003c5-9909-4ebe-8d25-5284e5100d79"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02152aa4-eeb7-4fe7-a3f5-c5006d1bbf80"
+      },
+      "finish": "silk",
+      "hex": "#A9A8A0",
+      "id": "arianeplast-silk-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27791d70-2883-49af-81dc-eec5bbbaa82f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d096323-3fdc-49fc-ab42-4a6328236576"
+      },
+      "finish": "silk",
+      "hex": "#F79DBC",
+      "id": "arianeplast-silk-pla-rose",
+      "name": "Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "426f3978-2e87-4704-90a3-7672a1da9f6e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c617ee90-ea5e-4672-b6be-f2b134abc35d"
+      },
+      "finish": "silk",
+      "hex": "#F2EFE9",
+      "id": "arianeplast-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f1b9d96-1946-4570-b4b3-069bae50b7d3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

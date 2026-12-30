@@ -1,0 +1,64 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "spoolmandb_id": "protopasta/carbon-fiber/petg"
+  },
+  "id": "protopasta-carbon-fiber-petg",
+  "material_class": "PETG",
+  "name": "Carbon Fiber",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/carbon-fiber/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/carbon-fiber/petg/black"
+      },
+      "finish": "matte",
+      "hex": "#0F0F0F",
+      "id": "protopasta-carbon-fiber-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

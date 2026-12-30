@@ -1,0 +1,57 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/ABS/fibreheart_abs_cf_core",
+    "ofd_uuid": "0774200e-4b01-424c-9c86-c3c3bbbea159"
+  },
+  "id": "siraya-tech-fibreheart-abs-cf-core",
+  "material_class": "ABS",
+  "name": "Fibreheart ABS-CF Core",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0774200e-4b01-424c-9c86-c3c3bbbea159",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/ABS/fibreheart_abs_cf_core"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3793d346-06e8-42d8-ba77-c760a1d5fc6d"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-fibreheart-abs-cf-core-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56f33e5d-5d77-42af-bde7-71ce12656b89"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

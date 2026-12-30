@@ -1,0 +1,70 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PLA/ep_easy_print",
+    "ofd_uuid": "17c1efb8-49f3-48eb-8e4b-2c0c57ff1f7d"
+  },
+  "id": "smart-materials-3d-pla-ep-easy-print",
+  "material_class": "PLA",
+  "name": "PLA EP Easy Print",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "17c1efb8-49f3-48eb-8e4b-2c0c57ff1f7d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PLA/ep_easy_print"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f8b87ab4-e8e5-4119-a929-db5b5671a808"
+      },
+      "hex": "#FFFFFF",
+      "id": "smart-materials-3d-pla-ep-easy-print-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c480d4f3-40c9-4106-9294-459ba05df479"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c5a87a5-a009-458b-b382-9ff1f8833a99"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-pla-ep-easy-print-true-black",
+      "name": "True Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ab07560-fbc5-4c0e-9f38-2f9fa4ed6bc7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_metal",
+    "ofd_uuid": "8baa6c1c-e365-47d0-b567-3639d6646370",
+    "spoolmandb_id": "novtau/metallic/pla"
+  },
+  "id": "novtau-pla-metallic",
+  "material_class": "PLA",
+  "name": "PLA Metallic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8baa6c1c-e365-47d0-b567-3639d6646370",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_metal"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/metallic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "55b13bfb-0ce7-4943-9a9c-9dee6606f768",
+        "spoolmandb_id": "novtau/metallic/pla/copper-brown"
+      },
+      "finish": "glossy",
+      "hex": "#634738",
+      "id": "novtau-pla-metallic-copper-brown-metallic",
+      "name": "Copper Brown Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba8f1db9-db28-47fb-999a-a5efba86a609"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a1be2d44-2110-454e-b742-999eeebd3461",
+        "spoolmandb_id": "novtau/metallic/pla/iron-gray"
+      },
+      "finish": "glossy",
+      "hex": "#4B4945",
+      "id": "novtau-pla-metallic-iron-gray-metallic",
+      "name": "Iron Gray Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35150323-f42c-4bc3-80e5-2995cbfea4b1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "edee7cc0-a8ff-48a9-8ebd-e665b35bd76d",
+        "spoolmandb_id": "novtau/metallic/pla/steel-gray"
+      },
+      "finish": "glossy",
+      "hex": "#6C6B6B",
+      "id": "novtau-pla-metallic-steel-gray-metallic",
+      "name": "Steel Gray Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1bb99bf-daed-4c03-828c-fbe1fec2dbc1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

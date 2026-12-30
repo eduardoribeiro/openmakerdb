@@ -1,0 +1,145 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PC/primaselect_pc",
+    "ofd_uuid": "06e1b6b7-7253-4392-be8c-afc128fa127c"
+  },
+  "id": "primacreator-primaselect-pc",
+  "material_class": "PC",
+  "name": "Primaselect PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "06e1b6b7-7253-4392-be8c-afc128fa127c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PC/primaselect_pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "chamber_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ba12cab9-c2c6-41ef-a87e-a4f43c4c6599"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primaselect-pc-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d2c2052-b3e4-4deb-8216-2bd34d695fd1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "519fda87-5a72-4268-8173-ebb51e94f1e4"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primaselect-pc-clear-black",
+      "name": "Clear Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae39695f-2f76-4193-b495-4ab455dd56d1"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0d8639c-4281-4808-b25f-fd8e9652cfba"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-primaselect-pc-clear-white",
+      "name": "Clear White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2516365b-ddec-44c5-96c4-e1970960fe0e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be1d010d-9c03-4f51-b58e-e9c64d947a15"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primaselect-pc-heat-resistance",
+      "name": "Heat Resistance",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23fa0227-4526-4d10-af17-f8226e76b427"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad2f51f5-2fa4-494c-835c-0955ea020a90"
+      },
+      "hex": "#E4E7E5",
+      "id": "primacreator-primaselect-pc-poly-carbonate-clear",
+      "name": "Poly Carbonate Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd7fa1d4-7049-4af1-befe-674bbfb29ab7"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65b06e53-c889-4324-8052-4c17f9a19806"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-primaselect-pc-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "106d4792-5a8c-4bf1-a2b9-b992189422d3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

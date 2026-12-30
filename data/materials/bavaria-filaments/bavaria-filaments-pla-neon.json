@@ -1,0 +1,86 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PLA/pla_neon",
+    "ofd_uuid": "b967cf4a-588c-49d0-a4d8-df04c4341f1c"
+  },
+  "id": "bavaria-filaments-pla-neon",
+  "material_class": "PLA",
+  "name": "PLA Neon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b967cf4a-588c-49d0-a4d8-df04c4341f1c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PLA/pla_neon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "73a0d707-80d6-47c7-9ad0-7625874147c0"
+      },
+      "hex": "#00B72C",
+      "id": "bavaria-filaments-pla-neon-grun",
+      "name": "Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd994e62-fcc7-4a7f-8f45-a0c57a743dde"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22051058-1457-4f8c-b107-2629b28d6608"
+      },
+      "hex": "#C9559B",
+      "id": "bavaria-filaments-pla-neon-rosa",
+      "name": "Rosa",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "656c095a-630b-4f17-8b0b-9b540e52a921"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9caf0d75-4fee-4dd3-9814-e2cd3aff4369"
+      },
+      "hex": "#FF4D00",
+      "id": "bavaria-filaments-pla-neon-rot",
+      "name": "Rot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2a0b7a1-8b5c-4f24-a335-c578cc7c74c4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

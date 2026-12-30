@@ -1,0 +1,64 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PEEK/peek",
+    "ofd_uuid": "c959846d-a5fd-4dce-bb1c-e063b398684c"
+  },
+  "id": "formfutura-luvocom-3f-peek-9581",
+  "material_class": "PEEK",
+  "name": "LUVOCOM 3F PEEK 9581",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c959846d-a5fd-4dce-bb1c-e063b398684c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PEEK/peek"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 420,
+      "min": 370
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3e4fd2e2-3232-4bc8-9351-5e966f7b4c58"
+      },
+      "hex": "#DFDFD3",
+      "id": "formfutura-luvocom-3f-peek-9581-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b70a4cb0-dc48-4c16-9c60-9b95c69e3374"
+          },
+          "gtin": {
+            "spool": "8719956556357"
+          },
+          "net_weight_g": 500,
+          "sku": "PEEK-175NTRL-00500",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

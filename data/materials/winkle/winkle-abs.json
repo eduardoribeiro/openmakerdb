@@ -1,0 +1,98 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/ABS/abs",
+    "ofd_uuid": "f6d0c27c-46e7-4452-b42f-fc88bc203458",
+    "spoolmandb_id": "winkle/abs/abs"
+  },
+  "id": "winkle-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f6d0c27c-46e7-4452-b42f-fc88bc203458",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "winkle/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/winkle.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 80
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4d8ce93d-2988-457c-bb0a-9146fd536bfb",
+        "spoolmandb_id": "winkle/abs/abs/glacier-white"
+      },
+      "hex": "#F5F5F5",
+      "id": "winkle-abs-glacier-white",
+      "name": "Glacier White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42a5464c-1486-470f-b16a-e010315166f1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51de8954-92bd-4b95-8ebf-13a48724c8b8",
+        "spoolmandb_id": "winkle/abs/abs/jet-black"
+      },
+      "hex": "#000000",
+      "id": "winkle-abs-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a96bf8db-3471-4a13-a9b4-001035d2f247"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7323e4ac-4c7a-4fcc-aa81-d7c2e07afe12",
+        "spoolmandb_id": "winkle/abs/abs/natural"
+      },
+      "hex": "#F9F3E5",
+      "id": "winkle-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26755606-8ac0-4415-a38b-d8d0f649938a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

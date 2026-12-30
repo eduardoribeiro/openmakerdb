@@ -1,0 +1,79 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/TPU/tpu",
+    "ofd_uuid": "56bd118d-c13a-41b9-beb3-156081ca758e"
+  },
+  "id": "inland-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "56bd118d-c13a-41b9-beb3-156081ca758e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "015355cc-74f9-4067-8a07-572d8b33ceb0"
+      },
+      "hex": "#C2C2C2",
+      "id": "inland-tpu-rainbow",
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "022105d5-50fc-4fdc-8766-3089af8ad03b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "179fb4f7-6618-46ca-bf28-119ddcf71c97"
+      },
+      "hex": "#959600",
+      "id": "inland-tpu-translucent-yellow",
+      "name": "Translucent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8b83267-9040-46eb-ac14-0ffc9c621e4c"
+          },
+          "gtin": {
+            "spool": "618996738618"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "brand_id": "filatech",
+  "external_ids": {
+    "ofd_path": "filatech/ABS/abs",
+    "ofd_uuid": "c475cf95-968a-4ee2-9643-3e150fa9dab4"
+  },
+  "id": "filatech-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c475cf95-968a-4ee2-9643-3e150fa9dab4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filatech/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d0693839-a817-45df-86ca-ac91306cee3a"
+      },
+      "hex": "#000000",
+      "id": "filatech-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "066dec8c-06d1-4781-88b5-4d588ad67678"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4d127a1-a640-43ff-918f-8f4c20d7c240"
+      },
+      "hex": "#0066D9",
+      "id": "filatech-abs-dark-blue-luminous",
+      "name": "Dark Blue (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9754de89-c8ac-4dd0-a44b-8db61147b887"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38b77199-3a4b-4f6c-9f5e-df0f5b2ccf29"
+      },
+      "hex": "#06B100",
+      "id": "filatech-abs-dark-green-luminous",
+      "name": "Dark Green (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2e9c596-6364-4d2d-8a8a-795ff73b5029"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "48508692-3bd2-49d7-8451-4fac21b6dd10"
+      },
+      "hex": "#FF8E24",
+      "id": "filatech-abs-dark-orange-luminous",
+      "name": "Dark Orange (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f7488bf-2b66-4dfb-a7eb-d5d2fa88e67a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "052058b9-a6dd-4c72-952d-47724d0acd01"
+      },
+      "hex": "#FADB24",
+      "id": "filatech-abs-dark-yellow-luminous",
+      "name": "Dark Yellow (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "596fe95f-7f7b-435c-b8ac-347d1bceb681"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21e6d673-89c6-4687-af43-dae449908dd6"
+      },
+      "hex": "#000000",
+      "id": "filatech-abs-hyper-black",
+      "name": "Hyper Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebe59a3d-1a8f-430c-9af5-cdbf75f3fca3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e916f25-ce4b-42dd-aa60-a01cea942676"
+      },
+      "hex": "#FF8E24",
+      "id": "filatech-abs-hyper-dark-orange-luminous",
+      "name": "Hyper Dark Orange (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9554a08e-10cc-45b6-b52d-57c84a59b232"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "36bd36ee-5d9d-4074-898d-8e81f897e564"
+      },
+      "hex": "#FADB24",
+      "id": "filatech-abs-hyper-dark-yellow-luminous",
+      "name": "Hyper Dark Yellow (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57b5e09a-b001-4be2-b58d-a350f109ce76"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71fd711f-0373-4bc6-ba9f-f47968275d87"
+      },
+      "hex": "#EFEFEF",
+      "id": "filatech-abs-hyper-natural-white",
+      "name": "Hyper Natural White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a9aff42-b70f-4227-ae57-beb42ba980cb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd88293e-082c-4c76-bb5a-09a0d2dc3e1a"
+      },
+      "hex": "#000000",
+      "id": "filatech-abs-hyper-raven-black",
+      "name": "Hyper Raven Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c56fa43-dde7-4ad8-92b9-aa81532260b5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2059a497-bf3e-4833-9713-01c02e032985"
+      },
+      "hex": "#E03F26",
+      "id": "filatech-abs-hyper-red-luminous",
+      "name": "Hyper Red (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5160764-7f11-4494-bde4-17946ac7cb46"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49715204-aa5b-427d-b13e-f4d60ddd63d3"
+      },
+      "hex": "#FFFFFF",
+      "id": "filatech-abs-hyper-white",
+      "name": "Hyper White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea4cc512-3a11-46c9-862d-b5e40df84848"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e36c643f-c4f4-4ec8-aac9-4411d169f651"
+      },
+      "hex": "#F2EFE9",
+      "id": "filatech-abs-natural-white",
+      "name": "Natural White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d85073df-b607-41f1-b9ef-dcd35d7b3f04"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "99e45ec4-dec3-4ade-b013-c33fdbb16387"
+      },
+      "hex": "#000000",
+      "id": "filatech-abs-raven-black",
+      "name": "Raven Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d36b905d-d810-497a-866d-d18764a88e93"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed713fd3-ab75-4c32-8fc2-3047c5c209d6"
+      },
+      "hex": "#E03F26",
+      "id": "filatech-abs-red-luminous",
+      "name": "Red (Luminous)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04f951c7-2b11-43ff-8cbd-affb8973e598"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2015e590-8d1f-4f87-a34c-fc9cf42e8fed"
+      },
+      "hex": "#EFEFEF",
+      "id": "filatech-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e8c5f52-2cdc-40cd-b649-9aacbb9efdfe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

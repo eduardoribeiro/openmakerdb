@@ -1,0 +1,57 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PP/pp",
+    "ofd_uuid": "7c5c4dda-1abb-4e51-8984-fb4db6fdd7a8"
+  },
+  "id": "spectrum-pp",
+  "material_class": "PP",
+  "name": "PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7c5c4dda-1abb-4e51-8984-fb4db6fdd7a8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PP/pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 95
+    },
+    "density_g_cm3": 0.89,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 295,
+      "min": 265
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f354b324-0626-4296-94b1-edd8f6a4d229"
+      },
+      "hex": "#F1F1EF",
+      "id": "spectrum-pp-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9441a48-1c5a-4d86-8fd0-196e28abf75b"
+          },
+          "gtin": {
+            "spool": "5903175653017"
+          },
+          "net_weight_g": 750,
+          "sku": "80588"
+        }
+      ]
+    }
+  ]
+}

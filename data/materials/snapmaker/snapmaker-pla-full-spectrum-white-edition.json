@@ -1,0 +1,142 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/pla_full_spectrum_white",
+    "ofd_uuid": "93dee0a6-eaab-4aaa-9f3f-23dfa3227f4a",
+    "spoolmandb_id": "snapmaker/full-spectrum-white-edition/pla"
+  },
+  "id": "snapmaker-pla-full-spectrum-white-edition",
+  "material_class": "PLA",
+  "name": "PLA Full Spectrum (White Edition)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "93dee0a6-eaab-4aaa-9f3f-23dfa3227f4a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/pla_full_spectrum_white"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/full-spectrum-white-edition/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 25
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.238,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e969caf7-dfcd-4eee-8b97-246a20c26c86",
+        "spoolmandb_id": "snapmaker/full-spectrum-white-edition/pla/semi-translucent-cyan"
+      },
+      "hex": "#00C3FF",
+      "id": "snapmaker-pla-full-spectrum-white-edition-semi-translucent-cyan",
+      "name": "Semi-Translucent Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "225d52e8-7c5b-4498-ae6d-e7b19e4c5316"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 5.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f44a6bc9-54a0-41b3-9f68-06359c0006db",
+        "spoolmandb_id": "snapmaker/full-spectrum-white-edition/pla/semi-translucent-magenta"
+      },
+      "hex": "#F54399",
+      "id": "snapmaker-pla-full-spectrum-white-edition-semi-translucent-magenta",
+      "name": "Semi-Translucent Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a0ce08d-a3d7-4a0f-8a5f-fe62588e460e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 5.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fc8af751-b2d7-4f75-be51-c0b280b8122c",
+        "spoolmandb_id": "snapmaker/full-spectrum-white-edition/pla/semi-translucent-white"
+      },
+      "hex": "#F5F4F2",
+      "id": "snapmaker-pla-full-spectrum-white-edition-semi-translucent-white",
+      "name": "Semi-Translucent White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77abca0a-4aa5-4bf8-a0df-af3ac41fe089"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "56a82157-d3b1-43e2-9f0f-0b0b354e51f8",
+        "spoolmandb_id": "snapmaker/full-spectrum-white-edition/pla/semi-translucent-yellow"
+      },
+      "hex": "#FAE727",
+      "id": "snapmaker-pla-full-spectrum-white-edition-semi-translucent-yellow",
+      "name": "Semi-Translucent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "788613c0-17b9-48fb-ae68-43c22e199571"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 9.5
+    }
+  ]
+}

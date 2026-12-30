@@ -1,0 +1,67 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/PETG/petg_glow",
+    "ofd_uuid": "6e958416-ccd0-40a3-a966-d6bb7fb8d6c6",
+    "spoolmandb_id": "tinmorry/glow/petg"
+  },
+  "id": "tinmorry-glow-petg",
+  "material_class": "PETG",
+  "name": "Glow PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6e958416-ccd0-40a3-a966-d6bb7fb8d6c6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/PETG/petg_glow"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/glow/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "025ab082-25df-46fa-af33-5c096865d89e",
+        "spoolmandb_id": "tinmorry/glow/petg/green"
+      },
+      "glow": true,
+      "hex": "#7FE200",
+      "id": "tinmorry-glow-petg-green",
+      "multi_color_hexes": [
+        "#7FE200",
+        "#EFEADF"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81528e85-8dd5-4d48-9f18-26e53e232c0e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "iemai",
+  "external_ids": {
+    "ofd_path": "iemai/PA12/gf_pa12",
+    "ofd_uuid": "bd548183-91ca-4d0c-a33a-3e2692eef0d4"
+  },
+  "id": "iemai-gf-pa12",
+  "material_class": "PA12",
+  "name": "GF-PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bd548183-91ca-4d0c-a33a-3e2692eef0d4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iemai/PA12/gf_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 80
+    },
+    "density_g_cm3": 1.16,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "be3574bd-dc58-4ced-b093-7c3a7639c0ab"
+      },
+      "hex": "#000000",
+      "id": "iemai-gf-pa12-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e9f873b-9270-4229-9d06-80eecfbc397a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

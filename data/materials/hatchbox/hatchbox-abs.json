@@ -1,0 +1,530 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/ABS/abs",
+    "ofd_uuid": "156ac1c6-0aac-44cc-a832-65ebef92216d",
+    "spoolmandb_id": "hatchbox/abs/abs"
+  },
+  "id": "hatchbox-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "156ac1c6-0aac-44cc-a832-65ebef92216d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "hatchbox/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/hatchbox.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 251,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a0f583cc-2020-4558-a55f-449a29e5e97b",
+        "spoolmandb_id": "hatchbox/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "hatchbox-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab446c01-d544-4ee8-abe9-4cd7f317c870"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64c491c9-69e0-45b8-8bd1-aa5dfbdfb96f"
+      },
+      "hex": "#373737",
+      "id": "hatchbox-abs-black-paint-free",
+      "name": "Black Paint Free",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5d0b955-f6ef-4021-aa91-661827872609"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f7d9ec6-7d5c-45ad-b05e-4fb6ffbdb378"
+      },
+      "hex": "#0E21AE",
+      "id": "hatchbox-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f8171cf-94b9-47d0-9f6d-7afc20bc04b9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b282e7dd-be61-43bf-9484-ec9cfb077862"
+      },
+      "hex": "#A18D5A",
+      "id": "hatchbox-abs-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd56289a-b0b2-4b3e-9d2b-cb75c352a7bb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3d0868ca-d340-4a71-b450-1ad83ddbcda9"
+      },
+      "hex": "#5D4546",
+      "id": "hatchbox-abs-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2ead933-9066-4607-b528-5c66159e6801"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d97596c6-4fe0-435b-9e58-cc97fa0dd131"
+      },
+      "hex": "#C06341",
+      "id": "hatchbox-abs-brown-paint-free",
+      "name": "Brown Paint Free",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfe501d8-f889-4b0f-99ec-1d6a7c2f60a6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "474b96eb-86ba-4e56-9ce2-b471a9474fe9"
+      },
+      "hex": "#926E4D",
+      "id": "hatchbox-abs-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc1de673-ef1f-4b67-bf69-5de414034e2f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df897c63-0bc7-4d82-91f4-e27261874f7d"
+      },
+      "hex": "#CE8D00",
+      "id": "hatchbox-abs-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a57ee6d8-43df-4677-87ce-2b2bfd6bcbb7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38a94636-a4c9-4524-88c5-0b468516e388",
+        "spoolmandb_id": "hatchbox/abs/abs/green"
+      },
+      "hex": "#089A45",
+      "id": "hatchbox-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4873d044-4869-4b25-bd56-300001debd0d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f853ee49-0de7-4859-8da7-b5629e582913"
+      },
+      "hex": "#0378D0",
+      "id": "hatchbox-abs-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23f0abd5-bb9a-41f0-bbe1-2fa37fed6da0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94ec7a05-040e-456a-81f9-90c3fc4d88d6"
+      },
+      "hex": "#ADEBB3",
+      "id": "hatchbox-abs-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a070bd04-df3e-4014-881b-e9c2667f33a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4ca74f9-4146-40e7-b725-2e744518b32d",
+        "spoolmandb_id": "hatchbox/abs/abs/neon-green"
+      },
+      "hex": "#9FEC41",
+      "id": "hatchbox-abs-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b85d23f8-454a-40d5-bde6-c2bd92799c63"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa4492d6-a174-41f5-ab65-8b162eeeb272"
+      },
+      "hex": "#FF7A33",
+      "id": "hatchbox-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c97ed0d-3726-4b73-a3a0-d8103d079b45"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "772d71f4-4acd-4186-be58-f5baf33e8b14"
+      },
+      "hex": "#BBDB4B",
+      "id": "hatchbox-abs-pastel-green",
+      "name": "Pastel Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69c5fc2d-80be-492b-832b-41ba3fe59ac2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54b0505f-39f5-4ce8-a97a-4b4ccfe4dbb8",
+        "spoolmandb_id": "hatchbox/abs/abs/pink"
+      },
+      "hex": "#EB0075",
+      "id": "hatchbox-abs-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fadd10df-a5de-42cd-ab25-b22464b28396"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a5fede0-2501-4ac3-a99b-6894bce01195"
+      },
+      "hex": "#B645A9",
+      "id": "hatchbox-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "566a2588-9425-44df-a97f-ab178e07c318"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "071c0e59-2365-406e-bd71-46725acf6df7",
+        "spoolmandb_id": "hatchbox/abs/abs/red"
+      },
+      "hex": "#ED1536",
+      "id": "hatchbox-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9828234-ba68-49dc-b93a-e31a3c2d45ee"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d829ee95-ecec-4a5d-8fbf-3cf6d75f4124",
+        "spoolmandb_id": "hatchbox/abs/abs/silver"
+      },
+      "hex": "#818184",
+      "id": "hatchbox-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a2af20f-0287-4c4e-8271-d80a04387143"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af2862dd-71ea-4a1e-b4dc-58eaa76644e2"
+      },
+      "hex": "#373737",
+      "id": "hatchbox-abs-transparent-black",
+      "name": "Transparent Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1abd1709-f14a-4364-a5e2-cac013ca068f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8831cb17-733d-42be-9cd6-c2bc4cb995a7"
+      },
+      "hex": "#0378D0",
+      "id": "hatchbox-abs-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5450ebed-b63a-43ef-b831-fff31239f4a7"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "829435f9-60e4-4327-a5cc-927c4b227c7b",
+        "spoolmandb_id": "hatchbox/abs/abs/transparent-green"
+      },
+      "hex": "#4DFF64",
+      "id": "hatchbox-abs-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31787052-ec69-4344-b05c-d759e98968c9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "hatchbox/abs/abs/transparent-light-blue"
+      },
+      "hex": "#007992",
+      "id": "hatchbox-abs-transparent-light-blue",
+      "name": "Transparent Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "04b87a12-2d39-45e4-8acd-5f22a245c0fd"
+      },
+      "hex": "#FF5F2E",
+      "id": "hatchbox-abs-transparent-orange",
+      "name": "Transparent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7ece80d-b679-4c81-9d16-34aced0843eb"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "151f839a-a6c3-457d-8003-1d1fb760d34e",
+        "spoolmandb_id": "hatchbox/abs/abs/transparent-red"
+      },
+      "hex": "#ED1536",
+      "id": "hatchbox-abs-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f69fd20-1763-4b8c-b093-20a5d6428196"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe219568-34f0-4e27-8bd4-96caf48c922d"
+      },
+      "hex": "#FADB24",
+      "id": "hatchbox-abs-transparent-yellow",
+      "name": "Transparent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "187cf831-3b07-4cc8-8207-9dbe14464cf3"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a13fc166-2bc4-43db-88cb-5c0dffe801ff"
+      },
+      "hex": "#FFFFFF",
+      "id": "hatchbox-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b544688-8d5f-407d-af75-8388dfec7233"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fdfa13fc-b202-4364-8720-c12deafded33"
+      },
+      "hex": "#FFFB00",
+      "id": "hatchbox-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0c4e170-c1c0-4b21-a035-f21e95a2ba8f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

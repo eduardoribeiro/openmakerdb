@@ -1,0 +1,170 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PETG/translucent",
+    "ofd_uuid": "6bdebccc-45be-430b-9307-df9b45b6bde1",
+    "spoolmandb_id": "qidi-tech/translucent/petg"
+  },
+  "id": "qidi-tech-petg-translucent",
+  "material_class": "PETG",
+  "name": "PETG Translucent",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6bdebccc-45be-430b-9307-df9b45b6bde1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PETG/translucent"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/translucent/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d5859629-874f-4926-92a7-9c63937d2d98",
+        "spoolmandb_id": "qidi-tech/translucent/petg/black"
+      },
+      "hex": "#333333",
+      "id": "qidi-tech-petg-translucent-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3f89b0f-0ff9-4e93-bcdd-514818e959ba"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a75e56a-7b26-4701-90ad-6a083befa1b6",
+        "spoolmandb_id": "qidi-tech/translucent/petg/blue"
+      },
+      "hex": "#3399FF",
+      "id": "qidi-tech-petg-translucent-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d072659-4e60-41d0-a501-14c221d30f1d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90c71449-3327-4ea2-910f-1edab2877fd8",
+        "spoolmandb_id": "qidi-tech/translucent/petg/clear"
+      },
+      "hex": "#E0E0E0",
+      "id": "qidi-tech-petg-translucent-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11fdfdec-567f-417f-97f6-dc509b8a5f9d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29b68679-ab4e-430e-a5c1-2e721581405d",
+        "spoolmandb_id": "qidi-tech/translucent/petg/purple"
+      },
+      "hex": "#9933FF",
+      "id": "qidi-tech-petg-translucent-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36a2cdf0-d45d-4f47-bd6e-a648d305c88a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9bb6676-ae0b-413d-acdd-69f1b7758158",
+        "spoolmandb_id": "qidi-tech/translucent/petg/red"
+      },
+      "hex": "#FF4D4D",
+      "id": "qidi-tech-petg-translucent-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40ea0f5e-3d58-487b-973c-be1940d1a127"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74f6054b-daf1-45a4-823f-d017169ec0a0",
+        "spoolmandb_id": "qidi-tech/translucent/petg/yellow"
+      },
+      "hex": "#FFFF33",
+      "id": "qidi-tech-petg-translucent-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f9266f19-3992-4a5e-b9db-ce221c9b1f12"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

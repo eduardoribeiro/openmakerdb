@@ -1,0 +1,71 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/TPU/flex_d60_uv_resistant_tpu",
+    "ofd_uuid": "a7a3cb1a-7069-4063-881e-1243d425b1c6"
+  },
+  "id": "eolas-prints-flex-d60-uv-resistant-tpu",
+  "material_class": "TPU",
+  "name": "Flex D60 UV Resistant TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a7a3cb1a-7069-4063-881e-1243d425b1c6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/TPU/flex_d60_uv_resistant_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.08,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "shore_hardness": "60D"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7f9b252b-85ae-43f0-80a7-17ed6afa22ed"
+      },
+      "hex": "#000000",
+      "id": "eolas-prints-flex-d60-uv-resistant-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71cc7418-e866-45c4-b0c1-51d83fe49d5b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3c11064-03fb-4878-8d7c-547d49930949"
+      },
+      "hex": "#F5F5F5",
+      "id": "eolas-prints-flex-d60-uv-resistant-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e4447cc-20ea-48c5-865f-660f0de4f044"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

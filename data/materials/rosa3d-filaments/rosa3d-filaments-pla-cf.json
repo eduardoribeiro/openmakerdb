@@ -1,0 +1,66 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/cf_pla",
+    "ofd_uuid": "0a18e447-f13c-43a3-b5c3-47efcc98a8f4"
+  },
+  "id": "rosa3d-filaments-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0a18e447-f13c-43a3-b5c3-47efcc98a8f4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/cf_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "363b98c5-ebf2-4b48-ba8f-2bf54cce5f3a"
+      },
+      "hex": "#292824",
+      "id": "rosa3d-filaments-pla-cf-carbonlook",
+      "name": "CarbonLook",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ad8c436-391c-46e4-becc-9f61b727c9ee"
+          },
+          "gtin": {
+            "spool": "5907753131461"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f319babb-4a94-42e7-bfb5-e1055f51249c"
+          },
+          "gtin": {
+            "spool": "5907753132048"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

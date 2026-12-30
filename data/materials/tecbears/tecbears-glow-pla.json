@@ -1,0 +1,147 @@
+{
+  "brand_id": "tecbears",
+  "external_ids": {
+    "ofd_path": "tecbears/PLA/glow_pla",
+    "ofd_uuid": "8773619f-fada-464b-8a87-c2910bb4b0b0",
+    "spoolmandb_id": "tecbears/glow/pla"
+  },
+  "id": "tecbears-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8773619f-fada-464b-8a87-c2910bb4b0b0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tecbears/PLA/glow_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tecbears/glow/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tecbears.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e8984e17-e79b-4d73-bee9-cc0095547a99",
+        "spoolmandb_id": "tecbears/glow/pla/blue"
+      },
+      "glow": true,
+      "hex": "#0099E6",
+      "id": "tecbears-glow-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c04cd382-79a2-4c9f-9568-931279234696"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b343525-c642-44f3-936e-507fca7c199f",
+        "spoolmandb_id": "tecbears/glow/pla/green"
+      },
+      "glow": true,
+      "hex": "#00CC00",
+      "id": "tecbears-glow-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f2fd0c3-1904-496e-9077-70a03af33b7a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "736a2756-8231-46b4-a3f2-1e11c8cdcda7",
+        "spoolmandb_id": "tecbears/glow/pla/white-to-glow-blue"
+      },
+      "glow": true,
+      "hex": "#1ADAFB",
+      "id": "tecbears-glow-pla-white-to-glow-blue",
+      "multi_color_hexes": [
+        "#1ADAFB",
+        "#F5F5F5"
+      ],
+      "name": "White to Glow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5cc67a9-5a05-48c5-87c9-954c8e799be6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab99aeeb-a802-49f8-8696-e80e89b0d0e3",
+        "spoolmandb_id": "tecbears/glow/pla/white-to-glow-green"
+      },
+      "glow": true,
+      "hex": "#FFFFFF",
+      "id": "tecbears-glow-pla-white-to-glow-green",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#00CC00"
+      ],
+      "name": "White to Glow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94ae22e9-9076-42b7-991b-51dc33ea8c72"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eec478ab-df74-4e6f-940d-ead43307dd61",
+        "spoolmandb_id": "tecbears/glow/pla/yellow"
+      },
+      "glow": true,
+      "hex": "#EBFF57",
+      "id": "tecbears-glow-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f6b7bc3-0830-4a5b-b281-dbba4ce17506"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

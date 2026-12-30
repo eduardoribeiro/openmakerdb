@@ -1,0 +1,742 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/basic",
+    "ofd_uuid": "7aaea8e5-c6c2-4858-87b3-7d2c64aa9bdd"
+  },
+  "id": "bambu-lab-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7aaea8e5-c6c2-4858-87b3-7d2c64aa9bdd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/basic"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "23903c7e-5930-4389-a56f-2b6a1d33afc7"
+      },
+      "hex": "#00AE42",
+      "id": "bambu-lab-pla-basic-bambu-green",
+      "name": "Bambu Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0343674c-66f4-4991-8f3a-7d4308a86a1c"
+          },
+          "gtin": {
+            "refill": "6975337035817",
+            "spool": "6975337031901"
+          },
+          "net_weight_g": 1000,
+          "sku": "10501",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5961de29-cce4-45a9-9a95-6213d1cf27ed"
+      },
+      "hex": "#F7E6DE",
+      "id": "bambu-lab-pla-basic-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f178411-e16e-460e-9db2-0917304170f7"
+          },
+          "gtin": {
+            "refill": "6975337030201",
+            "spool": "6975337032335"
+          },
+          "net_weight_g": 1000,
+          "sku": "10201",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cca3550f-7ce2-479c-8872-591b240e8026"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-pla-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efb640d1-4b60-4a87-9aba-9b1ff4dbc92b"
+          },
+          "gtin": {
+            "refill": "6975337031178",
+            "spool": "850076167455"
+          },
+          "net_weight_g": 1000,
+          "sku": "10101",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "63523d9c-97b4-42c4-a914-87db19d5b9e7"
+      },
+      "hex": "#0A2989",
+      "id": "bambu-lab-pla-basic-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69539195-4a95-4746-b165-8a7ee4fe15bc"
+          },
+          "gtin": {
+            "refill": "6975337032038",
+            "spool": "6975337032533"
+          },
+          "net_weight_g": 1000,
+          "sku": "10601",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc1daf2a-c61e-4286-a704-58361e1d183d"
+      },
+      "hex": "#5B6579",
+      "id": "bambu-lab-pla-basic-blue-gray",
+      "name": "Blue Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3849caa6-0942-4f1b-9e7d-519d78a0195e"
+          },
+          "gtin": {
+            "refill": "6975337030232",
+            "spool": "6975337032342"
+          },
+          "net_weight_g": 1000,
+          "sku": "10602",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06c567e2-bbbb-4e04-8536-7bb7edcbc027"
+      },
+      "hex": "#BECF00",
+      "id": "bambu-lab-pla-basic-bright-green",
+      "name": "Bright Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4371665d-8413-476b-adab-73f3fb1d021d"
+          },
+          "gtin": {
+            "refill": "6977252426992"
+          },
+          "net_weight_g": 1000,
+          "sku": "10503",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c302522-1775-44bb-abc4-d449a925338b"
+      },
+      "hex": "#847D48",
+      "id": "bambu-lab-pla-basic-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84cf408d-32fa-4e9c-a3dd-536f551a14fc"
+          },
+          "gtin": {
+            "refill": "6975337037361",
+            "spool": "6975337031918"
+          },
+          "net_weight_g": 1000,
+          "sku": "10801",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c014d5f-0225-4703-bb8a-8eed2b5b3b58"
+      },
+      "hex": "#9D432C",
+      "id": "bambu-lab-pla-basic-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54a0c349-fb28-4c5d-a529-0b4f0e0cff5e"
+          },
+          "gtin": {
+            "refill": "6975337030263"
+          },
+          "net_weight_g": 1000,
+          "sku": "10800",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3331d9b6-c1b0-4287-8e73-07dc330a67dd"
+      },
+      "hex": "#0056B8",
+      "id": "bambu-lab-pla-basic-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfb70465-ebaf-4187-bd3e-f6daf2680e6e"
+          },
+          "gtin": {
+            "refill": "6977252426961"
+          },
+          "net_weight_g": 1000,
+          "sku": "10604",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c32e6677-0c80-490f-b851-ae26d52343b7"
+      },
+      "hex": "#6F5034",
+      "id": "bambu-lab-pla-basic-cocoa-brown",
+      "name": "Cocoa Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dccf3220-799e-4408-8b98-c6e1c066e4d9"
+          },
+          "gtin": {
+            "refill": "6977252426985",
+            "spool": "6977252429108"
+          },
+          "net_weight_g": 1000,
+          "sku": "10802",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "012444d6-cf4a-4d7f-84de-35cbc3182874"
+      },
+      "hex": "#0086D6",
+      "id": "bambu-lab-pla-basic-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83db81f5-c292-4aef-bacd-410c10cc7f09"
+          },
+          "gtin": {
+            "refill": "6975337037385",
+            "spool": "6975337032052"
+          },
+          "net_weight_g": 1000,
+          "sku": "10603",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4c15d0e-c06f-46bc-a06e-ccc3953d6e5a"
+      },
+      "hex": "#545454",
+      "id": "bambu-lab-pla-basic-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8eeae0d1-bcaf-49a4-b076-5018c2086fba"
+          },
+          "gtin": {
+            "refill": "6975337039075"
+          },
+          "net_weight_g": 1000,
+          "sku": "10105",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d89d262-5ffe-4d62-bfc8-b4fcb983cb9d"
+      },
+      "hex": "#E4BD68",
+      "id": "bambu-lab-pla-basic-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49c13a1b-da38-4e73-87c4-45ac6b6a91b0"
+          },
+          "gtin": {
+            "refill": "6975337031925"
+          },
+          "net_weight_g": 1000,
+          "sku": "10401",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "73af3bca-75e4-432b-9d75-5049a5a09b2d"
+      },
+      "hex": "#8E9089",
+      "id": "bambu-lab-pla-basic-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04257960-a493-4401-8261-c069e94d7b31"
+          },
+          "gtin": {
+            "refill": "6975337030195",
+            "spool": "6975337032328"
+          },
+          "net_weight_g": 1000,
+          "sku": "10103",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f4864c9-f635-469c-b905-65fe62a015af"
+      },
+      "hex": "#003B44",
+      "id": "bambu-lab-pla-basic-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e2606f0-9dab-4865-bf0c-5701333a3a4f"
+          },
+          "gtin": {
+            "spool": "6975337032366"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71af3d61-e669-479f-976c-e326f3b48afd"
+      },
+      "hex": "#F5547C",
+      "id": "bambu-lab-pla-basic-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11fd9327-d2d3-4b33-aff6-3fbc3335a1b9"
+          },
+          "gtin": {
+            "refill": "6977252426978"
+          },
+          "net_weight_g": 1000,
+          "sku": "10204",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23bee28e-fc0e-4882-9933-d6902e8a3554"
+      },
+      "hex": "#482960",
+      "id": "bambu-lab-pla-basic-indigo-purple",
+      "name": "Indigo Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d414f768-1b08-436b-b7cd-174d10b0154c"
+          },
+          "gtin": {
+            "refill": "6977252427227"
+          },
+          "net_weight_g": 1000,
+          "sku": "10701",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8a4db8c-1541-49ae-a3e3-b7ca44f94f3e"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-pla-basic-jade-white",
+      "name": "Jade White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c289f83c-c2e3-488c-8bf8-3cbd61272ccc"
+          },
+          "gtin": {
+            "refill": "6975337030164",
+            "spool": "0850076167493"
+          },
+          "net_weight_g": 1000,
+          "sku": "10100",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a6e9d12-557d-43b6-a6e5-f2356646cca6"
+      },
+      "hex": "#D1D3D5",
+      "id": "bambu-lab-pla-basic-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e921346-423e-47c2-bc40-79a80673768b"
+          },
+          "gtin": {
+            "refill": "6975337039082",
+            "spool": "850076167417"
+          },
+          "net_weight_g": 1000,
+          "sku": "10104",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7da7cd2a-547e-403e-a1f5-39aeb45395d4"
+      },
+      "hex": "#EC008C",
+      "id": "bambu-lab-pla-basic-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "775d2da8-5d4a-46d6-8540-f4aa8b5ec2c5"
+          },
+          "gtin": {
+            "refill": "6975337032045"
+          },
+          "net_weight_g": 1000,
+          "sku": "10202",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "75d7c028-efa2-47e3-bf0b-e51440df821c"
+      },
+      "hex": "#9D2235",
+      "id": "bambu-lab-pla-basic-maroon-red",
+      "name": "Maroon Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cae75e90-ab7b-46ba-beef-6e6e020f08f6"
+          },
+          "gtin": {
+            "refill": "6977252427203"
+          },
+          "net_weight_g": 1000,
+          "sku": "10205",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8921b71a-e7cc-4f17-a642-734419958141"
+      },
+      "hex": "#3F8E43",
+      "id": "bambu-lab-pla-basic-mistletoe-green",
+      "name": "Mistletoe Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efa18a13-b3a8-4822-8a0b-1402d3cadf3c"
+          },
+          "gtin": {
+            "refill": "6975337035787",
+            "spool": "6975337035046"
+          },
+          "net_weight_g": 1000,
+          "sku": "10502",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a05e24d2-40f2-4b9b-85e6-bf3dcc12ab36"
+      },
+      "hex": "#FF6A13",
+      "id": "bambu-lab-pla-basic-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86e11428-544a-4b6c-aae2-fe9b45350d41"
+          },
+          "gtin": {
+            "refill": "6975337030898",
+            "spool": "0850076167660"
+          },
+          "net_weight_g": 1000,
+          "sku": "10300",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0819d75-bc88-4732-a635-7a05a7407453"
+      },
+      "hex": "#F55A74",
+      "id": "bambu-lab-pla-basic-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fc5ffba-c6f6-4acd-8ecb-db348836cff5"
+          },
+          "gtin": {
+            "refill": "6975337030249",
+            "spool": "6975337032359"
+          },
+          "net_weight_g": 1000,
+          "sku": "10203",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d04a166b-7865-4d41-8320-8cdb6e619243"
+      },
+      "hex": "#FF9016",
+      "id": "bambu-lab-pla-basic-pumpkin-orange",
+      "name": "Pumpkin Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c767ad00-eb0e-4d87-b450-c6a2729a73db"
+          },
+          "gtin": {
+            "refill": "6977252426954",
+            "spool": "6977252429085"
+          },
+          "net_weight_g": 1000,
+          "sku": "10301",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ee5f7efe-74b8-4bf0-b11a-4427ea88f224"
+      },
+      "hex": "#5E43B7",
+      "id": "bambu-lab-pla-basic-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6eb0163-710e-4b59-a80f-1f0d7df11958"
+          },
+          "gtin": {
+            "refill": "6975337031932"
+          },
+          "net_weight_g": 1000,
+          "sku": "10700",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a03d579e-0af2-44e7-9350-933e7ed78f3b"
+      },
+      "hex": "#C12E1F",
+      "id": "bambu-lab-pla-basic-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "408a0921-3947-4037-9fc4-28429d109267"
+          },
+          "gtin": {
+            "refill": "6975337030270",
+            "spool": "6975337031413"
+          },
+          "net_weight_g": 1000,
+          "sku": "10200",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "56dab6b9-2aea-440b-b9a0-ce9febc20f24"
+      },
+      "hex": "#A6A9AA",
+      "id": "bambu-lab-pla-basic-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8b0bd06-9cb1-4029-a71a-40381fb0d9fd"
+          },
+          "gtin": {
+            "refill": "6975337030218",
+            "spool": "6975337031390"
+          },
+          "net_weight_g": 1000,
+          "sku": "10102",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e73372f-a2a2-44c2-8be3-74a0e8c524bd"
+      },
+      "hex": "#FEC600",
+      "id": "bambu-lab-pla-basic-sunflower-yellow",
+      "name": "Sunflower Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f97595c0-0c53-47c0-a5b5-d39117bb80dd"
+          },
+          "gtin": {
+            "refill": "6977252427197"
+          },
+          "net_weight_g": 1000,
+          "sku": "10402",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0d648df-4f0e-4523-8761-4da86c606de0"
+      },
+      "hex": "#00B1B7",
+      "id": "bambu-lab-pla-basic-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49d73ebc-b35b-4058-a4ce-165d734c79e2"
+          },
+          "gtin": {
+            "refill": "6977252427210"
+          },
+          "net_weight_g": 1000,
+          "sku": "10605",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f642076-0df9-4c5c-abe7-da80b839c5bb"
+      },
+      "hex": "#F4EE2A",
+      "id": "bambu-lab-pla-basic-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc10479d-049f-48ec-aae8-e54f5b80f28e"
+          },
+          "gtin": {
+            "refill": "6975337030225",
+            "spool": "6975337031956"
+          },
+          "net_weight_g": 1000,
+          "sku": "10400",
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

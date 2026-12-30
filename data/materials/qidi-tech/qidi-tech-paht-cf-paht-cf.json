@@ -1,0 +1,59 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "spoolmandb_id": "qidi-tech/paht-cf/paht-cf"
+  },
+  "id": "qidi-tech-paht-cf-paht-cf",
+  "material_class": "PAHT-CF",
+  "name": "PAHT-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/paht-cf/paht-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 320,
+      "min": 300
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "qidi-tech/paht-cf/paht-cf/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-paht-cf-paht-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

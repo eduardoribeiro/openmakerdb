@@ -1,0 +1,112 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PETG/petg_sparkle",
+    "ofd_uuid": "8ee72a9e-cf1a-43f6-ac16-c797f0d06409",
+    "spoolmandb_id": "novtau/sparkle/petg"
+  },
+  "id": "novtau-petg-sparkle",
+  "material_class": "PETG",
+  "name": "PETG Sparkle",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8ee72a9e-cf1a-43f6-ac16-c797f0d06409",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PETG/petg_sparkle"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/sparkle/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "866b170d-d829-4ecb-a9e6-01b7320a214e",
+        "spoolmandb_id": "novtau/sparkle/petg/blue"
+      },
+      "hex": "#1073BC",
+      "id": "novtau-petg-sparkle-sparkle-blue",
+      "name": "Sparkle Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ee22158-32a8-4a3c-b979-a546401ecae9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9251e04-cb38-4f70-99d1-16fe2447d3d4",
+        "spoolmandb_id": "novtau/sparkle/petg/green"
+      },
+      "hex": "#ADC818",
+      "id": "novtau-petg-sparkle-sparkle-green",
+      "name": "Sparkle Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "442c5512-06e1-4d4c-9779-f23827dc23d6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9fef01ba-1847-4f49-ab47-5f86ab77464b",
+        "spoolmandb_id": "novtau/sparkle/petg/red"
+      },
+      "hex": "#B93147",
+      "id": "novtau-petg-sparkle-sparkle-red",
+      "name": "Sparkle Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fbd8736-2e27-42bc-a2a7-135fc1ed37f0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

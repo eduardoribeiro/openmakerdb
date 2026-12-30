@@ -1,0 +1,111 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/PLA/easy_glow",
+    "ofd_uuid": "241a9a2e-c9d6-4ef6-bb3d-3735e205b88a"
+  },
+  "id": "overture-pla-easy-glow",
+  "material_class": "PLA",
+  "name": "PLA Easy Glow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "241a9a2e-c9d6-4ef6-bb3d-3735e205b88a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/PLA/easy_glow"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "17d207a4-76a0-46c9-b55e-8ae817799106"
+      },
+      "glow": true,
+      "hex": "#5FBCDD",
+      "id": "overture-pla-easy-glow-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4b82adf-9859-4a49-833c-899c2342dbef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25bbaa2a-65c6-4c6e-9c93-5695cbddbc7e"
+      },
+      "glow": true,
+      "hex": "#FF9C66",
+      "id": "overture-pla-easy-glow-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a28064d8-b31b-483f-8853-a8e695604abb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1e2e0ae-3a1b-49cd-aade-76dd725315de"
+      },
+      "glow": true,
+      "id": "overture-pla-easy-glow-red",
+      "multi_color_hexes": [
+        "#FF7D7A",
+        "#FFB031"
+      ],
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4856bac0-8371-496d-9ed7-e4b078a0efde"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0238d4ab-583a-464a-a6e8-b961a043dcb8"
+      },
+      "glow": true,
+      "hex": "#EBFF57",
+      "id": "overture-pla-easy-glow-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba2f4249-1568-421f-83a4-fa2397e36e11"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

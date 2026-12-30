@@ -1,0 +1,80 @@
+{
+  "brand_id": "fiberon",
+  "external_ids": {
+    "ofd_path": "fiberon/PETG/petg_esd",
+    "ofd_uuid": "894e9f4a-c8c4-4a86-a5c3-2902e8578126"
+  },
+  "id": "fiberon-petg-esd",
+  "material_class": "PETG",
+  "name": "PETG-ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "894e9f4a-c8c4-4a86-a5c3-2902e8578126",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberon/PETG/petg_esd"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 3,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fb17526b-5b65-4de7-a2c8-d4a407aa167b"
+      },
+      "hex": "#161618",
+      "id": "fiberon-petg-esd-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c964dc0-847a-41b1-901e-afb68a8898b4"
+          },
+          "gtin": {
+            "spool": "6938936714651"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1a653ee-be46-416c-b3c4-04abad5a5b2d"
+          },
+          "gtin": {
+            "spool": "6938936718383"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2611f15-142a-42db-991b-15f5cc7cf78c"
+          },
+          "gtin": {
+            "spool": "6938936716198"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

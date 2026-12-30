@@ -1,0 +1,52 @@
+{
+  "brand_id": "machi",
+  "external_ids": {
+    "spoolmandb_id": "machi/abs/abs"
+  },
+  "id": "machi-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "machi/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/machi.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 150,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "machi/abs/abs/grey"
+      },
+      "hex": "#8E9DA2",
+      "id": "machi-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 150
+        }
+      ]
+    }
+  ]
+}

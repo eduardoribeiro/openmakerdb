@@ -1,0 +1,681 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/matte",
+    "ofd_uuid": "9bee6ab3-52b9-4069-a7ed-e64b902b9edf",
+    "spoolmandb_id": "bambu-lab/matte/pla"
+  },
+  "id": "bambu-lab-pla-matte",
+  "material_class": "PLA",
+  "name": "PLA Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9bee6ab3-52b9-4069-a7ed-e64b902b9edf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ee2fb56f-9c60-407c-834c-2fbf2f54948f",
+        "spoolmandb_id": "bambu-lab/matte/pla/apple-green"
+      },
+      "finish": "matte",
+      "hex": "#C2E189",
+      "id": "bambu-lab-pla-matte-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5a2a8c7-e4e1-4ad5-a309-255baa35e496"
+          },
+          "gtin": {
+            "spool": "6977252427524"
+          },
+          "net_weight_g": 1000,
+          "sku": "11502",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0024c41b-3280-487c-a176-1360d66a1809",
+        "spoolmandb_id": "bambu-lab/matte/pla/ash-gray"
+      },
+      "finish": "matte",
+      "hex": "#9B9EA0",
+      "id": "bambu-lab-pla-matte-ash-gray",
+      "name": "Ash Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcb417be-7144-4866-98bd-276016dffc33"
+          },
+          "gtin": {
+            "refill": "6975337030058",
+            "spool": "6975337031352"
+          },
+          "net_weight_g": 1000,
+          "sku": "11102",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74c596b6-cc30-4e59-877b-223cc248bdd1",
+        "spoolmandb_id": "bambu-lab/matte/pla/bone-white"
+      },
+      "finish": "matte",
+      "hex": "#CBC6B8",
+      "id": "bambu-lab-pla-matte-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71fc20ba-501a-4d1b-ac1b-72f985f44b44"
+          },
+          "net_weight_g": 1000,
+          "sku": "11103",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d039d0c5-e6eb-4077-b970-a65d70442e66",
+        "spoolmandb_id": "bambu-lab/matte/pla/caramel"
+      },
+      "finish": "matte",
+      "hex": "#AE835B",
+      "id": "bambu-lab-pla-matte-caramel",
+      "name": "Caramel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5bdebdb-a82c-4bf9-a96b-8c292a5e7624"
+          },
+          "net_weight_g": 1000,
+          "sku": "11803",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52e29c5b-5a75-4a06-9ffc-6dae4712a73a",
+        "spoolmandb_id": "bambu-lab/matte/pla/charcoal"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "bambu-lab-pla-matte-charcoal",
+      "name": "Charcoal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b31caf24-63a7-4292-949e-e04e6db7d65c"
+          },
+          "gtin": {
+            "refill": "6975337030102",
+            "spool": "6975337031338"
+          },
+          "net_weight_g": 1000,
+          "sku": "11101",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e760faa-4a2f-469a-b88e-6bfa1c7ecf64",
+        "spoolmandb_id": "bambu-lab/matte/pla/dark-blue"
+      },
+      "finish": "matte",
+      "hex": "#042F56",
+      "id": "bambu-lab-pla-matte-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a864eddd-f037-46fd-bfcc-c645bbbb1f61"
+          },
+          "gtin": {
+            "refill": "6975337037347"
+          },
+          "net_weight_g": 1000,
+          "sku": "11602",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "564cec35-35c5-4d66-84b7-23a81675ad4b",
+        "spoolmandb_id": "bambu-lab/matte/pla/dark-brown"
+      },
+      "finish": "matte",
+      "hex": "#7D6556",
+      "id": "bambu-lab-pla-matte-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74d79957-ce85-48e0-b8c5-d75d2c8212ce"
+          },
+          "gtin": {
+            "refill": "6975337037316"
+          },
+          "net_weight_g": 1000,
+          "sku": "11801",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cff73944-ade3-499d-ab85-10e200f7870e",
+        "spoolmandb_id": "bambu-lab/matte/pla/dark-chocolate"
+      },
+      "finish": "matte",
+      "hex": "#4D3324",
+      "id": "bambu-lab-pla-matte-dark-chocolate",
+      "name": "Dark Chocolate",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8aa7501d-182d-4fc3-a8ca-4c20d2c0227b"
+          },
+          "net_weight_g": 1000,
+          "sku": "11802",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea94d4c0-7d02-48e9-a893-92c6cffc76e3",
+        "spoolmandb_id": "bambu-lab/matte/pla/dark-green"
+      },
+      "finish": "matte",
+      "hex": "#68724D",
+      "id": "bambu-lab-pla-matte-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb125455-62e2-480d-a147-bb7922b893f6"
+          },
+          "gtin": {
+            "refill": "6975337037330"
+          },
+          "net_weight_g": 1000,
+          "sku": "11501",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea316bc8-ad39-418b-b2a9-900bca10053a",
+        "spoolmandb_id": "bambu-lab/matte/pla/dark-red"
+      },
+      "finish": "matte",
+      "hex": "#BB3D43",
+      "id": "bambu-lab-pla-matte-dark-red",
+      "name": "Dark Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d112af7-bd7b-46f7-a0ab-c5dc74c0185a"
+          },
+          "gtin": {
+            "refill": "6975337037323",
+            "spool": "6975337031888"
+          },
+          "net_weight_g": 1000,
+          "sku": "11202",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f13ff26-89bb-4fae-97a0-e210bf3aa215",
+        "spoolmandb_id": "bambu-lab/matte/pla/desert-tan"
+      },
+      "finish": "matte",
+      "hex": "#E8DBB7",
+      "id": "bambu-lab-pla-matte-desert-tan",
+      "name": "Desert Tan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8c97dae-a80c-4461-81bd-6dc8f6ccf8bf"
+          },
+          "gtin": {
+            "refill": "6975337038177"
+          },
+          "net_weight_g": 1000,
+          "sku": "11401",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f19569e-e9ba-4c1f-a22a-e601114df7f2",
+        "spoolmandb_id": "bambu-lab/matte/pla/grass-green"
+      },
+      "finish": "matte",
+      "hex": "#61C680",
+      "id": "bambu-lab-pla-matte-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f61a199-1f4e-4acb-b1ab-2f5205fe813a"
+          },
+          "gtin": {
+            "refill": "6975337030119",
+            "spool": "6975337032410"
+          },
+          "net_weight_g": 1000,
+          "sku": "11500",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4d176bef-9591-441f-b744-bca9601b63c5",
+        "spoolmandb_id": "bambu-lab/matte/pla/ice-blue"
+      },
+      "finish": "matte",
+      "hex": "#A3D8E1",
+      "id": "bambu-lab-pla-matte-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0c6996c-7f96-445a-919c-1b08f1999e77"
+          },
+          "gtin": {
+            "refill": "6975337030140",
+            "spool": "6975337031857"
+          },
+          "net_weight_g": 1000,
+          "sku": "11601",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "456e1e8e-a355-4122-8489-0dd869543acf",
+        "spoolmandb_id": "bambu-lab/matte/pla/ivory-white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-pla-matte-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "987a033f-2ee7-4b55-9780-2f33134a2de9"
+          },
+          "gtin": {
+            "refill": "6975337030041",
+            "spool": "6975337031345"
+          },
+          "net_weight_g": 1000,
+          "sku": "11100",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b4a4ab99-e73c-4762-aa08-5a75750f30ee",
+        "spoolmandb_id": "bambu-lab/matte/pla/latte-brown"
+      },
+      "finish": "matte",
+      "hex": "#D3B7A7",
+      "id": "bambu-lab-pla-matte-latte-brown",
+      "name": "Latte Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d67db27-a4c7-41b1-81d4-ad5ef12dac3a"
+          },
+          "gtin": {
+            "refill": "6975337030126",
+            "spool": "6975337032427"
+          },
+          "net_weight_g": 1000,
+          "sku": "11800",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "95fdb9a2-bc8d-4653-8379-1751086d8abe",
+        "spoolmandb_id": "bambu-lab/matte/pla/lemon-yellow"
+      },
+      "finish": "matte",
+      "hex": "#F7D959",
+      "id": "bambu-lab-pla-matte-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37b9c306-7ddd-419a-b71b-a41895b0cd61"
+          },
+          "gtin": {
+            "refill": "6975337030096"
+          },
+          "net_weight_g": 1000,
+          "sku": "11400",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "badeb8d5-2a31-475c-b9d1-3383d97a7419",
+        "spoolmandb_id": "bambu-lab/matte/pla/lilac-purple"
+      },
+      "finish": "matte",
+      "hex": "#AE96D4",
+      "id": "bambu-lab-pla-matte-lilac-purple",
+      "name": "Lilac purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1a54f20-3085-49c4-803e-c911f3fd2422"
+          },
+          "gtin": {
+            "refill": "6975337030157"
+          },
+          "net_weight_g": 1000,
+          "sku": "11700",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aee2b644-6b14-4666-90bd-1dff007b85fe",
+        "spoolmandb_id": "bambu-lab/matte/pla/mandarin-orange"
+      },
+      "finish": "matte",
+      "hex": "#F99963",
+      "id": "bambu-lab-pla-matte-mandarin-orange",
+      "name": "Mandarin Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19dcdf10-7dfd-4bca-94e2-0f61dbc8caa2"
+          },
+          "gtin": {
+            "refill": "6975337030065",
+            "spool": "6975337032380"
+          },
+          "net_weight_g": 1000,
+          "sku": "11300",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71813e4e-a61c-4b61-8e69-c05f290c91ed",
+        "spoolmandb_id": "bambu-lab/matte/pla/marine-blue"
+      },
+      "finish": "matte",
+      "hex": "#0078BF",
+      "id": "bambu-lab-pla-matte-marine-blue",
+      "name": "Marine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02a09f84-1d5c-482e-999a-1c21b11d5ec0"
+          },
+          "gtin": {
+            "refill": "6975337030089",
+            "spool": "6975337031369"
+          },
+          "net_weight_g": 1000,
+          "sku": "11600",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90765063-c0d1-4b70-9c38-efee83bcd699",
+        "spoolmandb_id": "bambu-lab/matte/pla/nardo-gray"
+      },
+      "finish": "matte",
+      "hex": "#757575",
+      "id": "bambu-lab-pla-matte-nardo-gray",
+      "name": "Nardo Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "086f6f61-d3d9-45b3-b8b0-4d6bdfb02df0"
+          },
+          "gtin": {
+            "refill": "6977252428200"
+          },
+          "net_weight_g": 1000,
+          "sku": "11104",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34604987-63a7-4f56-95ba-8f98a0ed6396",
+        "spoolmandb_id": "bambu-lab/matte/pla/plum"
+      },
+      "finish": "matte",
+      "hex": "#950051",
+      "id": "bambu-lab-pla-matte-plum",
+      "name": "Plum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d6e1760-7710-4810-ab6b-96797c6f2257"
+          },
+          "gtin": {
+            "spool": "6977252427500"
+          },
+          "net_weight_g": 1000,
+          "sku": "11204",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0568a3c2-1f38-4b1f-8abd-8180d1cc4dca",
+        "spoolmandb_id": "bambu-lab/matte/pla/sakura-pink"
+      },
+      "finish": "matte",
+      "hex": "#E8AFCF",
+      "id": "bambu-lab-pla-matte-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff9ce546-f700-4400-bcf4-66b62a0d475b"
+          },
+          "gtin": {
+            "refill": "6975337030072",
+            "spool": "6975337032397"
+          },
+          "net_weight_g": 1000,
+          "sku": "11201",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad24646d-f8c1-4e62-8702-a76ee33f57fe",
+        "spoolmandb_id": "bambu-lab/matte/pla/scarlet-red"
+      },
+      "finish": "matte",
+      "hex": "#DE4343",
+      "id": "bambu-lab-pla-matte-scarlet-red",
+      "name": "Scarlet Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b0cf76a-9f36-40a1-a5eb-7f69accaf028"
+          },
+          "gtin": {
+            "refill": "6975337030133",
+            "spool": "6975337031376"
+          },
+          "net_weight_g": 1000,
+          "sku": "11200",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51c99321-89d1-4709-a6e8-32685ca78e64",
+        "spoolmandb_id": "bambu-lab/matte/pla/sky-blue"
+      },
+      "finish": "matte",
+      "hex": "#56B7E6",
+      "id": "bambu-lab-pla-matte-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55a564e4-d2ad-4be9-b416-69dc14714659"
+          },
+          "net_weight_g": 1000,
+          "sku": "11603",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c1e1e1b-acd0-4fa9-b009-8a24733c57d2",
+        "spoolmandb_id": "bambu-lab/matte/pla/terracotta"
+      },
+      "finish": "matte",
+      "hex": "#B15533",
+      "id": "bambu-lab-pla-matte-terracotta",
+      "name": "Terracotta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33eb2dc4-ca2f-42fd-a7ff-19311f995764"
+          },
+          "gtin": {
+            "spool": "6977252428194"
+          },
+          "net_weight_g": 1000,
+          "sku": "11203",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/pla_carbon_fiber",
+    "ofd_uuid": "b69741c0-b7db-43b3-b4c2-e32640d91941"
+  },
+  "id": "sunlu-pla-carbon-fiber",
+  "material_class": "PLA",
+  "name": "PLA Carbon Fiber",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b69741c0-b7db-43b3-b4c2-e32640d91941",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/pla_carbon_fiber"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a1734e5b-2171-4251-b54c-69c70d29a437"
+      },
+      "hex": "#000000",
+      "id": "sunlu-pla-carbon-fiber-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "420fefb5-026e-4d08-a2db-5501db66bafa"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1f1f0c77-5191-4dfd-a982-0c8ee2a9f5b7"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9538b57d-ccbc-4181-9b09-f23a2a3844ac"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ae409034-77c2-4a93-ba20-3ee5912f67ec"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "793ed8ac-4f8d-44b9-8314-399b2d27312c"
+          },
+          "gtin": {
+            "spool": "6933582310394"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e6b23893-069e-486e-af53-abfd3416b9b9"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cbb29e9-8b1c-462d-806f-78135a4ee6d0"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "709ae15b-624a-4b9c-9060-0e6721310843"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30a5b770-67b2-4809-b9ad-7d86b4175527"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3b394d57-6028-411e-950a-8d71b32bf867"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc67f1db-c92a-446b-b2d3-4b6b73590421"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f0d43316-25ae-4cb5-865d-5e6c2f007f9d"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

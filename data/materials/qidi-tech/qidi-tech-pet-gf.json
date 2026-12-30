@@ -1,0 +1,96 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PET/gf",
+    "ofd_uuid": "38a277d4-d4fe-43da-9d62-a26121a56129"
+  },
+  "id": "qidi-tech-pet-gf",
+  "material_class": "PET",
+  "name": "PET-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "38a277d4-d4fe-43da-9d62-a26121a56129",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PET/gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 320,
+      "min": 280
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "28b1c43a-c1a3-43b7-b226-a667fdd812ca"
+      },
+      "hex": "#212322",
+      "id": "qidi-tech-pet-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d138150f-defb-425f-8e61-37614c1b76ce"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0139f5f3-7bba-4aec-adc4-8518265bc02c"
+      },
+      "hex": "#946037",
+      "id": "qidi-tech-pet-gf-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df4a974f-e055-4f48-aab4-8123c443ef6a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87f8d8e7-bbf2-4c15-b866-6d4c6b14d513"
+      },
+      "hex": "#CD001A",
+      "id": "qidi-tech-pet-gf-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc6f2a54-210c-455b-abb5-3ccd8a181bf0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

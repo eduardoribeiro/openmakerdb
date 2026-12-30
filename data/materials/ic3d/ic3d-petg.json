@@ -1,0 +1,417 @@
+{
+  "brand_id": "ic3d",
+  "external_ids": {
+    "ofd_path": "ic3d/PETG/petg",
+    "ofd_uuid": "85c7db34-e594-4f6a-9757-413c6580715f"
+  },
+  "id": "ic3d-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "85c7db34-e594-4f6a-9757-413c6580715f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ic3d/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "12ed3915-abc7-4536-b946-84267e8b13ba"
+      },
+      "hex": "#000000",
+      "id": "ic3d-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3ffcfee-d022-4e0e-ab4d-232a84c74890"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4676444-b02b-443e-bc24-383ae46196c2"
+      },
+      "hex": "#0353BA",
+      "id": "ic3d-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a0c4f2f-ede6-4bff-8b88-d90d43eb2417"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da4fc442-53b7-491e-a46f-13e61e6900c9"
+      },
+      "hex": "#A8C600",
+      "id": "ic3d-petg-green-bright",
+      "name": "Green (Bright)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec1b840c-b9dd-41bb-a620-550fafce4401"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "783d642d-f520-4d23-adb6-733b53ae79a3"
+      },
+      "hex": "#45444A",
+      "id": "ic3d-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e97daa1-0553-4fbf-87b7-8e600216148c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb798083-a6dd-4d98-87e5-28b6600504a1"
+      },
+      "hex": "#D9D8DE",
+      "id": "ic3d-petg-natural-clear",
+      "name": "Natural (Clear)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "825f0a64-ae06-48fa-9fa1-453b04e5b7af"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fc4ece8-4e29-46a5-b2ac-d5e0555f53ba"
+      },
+      "hex": "#000000",
+      "id": "ic3d-petg-polyhex-hi-temp-black",
+      "name": "PolyHex™ (Hi-Temp ) Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1bf18e56-f506-42ba-b753-4a65f7c184c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8d3d501-c36f-461e-adc1-904baa9f98c1"
+      },
+      "hex": "#000000",
+      "id": "ic3d-petg-recycled-black",
+      "name": "Recycled Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "130ea4c5-397e-4f44-8484-72ac795f3a93"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "04919b29-23af-4d57-a4e4-0f7d9d9c7bb3"
+      },
+      "hex": "#D9D8DE",
+      "id": "ic3d-petg-recycled-natural-clear",
+      "name": "Recycled Natural (Clear)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba2444f9-2ce9-4d62-97a0-e01b62fca9ec"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6004f2a4-47ce-4f84-8633-e08c5cc43234"
+      },
+      "hex": "#E60000",
+      "id": "ic3d-petg-recycled-red",
+      "name": "Recycled Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80de4e89-2c3c-430b-abf4-bd9317e1e5ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f23d09a7-64e9-44da-b7e9-65107530b805"
+      },
+      "hex": "#40719A",
+      "id": "ic3d-petg-recycled-translucent-blue-razz",
+      "name": "Recycled Translucent Blue Razz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c3eb48b-feb3-4faa-8b3a-41e42dc32015"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae8edf27-2073-46f5-b573-5e850e41bf60"
+      },
+      "hex": "#C00000",
+      "id": "ic3d-petg-recycled-translucent-cherry",
+      "name": "Recycled Translucent Cherry",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a844b66d-1f10-4294-9a8a-d1f798bc55ba"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc3a6130-7e01-4a6f-8887-7fc61182c567"
+      },
+      "hex": "#663D7E",
+      "id": "ic3d-petg-recycled-translucent-grape",
+      "name": "Recycled Translucent Grape",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12892939-19e6-475b-83e6-06ed4cbe18c7"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dff64e23-b928-4bf9-8f98-4327bffc6cd1"
+      },
+      "hex": "#FF9A14",
+      "id": "ic3d-petg-recycled-translucent-honey",
+      "name": "Recycled Translucent Honey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e29afa59-096b-43f6-9d93-2e17499d3829"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b455b76e-1d06-4356-9ddf-984494f28cfa"
+      },
+      "hex": "#E24749",
+      "id": "ic3d-petg-recycled-translucent-watermelon",
+      "name": "Recycled Translucent Watermelon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82758da3-0316-4d8d-abc0-4bab55c04e00"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b62e98e5-55a4-4869-96ac-b5e73433f48c"
+      },
+      "hex": "#FFFFFF",
+      "id": "ic3d-petg-recycled-white",
+      "name": "Recycled White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6232679-7b29-4483-a580-b5e7b28f4e0e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb5adf33-c573-4cde-8476-9f79a0c9d222"
+      },
+      "hex": "#E60000",
+      "id": "ic3d-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57ff6eae-07df-43db-971d-bbd6da9a8cf9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d716f6a9-18ae-4117-835f-7f0bb2da91ce"
+      },
+      "hex": "#000000",
+      "id": "ic3d-petg-uv-black",
+      "name": "UV- Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d8c13d0-dcac-423c-923b-a632ce674f53"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9431fe93-4d82-4dab-8610-9c779dbf2e16"
+      },
+      "hex": "#A49D8E",
+      "id": "ic3d-petg-uv-charcoal",
+      "name": "UV- Charcoal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "283e78eb-35ee-45b8-9308-f52a23da105d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d57d4cc3-7e90-4a0f-8acf-5de911a318a2"
+      },
+      "hex": "#D9D8DE",
+      "id": "ic3d-petg-uv-natural-clear",
+      "name": "UV- Natural (Clear)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc825f09-c8bf-4d14-b19d-40b7a126367e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74b94134-e39c-4cab-a2c3-c162d8b361d6"
+      },
+      "hex": "#FFFFFF",
+      "id": "ic3d-petg-uv-white",
+      "name": "UV- White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d15e6a4e-b9e8-4b54-bbd0-e4cf26e43c30"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c6a3a74-d63c-4b5d-a7c9-e05cf9821fdf"
+      },
+      "hex": "#FFFFFF",
+      "id": "ic3d-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9317f01c-ac01-4117-97f4-aef87b13fbc8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ea693e8-0923-4eca-b5a4-c93e2e2958c3"
+      },
+      "hex": "#FFC946",
+      "id": "ic3d-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "99214e0b-fb5e-45b0-95cc-4e9cd26c8b8e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

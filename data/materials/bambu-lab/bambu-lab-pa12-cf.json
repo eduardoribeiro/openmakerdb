@@ -1,0 +1,53 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PA12/cf_pa12",
+    "ofd_uuid": "6faca51e-2426-43bd-9d49-2f894bdfdb3b"
+  },
+  "id": "bambu-lab-pa12-cf",
+  "material_class": "PA12",
+  "name": "PA12 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6faca51e-2426-43bd-9d49-2f894bdfdb3b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PA12/cf_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7d6322f5-a93b-4522-a908-02c1efd75f3c"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-pa12-cf-paht-cf-black",
+      "name": "PAHT-CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a773ed6-2b04-4bfe-b450-9cd07d7976ca"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

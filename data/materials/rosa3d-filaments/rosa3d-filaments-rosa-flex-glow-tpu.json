@@ -1,0 +1,105 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/TPU/rosa_flex_glow_tpu",
+    "ofd_uuid": "4a136b34-bb79-4e78-96e6-1a386b460b70"
+  },
+  "id": "rosa3d-filaments-rosa-flex-glow-tpu",
+  "material_class": "TPU",
+  "name": "Rosa Flex Glow TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4a136b34-bb79-4e78-96e6-1a386b460b70",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/TPU/rosa_flex_glow_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b006550e-d5fd-4797-87a9-9a7856bea8f1"
+      },
+      "glow": true,
+      "id": "rosa3d-filaments-rosa-flex-glow-tpu-88a-glow-in-the-dark",
+      "multi_color_hexes": [
+        "#62E480",
+        "#F9F3E5"
+      ],
+      "name": "88A Glow In The Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a361b085-53fd-4019-82cd-8590bdd2ace2"
+          },
+          "gtin": {
+            "spool": "5907753132727"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c7a7dd7-65e6-42b5-9be9-92316583d4a3"
+      },
+      "glow": true,
+      "id": "rosa3d-filaments-rosa-flex-glow-tpu-96a-glow-in-the-dark-green",
+      "multi_color_hexes": [
+        "#62E480",
+        "#F9F3E5"
+      ],
+      "name": "96A Glow In The Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "271d8925-219f-4a52-b597-3ca7287e7f62"
+          },
+          "gtin": {
+            "spool": "5907753131478"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c67995dd-2021-418d-a6c2-176ac979af48"
+      },
+      "glow": true,
+      "hex": "#62E480",
+      "id": "rosa3d-filaments-rosa-flex-glow-tpu-96a-green-glow-in-the-dark-green",
+      "name": "96A Green Glow In The Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40214d4f-fb57-4d9d-9354-a200cfb15cf0"
+          },
+          "gtin": {
+            "spool": "5907753137753"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    }
+  ]
+}

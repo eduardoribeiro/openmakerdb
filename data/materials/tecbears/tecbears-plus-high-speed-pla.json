@@ -1,0 +1,107 @@
+{
+  "brand_id": "tecbears",
+  "external_ids": {
+    "ofd_path": "tecbears/PLA/plus_high_speed_pla",
+    "ofd_uuid": "8e5d7f39-71c7-461c-ac8b-f9932fbe28c8",
+    "spoolmandb_id": "tecbears/plus-high-speed/pla"
+  },
+  "id": "tecbears-plus-high-speed-pla",
+  "material_class": "PLA",
+  "name": "Plus High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8e5d7f39-71c7-461c-ac8b-f9932fbe28c8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tecbears/PLA/plus_high_speed_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tecbears/plus-high-speed/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tecbears.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5f5ba991-c5a9-45f0-a798-f5b1b7bb48ab",
+        "spoolmandb_id": "tecbears/plus-high-speed/pla/grey"
+      },
+      "hex": "#626164",
+      "id": "tecbears-plus-high-speed-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18022855-d46e-44c8-9c21-673ecbbe5092"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f06bd29-2be9-4563-8037-003dbb4cb924",
+        "spoolmandb_id": "tecbears/plus-high-speed/pla/olive-green"
+      },
+      "hex": "#4D5D4C",
+      "id": "tecbears-plus-high-speed-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9791c39-80d5-4ce6-9418-5527d944da8f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "537c26b2-3144-42f2-b09f-66fc8066a7f8",
+        "spoolmandb_id": "tecbears/plus-high-speed/pla/orange"
+      },
+      "hex": "#FF8E24",
+      "id": "tecbears-plus-high-speed-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a95518b-724e-4bd1-978b-afc94ac2144a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

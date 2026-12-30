@@ -1,0 +1,102 @@
+{
+  "brand_id": "cc3d",
+  "external_ids": {
+    "ofd_path": "cc3d/PLA/dual_color_matte_pla",
+    "ofd_uuid": "da8cca51-312f-4577-92fd-ddb9f2d31ca6"
+  },
+  "id": "cc3d-dual-color-matte-pla",
+  "material_class": "PLA",
+  "name": "Dual Color Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "da8cca51-312f-4577-92fd-ddb9f2d31ca6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cc3d/PLA/dual_color_matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a9057704-8897-42bb-8225-ef27760611d5"
+      },
+      "finish": "matte",
+      "id": "cc3d-dual-color-matte-pla-blue-rose",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0066D9",
+        "#F300EA"
+      ],
+      "name": "Blue/Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43a7748b-dada-4124-8661-5549184054da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1a48c90-0519-4d89-88f7-85d3082ace99"
+      },
+      "finish": "matte",
+      "id": "cc3d-dual-color-matte-pla-dark-blue-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0378D0",
+        "#EEEA44"
+      ],
+      "name": "Dark Blue/Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a5fda4c-01d5-4e8a-b665-835c63c3f049"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1886f110-4b07-464b-bd05-c50ee89c21b0"
+      },
+      "finish": "matte",
+      "id": "cc3d-dual-color-matte-pla-dark-purple-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#7142A3",
+        "#EEEA44"
+      ],
+      "name": "Dark Purple/Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "872378a9-d1a5-432b-a30b-ee7adfeaf9e2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

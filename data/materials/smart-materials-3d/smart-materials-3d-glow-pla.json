@@ -1,0 +1,57 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PLA/glow_pla",
+    "ofd_uuid": "b7335d28-c2e7-43ee-ba94-5e9a9f7509f9"
+  },
+  "id": "smart-materials-3d-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b7335d28-c2e7-43ee-ba94-5e9a9f7509f9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "72beae13-0d3a-4a6e-9c59-ff6f4f9946f6"
+      },
+      "glow": true,
+      "id": "smart-materials-3d-glow-pla-glow",
+      "multi_color_hexes": [
+        "#39B9DB",
+        "#F0EBE5"
+      ],
+      "name": "GLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0843d967-ba0b-42d7-a4ea-80a3da4e9f85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/celestial_pla",
+    "ofd_uuid": "f9012705-61eb-4bfb-85e5-1f913d45d901"
+  },
+  "id": "panchroma-celestial-pla",
+  "material_class": "PLA",
+  "name": "Celestial PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f9012705-61eb-4bfb-85e5-1f913d45d901",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/celestial_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ff4a51c4-9a42-471f-b61d-5638d8a07b40"
+      },
+      "hex": "#80DEF4",
+      "id": "panchroma-celestial-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5873e8b1-84d1-4d3f-86ec-4fd1db7bc399"
+          },
+          "gtin": {
+            "spool": "6938936714491"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15840321-d3e2-44a5-ae06-1aae7c176af7"
+      },
+      "hex": "#83E3D6",
+      "id": "panchroma-celestial-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9dd3e4d4-657e-4799-8303-7f2147d915f8"
+          },
+          "gtin": {
+            "spool": "6938936714507"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c699f083-204a-4508-8054-27a901cf11db"
+      },
+      "hex": "#A58CCD",
+      "id": "panchroma-celestial-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a7b34be-0e46-4c4a-b7d4-d5618ad130e7"
+          },
+          "gtin": {
+            "spool": "6938936714514"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5da6ed8-087b-4efd-ba87-c791b3b33d22"
+      },
+      "hex": "#F4C76A",
+      "id": "panchroma-celestial-pla-yellow",
+      "name": "Yellow",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "504b00be-ac7b-4dc8-bb86-64e8bac557c4"
+          },
+          "gtin": {
+            "spool": "6938936716549"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02047",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 7
+    }
+  ]
+}

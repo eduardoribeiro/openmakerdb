@@ -1,0 +1,1126 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PLA/pla",
+    "ofd_uuid": "31c10e4c-3674-4940-b661-ca3a0e29be0d",
+    "spoolmandb_id": "prusament/pla/pla"
+  },
+  "id": "prusament-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "31c10e4c-3674-4940-b661-ca3a0e29be0d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "chamber_temp_c": {
+      "max": 40,
+      "min": 18
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 193,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 219,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "141eb6dc-91a9-406c-ac9d-3caa4797620f"
+      },
+      "hex": "#3F4647",
+      "id": "prusament-pla-anthracite-grey",
+      "name": "Anthracite Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49e97e8d-8d26-49e6-af1b-d946253c6f9b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6c90b9f-0a00-41b1-b9fb-b2503320af8e",
+        "spoolmandb_id": "prusament/pla/pla/army-green"
+      },
+      "hex": "#5E6345",
+      "id": "prusament-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7743c253-4490-4cd2-a2db-270a9dceea15"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74ad57f1-39fc-4caa-9b2d-22be2f58641d"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9b7cfad-6d6e-4921-bce8-08ab03ab6831",
+        "spoolmandb_id": "prusament/pla/pla/azure-blue"
+      },
+      "hex": "#0082AD",
+      "id": "prusament-pla-azure-blue",
+      "name": "Azure Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af9090f3-f205-4deb-be52-7b489a5a6339"
+          },
+          "gtin": {
+            "spool": "8594173676183"
+          },
+          "net_weight_g": 900,
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "496a2005-10e7-4d07-bacb-c3699a8bbeb8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e584fc37-9dfc-4dc0-b8f7-9ae12da9cf27"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27d79021-1039-4108-aceb-8a65c78a2750"
+      },
+      "hex": "#990303",
+      "id": "prusament-pla-blood-red",
+      "name": "Blood Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a66444b2-2eb2-4910-8b42-d357030cb5ab"
+          },
+          "gtin": {
+            "spool": "8594173676367"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e42ac896-a58d-4b77-a7dc-aea1ea9ce32e"
+      },
+      "hex": "#6F9AAA",
+      "id": "prusament-pla-chalky-blue",
+      "name": "Chalky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80e97e65-61fd-4761-b72c-c70dd3b89cc3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bae0ad05-b570-422c-82d0-72d6a35e09e5"
+      },
+      "hex": "#3D3E3D",
+      "id": "prusament-pla-galaxy-black",
+      "name": "Galaxy Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d5a3119-41f9-447f-a6c5-f60794db8cfe"
+          },
+          "net_weight_g": 900,
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "aa0db131-e774-4dcb-b9cf-b1e625792ff7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42f3db9b-3844-4cb9-8363-3ff05a1f2302"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32df1bfd-59e2-4ba1-a2a7-357d679e9eb6",
+        "spoolmandb_id": "prusament/pla/pla/galaxy-green"
+      },
+      "hex": "#42663A",
+      "id": "prusament-pla-galaxy-green",
+      "name": "Galaxy Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7c0e3c1-6475-4f98-b7fb-f93f678c5425"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0b34a1b8-ae79-4b64-a1be-7f611a7c2f6c"
+      },
+      "hex": "#B5B6B8",
+      "id": "prusament-pla-galaxy-grey",
+      "name": "Galaxy Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9778dc93-a1fb-4c16-b8e9-388863888b69"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02e8825c-3f6f-4c87-a3fa-f9dc1c769f30",
+        "spoolmandb_id": "prusament/pla/pla/galaxy-purple"
+      },
+      "hex": "#453A72",
+      "id": "prusament-pla-galaxy-purple",
+      "name": "Galaxy Purple",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "891bed6b-5858-45eb-b86c-764e48c95388"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e6e5b97-abaa-45d7-8bb2-1daba1ca3a9d"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a9bc934-837e-48d2-a0df-604ce3bc59ed",
+        "spoolmandb_id": "prusament/pla/pla/galaxy-red"
+      },
+      "hex": "#B13941",
+      "id": "prusament-pla-galaxy-red",
+      "name": "Galaxy Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20e4a03f-a80b-489d-85ec-ac6d31dc27c2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a68ba861-aacc-4da2-a02f-987edbb60809",
+        "spoolmandb_id": "prusament/pla/pla/galaxy-silver"
+      },
+      "hex": "#999AA0",
+      "id": "prusament-pla-galaxy-silver",
+      "name": "Galaxy Silver",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7641ace-4026-4bf4-a219-0e5ed12855a7"
+          },
+          "net_weight_g": 900,
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "edab02c6-1586-4a6b-a5d8-85fe8099621d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3eb91f7-75bb-42df-814f-7f444f1aa8e7",
+        "spoolmandb_id": "prusament/pla/pla/gentleman-s-grey"
+      },
+      "hex": "#354047",
+      "id": "prusament-pla-gentleman-s-grey",
+      "name": "Gentleman's Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5241eb4d-ce8e-4c5f-b3e9-83fbc18f720b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e081978e-3854-4010-9310-e434be00a34f",
+        "spoolmandb_id": "prusament/pla/pla/gravity-grey"
+      },
+      "hex": "#9FA4A8",
+      "id": "prusament-pla-gravity-grey",
+      "name": "Gravity Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a2dfa51-be9e-47ec-8ce4-52bf1d39c33a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98832df2-3892-4937-a0c1-5826597e76c0"
+          },
+          "gtin": {
+            "spool": "8594173675834"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f681e0b3-1d83-446b-bf77-dd49ed1e0e25",
+        "spoolmandb_id": "prusament/pla/pla/jet-black"
+      },
+      "hex": "#393C3C",
+      "id": "prusament-pla-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbcb4391-2b64-47fb-a0cf-f08c3668c3ba"
+          },
+          "net_weight_g": 900,
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "ed301ee8-5ce7-49ff-9d94-f7ed5c93f58c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "358186c5-6013-4cc9-9a0d-806e4b8139c8"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79a526f2-ad36-4913-8675-bf4de58b8491"
+      },
+      "hex": "#A7B853",
+      "id": "prusament-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f77a24c-bdbe-465e-bf7c-1b4a69ee6549"
+          },
+          "net_weight_g": 970
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b8ffea6-2f6d-40a7-b035-60f48ac5e1f0",
+        "spoolmandb_id": "prusament/pla/pla/lipstick-red"
+      },
+      "hex": "#BF2B2B",
+      "id": "prusament-pla-lipstick-red",
+      "name": "Lipstick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31675ce3-2cb2-4a20-947f-413664fce1a6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a1e679f-c4b9-4c71-bec8-d2e63ad0b5c3"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea30b811-d238-4621-b1e4-b8aa270453e1",
+        "spoolmandb_id": "prusament/pla/pla/marble-grey"
+      },
+      "hex": "#B0B4B5",
+      "id": "prusament-pla-marble-grey",
+      "name": "Marble Grey",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97122ff9-3451-4c72-afee-a7c769465f3e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0f16157-5aeb-438e-b791-6d2308c49859"
+      },
+      "hex": "#E34A94",
+      "id": "prusament-pla-ms-pink",
+      "name": "Ms. Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d34c927-ed6f-4b71-a801-9bf10a6e42a3"
+          },
+          "net_weight_g": 970
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "404af889-729c-4f31-97d8-b6947817d12a"
+      },
+      "hex": "#AEB8C1",
+      "id": "prusament-pla-my-silverness",
+      "name": "My Silverness",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d55f9475-a266-4914-8f9f-f472d2e48dd6"
+          },
+          "net_weight_g": 970
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "857ff4c5-ff11-4c91-b87f-35fbe79ca4cc"
+      },
+      "hex": "#482E31",
+      "id": "prusament-pla-mystic-brown",
+      "name": "Mystic Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd0f7b64-0218-45b6-810a-83e4518935a7"
+          },
+          "gtin": {
+            "spool": "8594173675070"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f35c3dd6-5da1-403e-846b-278154cb0303"
+      },
+      "hex": "#555846",
+      "id": "prusament-pla-mystic-green",
+      "name": "Mystic Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "425eda76-bd2e-48b1-8260-b6c624d91a27"
+          },
+          "gtin": {
+            "spool": "8594173675087"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0acf343-3497-417a-ab9f-719c98b28380",
+        "spoolmandb_id": "prusament/pla/pla/natural"
+      },
+      "hex": "#DEE2DA",
+      "id": "prusament-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58d2591d-7111-4be9-991a-3831664e685d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6032439-3bac-4dd2-ae13-1fcbab6ac2ba"
+      },
+      "hex": "#E7CEB4",
+      "id": "prusament-pla-noctua-beige",
+      "name": "Noctua Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f5621c4-4b5b-4625-bc2f-43ea37d818ce"
+          },
+          "gtin": {
+            "spool": "8594173676374"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e287982f-3b3a-4452-b88c-34e4e54cfe91"
+      },
+      "hex": "#653525",
+      "id": "prusament-pla-noctua-brown",
+      "name": "Noctua Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "439c5cd5-0cdf-418a-9474-d167df539d3f"
+          },
+          "gtin": {
+            "spool": "8594173676398"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2c64141-8292-4791-a988-288f3a3403a2"
+      },
+      "hex": "#CE9F2E",
+      "id": "prusament-pla-oh-my-gold",
+      "name": "Oh My Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1947ac2-29fd-40a2-8850-c7bb96006c51"
+          },
+          "net_weight_g": 970
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2fc76f7-b15a-4611-8c4e-ce9bb69a5495",
+        "spoolmandb_id": "prusament/pla/pla/opal-green"
+      },
+      "hex": "#065B4A",
+      "id": "prusament-pla-opal-green",
+      "name": "Opal Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84652b0f-7f69-486c-adb1-bfc57af6f6e1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5b10dcf-4a4d-4201-a60c-0014e2ed24fe",
+        "spoolmandb_id": "prusament/pla/pla/pearl-mouse"
+      },
+      "hex": "#A49D8E",
+      "id": "prusament-pla-pearl-mouse",
+      "name": "Pearl Mouse",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc7c99a8-d8fe-4d56-8511-896fab6b2d5b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd8df811-2f00-4ebc-aed5-8e1a0d434b3c"
+      },
+      "hex": "#D0D7D8",
+      "id": "prusament-pla-pearl-white",
+      "name": "Pearl White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e0ce0ad-ff80-4c33-93cc-0a44be1a4c7d"
+          },
+          "net_weight_g": 970
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d66a9301-15a7-4092-bf5d-b0845148c167",
+        "spoolmandb_id": "prusament/pla/pla/pineapple-yellow"
+      },
+      "hex": "#EFD00B",
+      "id": "prusament-pla-pineapple-yellow",
+      "name": "Pineapple Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b636e7b-f3be-4e24-82ee-45522da3e941"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5eff0b3a-17c8-4fe8-b8d2-19c2442e0ab2"
+      },
+      "hex": "#93A683",
+      "id": "prusament-pla-pistachio-green",
+      "name": "Pistachio Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3bb30d3-16e0-4c22-bdcc-458223db40c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "154a438e-dff1-418d-858f-5f2bfcc02318",
+        "spoolmandb_id": "prusament/pla/pla/pristine-white"
+      },
+      "hex": "#E6EAEF",
+      "id": "prusament-pla-pristine-white",
+      "name": "Pristine White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66973322-f341-45ef-9eca-7c92d8fc1b60"
+          },
+          "gtin": {
+            "spool": "8594173676176"
+          },
+          "net_weight_g": 900,
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "888c6616-302b-43e4-884b-19c067e90e78"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b30156d5-f9bb-4d9e-8e4b-a34933744ef3"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f78fe0bd-fa3b-4bc4-b1d6-63efaad96b12",
+        "spoolmandb_id": "prusament/pla/pla/prusa-galaxy-black"
+      },
+      "hex": "#3D3E3D",
+      "id": "prusament-pla-prusa-galaxy-black",
+      "name": "Prusa Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24fa3696-3190-4fb0-b42c-5159d9fcd2a0"
+          },
+          "gtin": {
+            "spool": "8594173675001"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d41dcf6f-df31-4c84-b1bd-597d397cee85"
+          },
+          "gtin": {
+            "spool": "8594173675803"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fedc5e9e-5626-440f-a852-c1c316f33e43"
+      },
+      "hex": "#00C389",
+      "id": "prusament-pla-prusa-green",
+      "name": "Prusa Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed9d49aa-db59-4a02-9e97-51206458fed0"
+          },
+          "gtin": {
+            "spool": "8594173676237"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9472dfd-5182-4bca-a43d-682387ddb3d8",
+        "spoolmandb_id": "prusament/pla/pla/prusa-orange"
+      },
+      "hex": "#FE6E32",
+      "id": "prusament-pla-prusa-orange",
+      "name": "Prusa Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f0f4c23-4364-47a5-8506-4244a106322a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e24fe5b-5527-446f-b13e-ae4a07466cc2"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ada9a2b-85d8-476a-92df-3a2c16204ffc"
+      },
+      "hex": "#85E2C3",
+      "id": "prusament-pla-prusa-pro-green",
+      "name": "Prusa Pro Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f57a615-3fe4-48db-8e48-5e7d1db398f8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca1116e0-2034-4442-91bb-dff530e2efe5"
+      },
+      "hex": "#674B42",
+      "id": "prusament-pla-r-algae-pigment",
+      "name": "r Algae Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "131e1e0b-ebc9-4329-a04d-bc7d5d835c82"
+          },
+          "gtin": {
+            "spool": "8594173675940"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d859fef-651d-44fe-be60-9cf4c1c50110"
+      },
+      "hex": "#B37B47",
+      "id": "prusament-pla-r-corn-pigment",
+      "name": "r Corn Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7270ec34-5386-4d0c-bd3a-ab95ae4065c3"
+          },
+          "gtin": {
+            "spool": "8594173675964"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17c9ee92-a265-4be5-82fa-58421b6d762d"
+      },
+      "hex": "#CCC9C0",
+      "id": "prusament-pla-r-risotto-pigment",
+      "name": "r Risotto Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d55a4858-257f-4d34-933b-3b8889b194ab"
+          },
+          "gtin": {
+            "spool": "8594173675971"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e252917-b3a1-48d6-bfac-d31dccb35cdf"
+      },
+      "hex": "#5E4940",
+      "id": "prusament-pla-r-wine-pigment",
+      "name": "r Wine Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5f4f9fa-30e4-4a7d-9ba4-86d404c404a2"
+          },
+          "gtin": {
+            "spool": "8594173675957"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a996b21-aa54-4bca-b76f-71d4ff655f80"
+      },
+      "hex": "#000000",
+      "id": "prusament-pla-recycled",
+      "name": "Recycled",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ba134ed-9dc6-497a-bd99-71805eb5a526"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c34b513-ab21-4c59-b4d7-b53ba9324b74"
+      },
+      "hex": "#00518F",
+      "id": "prusament-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bbfa09f-dc0b-4d77-82b8-04faa259584a"
+          },
+          "net_weight_g": 970
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e57ff1a-464e-4713-a01c-3affae7d3b35",
+        "spoolmandb_id": "prusament/pla/pla/simply-green"
+      },
+      "hex": "#70A641",
+      "id": "prusament-pla-simply-green",
+      "name": "Simply Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab1f5f30-a389-4f03-80d8-9c6a16986ed3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f857c89-1d56-4e8d-b475-5f5734798a4d",
+        "spoolmandb_id": "prusament/pla/pla/vanilla-white"
+      },
+      "hex": "#D9D4C6",
+      "id": "prusament-pla-vanilla-white",
+      "name": "Vanilla White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a460845-d8be-4ec3-a59b-d87ffdcbaa35"
+          },
+          "net_weight_g": 900,
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49cac3b6-b313-4808-8bc0-ca0b753767d1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 219
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd2501cc-e7c0-4cc3-a96f-d25b8f302490"
+      },
+      "hex": "#B38E3F",
+      "id": "prusament-pla-viva-la-bronze",
+      "name": "Viva La Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a2650e5-4ebd-4ac7-ba77-0a67fe3cbc5a"
+          },
+          "net_weight_g": 970
+        }
+      ]
+    }
+  ]
+}

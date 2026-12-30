@@ -1,0 +1,53 @@
+{
+  "brand_id": "atomic-filament",
+  "external_ids": {
+    "ofd_path": "atomic_filament/PLA/cf_pla",
+    "ofd_uuid": "7aa2182c-612d-4b7b-ae82-2d4ee09b3e98"
+  },
+  "id": "atomic-filament-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7aa2182c-612d-4b7b-ae82-2d4ee09b3e98",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/atomic_filament/PLA/cf_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e44542a9-f9a4-410e-9513-e517113977e2"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-cf-extreme-black",
+      "name": "Extreme Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e57d69a-7863-4861-b905-3d5bbdcdf783"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

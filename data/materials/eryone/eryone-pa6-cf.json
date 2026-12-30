@@ -1,0 +1,57 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PA6/pa6_cf",
+    "ofd_uuid": "7ad0b247-b9b7-4c95-b7b9-dadb19f9d670"
+  },
+  "id": "eryone-pa6-cf",
+  "material_class": "PA6",
+  "name": "PA6-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7ad0b247-b9b7-4c95-b7b9-dadb19f9d670",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PA6/pa6_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b1495e24-475c-41bd-9819-cd0b6ba86a8b"
+      },
+      "hex": "#000000",
+      "id": "eryone-pa6-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f64e6207-64dc-463b-ad39-b5247cd82c12"
+          },
+          "net_weight_g": 800
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2186 @@
+{
+  "brand_id": "formfutura",
+  "discontinued": true,
+  "external_ids": {
+    "ofd_path": "formfutura/PLA/easyfil_pla",
+    "ofd_uuid": "f493f0aa-5475-4559-a25b-7fcc120644fa",
+    "spoolmandb_id": "formfutura/easyfil/pla"
+  },
+  "id": "formfutura-easyfil-pla",
+  "material_class": "PLA",
+  "name": "EasyFil PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f493f0aa-5475-4559-a25b-7fcc120644fa",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PLA/easyfil_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "formfutura/easyfil/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/formfutura.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 160,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 265,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 330,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 815,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f8d755e9-647f-451d-8b4b-ea6e7201578e",
+        "spoolmandb_id": "formfutura/easyfil/pla/black"
+      },
+      "hex": "#000000",
+      "id": "formfutura-easyfil-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a15efd7e-5b84-4324-93e7-a8cd9ee295c8"
+          },
+          "gtin": {
+            "spool": "8720574294910"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285BLCK-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2dc849ea-0f50-46df-8798-7fff1b0b4e39"
+          },
+          "gtin": {
+            "spool": "8718924471067"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175BLCK-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "efe5787f-7f4d-4632-950f-5ff73f57015a"
+          },
+          "gtin": {
+            "spool": "8718924471074"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285BLCK-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07913c33-d5c6-4bf5-b795-c265bec9983b",
+        "spoolmandb_id": "formfutura/easyfil/pla/bronze"
+      },
+      "hex": "#A18D5A",
+      "id": "formfutura-easyfil-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "aada70cb-b2c7-4dd8-b529-2186155ea7b6"
+          },
+          "gtin": {
+            "spool": "8720574294934"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285BRNZ-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3dd508ba-5905-41c4-a8b2-3c018fdcaf3a",
+        "spoolmandb_id": "formfutura/easyfil/pla/brown"
+      },
+      "hex": "#50311E",
+      "id": "formfutura-easyfil-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b53f41fe-6302-4646-9a19-7bb319e052c5"
+          },
+          "gtin": {
+            "spool": "8720574294965"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285BRWN-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0866374c-0def-4bba-b03c-56762b5b4b94"
+          },
+          "gtin": {
+            "spool": "8718924471180"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175BRWN-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ab8c7e2d-a90a-49e8-acfa-643911780d91"
+          },
+          "gtin": {
+            "spool": "8718924471197"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285BRWN-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d157db1-c0c4-4bf8-8079-1467cf6fec0d",
+        "spoolmandb_id": "formfutura/easyfil/pla/celeste-green"
+      },
+      "hex": "#A5EEEE",
+      "id": "formfutura-easyfil-pla-celeste-green",
+      "name": "Celeste Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "884cc3d4-18dc-4b55-a8f7-99f0972ccd14"
+          },
+          "gtin": {
+            "spool": "8719956558009"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285CGRN-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7c56d51d-da8a-400b-8297-a3500c0dac60"
+          },
+          "gtin": {
+            "spool": "8718924475324"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285CGRN-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd6ad447-c0ab-4fb4-8642-0057fc808621",
+        "spoolmandb_id": "formfutura/easyfil/pla/dark-blue"
+      },
+      "hex": "#0353BA",
+      "id": "formfutura-easyfil-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b3246d40-95c5-4a37-a40a-c004d00834f9"
+          },
+          "gtin": {
+            "spool": "8720574295009"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285DBLU-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "296a3a75-a945-4375-837b-f580b8ab7a32"
+          },
+          "gtin": {
+            "spool": "8718924471050"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285DBLU-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ba2d9f90-b386-4e4d-b567-2cc912ea9aa5"
+          },
+          "gtin": {
+            "spool": "8718924478561"
+          },
+          "net_weight_g": 2300,
+          "sku": "EPLA-285DBLU-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1bcc7f05-07e7-4580-a038-065b526128a3",
+        "spoolmandb_id": "formfutura/easyfil/pla/dark-green"
+      },
+      "hex": "#34695A",
+      "id": "formfutura-easyfil-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "99400efd-dcca-46c3-b0a3-a956ca4d63dd"
+          },
+          "gtin": {
+            "spool": "8718924471234"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285DGRN-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3804a467-c1d8-4c8d-9cdb-858658e2f493",
+        "spoolmandb_id": "formfutura/easyfil/pla/gold"
+      },
+      "hex": "#E3B145",
+      "id": "formfutura-easyfil-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c71f6cf-00d1-4990-a4df-0d3233deed08"
+          },
+          "gtin": {
+            "spool": "8718924471104"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175GOLD-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d330e136-1e20-4ec8-b0a1-5415747b77bb",
+        "spoolmandb_id": "formfutura/easyfil/pla/grey"
+      },
+      "hex": "#8C9099",
+      "id": "formfutura-easyfil-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ee042b87-83ab-4a00-954e-c56a492489c5"
+          },
+          "gtin": {
+            "spool": "8720574295054"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285GREY-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e2ba806-8230-4097-a4ef-ed72677945a5"
+          },
+          "gtin": {
+            "spool": "8718924472545"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175GREY-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "306ee92f-b620-4d48-8f72-674af1d235dd"
+          },
+          "gtin": {
+            "spool": "8718924472569"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285GREY-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "725e71ed-bb96-40aa-adf4-b4858e77e67b"
+          },
+          "gtin": {
+            "spool": "8718924470398"
+          },
+          "net_weight_g": 2300,
+          "sku": "EPLA-285GREY-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98a858aa-bee1-4ccf-b1bf-3a0a6a8d7d3e",
+        "spoolmandb_id": "formfutura/easyfil/pla/lavender"
+      },
+      "hex": "#B894E2",
+      "id": "formfutura-easyfil-pla-lavender",
+      "name": "Lavender",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96651e14-2ee3-45d5-b7d9-c162b4e9faf1"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5018c8a-60cf-4cc6-aa3c-298d1641e9f4",
+        "spoolmandb_id": "formfutura/easyfil/pla/light-blue"
+      },
+      "hex": "#40B6E4",
+      "id": "formfutura-easyfil-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ee5c08b0-aa00-4c34-b9e2-1cd2c002d675"
+          },
+          "gtin": {
+            "spool": "8720574295078"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285LBLU-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96dd13da-4069-430f-be3b-b60be7f0d240"
+          },
+          "gtin": {
+            "spool": "8718924471760"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175LBLU-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "969ff7bf-1f4c-4506-acb7-9c138fb704c6"
+          },
+          "gtin": {
+            "spool": "8718924471777"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285LBLU-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27142c3b-35de-41dd-b990-4c42fa05bb4b"
+          },
+          "gtin": {
+            "spool": "8718924478929"
+          },
+          "net_weight_g": 2300,
+          "sku": "EPLA-175LBLU-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ab4878eb-0f04-47a7-a028-9429da2198b0"
+          },
+          "gtin": {
+            "spool": "8718924478875"
+          },
+          "net_weight_g": 2300,
+          "sku": "EPLA-285LBLU-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "defcd12b-0f59-4c7e-8630-d195722df846",
+        "spoolmandb_id": "formfutura/easyfil/pla/light-green"
+      },
+      "hex": "#9AED51",
+      "id": "formfutura-easyfil-pla-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "147a636c-4c00-4b38-9042-e6cf7a15ca86"
+          },
+          "gtin": {
+            "spool": "8720574295092"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285LGRN-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "db6e6e4e-aada-464f-a682-62392ff7d7d6"
+          },
+          "gtin": {
+            "spool": "8718924471258"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285LGRN-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f38c8f52-3e92-4c98-bd4d-7c640190e6a6",
+        "spoolmandb_id": "formfutura/easyfil/pla/light-grey"
+      },
+      "hex": "#C3CCD5",
+      "id": "formfutura-easyfil-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8bfbbd94-6c2c-4cd9-8a56-3619a2092019"
+          },
+          "gtin": {
+            "spool": "8720574295115"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285LGRY-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0ccda985-df2c-4c2f-a46e-7bdbfe4d299a"
+          },
+          "gtin": {
+            "spool": "8718924475294"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285LGRY-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "709f3728-3be1-42e8-94d6-9290c8d74231",
+        "spoolmandb_id": "formfutura/easyfil/pla/luminous-yellow"
+      },
+      "hex": "#E4FF33",
+      "id": "formfutura-easyfil-pla-luminous-yellow",
+      "name": "Luminous Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0aaaf97f-a694-426e-b78c-18a84fef418a"
+          },
+          "gtin": {
+            "spool": "8718924475256"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175LYLW-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50459c35-dfc7-4b59-ae77-15cb5f733b3e",
+        "spoolmandb_id": "formfutura/easyfil/pla/magenta"
+      },
+      "hex": "#C80181",
+      "id": "formfutura-easyfil-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3d62d573-80e0-4cb1-b6b2-630610577e41"
+          },
+          "gtin": {
+            "spool": "8720574294804"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285MGNT-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "658b2d13-ec9a-47cc-9ba1-4d8b831fa751"
+          },
+          "gtin": {
+            "spool": "8718924471173"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285MGNT-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3ebb256-3170-4e62-8ca2-bc1eace52a57",
+        "spoolmandb_id": "formfutura/easyfil/pla/middle-blue"
+      },
+      "hex": "#0099E6",
+      "id": "formfutura-easyfil-pla-middle-blue",
+      "name": "Middle Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c89b088d-6848-4b7d-b4aa-ce117bb58761"
+          },
+          "gtin": {
+            "spool": "8719956558047"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285MDBU-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45566870-585e-4f2c-b5ca-b2420b29cc1b",
+        "spoolmandb_id": "formfutura/easyfil/pla/natural"
+      },
+      "hex": "#D9D8DE",
+      "id": "formfutura-easyfil-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9d9c29a9-e901-452b-b245-542ee63e67a1"
+          },
+          "gtin": {
+            "spool": "8720574294743"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285NTRL-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5d94bf4-439e-45d5-8993-1f59534a48fd",
+        "spoolmandb_id": "formfutura/easyfil/pla/orange"
+      },
+      "hex": "#F67405",
+      "id": "formfutura-easyfil-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16ee075b-d824-4f63-a063-6258ab749d5d"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "95b1867c-30da-4a6e-8ee7-b4efca7eedff",
+        "spoolmandb_id": "formfutura/easyfil/pla/pastel-blue"
+      },
+      "hex": "#BED9EB",
+      "id": "formfutura-easyfil-pla-pastel-blue",
+      "name": "Pastel Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "169fda8d-57d9-494e-b68a-2fe367d230d3"
+          },
+          "gtin": {
+            "spool": "8719956558085"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285PSBU-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7333aba7-902b-4083-ae00-625ea509a273",
+        "spoolmandb_id": "formfutura/easyfil/pla/pastel-green"
+      },
+      "hex": "#CAFBE6",
+      "id": "formfutura-easyfil-pla-pastel-green",
+      "name": "Pastel Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8a6a6162-0c27-46c0-9258-8a9d77d101ef"
+          },
+          "gtin": {
+            "spool": "8719956558108"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285PSGN-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1a53bf88-cc29-456d-88d9-37188898a030"
+          },
+          "gtin": {
+            "spool": "8719956558207"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285PSGN-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ee023e1-e8fe-4949-8237-4e234d8a9de9",
+        "spoolmandb_id": "formfutura/easyfil/pla/pastel-pink"
+      },
+      "hex": "#FFE6FD",
+      "id": "formfutura-easyfil-pla-pastel-pink",
+      "name": "Pastel Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "00a7c5de-be06-4eeb-b17f-9ab240f1bd57"
+          },
+          "gtin": {
+            "spool": "8719956558061"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285PPNK-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1fdfcb73-2d8a-4d0e-84e0-5ab518931636",
+        "spoolmandb_id": "formfutura/easyfil/pla/red"
+      },
+      "hex": "#FF0505",
+      "id": "formfutura-easyfil-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1af1dccf-5a6a-4808-9974-0e3cfdcd7faa"
+          },
+          "gtin": {
+            "spool": "8718924478530"
+          },
+          "net_weight_g": 2300,
+          "sku": "EPLA-285REDC-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e661b011-27da-46bb-a85b-12a6728dab90",
+        "spoolmandb_id": "formfutura/easyfil/pla/sapphire-grey"
+      },
+      "hex": "#9DB6D4",
+      "id": "formfutura-easyfil-pla-sapphire-grey",
+      "name": "Sapphire Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9e2f960f-8843-4759-8a23-c6dd14a6bfb8"
+          },
+          "gtin": {
+            "spool": "8720574294835"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285SGRY-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91639032-df43-4814-a80b-b4bf3b887bad"
+          },
+          "gtin": {
+            "spool": "8718924476789"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175SGRY-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a1996ab-60fd-4bef-ad5e-0ecee2296160",
+        "spoolmandb_id": "formfutura/easyfil/pla/silver"
+      },
+      "hex": "#ABACB0",
+      "id": "formfutura-easyfil-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a4e3fe05-81bc-451b-a1b8-eeed3a18715a"
+          },
+          "gtin": {
+            "spool": "8720574294859"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285SLVR-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02f309d6-87e5-4529-a5c1-fd13c0bd5004"
+          },
+          "gtin": {
+            "spool": "8718924471128"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-175SLVR-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "75aea144-47c3-4387-a75e-499b38bf752f"
+          },
+          "gtin": {
+            "spool": "8718924471135"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285SLVR-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "241de24c-1307-4c50-925f-4f07291f1923"
+          },
+          "gtin": {
+            "spool": "8718924478837"
+          },
+          "net_weight_g": 2300,
+          "sku": "EPLA-285SLVR-02300",
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6a4f38e-eed8-42e5-828c-ab6104388bbb",
+        "spoolmandb_id": "formfutura/easyfil/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-easyfil-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2e469fc1-ab8d-4b6c-a8f8-dd7107a00148"
+          },
+          "gtin": {
+            "spool": "8720574294880"
+          },
+          "net_weight_g": 250,
+          "sku": "EPLA-285WHTE-00250",
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6372e48a-0e8c-4aaf-9d99-4829a062d5d0"
+          },
+          "gtin": {
+            "spool": "8718924471098"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLA-285WHTE-00750",
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc8adbe2-4a89-4209-8306-48c2ed3de071",
+        "spoolmandb_id": "formfutura/easyfil/pla/yellow"
+      },
+      "hex": "#FBE200",
+      "id": "formfutura-easyfil-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 250,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96d60c2f-2946-4cb7-80cc-b8207549b5e3"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2300,
+          "spool_type": "cardboard",
+          "tare_weight_g": 265
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 8000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1040
+        }
+      ]
+    }
+  ]
+}

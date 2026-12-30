@@ -1,0 +1,53 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PETG/petg_cf10",
+    "ofd_uuid": "eea42c3f-74c6-46a7-8ed9-6fbacf7b4824"
+  },
+  "id": "inslogic-petg-cf10",
+  "material_class": "PETG",
+  "name": "PETG CF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "eea42c3f-74c6-46a7-8ed9-6fbacf7b4824",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PETG/petg_cf10"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8f03a2cc-b2a9-42bb-8e86-9fab357403f9"
+      },
+      "hex": "#1A1A1A",
+      "id": "inslogic-petg-cf10-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d231017-d27c-4413-88d9-73dd21fc77d0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

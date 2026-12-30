@@ -1,0 +1,154 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PCTG/athena_gf10_gf_pctg",
+    "ofd_uuid": "eb268209-9bdc-49a0-924a-321d474bb2ad"
+  },
+  "id": "formfutura-athenax-gf10-pctg",
+  "material_class": "PCTG",
+  "name": "AthenaX GF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "eb268209-9bdc-49a0-924a-321d474bb2ad",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PCTG/athena_gf10_gf_pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 85
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 24,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 40,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c3d917fb-1728-4a5e-b0b3-df81859eb042"
+      },
+      "hex": "#000000",
+      "id": "formfutura-athenax-gf10-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6ac522d-2cbe-4015-b794-50b4658748f0"
+          },
+          "gtin": {
+            "refill": "8720629067919"
+          },
+          "net_weight_g": 500,
+          "sku": "ATGF-175BLCK-C0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3047b13b-4886-4148-bc7e-78abcdc45a58"
+          },
+          "gtin": {
+            "refill": "8720629067926",
+            "spool": "8720629067902"
+          },
+          "net_weight_g": 1000,
+          "sku": "ATGF-175BLCK-C1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e52f62e-c872-4260-862a-62914a195543"
+          },
+          "gtin": {
+            "refill": "8720629067933"
+          },
+          "net_weight_g": 2000,
+          "sku": "ATGF-175BLCK-C2000",
+          "spool_type": "refill",
+          "tare_weight_g": 40
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14439a0b-fe50-4f28-ba67-2ec1dc0f82a9"
+      },
+      "hex": "#F2EFE9",
+      "id": "formfutura-athenax-gf10-pctg-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60cb229f-9281-4bef-94cc-23b2de5ed95d"
+          },
+          "gtin": {
+            "refill": "8720629067957"
+          },
+          "net_weight_g": 500,
+          "sku": "ATGF-175NTRL-C0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e9c0872-a015-4b10-bff9-9f2fbddd57bb"
+          },
+          "gtin": {
+            "refill": "8720629067964",
+            "spool": "8720629067940"
+          },
+          "net_weight_g": 1000,
+          "sku": "ATGF-175NTRL-C1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a66f2133-f660-4140-8f37-120e5c2db50e"
+          },
+          "gtin": {
+            "refill": "8720629067971"
+          },
+          "net_weight_g": 2000,
+          "sku": "ATGF-175NTRL-C2000",
+          "spool_type": "refill",
+          "tare_weight_g": 40
+        }
+      ]
+    }
+  ]
+}

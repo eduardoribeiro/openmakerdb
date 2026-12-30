@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PEI/3dxstat_esd",
+    "ofd_uuid": "28fb3afc-008c-4121-8db1-4051ea9f60f4"
+  },
+  "id": "3dxtech-pei-3dxstat-esd",
+  "material_class": "PEI",
+  "name": "PEI 3DXStat ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "28fb3afc-008c-4121-8db1-4051ea9f60f4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PEI/3dxstat_esd"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 140
+    },
+    "density_g_cm3": 1.34,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 390,
+      "min": 360
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7e6d0d30-89e7-4e0d-882c-6ca60d63f73f"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pei-3dxstat-esd-ultem-1010-black",
+      "name": "Ultem 1010 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d04d3535-c7ac-47c9-93eb-85078a386c1d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

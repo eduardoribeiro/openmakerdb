@@ -1,0 +1,105 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/TPU/flex_tpu_85a",
+    "ofd_uuid": "b529fa64-f593-4e4b-9d72-81a3003d93f7"
+  },
+  "id": "siraya-tech-flex-tpu-85a",
+  "material_class": "TPU",
+  "name": "Flex TPU 85A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b529fa64-f593-4e4b-9d72-81a3003d93f7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/TPU/flex_tpu_85a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 20
+    },
+    "density_g_cm3": 1.16,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 200
+    },
+    "shore_hardness": "85A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d8d53d01-26b8-4ba8-b1d2-c2c39d8d7d08"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-flex-tpu-85a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ddd09a9-b0de-4cf6-83fc-3023e2a1ae2c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce87d103-e148-4bb1-8900-117630946e29"
+      },
+      "hex": "#D9DAD1",
+      "id": "siraya-tech-flex-tpu-85a-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3f68c48-33ba-47ac-9644-8b100f064e67"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "269781a7-2617-4cec-8f1e-1fbc2d2d4dfd"
+      },
+      "hex": "#4CAF50",
+      "id": "siraya-tech-flex-tpu-85a-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf5ac788-a325-4da4-9f1d-5787b305ec33"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a831d328-2f8f-4b69-b21e-fc36b6c5dc87"
+      },
+      "hex": "#FFFFFF",
+      "id": "siraya-tech-flex-tpu-85a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cbff789-6756-47ea-a592-788c4c76c5c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

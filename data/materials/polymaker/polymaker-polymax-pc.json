@@ -1,0 +1,276 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PC/polymax_pc",
+    "ofd_uuid": "81f0802f-b813-46b7-9c58-ecdb0ee2b86f"
+  },
+  "id": "polymaker-polymax-pc",
+  "material_class": "PC",
+  "name": "Polymax PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "81f0802f-b813-46b7-9c58-ecdb0ee2b86f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PC/polymax_pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fff37b18-d988-436f-9039-d09c72395b1c"
+      },
+      "hex": "#000000",
+      "id": "polymaker-polymax-pc-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26435bd1-037c-45b3-a859-743ae1502e5b"
+          },
+          "gtin": {
+            "spool": "6938936710554"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bf2707db-a023-487e-897b-aa2360254d73"
+          },
+          "gtin": {
+            "spool": "6938936711773"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ceedf188-b97f-4677-8972-2ba8f9eb00f2"
+          },
+          "gtin": {
+            "spool": "6938936712770"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c60de55f-faea-4cf5-b990-8179a93fbe0c"
+          },
+          "gtin": {
+            "spool": "6938936712794"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7e52501-2d74-41fc-8599-6d720a2b10cf"
+      },
+      "hex": "#0353BA",
+      "id": "polymaker-polymax-pc-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d630ca1d-327f-48fc-900d-60a87fccaa8d"
+          },
+          "gtin": {
+            "spool": "6938936713012"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b4533187-3657-4db7-9707-ba86a152fb38"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e102e209-1f7c-44c5-8735-a57bc4a5c6bb"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "81a35fdb-7086-41c3-9be6-de0c5401fabd"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c7bf793-7f20-484a-a598-4c5a8cce689a"
+      },
+      "hex": "#ACB1BA",
+      "id": "polymaker-polymax-pc-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "839aa1cf-c931-4bbd-96fc-dfc283b4627b"
+          },
+          "gtin": {
+            "spool": "6938936712442"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "61d1e5c5-89b5-4aa4-a51d-14869eb0a753"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9f88d3b-4dba-48af-b52b-056fc9788786"
+          },
+          "gtin": {
+            "spool": "6938936707608"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2c0dd13a-e78f-4ebc-8a7b-4cc97278a76b"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4dc3c72-2231-4a2b-b769-123b4f3c5237"
+      },
+      "hex": "#E20010",
+      "id": "polymaker-polymax-pc-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e8a5d9b-5568-413e-a275-bfa84581b3e4"
+          },
+          "gtin": {
+            "spool": "6938936713005"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "59c14b6c-bb4c-47a7-8dd3-d1a9fd762e9f"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebb4c829-6d63-4a2c-8cf8-5aa33fe6a461"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7091fda2-ade6-49a8-aeb6-7598ade14d46"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db5a2908-5c52-4ba4-900c-d5271c6a77bb"
+      },
+      "hex": "#FFFFFF",
+      "id": "polymaker-polymax-pc-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eadedcef-e916-4447-b554-6fff62dd44c0"
+          },
+          "gtin": {
+            "spool": "6938936710561"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b8fd3302-31f0-4f91-bce6-64325f75cf93"
+          },
+          "gtin": {
+            "spool": "6938936711780"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d61ec92-3fc5-404f-a687-a098921a2205"
+          },
+          "gtin": {
+            "spool": "6938936712763"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d53aac7d-d120-4af9-9aaf-0b46ed090ee6"
+          },
+          "gtin": {
+            "spool": "6938936712787"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

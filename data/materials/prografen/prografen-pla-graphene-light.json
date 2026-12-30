@@ -1,0 +1,53 @@
+{
+  "brand_id": "prografen",
+  "external_ids": {
+    "ofd_path": "prografen/PLA/graphene_light",
+    "ofd_uuid": "4c4782ca-17ae-4e18-a89e-5157a4d0c29d"
+  },
+  "id": "prografen-pla-graphene-light",
+  "material_class": "PLA",
+  "name": "PLA Graphene Light",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4c4782ca-17ae-4e18-a89e-5157a4d0c29d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prografen/PLA/graphene_light"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2c18393c-69be-4765-aa5b-76670b626719"
+      },
+      "hex": "#0C0C0E",
+      "id": "prografen-pla-graphene-light-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4346704-03a5-465f-8adf-5674b23c2ecd"
+          },
+          "gtin": {
+            "spool": "5904433780155"
+          },
+          "net_weight_g": 1000,
+          "sku": "PG_5007"
+        }
+      ]
+    }
+  ]
+}

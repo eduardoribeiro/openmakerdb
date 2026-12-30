@@ -1,0 +1,53 @@
+{
+  "brand_id": "print-with-smile",
+  "external_ids": {
+    "ofd_path": "print_with_smile/PA12/cf_pa12",
+    "ofd_uuid": "626ef303-eef4-45d6-8b48-6f6cd8d36f09"
+  },
+  "id": "print-with-smile-pa12-cf",
+  "material_class": "PA12",
+  "name": "PA12 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "626ef303-eef4-45d6-8b48-6f6cd8d36f09",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/print_with_smile/PA12/cf_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7e4215fb-9cc4-48f4-8b6a-4174e7e17ffb"
+      },
+      "hex": "#000000",
+      "id": "print-with-smile-pa12-cf-carbon",
+      "name": "Carbon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1bad32fe-6dda-41aa-9e88-189eb3781b36"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/PLA/pla_basic",
+    "ofd_uuid": "ef4da29d-71cd-468c-820e-4be3997ca54d"
+  },
+  "id": "inland-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ef4da29d-71cd-468c-820e-4be3997ca54d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/PLA/pla_basic"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "spool_types": [
+      {
+        "tare_weight_g": 144,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 177,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "50df9f0f-091e-4ee7-af76-4616073600fa"
+      },
+      "hex": "#2F2F33",
+      "id": "inland-pla-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a0a748f-366b-4e30-b86b-4a2df6de3c4b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 144
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "143db403-3aba-46c1-8936-fb2854717ec1"
+      },
+      "hex": "#00458C",
+      "id": "inland-pla-basic-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d11c7076-eeea-489a-b0d4-6c98fc336e1e"
+          },
+          "gtin": {
+            "spool": "618996784646"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 177
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f93a7619-187c-43fd-b5cf-acd5462582ad"
+      },
+      "hex": "#585B69",
+      "id": "inland-pla-basic-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e5131b6-ab96-4ef3-9523-64f64353747b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 144
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "338e4f83-adb4-4dfc-9539-f230138118b9"
+      },
+      "hex": "#2AC66D",
+      "id": "inland-pla-basic-true-green",
+      "name": "True Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31ea9f80-526f-4afa-9c80-02d2ac5fafb5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0eba64bf-85e4-4516-a64e-e2990f283731"
+      },
+      "hex": "#791F2B",
+      "id": "inland-pla-basic-true-red",
+      "name": "True Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0009e5da-d24d-4e6f-b70c-def229e49a40"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 144
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9027f181-2f94-48fc-a370-0ba6f68de05c"
+      },
+      "hex": "#B8C1C8",
+      "id": "inland-pla-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9a12df7-778e-479a-84b6-ca6ee4880616"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 144
+        }
+      ]
+    }
+  ]
+}

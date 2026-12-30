@@ -1,0 +1,257 @@
+{
+  "brand_id": "slic3d",
+  "external_ids": {
+    "ofd_path": "slic3d/PLA/pla_basic",
+    "ofd_uuid": "32827cb9-a4e2-478d-8b4c-f760a7ed9d0d"
+  },
+  "id": "slic3d-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "32827cb9-a4e2-478d-8b4c-f760a7ed9d0d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/slic3d/PLA/pla_basic"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 0,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b315e061-1e80-4210-913b-a31d7a02ac4e"
+      },
+      "hex": "#C8FD77",
+      "id": "slic3d-pla-basic-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ef9f8d8-d66a-47a5-82a4-cf60093a4d5c"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6481",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb6cdb59-6db9-4885-ab03-9cb8f30ece5f"
+      },
+      "hex": "#F6E2C4",
+      "id": "slic3d-pla-basic-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3fa1949-06cd-4fa1-be1e-6e44bd9c863c"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6479",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a999e718-9751-4395-ac5b-2089310c146b"
+      },
+      "hex": "#000000",
+      "id": "slic3d-pla-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08c0bfa2-e05c-4f6c-9651-0b97efa0e249"
+          },
+          "gtin": {
+            "refill": "9319236826287"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6473",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be5429e4-3075-4314-9d1e-9ad678f64408"
+      },
+      "hex": "#322F2F",
+      "id": "slic3d-pla-basic-cocoa-brown",
+      "name": "Cocoa Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5998a314-b42f-4f09-8e92-a4ce78ebccd6"
+          },
+          "gtin": {
+            "refill": "9319239826348"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6477",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad75cb20-04c8-478b-9af1-af6af143375e"
+      },
+      "hex": "#00FF44",
+      "id": "slic3d-pla-basic-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3989204-e3b5-4b54-ab09-322922d12491"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6480",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e9b87e6a-1a7f-46b5-9e5c-5fe8b90c39cf"
+      },
+      "hex": "#666666",
+      "id": "slic3d-pla-basic-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d7d0b4e-1102-4ac3-9756-af4c348a717b"
+          },
+          "gtin": {
+            "refill": "9319236826324"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6475",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8094b748-e397-4976-ab25-4d683813b2cf"
+      },
+      "hex": "#FFB0D8",
+      "id": "slic3d-pla-basic-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba0143eb-f3ad-4f89-9edb-5c5c94c4cc09"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6482",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c04dede8-c321-4bba-b756-0b58a915d49e"
+      },
+      "hex": "#C80000",
+      "id": "slic3d-pla-basic-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b5389a5-e175-42a6-b436-bec99d69baa3"
+          },
+          "gtin": {
+            "refill": "9319236826300"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6476",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc5a17e3-35af-4ebd-bf90-94e81f3c09a7"
+      },
+      "hex": "#FFFFFF",
+      "id": "slic3d-pla-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fb8b83c-3007-4680-b3fd-d518602f3b7b"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6474",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b920ef2b-8e1f-41bf-8308-b76d0e473007"
+      },
+      "hex": "#FFFF00",
+      "id": "slic3d-pla-basic-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a84ab4a-460d-4668-86e1-f58cefcd3c37"
+          },
+          "net_weight_g": 1000,
+          "sku": "TL6478",
+          "spool_type": "refill",
+          "tare_weight_g": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/ABS/abs",
+    "ofd_uuid": "4eefbda1-2ba2-4807-87e4-2dad4a4d91be"
+  },
+  "id": "smartprint-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4eefbda1-2ba2-4807-87e4-2dad4a4d91be",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 80
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "acae7f51-3f21-4913-a8bd-2786d054fd0a"
+      },
+      "hex": "#000000",
+      "id": "smartprint-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e6dfc5c-2641-4f96-87bc-2e5aee4ed4fa"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "575aa124-84b9-4005-9bd6-0af24adc7ebf"
+      },
+      "hex": "#0056D6",
+      "id": "smartprint-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ada3233f-eb63-476a-8e08-5de94e3f08f9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b57788c-5828-4b61-b02b-7065fbc87792"
+      },
+      "hex": "#7C2A00",
+      "id": "smartprint-abs-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61c64352-2bfc-4344-9aaa-8a54d6d4d105"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

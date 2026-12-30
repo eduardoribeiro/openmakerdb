@@ -1,0 +1,68 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/TPU/s_flex_carbon",
+    "ofd_uuid": "d2191288-7097-491d-9540-a771cab8ff94"
+  },
+  "id": "spectrum-tpu-s-flex-carbon",
+  "material_class": "TPU",
+  "name": "TPU S-Flex Carbon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d2191288-7097-491d-9540-a771cab8ff94",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/TPU/s_flex_carbon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 45
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "54202834-e41c-486d-b01e-0f69543f8899"
+      },
+      "hex": "#0F0D0E",
+      "id": "spectrum-tpu-s-flex-carbon-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc62150c-4fa1-430a-aaf8-e9f89deffe36"
+          },
+          "gtin": {
+            "spool": "5905991400691"
+          },
+          "net_weight_g": 250,
+          "sku": "81009"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63d32e98-b3f6-4973-8093-3f325222a35c"
+          },
+          "gtin": {
+            "spool": "5905991400707"
+          },
+          "net_weight_g": 500,
+          "sku": "81010"
+        }
+      ]
+    }
+  ]
+}

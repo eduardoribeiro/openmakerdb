@@ -1,0 +1,104 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "spoolmandb_id": "spectrum/pctg/pctg"
+  },
+  "id": "spectrum-pctg",
+  "material_class": "PCTG",
+  "name": "PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "spectrum/pctg/pctg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/spectrum.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "spectrum/pctg/pctg/arctic-white"
+      },
+      "hex": "#FFFFFF",
+      "id": "spectrum-pctg-arctic-white",
+      "name": "Arctic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "spectrum/pctg/pctg/sulfur-yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "spectrum-pctg-sulfur-yellow",
+      "name": "Sulfur Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "spectrum/pctg/pctg/traffic-black"
+      },
+      "hex": "#000000",
+      "id": "spectrum-pctg-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "spectrum/pctg/pctg/transparent-green"
+      },
+      "hex": "#00FF00",
+      "id": "spectrum-pctg-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

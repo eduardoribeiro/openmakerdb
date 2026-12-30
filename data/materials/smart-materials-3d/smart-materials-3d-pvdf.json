@@ -1,0 +1,53 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PVDF/pvdf",
+    "ofd_uuid": "f435282d-dedf-46f7-a8f8-54cfcd8f5766"
+  },
+  "id": "smart-materials-3d-pvdf",
+  "material_class": "PVDF",
+  "name": "PVDF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f435282d-dedf-46f7-a8f8-54cfcd8f5766",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PVDF/pvdf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e9496319-967f-4604-ada3-29b7ba7e5eca"
+      },
+      "hex": "#F2EFE9",
+      "id": "smart-materials-3d-pvdf-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea5fed23-0c18-4a9e-ac05-1f3b1d4b283f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

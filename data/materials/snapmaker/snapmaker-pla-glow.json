@@ -1,0 +1,135 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/glow_pla",
+    "ofd_uuid": "66d1991b-1cc7-4987-a186-1f5f3db6fba8"
+  },
+  "id": "snapmaker-pla-glow",
+  "material_class": "PLA",
+  "name": "PLA Glow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "66d1991b-1cc7-4987-a186-1f5f3db6fba8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "abrasive": true,
+    "bed_temp_c": {
+      "max": 70,
+      "min": 25
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "43361570-6eab-42d9-bbfc-b5dee0c39f90"
+      },
+      "hex": "#7AC0E9",
+      "id": "snapmaker-pla-glow-glow-blue",
+      "name": "Glow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d091698-4596-44aa-af50-18dd1196f7fc"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 3.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eac18ce9-4a1f-4359-9896-841109352f9f"
+      },
+      "hex": "#A1FFAC",
+      "id": "snapmaker-pla-glow-glow-green",
+      "name": "Glow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b0227e7-cde1-4f1e-9295-c3bf912b0387"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 5.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98ee092a-d620-4b40-b0f7-ea8e2045a4d2"
+      },
+      "hex": "#FF9D5B",
+      "id": "snapmaker-pla-glow-glow-orange",
+      "name": "Glow Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "197c441c-fc00-481a-b4ed-1c3dcf5ed0bc"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 5.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9631f91b-1b51-4114-a480-19e8b101617a"
+      },
+      "hex": "#F17B8F",
+      "id": "snapmaker-pla-glow-glow-pink",
+      "name": "Glow Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c04778e4-981b-4da7-8e28-061c433edec3"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 5.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45556710-478a-41bd-8344-c13c8b22a354"
+      },
+      "hex": "#F8FF80",
+      "id": "snapmaker-pla-glow-glow-yellow",
+      "name": "Glow Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4700da41-a36e-40cf-97ee-654154fc9df3"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 5.1
+    }
+  ]
+}

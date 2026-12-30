@@ -1,0 +1,70 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/PLA/high_flowability_flexible_gt_3_pla",
+    "ofd_uuid": "37e84495-796d-467c-b716-b5adedd7e01e"
+  },
+  "id": "sainsmart-high-flowability-flexible-gt-3-pla",
+  "material_class": "PLA",
+  "name": "High Flowability Flexible Gt 3 PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "37e84495-796d-467c-b716-b5adedd7e01e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/PLA/high_flowability_flexible_gt_3_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "621492ae-62f2-4461-ba22-33a5a4fe395b"
+      },
+      "hex": "#000000",
+      "id": "sainsmart-high-flowability-flexible-gt-3-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e4f16e0-4022-43b2-a6df-8e47976cc88e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d3179ad-7a71-4d68-af43-b09aa4b4c358"
+      },
+      "hex": "#FFFFFF",
+      "id": "sainsmart-high-flowability-flexible-gt-3-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c666e258-d64a-4fc4-90e3-e84e9cc21022"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

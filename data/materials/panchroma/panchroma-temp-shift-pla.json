@@ -1,0 +1,87 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/temp_shift_pla",
+    "ofd_uuid": "23e76bc2-e9cf-477e-bb69-b80e4ac87637"
+  },
+  "id": "panchroma-temp-shift-pla",
+  "material_class": "PLA",
+  "name": "Temp Shift PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "23e76bc2-e9cf-477e-bb69-b80e4ac87637",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/temp_shift_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "unknown",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e0871559-4337-40f7-934b-e13726d66be9"
+      },
+      "hex": "#8AB35A",
+      "id": "panchroma-temp-shift-pla-green-lime",
+      "name": "Green-Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f73202f3-9ca3-4c57-a72e-02f97feb8e9d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8db7702b-08fb-4cf6-adcf-2eaaf300bb59"
+      },
+      "hex": "#CB80B0",
+      "id": "panchroma-temp-shift-pla-purple-pink-translucent",
+      "name": "Purple-Pink-Translucent",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "974f2c6e-ce80-4d7f-b7b1-1a2ec73baedd"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

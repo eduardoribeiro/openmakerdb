@@ -1,0 +1,104 @@
+{
+  "brand_id": "eumakers",
+  "external_ids": {
+    "ofd_path": "eumakers/PLA/pearl_pla",
+    "ofd_uuid": "75f05516-7b64-4506-8c38-d26c2a88f6a0"
+  },
+  "id": "eumakers-pearl-pla",
+  "material_class": "PLA",
+  "name": "Pearl PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "75f05516-7b64-4506-8c38-d26c2a88f6a0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eumakers/PLA/pearl_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2b19aa65-b06d-4e3e-9c50-5dc9532e750b"
+      },
+      "hex": "#3375A7",
+      "id": "eumakers-pearl-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "095c9f5b-7713-453a-97b8-b012193580c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "475aaa9a-a1ea-42e2-9410-11a7e2bb480c"
+      },
+      "hex": "#88AE9F",
+      "id": "eumakers-pearl-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1c7a71f-5b85-4d70-8777-5791cf31c677"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64fa72db-9d24-446f-8d48-49e4df1bf9c6"
+      },
+      "hex": "#FCAFC0",
+      "id": "eumakers-pearl-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0a18363-bbd3-4cee-a2f3-bf8fa3c15b11"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "99a083c7-1bf4-4d07-bc57-9f606736902b"
+      },
+      "hex": "#F2EFE9",
+      "id": "eumakers-pearl-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e098142c-1b8b-410c-90f9-49b12c608a8e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

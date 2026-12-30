@@ -1,0 +1,72 @@
+{
+  "brand_id": "devil-design",
+  "external_ids": {
+    "ofd_path": "devil_design/HIPS/hips",
+    "ofd_uuid": "44938791-2173-4215-a453-dd2bd39e6802",
+    "spoolmandb_id": "devil-design/hips/hips"
+  },
+  "id": "devil-design-hips",
+  "material_class": "HIPS",
+  "name": "HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "44938791-2173-4215-a453-dd2bd39e6802",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/devil_design/HIPS/hips"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "devil-design/hips/hips",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/devildesign.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "224d3392-651e-494a-b670-24db5f8af6db",
+        "spoolmandb_id": "devil-design/hips/hips/black"
+      },
+      "hex": "#000000",
+      "id": "devil-design-hips-black",
+      "name": "BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7dac91d-bffc-4131-b943-d4be72591202"
+          },
+          "gtin": {
+            "spool": "5902280030317"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    }
+  ]
+}

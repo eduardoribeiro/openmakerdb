@@ -1,0 +1,70 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/PLA/lite_gt_3_high_speed_pla",
+    "ofd_uuid": "3bd78de8-8b6f-47f0-aee7-898ceba1bc39"
+  },
+  "id": "sainsmart-lite-gt-3-high-speed-pla",
+  "material_class": "PLA",
+  "name": "Lite Gt 3 High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3bd78de8-8b6f-47f0-aee7-898ceba1bc39",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/PLA/lite_gt_3_high_speed_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c86f24af-d515-4f83-b972-dc40b78d6b02"
+      },
+      "hex": "#000000",
+      "id": "sainsmart-lite-gt-3-high-speed-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdfcdc1e-73bc-41dd-8ccc-f5c9ae8d7e1e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b43b9ce5-9129-4321-b0c0-f40a114ee744"
+      },
+      "hex": "#F2EFE9",
+      "id": "sainsmart-lite-gt-3-high-speed-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70306fa1-585e-4773-a526-c993a1b88c35"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

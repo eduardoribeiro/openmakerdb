@@ -1,0 +1,67 @@
+{
+  "brand_id": "zyltech",
+  "external_ids": {
+    "ofd_path": "zyltech/PLA/texas_twister_series_multi_color_pla",
+    "ofd_uuid": "927af2be-8475-48d0-913f-8a33df5534cc",
+    "spoolmandb_id": "zyltech/texas-twister-series-multi-color/pla"
+  },
+  "id": "zyltech-texas-twister-series-multi-color-pla",
+  "material_class": "PLA",
+  "name": "Texas Twister Series Multi Color PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "927af2be-8475-48d0-913f-8a33df5534cc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/zyltech/PLA/texas_twister_series_multi_color_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "zyltech/texas-twister-series-multi-color/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/zyltech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c74625e3-4862-438c-82ce-def79e2daa51",
+        "spoolmandb_id": "zyltech/texas-twister-series-multi-color/pla/everglade-essence"
+      },
+      "hex": "#06B100",
+      "id": "zyltech-texas-twister-series-multi-color-pla-everglade-essence",
+      "multi_color_hexes": [
+        "#06B100",
+        "#0099E6"
+      ],
+      "name": "Everglade Essence",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53d69472-674c-43c9-a4fb-db314f50a2e8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

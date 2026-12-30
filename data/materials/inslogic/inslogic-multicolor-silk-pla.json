@@ -1,0 +1,97 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PLA/multicolor_silk_pla",
+    "ofd_uuid": "1be9f0d1-a02f-4d7e-aacc-c4e9ced251f5"
+  },
+  "id": "inslogic-multicolor-silk-pla",
+  "material_class": "PLA",
+  "name": "Multicolor Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1be9f0d1-a02f-4d7e-aacc-c4e9ced251f5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PLA/multicolor_silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 205
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1b6d4ddb-99c0-4010-a2b7-fe7f1bc01d57"
+      },
+      "finish": "silk",
+      "hex": "#0D9488",
+      "id": "inslogic-multicolor-silk-pla-blue-green",
+      "name": "Blue Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "281205c9-1a2e-42b5-b876-c74425694e57"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44fb5a3b-1aeb-4d88-b5fa-3fa2513c7255"
+      },
+      "finish": "silk",
+      "hex": "#FF69B4",
+      "id": "inslogic-multicolor-silk-pla-pink-gold",
+      "name": "Pink Gold",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49930ab2-c7f2-4027-96d6-d9e7aa81e944"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b01d46ed-eb5e-4b93-971f-f7d30c19c0b3"
+      },
+      "finish": "silk",
+      "hex": "#FF0000",
+      "id": "inslogic-multicolor-silk-pla-rainbow",
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec79eb82-45c1-441e-b2d7-99c262d76dd8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "brand_id": "filamentworld",
+  "external_ids": {
+    "ofd_path": "filamentworld/PLA/matte_pla",
+    "ofd_uuid": "c03cb866-0b8e-42ec-a00c-dd084d7428e5"
+  },
+  "id": "filamentworld-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c03cb866-0b8e-42ec-a00c-dd084d7428e5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentworld/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c21fee8e-e454-429a-aeb0-f972a761d4b1"
+      },
+      "finish": "matte",
+      "hex": "#292824",
+      "id": "filamentworld-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58441094-1071-4edc-9328-fbeb3cfa55b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05977341-85ee-44b6-b2af-8c179d0d153b"
+      },
+      "finish": "matte",
+      "hex": "#40B6E4",
+      "id": "filamentworld-matte-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0743575c-5916-479b-a102-8000aea66ab2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8239e316-3724-4a56-a5b7-c9573b1109f4"
+      },
+      "finish": "matte",
+      "hex": "#A9A8A0",
+      "id": "filamentworld-matte-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00722bab-ed17-4914-aabd-f1851ca62900"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65c1452b-92d1-40b3-99dd-12ad670c0035"
+      },
+      "finish": "matte",
+      "hex": "#CE5D4C",
+      "id": "filamentworld-matte-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b365d2a-3f6e-4e78-9a28-b42ac4eb0266"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a821c84-d534-488b-b1bc-b32338586170"
+      },
+      "finish": "matte",
+      "hex": "#F5F5F5",
+      "id": "filamentworld-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19f92d7e-0973-4dd9-ba9d-cba6dafd9532"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

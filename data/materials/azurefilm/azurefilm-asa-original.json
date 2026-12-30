@@ -1,0 +1,380 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/ASA/original",
+    "ofd_uuid": "b841167a-5b27-4cf9-8809-b64778a11b10",
+    "spoolmandb_id": "azurefilm/original/asa"
+  },
+  "id": "azurefilm-asa-original",
+  "material_class": "ASA",
+  "name": "ASA Original",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b841167a-5b27-4cf9-8809-b64778a11b10",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/ASA/original"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/original/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e7db28c4-84b3-450f-a9d3-877ddf561db9",
+        "spoolmandb_id": "azurefilm/original/asa/black"
+      },
+      "hex": "#424344",
+      "id": "azurefilm-asa-original-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4a5a889-5b87-4c1d-85c6-2540acc226d9"
+          },
+          "gtin": {
+            "spool": "3830063541243"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-9005",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a3a5c47-9888-4f6b-9ef9-96a101f3d7bf",
+        "spoolmandb_id": "azurefilm/original/asa/blue"
+      },
+      "hex": "#4B80B6",
+      "id": "azurefilm-asa-original-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d0283da-f571-4c0d-b241-d5b9f7b31ced"
+          },
+          "gtin": {
+            "spool": "3830063543032"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-5015",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21aac055-4acc-4bfb-935b-ea5ba8cc1e19"
+      },
+      "hex": "#1B5ECC",
+      "id": "azurefilm-asa-original-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed575d8c-719a-483c-834b-256464f5cfdf"
+          },
+          "gtin": {
+            "spool": "3830063549348"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eaed4e6d-f705-447f-acb9-b1951ed986bc"
+      },
+      "hex": "#7A7E8A",
+      "id": "azurefilm-asa-original-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5993182-132a-4389-98bf-d3375a5a6db4"
+          },
+          "gtin": {
+            "spool": "3830063549362"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b68c1ef9-0bc7-4b9b-9f5c-0a7aeb719d7c"
+      },
+      "hex": "#846A3B",
+      "id": "azurefilm-asa-original-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12cf5444-fece-4c57-81dc-55091e965c8a"
+          },
+          "gtin": {
+            "spool": "3830063549331"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51b5be7a-c429-4275-9918-9b7a19165a68",
+        "spoolmandb_id": "azurefilm/original/asa/green"
+      },
+      "hex": "#5BA96C",
+      "id": "azurefilm-asa-original-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f06f47e4-6842-496d-aa09-edd1c92bee54"
+          },
+          "gtin": {
+            "spool": "3830063543001"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-6018",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f109401-515f-4cba-8e21-40acfb181dea",
+        "spoolmandb_id": "azurefilm/original/asa/grey"
+      },
+      "hex": "#7A7976",
+      "id": "azurefilm-asa-original-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e578a6a1-4ed4-417e-b854-4bd142c0210b"
+          },
+          "gtin": {
+            "spool": "3830063542974"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-7001",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a253d1ff-5f05-403d-9c82-d8ea0f35704c"
+      },
+      "hex": "#81E642",
+      "id": "azurefilm-asa-original-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a04fcc6-0f17-4b55-8876-0c99a037f906"
+          },
+          "gtin": {
+            "spool": "3830063549355"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d38b2a53-6a3a-4457-a29f-17e02d4fac0f"
+      },
+      "hex": "#CDCDCD",
+      "id": "azurefilm-asa-original-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58b74bb1-7ade-4d5b-abc1-e47cbe2ef8e0"
+          },
+          "gtin": {
+            "spool": "3830063549423"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "93cac574-674b-4a44-acca-1a00330a3ffb",
+        "spoolmandb_id": "azurefilm/original/asa/natural"
+      },
+      "hex": "#E3E2DE",
+      "id": "azurefilm-asa-original-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25230139-ba43-43be-967b-bc4513b0d951"
+          },
+          "gtin": {
+            "spool": "3830063541267"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-0000",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69336c1d-52dd-42cf-8a95-d92126cff2c2",
+        "spoolmandb_id": "azurefilm/original/asa/orange"
+      },
+      "hex": "#DF6B40",
+      "id": "azurefilm-asa-original-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46c44941-09c8-4195-bdfc-3ef2d595a6de"
+          },
+          "gtin": {
+            "spool": "3830063542981"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-2008",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8e94d5a-ee0b-4a0c-932e-19b6ab5b4e89",
+        "spoolmandb_id": "azurefilm/original/asa/red"
+      },
+      "hex": "#D94B43",
+      "id": "azurefilm-asa-original-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d069435-0410-48ad-969c-f0b6f9b8d8f1"
+          },
+          "gtin": {
+            "spool": "3830063542998"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-3020",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f0ec43b-c8a5-4e0c-94d7-364dc95af0aa",
+        "spoolmandb_id": "azurefilm/original/asa/silver"
+      },
+      "hex": "#979797",
+      "id": "azurefilm-asa-original-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "807d803c-6aca-460c-886d-4be79e989f00"
+          },
+          "gtin": {
+            "spool": "3830063543964"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-9007",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4168e998-55da-4074-b242-2ec2a684e0d0",
+        "spoolmandb_id": "azurefilm/original/asa/white"
+      },
+      "hex": "#E4E4E4",
+      "id": "azurefilm-asa-original-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6545c9a2-fe27-4407-bebb-7974da4b4eef"
+          },
+          "gtin": {
+            "spool": "3830063541250"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-9010",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0a0fa7b-a6a1-4ff4-9b4d-7407e62f6126",
+        "spoolmandb_id": "azurefilm/original/asa/yellow"
+      },
+      "hex": "#EFD75C",
+      "id": "azurefilm-asa-original-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a281666-6b6f-4bd6-a830-1b5da6b456bd"
+          },
+          "gtin": {
+            "spool": "3830063543018"
+          },
+          "net_weight_g": 1000,
+          "sku": "FS171-1021",
+          "tare_weight_g": 164
+        }
+      ]
+    }
+  ]
+}

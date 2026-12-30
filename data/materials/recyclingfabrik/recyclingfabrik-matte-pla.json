@@ -1,0 +1,54 @@
+{
+  "brand_id": "recyclingfabrik",
+  "external_ids": {
+    "ofd_path": "recyclingfabrik/PLA/matte_pla",
+    "ofd_uuid": "5f99aaf2-0a1b-4f81-ac99-08c4591b05f7"
+  },
+  "id": "recyclingfabrik-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5f99aaf2-0a1b-4f81-ac99-08c4591b05f7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/recyclingfabrik/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c7b2a8e4-22e5-4359-bc62-8413c4378b36"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "recyclingfabrik-matte-pla-misty-night-black-satin",
+      "name": "Misty Night (Black-Satin )",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc1f829f-71fb-46b6-a565-93ba389c598e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

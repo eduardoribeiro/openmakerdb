@@ -1,0 +1,117 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PETG/petg_ht",
+    "ofd_uuid": "f2860c1b-6cb4-4bab-8615-6af88a83693b",
+    "spoolmandb_id": "novtau/ht/petg"
+  },
+  "id": "novtau-petg-ht",
+  "material_class": "PETG",
+  "name": "PETG HT",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f2860c1b-6cb4-4bab-8615-6af88a83693b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PETG/petg_ht"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/ht/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 95,
+      "min": 80
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c858791e-3658-4a9a-aac2-24212f2fdddc",
+        "spoolmandb_id": "novtau/ht/petg/black"
+      },
+      "hex": "#2D2D2D",
+      "id": "novtau-petg-ht-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3601a87b-3147-4c1a-b6ff-a0f23e86f9ef"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46606494-c035-454a-8dde-70651dfd9386",
+        "spoolmandb_id": "novtau/ht/petg/clear"
+      },
+      "hex": "#DDDDDE",
+      "id": "novtau-petg-ht-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98d6fc95-0a3c-4ef9-8b7e-206e2f4e2590"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70105e58-4382-46ed-b5ed-1aced7596df6",
+        "spoolmandb_id": "novtau/ht/petg/white"
+      },
+      "hex": "#F0F0EF",
+      "id": "novtau-petg-ht-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "495aaaf4-e625-43e5-aee5-d2857b2d3971"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

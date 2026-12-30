@@ -1,0 +1,70 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PA6/nylonpower_pa_primaselect_pa6",
+    "ofd_uuid": "cedf6867-e603-4a0c-987c-547235d2d97b"
+  },
+  "id": "primacreator-nylonpower-pa-primaselect-pa6",
+  "material_class": "PA6",
+  "name": "Nylonpower PA Primaselect PA6",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cedf6867-e603-4a0c-987c-547235d2d97b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PA6/nylonpower_pa_primaselect_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fe73e5c1-6a53-495a-a7d9-0e56e6301f5a"
+      },
+      "hex": "#DFDFD3",
+      "id": "primacreator-nylonpower-pa-primaselect-pa6-666-natural",
+      "name": "666 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4ec1342-cb5f-4e19-9f41-24902422320c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e0ee692-c24c-46eb-a7f9-eac934530cb1"
+      },
+      "hex": "#000000",
+      "id": "primacreator-nylonpower-pa-primaselect-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4cf0d2c-f93c-4cce-9aa1-58116cbf3305"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

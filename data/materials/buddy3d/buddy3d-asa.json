@@ -1,0 +1,119 @@
+{
+  "brand_id": "buddy3d",
+  "external_ids": {
+    "ofd_path": "buddy3d/ASA/asa",
+    "ofd_uuid": "87197138-8b8c-404c-9319-e683fd8624c4"
+  },
+  "id": "buddy3d-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "87197138-8b8c-404c-9319-e683fd8624c4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/buddy3d/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "min": 55
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e290aaf3-354b-43ea-845f-e3e41a4e3a24"
+      },
+      "hex": "#0099E6",
+      "id": "buddy3d-asa-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f3d0a8b-3791-4478-8b6b-25bb31e26cbd"
+          },
+          "gtin": {
+            "spool": "8594173673380"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "887805b7-12f2-4b7e-8f04-4aedd489300e"
+      },
+      "hex": "#00CC00",
+      "id": "buddy3d-asa-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5af8354f-9baa-4a8d-a772-da4934077f58"
+          },
+          "gtin": {
+            "spool": "8594173673397"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f81a011d-7f8b-4ac7-9d41-0f1e4e11d1e3"
+      },
+      "hex": "#FF4F4D",
+      "id": "buddy3d-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32f200bb-6916-4001-9863-36b44528fb7e"
+          },
+          "gtin": {
+            "spool": "8594173673373"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3055da7-bf1a-4d8a-8cf7-c83ef942215a"
+      },
+      "hex": "#F5EC97",
+      "id": "buddy3d-asa-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0596b687-b2c0-426c-af38-19c8873dae57"
+          },
+          "gtin": {
+            "spool": "8594173673403"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

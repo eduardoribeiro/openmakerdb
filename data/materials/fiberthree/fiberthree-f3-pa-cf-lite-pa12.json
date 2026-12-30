@@ -1,0 +1,53 @@
+{
+  "brand_id": "fiberthree",
+  "external_ids": {
+    "ofd_path": "fiberthree/PA12/f3_pa_cf_lite",
+    "ofd_uuid": "73724eab-1f96-4965-a3fd-cad8f4304f7c"
+  },
+  "id": "fiberthree-f3-pa-cf-lite-pa12",
+  "material_class": "PA12",
+  "name": "F3 PA CF Lite",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "73724eab-1f96-4965-a3fd-cad8f4304f7c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberthree/PA12/f3_pa_cf_lite"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 310,
+      "min": 290
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0c723243-2119-4521-aae6-00f6a27a515e"
+      },
+      "hex": "#000000",
+      "id": "fiberthree-f3-pa-cf-lite-pa12-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0cdc585-ad51-41ec-b7c2-3ce6045f4da0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

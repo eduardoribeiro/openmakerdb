@@ -1,0 +1,884 @@
+{
+  "brand_id": "cookiecad",
+  "external_ids": {
+    "ofd_path": "cookiecad/PLA/pla",
+    "ofd_uuid": "de1c8b8f-0d41-4bf3-ae1e-a2ac07851a01"
+  },
+  "id": "cookiecad-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "de1c8b8f-0d41-4bf3-ae1e-a2ac07851a01",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cookiecad/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "054f9cfc-8d8c-4441-afaa-df27af6486b4"
+      },
+      "hex": "#000000",
+      "id": "cookiecad-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4a01350-9183-4ddd-8cff-e8fa82aadf2d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8cfeabd-b790-47b4-b2ad-475ae134efd8"
+      },
+      "hex": "#1D1D1D",
+      "id": "cookiecad-pla-black-star-stuff",
+      "name": "Black Star Stuff",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98d2f158-6aab-457c-8d02-a0d3d4a4657d"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e321c315-4a48-4553-8d04-05a2d541c162"
+      },
+      "hex": "#8ED9F9",
+      "id": "cookiecad-pla-blue-chip-marble",
+      "name": "Blue Chip Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7997ab4b-2d34-4df0-830f-62eae27750a3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5712b9e8-fce2-49e0-b819-f49c2b20275d"
+      },
+      "id": "cookiecad-pla-blue-ombre",
+      "multi_color_hexes": [
+        "#39B9DB",
+        "#0066D9"
+      ],
+      "name": "Blue Ombré",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce4fc6b0-b90a-4ec8-82b7-30cbf1fd60d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "def39c3f-f8a1-492c-88ac-65dfb7edc59e"
+      },
+      "id": "cookiecad-pla-blue-ombre-elixir",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#8ED9F9"
+      ],
+      "name": "Blue Ombré Elixir",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbe165c8-62af-41f6-b271-7ef78eb68772"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "73727520-715d-491d-9c4f-d535f48f8cfa"
+      },
+      "hex": "#EFEFEF",
+      "id": "cookiecad-pla-blue-pearl",
+      "name": "Blue Pearl",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55d426ea-e991-443e-b5e8-6a4e2e592e2d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b10f280-324b-49c6-993b-e2276e2dff8d"
+      },
+      "hex": "#36DBE7",
+      "id": "cookiecad-pla-blue-star-stuff",
+      "name": "Blue Star Stuff",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4dac90ff-1863-4e8a-adda-161a1a33d298"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98d60fd2-309e-4e54-837f-290072b59471"
+      },
+      "hex": "#F19DCD",
+      "id": "cookiecad-pla-bubblegum-pink",
+      "name": "Bubblegum Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdeaa7a7-a826-44c0-a773-5ee28a7f4e33"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d879b0d3-8aa3-4846-8079-4e5d432b0832"
+      },
+      "hex": "#FF2C29",
+      "id": "cookiecad-pla-candy-apple-red",
+      "name": "Candy Apple Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c26bd203-e519-4702-ac30-e442533f2795"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ef91fbe-0d61-4ce2-b5d2-57fb735842b1"
+      },
+      "hex": "#FF5A00",
+      "id": "cookiecad-pla-coral",
+      "name": "Coral",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab3975b4-0701-46a6-adf9-ad4fece1d8c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d90b763f-8115-4f0d-917a-c714daf17bd6"
+      },
+      "id": "cookiecad-pla-fairy-floss-pink-purple-blue",
+      "multi_color_hexes": [
+        "#FF00A2",
+        "#BE2ED6",
+        "#0099E6"
+      ],
+      "name": "Fairy Floss (pink → purple → blue)",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc7e5e77-e246-4d73-9228-20f1f321722a"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1807d171-70e5-4e1a-8370-94a7a28fee1a"
+      },
+      "hex": "#DFDFD3",
+      "id": "cookiecad-pla-funfetti-clear-with-rainbow-glitter",
+      "name": "Funfetti Clear with Rainbow Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69855fed-52ae-47e8-afd6-2e821282b459"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6204a83d-5eec-4465-8c06-64c320d2a500"
+      },
+      "hex": "#DDB95D",
+      "id": "cookiecad-pla-gold-dust-clear-with-gold-glitter",
+      "name": "Gold Dust Clear with Gold Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab8338d7-f7e0-4c72-a293-9d6f6a6be5d2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7946f184-d288-4820-922b-c425417d6b0a"
+      },
+      "id": "cookiecad-pla-granite-mixer",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EAECF5",
+        "#000000"
+      ],
+      "name": "Granite Mixer",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49e035fe-e238-4e2a-8e72-9c504fc4dbb3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4304c96e-0506-45ae-bbc6-b385cdc23574"
+      },
+      "id": "cookiecad-pla-gray-ombre",
+      "multi_color_hexes": [
+        "#88899D",
+        "#BDC8C8"
+      ],
+      "name": "Gray Ombré",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "475035f8-2302-4b97-9733-ab417f12006d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8cb2d9d-3cf8-42ae-8922-509132817a29"
+      },
+      "hex": "#B3FF94",
+      "id": "cookiecad-pla-green-apple",
+      "name": "Green Apple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fe68f2e-a936-44de-b957-46b7a31756d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55718fba-5f51-4331-840f-3c54f1f7d979"
+      },
+      "hex": "#FF5786",
+      "id": "cookiecad-pla-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a7339ec-0d6a-4070-a177-fc1f3d0952e7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5476cd8-c798-4fb0-bbf7-4981ded2bef4"
+      },
+      "hex": "#E65FE2",
+      "id": "cookiecad-pla-lavender-chip-marble",
+      "name": "Lavender Chip Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f50a22c-f69c-46dc-a094-d8e3264b58ac"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39e8523d-cc99-4734-9eed-4d9665e138a4"
+      },
+      "hex": "#F19DCD",
+      "id": "cookiecad-pla-lavender-elixir",
+      "name": "Lavender Elixir",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c07a08bf-fcc0-4e67-85e4-f1f48b6a7b9b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a75a8773-9f33-46dc-a2c2-26409345e04a"
+      },
+      "hex": "#E65FE2",
+      "id": "cookiecad-pla-lavender-purple",
+      "name": "Lavender \\ Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51e76662-96c8-4340-afb2-cb80d7c64125"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ce529f5-d373-4cf8-aad3-96e16bfb4b52"
+      },
+      "hex": "#000000",
+      "id": "cookiecad-pla-magenta-elixir",
+      "name": "Magenta Elixir",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a801f45f-21c3-40e2-9882-c0c41059408b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e18e7a0f-7f15-4728-99fc-117a256f58f6"
+      },
+      "id": "cookiecad-pla-mermaid-mixer",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E65FE2",
+        "#97D7D0"
+      ],
+      "name": "Mermaid Mixer",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ce63b30-d3ca-46d4-880f-cf16cbe6e4d0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39ca3d38-2ad4-4edb-a99e-f453ce33e483"
+      },
+      "hex": "#98FBCB",
+      "id": "cookiecad-pla-mint-chip-marble",
+      "name": "Mint Chip Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5145491f-9b97-4a95-8cb1-431d9fd7d52a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7dc039e6-36a0-4a7d-a148-7019117b2a30"
+      },
+      "hex": "#98FBCB",
+      "id": "cookiecad-pla-mint-star-stuff",
+      "name": "Mint Star Stuff",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "834aba91-f00e-419e-8781-1a912d20f43e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa93ecd3-7030-4d40-a937-d4030145936d"
+      },
+      "hex": "#EAECF5",
+      "id": "cookiecad-pla-moonstone",
+      "multi_color_direction": "coaxial",
+      "name": "Moonstone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c458f872-d328-4682-a5c3-aebe1b459902"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5a466e1-55cd-4cf6-8c35-229d0be21be7"
+      },
+      "hex": "#8ED9F9",
+      "id": "cookiecad-pla-pale-blue-dot",
+      "name": "Pale Blue Dot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f346af8-8d13-461f-a3fa-3aacaeeb8a35"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d2da907-4dbe-4064-a70f-99dafa8c2419"
+      },
+      "hex": "#F5EC97",
+      "id": "cookiecad-pla-pale-yellow",
+      "name": "Pale Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f58102e6-e21c-4294-a867-d91e710e57e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e03aa13c-4c46-4a29-9348-fdc43b444027"
+      },
+      "hex": "#F4E3E5",
+      "id": "cookiecad-pla-pink-chip-marble",
+      "name": "Pink Chip Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9ce3a06-ac05-4dc6-9eea-ebd3bfacee62"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da09ff2c-2c71-46fb-a851-08863177a23f"
+      },
+      "id": "cookiecad-pla-pink-ombre",
+      "multi_color_hexes": [
+        "#F09BB5",
+        "#FF5786"
+      ],
+      "name": "Pink Ombré",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cea3ae7f-7f97-402c-bfb2-36a4df51b04d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "704cd156-9387-4dec-8fd5-2cb225b93cea"
+      },
+      "id": "cookiecad-pla-pink-ombre-elixir",
+      "multi_color_hexes": [
+        "#FF00A2",
+        "#FFBDD1"
+      ],
+      "name": "Pink Ombré Elixir",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e0ce7f0-47b8-454f-b8c1-ee2b40c64ab6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f71912fc-5d3b-4bd7-8c37-4f85a4b78891"
+      },
+      "hex": "#FF00A2",
+      "id": "cookiecad-pla-pink-star-stuff",
+      "name": "Pink Star Stuff",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a828e81e-c5ab-4093-b137-dc38a2b55d14"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "90720ab1-697f-4b0e-bc8b-fe76b9d79ebd"
+      },
+      "hex": "#DD9E46",
+      "id": "cookiecad-pla-pumpkin-spice",
+      "name": "Pumpkin Spice",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e852b30-f3fd-4b1d-8d50-e69a015dbd2e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fcc27f91-3f0a-491f-ba8e-d5c55a365ed2"
+      },
+      "id": "cookiecad-pla-purple-ombre",
+      "multi_color_hexes": [
+        "#6C47B2",
+        "#BE2ED6"
+      ],
+      "name": "Purple Ombré",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "909c69f0-4926-42c3-88b8-8ddded2748cb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f459d3e-903a-4e4b-9e04-e166a5e11cf7"
+      },
+      "hex": "#C63DBA",
+      "id": "cookiecad-pla-purple-star-stuff",
+      "name": "Purple Star Stuff",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71f4c46c-7402-4f43-8623-67dd421e5f11"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0694aca1-c1cc-4de8-9377-b035c0ef7f8d"
+      },
+      "hex": "#FF4F4D",
+      "id": "cookiecad-pla-ruby-red-elixir",
+      "name": "Ruby Red Elixir",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3121ec46-7b27-400d-ac17-03504a4ada70"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ec059d9-7a02-4ac2-b69a-aded39cf8014"
+      },
+      "hex": "#1D1D1D",
+      "id": "cookiecad-pla-star-dust-glitter-black",
+      "name": "Star Dust Glitter Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f879123-d036-4880-9dd3-faaac22cfb51"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "acd1c795-c65f-4e83-84bf-b8e8449c6893"
+      },
+      "id": "cookiecad-pla-sunrise-mixer",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EB0075",
+        "#E8BD00"
+      ],
+      "name": "Sunrise Mixer",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e997aed1-51ef-4039-922d-b1daca280a29"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b53582a3-bd70-458d-9640-eacf7b9769de"
+      },
+      "id": "cookiecad-pla-sunrise-pink-orange-yellow",
+      "multi_color_hexes": [
+        "#D85165",
+        "#FF7A33",
+        "#FADB24"
+      ],
+      "name": "Sunrise (pink → orange → yellow)",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17ca3eb0-930f-4ff9-819c-afcd6a21eed7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "31257552-49ba-4cfb-a828-b6607ec21629"
+      },
+      "id": "cookiecad-pla-sunset-dark-blue-purple-magenta",
+      "multi_color_hexes": [
+        "#324485",
+        "#6000B0",
+        "#C90D6E"
+      ],
+      "name": "Sunset (dark blue → purple → magenta)",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e9ca44f-de83-4736-94b0-52fed3531de2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc9becb4-01de-4dc3-af2a-d857958fc09a"
+      },
+      "id": "cookiecad-pla-sunset-mixer",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D93382",
+        "#567BAC"
+      ],
+      "name": "Sunset Mixer",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3c18d97-2d3f-4c4c-9074-4ef82b291e11"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8cf3115-3086-4be0-90e7-c62d0985a8bb"
+      },
+      "id": "cookiecad-pla-unicorn-mixer",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FF72B6",
+        "#8ED9F9"
+      ],
+      "name": "Unicorn Mixer",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15d40dbd-82bc-4d0b-9723-92f6fa3ddc8e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d1d4d4f-f4f0-40fc-9b11-64e9cbe9000b"
+      },
+      "id": "cookiecad-pla-unicorn-pink-blue-purple",
+      "multi_color_hexes": [
+        "#FF72B6",
+        "#39B9DB",
+        "#B894E2"
+      ],
+      "name": "Unicorn (pink → blue → purple)",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c6f2e62-090e-4f97-8c17-c66ab22e6338"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6420b35-97bb-403d-b97c-752f217a9dc1"
+      },
+      "id": "cookiecad-pla-vanilla-blueberry",
+      "multi_color_hexes": [
+        "#EAECF5",
+        "#0078BF"
+      ],
+      "name": "Vanilla Blueberry",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5aaa09e0-d660-4870-8b29-196f5ded146e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd54873d-2491-41af-b7a7-1d2838a5ac1d"
+      },
+      "id": "cookiecad-pla-vanilla-redberry",
+      "multi_color_hexes": [
+        "#EAECF5",
+        "#C60F3E"
+      ],
+      "name": "Vanilla Redberry",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8884b7f1-049e-4dc5-b8da-93875097fd2f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

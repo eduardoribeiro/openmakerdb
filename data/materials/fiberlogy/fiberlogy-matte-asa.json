@@ -1,0 +1,126 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/ASA/matte_asa",
+    "ofd_uuid": "11a26e20-8b06-4256-b5e7-8813c1cb4e72"
+  },
+  "id": "fiberlogy-matte-asa",
+  "material_class": "ASA",
+  "name": "Matte ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "11a26e20-8b06-4256-b5e7-8813c1cb4e72",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/ASA/matte_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 255
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b0c36c5f-df4d-4440-a2a7-544ee9424db0"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "fiberlogy-matte-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e7939e2d-67d7-4a54-93f4-b14e89633df1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0fd08f62-a8b3-45a6-bc2c-3356a691c710"
+      },
+      "finish": "matte",
+      "hex": "#8C9099",
+      "id": "fiberlogy-matte-asa-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77413498-ea93-40e8-abc7-78547ce4c074"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1a7740b-5dfc-49e7-8a62-993ff0997680"
+      },
+      "finish": "matte",
+      "hex": "#C5C5BF",
+      "id": "fiberlogy-matte-asa-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba588e29-2075-43b2-a1f1-066b10ada250"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbb39e71-b0b6-4a9e-bf56-9baf822adbfc"
+      },
+      "finish": "matte",
+      "hex": "#EADAC2",
+      "id": "fiberlogy-matte-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a075226-42bd-4e7c-99d0-2d5faf31b85b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9458fa9-117b-4b52-b75c-cecc829d80b9"
+      },
+      "finish": "matte",
+      "hex": "#606935",
+      "id": "fiberlogy-matte-asa-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b29cd4b-6789-44d0-a16a-3c19dacb8d1c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

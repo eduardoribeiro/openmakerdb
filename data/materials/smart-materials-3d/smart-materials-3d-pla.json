@@ -1,0 +1,775 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PLA/pla",
+    "ofd_uuid": "94638cd7-b8ee-4e09-9d2a-8aa35cb221fc"
+  },
+  "id": "smart-materials-3d-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "94638cd7-b8ee-4e09-9d2a-8aa35cb221fc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e5ab703e-26b2-47f6-9db4-e37d055e20cd"
+      },
+      "hex": "#452F25",
+      "id": "smart-materials-3d-pla-algae",
+      "name": "ALGAE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a6efa6e-5fdf-46cd-87ec-81fe6141982c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b8e0035-9ecb-4a97-975c-bbf5c5e66f84"
+      },
+      "hex": "#EFEFEF",
+      "id": "smart-materials-3d-pla-antibacterial",
+      "name": "Antibacterial",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "157b2e93-e93d-415a-94a0-cce1dcf7e7d6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bccc231e-1f84-47e1-a06f-d83ed7d28364"
+      },
+      "hex": "#818FA0",
+      "id": "smart-materials-3d-pla-antracite",
+      "name": "Antracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16fe04d2-7346-4f87-b226-1f19030c7b06"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89234979-245f-4ec6-a1f0-f0f0f8806fdb"
+      },
+      "hex": "#492972",
+      "id": "smart-materials-3d-pla-aubergine",
+      "name": "Aubergine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41f4ad2d-573e-41b0-acd8-c5c7f8cd2b13"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7325dc98-cd10-4721-9599-03c1663c3849"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-pla-black-glitter",
+      "name": "Black Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e96a9595-1dcd-4f83-b60e-ca0e5584c2ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1432b999-06c2-4d59-81fa-f114257ad570"
+      },
+      "hex": "#0378D0",
+      "id": "smart-materials-3d-pla-blue-glitter",
+      "name": "Blue Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "134367c6-0c62-49d5-b8ce-435457cf3d0f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fda1763b-68ea-4394-8f65-eddf637eb5d4"
+      },
+      "hex": "#F2EFE9",
+      "id": "smart-materials-3d-pla-boun-natural",
+      "name": "BOUN Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3196b303-b422-4e90-987d-36e2ff619b40"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c252543-b620-491e-9dbf-d5b67137048d"
+      },
+      "hex": "#58C91B",
+      "id": "smart-materials-3d-pla-chlorophyll",
+      "name": "Chlorophyll",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09109ff3-457c-41f5-90f3-782df6b9bbf2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14955a12-3a10-43dd-8df6-92701c49abe8"
+      },
+      "hex": "#2C3294",
+      "id": "smart-materials-3d-pla-cobalt",
+      "name": "Cobalt",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48ffe87f-5a80-45cd-9a12-4c00c701e705"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40911f91-61f2-46be-897d-a31385c689b9"
+      },
+      "hex": "#FC8397",
+      "id": "smart-materials-3d-pla-coral",
+      "name": "Coral",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f69cd5e5-5bfd-4b18-97d7-fa3bb72314e0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d27e5c5a-ed0a-4bdc-9b15-094874a0cf5d"
+      },
+      "hex": "#214327",
+      "id": "smart-materials-3d-pla-dark-green-glitter",
+      "name": "Dark Green Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "749b33e4-d28b-4a5b-97b9-3dc84f085ccd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "efde5d1b-94f3-487f-8918-c2ec7513533e"
+      },
+      "hex": "#40E0D0",
+      "id": "smart-materials-3d-pla-emerald",
+      "name": "Emerald",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6932e253-91fc-4ecd-ab64-b064a998f123"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9afd3eb-ca4f-4809-9bde-d66cf32d3903"
+      },
+      "hex": "#D0BD93",
+      "id": "smart-materials-3d-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ddc9c3c-8922-4875-96b1-2a14098764c9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d05fe13f-4245-40f5-b78f-0085fe784376"
+      },
+      "hex": "#206233",
+      "id": "smart-materials-3d-pla-green-army",
+      "name": "Green Army",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eecfe3c8-f75e-4408-8dfa-8bd71df94fcd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e26a3e7-d2a9-4337-ac71-83b7fa1e5c9b"
+      },
+      "hex": "#02A76B",
+      "id": "smart-materials-3d-pla-green-glitter",
+      "name": "Green Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "10a815f2-c30c-4da4-911d-1ea6654085aa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a63b31e2-8351-4e22-8dcd-d5698425352d"
+      },
+      "hex": "#98282F",
+      "id": "smart-materials-3d-pla-grenade",
+      "name": "Grenade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed2e7ea2-2718-46a2-a7f0-72746cc69317"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b63e0d71-af43-47e7-9aa2-7082dfe4fa0f"
+      },
+      "hex": "#F300EA",
+      "id": "smart-materials-3d-pla-hillier-lake",
+      "name": "Hillier Lake",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88a6600a-3798-4026-902e-3fee0f78d260"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "302b2424-dc0d-4407-b2e6-5676005f64fc"
+      },
+      "hex": "#FFFFFF",
+      "id": "smart-materials-3d-pla-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a8118dc-a91d-42dc-b3a7-ba64fa580407"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f1020ba-e989-426d-a41c-63cffd09d515"
+      },
+      "hex": "#214327",
+      "id": "smart-materials-3d-pla-jade",
+      "name": "Jade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49289703-d05c-44d4-b424-7969503a7362"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4e0751e-10ea-402a-974e-be7af6c88e2c"
+      },
+      "hex": "#ECEFED",
+      "id": "smart-materials-3d-pla-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f322f0b-603f-4df5-83a4-1f75e4d11360"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bdbb9d5-14dc-49e4-a6dc-bf21fdfe9919"
+      },
+      "hex": "#C65E0A",
+      "id": "smart-materials-3d-pla-mahogany",
+      "name": "Mahogany",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5464e75c-3f14-4930-8d92-909af7d06b52"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06943336-4b8e-4f0b-b96f-145e4c15e7b7"
+      },
+      "hex": "#317C2E",
+      "id": "smart-materials-3d-pla-may",
+      "name": "May",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3baa6a6f-cc1d-4860-ab90-4127060d6635"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef2616d0-a6c6-44ba-b649-c86d2d8bef0f"
+      },
+      "hex": "#E5C7BB",
+      "id": "smart-materials-3d-pla-medium-skin",
+      "name": "Medium skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1148638d-a5eb-4e99-894e-c0059807f430"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8a22426-b9f5-4419-9222-38180dc8cddb"
+      },
+      "hex": "#EADAC2",
+      "id": "smart-materials-3d-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1c06332-daca-480b-9dd3-9ef26ef70996"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca1d73b5-6cc2-450e-bc5e-6ab6900d606c"
+      },
+      "hex": "#724E3D",
+      "id": "smart-materials-3d-pla-olive-natural",
+      "name": "OLIVE Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f67c5eee-6ca1-4f9e-9bfe-f8b583eb3ea0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88d15027-157d-43e8-ad1f-854ac7f17a1b"
+      },
+      "hex": "#FBE200",
+      "id": "smart-materials-3d-pla-orinoco",
+      "name": "Orinoco",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db0b6c96-00e4-4735-8cc7-9eade1b80eec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44e73060-68cb-4e52-acc7-cc5c01fbd8e6"
+      },
+      "hex": "#BAA679",
+      "id": "smart-materials-3d-pla-oyster-natural",
+      "name": "OYSTER Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6a28328-2c10-4caa-aa3f-ce9b05c0933c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32171336-f003-4f39-8728-83fa9b614d1f"
+      },
+      "hex": "#F0DDC2",
+      "id": "smart-materials-3d-pla-pale-skin",
+      "name": "Pale skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5c2b46a-c937-487d-bb7c-d1ce48eb49d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b4e0c60-616a-4bcf-99b5-ba698d97f531"
+      },
+      "hex": "#7C594A",
+      "id": "smart-materials-3d-pla-pine-natural",
+      "name": "PINE Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5164bf5-ce51-4ba6-a63d-c58c16134926"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "450f16f1-f822-4c96-93cf-de67048510d2"
+      },
+      "hex": "#FFFFFF",
+      "id": "smart-materials-3d-pla-recycled",
+      "name": "RECYCLED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "622b0176-d013-4e0b-96ad-af1714a362da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d1dc49c-926e-4654-a6d0-98e52264a294"
+      },
+      "hex": "#A6464E",
+      "id": "smart-materials-3d-pla-red-glitter",
+      "name": "Red Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed9dc1e9-4995-497d-86d5-f32e70b087b4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7dbb30d-fbfb-4dc8-ac3a-dca37ce5bb7b"
+      },
+      "hex": "#E72F1D",
+      "id": "smart-materials-3d-pla-ruby",
+      "name": "Ruby",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed0eb74b-281b-4de0-81c1-1eb4e8a92a6e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b18623a6-7f3b-49e8-951d-3d9ba114aa17"
+      },
+      "hex": "#40B6E4",
+      "id": "smart-materials-3d-pla-sapphire",
+      "name": "Sapphire",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd043ee3-ecf8-4a4e-95b4-942984bd8bb6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e37e1bdf-df2a-4d35-ab2b-354e0d8fb9e1"
+      },
+      "hex": "#0078BF",
+      "id": "smart-materials-3d-pla-signal-blue",
+      "name": "Signal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e2f8eee-7213-415a-834e-c07959c8cdc8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c96fc97-25d6-4fbc-8978-75119a38b8bc"
+      },
+      "hex": "#A8B0BD",
+      "id": "smart-materials-3d-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ef4dc08-3f42-4a1b-9af8-704ee1cf67b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2b18b6b1-e57e-4324-b195-21be112e7bd6"
+      },
+      "hex": "#ABACB0",
+      "id": "smart-materials-3d-pla-silver-glitter",
+      "name": "Silver Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9333f67a-dac2-4a96-b035-210be1ff4261"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e9576ad-7e18-4c7f-b1db-aa956e9c37ce"
+      },
+      "hex": "#EAECF5",
+      "id": "smart-materials-3d-pla-snow",
+      "name": "Snow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18ec6d70-9144-4316-85c9-aa7bbf7e4f4d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ae7d8ba-4389-4dd0-977c-3594e712af09"
+      },
+      "hex": "#F67405",
+      "id": "smart-materials-3d-pla-sunset",
+      "name": "Sunset",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81431ee0-15af-41b9-97fd-8384d3cacbcc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb6931f4-cbeb-4482-8332-c093ea212a8b"
+      },
+      "hex": "#AB713E",
+      "id": "smart-materials-3d-pla-tan-skin",
+      "name": "Tan skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a357c82-7f8a-424b-b6e7-cbc2d8e7390b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5908b1e2-a2b4-4f1c-8313-ec113e85e093"
+      },
+      "hex": "#E6B535",
+      "id": "smart-materials-3d-pla-traffic",
+      "name": "Traffic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72d46bf7-06df-4c85-a462-99ad175e986d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34b7d49c-26b9-4d3a-9a69-5b3b1ea50ef8"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-pla-true-black",
+      "name": "True black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "597b25ac-ed68-4d3b-92d0-c28499dcc696"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef4cb398-abe0-4307-88c9-9d22ab274c36"
+      },
+      "hex": "#8A68B5",
+      "id": "smart-materials-3d-pla-violet-glitter",
+      "name": "Violet Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af6d3f25-6761-4c74-8041-575ead162514"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c9cc7cb-bfe9-4572-ab01-2a33ca9ea2c4"
+      },
+      "hex": "#8D65C7",
+      "id": "smart-materials-3d-pla-wisteria",
+      "name": "Wisteria",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24ea1ca8-c620-4f0b-a8c0-d87190c978ad"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

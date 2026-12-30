@@ -1,0 +1,54 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PLA/primavalue_matte_pla",
+    "ofd_uuid": "3a148ca7-23ee-45e2-8269-a2af52dad258"
+  },
+  "id": "primacreator-primavalue-matte-pla",
+  "material_class": "PLA",
+  "name": "Primavalue Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3a148ca7-23ee-45e2-8269-a2af52dad258",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PLA/primavalue_matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2be41035-1635-44b2-b354-97a7a1627385"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "primacreator-primavalue-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3df2fd60-0b0e-4fa9-9fa4-c6b40e25c548"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

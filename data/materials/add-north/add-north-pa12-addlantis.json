@@ -1,0 +1,67 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PA12/addlantis",
+    "ofd_uuid": "66ea586c-deef-40da-afb1-a99d87555ae7"
+  },
+  "id": "add-north-pa12-addlantis",
+  "material_class": "PA12",
+  "name": "PA12 Addlantis",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "66ea586c-deef-40da-afb1-a99d87555ae7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PA12/addlantis"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 285,
+      "min": 265
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 238,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "339b4c5d-914e-4ccc-94c7-79311a39d4ed"
+      },
+      "hex": "#C1E1C1",
+      "id": "add-north-pa12-addlantis-pastel-green",
+      "name": "Pastel Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c95a90c-f768-450e-b970-b3d4807b151f"
+          },
+          "gtin": {
+            "spool": "7340182900631"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANLA14PAG",
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

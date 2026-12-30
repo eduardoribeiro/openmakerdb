@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PA12/cf_pa12",
+    "ofd_uuid": "bf82fd3d-4ea0-477f-a9a1-9f71bcf4b349"
+  },
+  "id": "3dxtech-pa12-cf",
+  "material_class": "PA12",
+  "name": "PA12 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bf82fd3d-4ea0-477f-a9a1-9f71bcf4b349",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PA12/cf_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.16,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 285,
+      "min": 265
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e1363227-389f-4067-ac42-90380466f8e6"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pa12-cf-carbonx-nylon-12-plus-cf-black",
+      "name": "CarbonX Nylon 12+CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "990702fa-4659-4c32-8883-75a9504736fa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

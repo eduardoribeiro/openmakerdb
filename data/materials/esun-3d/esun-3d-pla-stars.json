@@ -1,0 +1,60 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla_stars",
+    "ofd_uuid": "b18868ec-8309-43a7-9ba4-06027b4cffce"
+  },
+  "id": "esun-3d-pla-stars",
+  "material_class": "PLA",
+  "name": "PLA-Stars",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b18868ec-8309-43a7-9ba4-06027b4cffce",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla_stars"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "599a1b08-1a0b-45e2-88b2-d672c4cc5a80"
+      },
+      "hex": "#1D6E58",
+      "id": "esun-3d-pla-stars-stars",
+      "name": "Stars",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eeaf4737-2c12-4dab-aa8c-da8bdac4a3ca"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

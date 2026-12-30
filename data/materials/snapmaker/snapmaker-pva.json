@@ -1,0 +1,61 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PVA/pva",
+    "ofd_uuid": "794b10a1-330b-49f3-b7d8-4cb31501a4c1",
+    "spoolmandb_id": "snapmaker/pva/pva"
+  },
+  "id": "snapmaker-pva",
+  "material_class": "PVA",
+  "name": "PVA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "794b10a1-330b-49f3-b7d8-4cb31501a4c1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PVA/pva"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/pva/pva",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "spool_types": [
+      {
+        "tare_weight_g": 133,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f6221f43-392e-4716-b8ed-924dcf26a96a",
+        "spoolmandb_id": "snapmaker/pva/pva/natural"
+      },
+      "hex": "#F5F0DC",
+      "id": "snapmaker-pva-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2e06001-9698-413c-8392-a24ebb294eca"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 133
+        }
+      ]
+    }
+  ]
+}

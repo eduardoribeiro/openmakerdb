@@ -1,0 +1,173 @@
+{
+  "brand_id": "colorfabb",
+  "external_ids": {
+    "ofd_path": "colorfabb/CPE/cpe",
+    "ofd_uuid": "7ba68443-802f-4d7b-afdf-8a0a8833fea2"
+  },
+  "id": "colorfabb-cpe",
+  "material_class": "CPE",
+  "name": "CPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7ba68443-802f-4d7b-afdf-8a0a8833fea2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/colorfabb/CPE/cpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "08b75f62-8aed-4575-ad43-237e784ad487"
+      },
+      "hex": "#000000",
+      "id": "colorfabb-cpe-ht-black",
+      "name": "HT Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9c4d58b-dceb-426e-8145-18815ebdc9e4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae263eea-7ecd-465a-8774-e6d97aca6614"
+      },
+      "hex": "#E4E7E5",
+      "id": "colorfabb-cpe-ht-clear",
+      "name": "HT Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c410fb04-7a0c-4265-a3ae-796ab476c170"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "409e6c1d-8dcf-4439-a556-46cf5605dfaf"
+      },
+      "hex": "#5A696C",
+      "id": "colorfabb-cpe-ht-dark-gray",
+      "name": "HT Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69f9f562-2059-4d35-85d4-7bdf6fbc28af"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f64a9177-e2f8-423d-9234-6470486faa33"
+      },
+      "hex": "#FFFFFF",
+      "id": "colorfabb-cpe-ht-white",
+      "name": "HT White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "820d5a18-5775-4e95-a90a-bff6590d6e72"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ede943fc-f0b4-41c8-924f-dd24b2a1b1e4"
+      },
+      "hex": "#000000",
+      "id": "colorfabb-cpe-xt-black",
+      "name": "XT Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd98d8d8-f80e-4f39-8c0e-9f6daeabbaaa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0602208-c978-49e2-90ad-c5b87e94535e"
+      },
+      "hex": "#6A6C6E",
+      "id": "colorfabb-cpe-xt-dark-gray",
+      "name": "XT Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aece4f70-4197-481d-86d5-430aa49445c2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28b3f7f1-2a2c-496a-9ca3-35ab2657630f"
+      },
+      "hex": "#0099E6",
+      "id": "colorfabb-cpe-xt-light-blue",
+      "name": "XT Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5eae931-b0dc-46cd-86c1-b2aae612f08e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "708e097b-1cb0-4eca-9b6c-39fca8e1d058"
+      },
+      "hex": "#FFFFFF",
+      "id": "colorfabb-cpe-xt-white",
+      "name": "XT White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ed56140-891a-49d8-8bf7-8e25e051a019"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "spoolmandb_id": "add-north/pro-matte/tpu-95a"
+  },
+  "id": "add-north-pro-matte-tpu-95a",
+  "material_class": "TPU-95A",
+  "name": "Pro Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/pro-matte/tpu-95a",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 175,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "add-north/pro-matte/tpu-95a/black"
+      },
+      "finish": "matte",
+      "hex": "#1A1A18",
+      "id": "add-north-pro-matte-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "add-north/pro-matte/tpu-95a/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "add-north-pro-matte-tpu-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

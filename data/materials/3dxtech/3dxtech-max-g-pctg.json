@@ -1,0 +1,87 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PCTG/max_g_pctg",
+    "ofd_uuid": "a9cf7ced-6514-43c9-8a95-19e4401f85e8"
+  },
+  "id": "3dxtech-max-g-pctg",
+  "material_class": "PCTG",
+  "name": "Max G PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a9cf7ced-6514-43c9-8a95-19e4401f85e8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PCTG/max_g_pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6c35501a-8b05-470f-9fe1-647a5f6fcad9"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-max-g-pctg-black",
+      "name": "™ Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c5df814-1027-4295-9eae-0e6958cad713"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3bcb57e8-bec3-4038-a632-f788342019f6"
+      },
+      "hex": "#F2EFE9",
+      "id": "3dxtech-max-g-pctg-natural",
+      "name": "™ Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1e542a3-8bf0-4af7-a056-05f123c5ef28"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e142a68-07e4-40bd-be97-360452fa3d48"
+      },
+      "hex": "#FFFFFF",
+      "id": "3dxtech-max-g-pctg-white",
+      "name": "™ White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "176929ab-b74f-44b7-8ca8-d30289870928"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

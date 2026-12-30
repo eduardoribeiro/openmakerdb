@@ -1,0 +1,199 @@
+{
+  "brand_id": "teqstone",
+  "external_ids": {
+    "ofd_path": "teqstone/PLA/silk_pla",
+    "ofd_uuid": "ddc9289d-84e8-4d63-b755-c17a4a7de29e",
+    "spoolmandb_id": "teqstone/silk/pla"
+  },
+  "id": "teqstone-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ddc9289d-84e8-4d63-b755-c17a4a7de29e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/teqstone/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "teqstone/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/teqstone.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d6e758c1-1be4-4e96-a10c-0e11a6d1d508",
+        "spoolmandb_id": "teqstone/silk/pla/bronze"
+      },
+      "finish": "silk",
+      "hex": "#CD7F32",
+      "id": "teqstone-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cceba916-cd00-4e97-a4e6-494a0913e1f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "92284890-acb3-42aa-a6f0-0a6b70d612aa",
+        "spoolmandb_id": "teqstone/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#B87333",
+      "id": "teqstone-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "778cc717-224b-4b8b-ad20-124d5fd6e3d3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "349903b0-d18e-45aa-ac87-8fb31087e50d",
+        "spoolmandb_id": "teqstone/silk/pla/dual-gold-silver"
+      },
+      "finish": "silk",
+      "hex": "#FFD700",
+      "id": "teqstone-silk-pla-dual-gold-silver",
+      "name": "Dual Gold Silver",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1d9665d-f12f-4087-a956-11ed07ff1612"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11f32f50-54a3-4534-a9b8-5386314491a1",
+        "spoolmandb_id": "teqstone/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#D4A017",
+      "id": "teqstone-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "459f60c5-93d2-4e9c-8056-6c1229c616f1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4e75b45-590d-402e-b32c-317d8b1d089a",
+        "spoolmandb_id": "teqstone/silk/pla/rainbow"
+      },
+      "finish": "silk",
+      "hex": "#FF0000",
+      "id": "teqstone-silk-pla-rainbow",
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de9b64ec-d4d0-410a-96f2-3aa036f63050"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7d71f59-f991-420c-bcca-5256db5d5c2b",
+        "spoolmandb_id": "teqstone/silk/pla/royal-blue"
+      },
+      "finish": "silk",
+      "hex": "#002AFF",
+      "id": "teqstone-silk-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f34b634-f653-42b7-9132-83037e364e5c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a08044b0-53e3-4271-890a-785f68dbdacc",
+        "spoolmandb_id": "teqstone/silk/pla/tri-red-blue-green"
+      },
+      "finish": "silk",
+      "hex": "#CC0000",
+      "id": "teqstone-silk-pla-tri-red-blue-green",
+      "name": "Tri Red Blue Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5df91c2b-59f5-4d12-bb7d-b5e623ecf67a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b8f86b3-e130-4ea2-b897-bf56f2f605b3",
+        "spoolmandb_id": "teqstone/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#F5F7F9",
+      "id": "teqstone-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0cdcf30f-b187-4197-b6dc-056ebae167d5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

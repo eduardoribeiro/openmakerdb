@@ -1,0 +1,280 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/ABS/plus",
+    "ofd_uuid": "5825caea-5970-4095-b0b4-6da6078fad71",
+    "spoolmandb_id": "azurefilm/plus/abs"
+  },
+  "id": "azurefilm-abs-plus",
+  "material_class": "ABS",
+  "name": "ABS Plus",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5825caea-5970-4095-b0b4-6da6078fad71",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/ABS/plus"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/plus/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e39265c7-ccf1-4246-9827-92635875df8c",
+        "spoolmandb_id": "azurefilm/plus/abs/black"
+      },
+      "hex": "#3F3F3F",
+      "id": "azurefilm-abs-plus-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91d73e06-3284-441a-b9ed-533ce7072459"
+          },
+          "gtin": {
+            "spool": "3830063540451"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-9005",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5abd77da-7c9d-4449-8757-e9638ac24281",
+        "spoolmandb_id": "azurefilm/plus/abs/blue"
+      },
+      "hex": "#457AB1",
+      "id": "azurefilm-abs-plus-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88d395e5-9afd-40f3-ae26-69ca5eb162f6"
+          },
+          "gtin": {
+            "spool": "3830063540437"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-5015",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2359b41d-d723-4693-8b9f-047248dca2d0",
+        "spoolmandb_id": "azurefilm/plus/abs/glitter-black"
+      },
+      "hex": "#3D3E39",
+      "id": "azurefilm-abs-plus-glitter-black",
+      "name": "Glitter Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a773f2ed-08bb-4eef-ab2b-8464cf1bb7ac"
+          },
+          "gtin": {
+            "spool": "3830063544343"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5982ad8-35f5-4c78-975a-7c4e7b2fbf30",
+        "spoolmandb_id": "azurefilm/plus/abs/green"
+      },
+      "hex": "#5BA96C",
+      "id": "azurefilm-abs-plus-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d85757d5-5365-4fa3-9d85-3fcd1543026b"
+          },
+          "gtin": {
+            "spool": "3830063542271"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-6018",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b39bc11-7107-4f60-ae85-955e6018fb9e",
+        "spoolmandb_id": "azurefilm/plus/abs/grey"
+      },
+      "hex": "#979DA4",
+      "id": "azurefilm-abs-plus-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3285b232-a7ee-4a0f-b888-267877f7f177"
+          },
+          "gtin": {
+            "spool": "3830063540444"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-7001",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "731f654b-7a2a-4537-b512-f371d8ea9bae",
+        "spoolmandb_id": "azurefilm/plus/abs/nature"
+      },
+      "hex": "#E4E3DF",
+      "id": "azurefilm-abs-plus-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1801f5c1-f619-4fa5-8e05-a1050495719e"
+          },
+          "gtin": {
+            "spool": "3830063540390"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-0000",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb3ff49c-2036-4853-9004-53c48e70a3d3",
+        "spoolmandb_id": "azurefilm/plus/abs/orange"
+      },
+      "hex": "#DE653D",
+      "id": "azurefilm-abs-plus-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "423fcb2a-7873-424f-a7e3-c47b25b11c45"
+          },
+          "gtin": {
+            "spool": "3830063541335"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-2008",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a073b017-319c-4eb1-b112-116e726a8abe",
+        "spoolmandb_id": "azurefilm/plus/abs/red"
+      },
+      "hex": "#D94A41",
+      "id": "azurefilm-abs-plus-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f850654a-9c27-4f2f-8492-bddf6b21f09d"
+          },
+          "gtin": {
+            "spool": "3830063540420"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-3020",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "faf5dd39-b648-47bd-b73f-699abc23c17c",
+        "spoolmandb_id": "azurefilm/plus/abs/white"
+      },
+      "hex": "#E6E8E7",
+      "id": "azurefilm-abs-plus-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12091ccc-f115-46ed-b405-467e1863d1ab"
+          },
+          "gtin": {
+            "spool": "3830063540468"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-9010",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0322a02-aa75-4614-a10d-34df0c1e7172",
+        "spoolmandb_id": "azurefilm/plus/abs/yellow"
+      },
+      "hex": "#EED75B",
+      "id": "azurefilm-abs-plus-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9de2b84-22fe-4aa5-94f3-19107d702dc2"
+          },
+          "gtin": {
+            "spool": "3830063540413"
+          },
+          "net_weight_g": 1000,
+          "sku": "FAP171-1021",
+          "tare_weight_g": 164
+        }
+      ]
+    }
+  ]
+}

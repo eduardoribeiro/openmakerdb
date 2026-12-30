@@ -1,0 +1,104 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/ABS/abs",
+    "ofd_uuid": "2e18cf36-e0a1-4cae-849a-d092d2680075"
+  },
+  "id": "sainsmart-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2e18cf36-e0a1-4cae-849a-d092d2680075",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1bf9f1f7-5102-46b4-bdc0-4ac750cf914b"
+      },
+      "hex": "#000000",
+      "id": "sainsmart-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54812443-57b2-442a-ade8-c5892dcde8bd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7027be7f-40c3-407a-b0c8-ce32ddf57d06"
+      },
+      "hex": "#000000",
+      "id": "sainsmart-abs-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e286d0a6-368f-4d03-9e7b-505b7e64314c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3766fb7d-938e-4037-b726-304f1202d560"
+      },
+      "hex": "#C9D0D4",
+      "id": "sainsmart-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6492e4bc-d085-4cc1-bdfe-3e84b79fc96c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0833bde8-c6b9-424b-90ec-5c6cac5a127e"
+      },
+      "hex": "#FFFFFF",
+      "id": "sainsmart-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ba125cd-11e5-49bc-9289-9913b46dfc0d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

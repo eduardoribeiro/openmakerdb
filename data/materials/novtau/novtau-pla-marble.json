@@ -1,0 +1,133 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_marble",
+    "ofd_uuid": "de03f5bf-5e51-4383-9c85-ba67f38f64eb",
+    "spoolmandb_id": "novtau/marble/pla"
+  },
+  "id": "novtau-pla-marble",
+  "material_class": "PLA",
+  "name": "PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "de03f5bf-5e51-4383-9c85-ba67f38f64eb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_marble"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "813d2ae9-1bbb-4775-b181-ac43b363b40a",
+        "spoolmandb_id": "novtau/marble/pla/cream-white"
+      },
+      "hex": "#D0CAC2",
+      "id": "novtau-pla-marble-cream-white-marble",
+      "name": "Cream White Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2380a30-9956-429c-bf5d-5e11a34f4389"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bad4f8da-6816-42af-b696-6721f3de6d06",
+        "spoolmandb_id": "novtau/marble/pla/granite"
+      },
+      "hex": "#9F8E83",
+      "id": "novtau-pla-marble-granite-marble",
+      "name": "Granite Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "178e8197-ce74-4f5e-93b9-4d7b66e4f23b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "076fad69-70ad-4321-9ecf-b957505c8a99",
+        "spoolmandb_id": "novtau/marble/pla/red-granite"
+      },
+      "hex": "#A53E2C",
+      "id": "novtau-pla-marble-red-granite",
+      "name": "Red Granite",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "031aab12-e2d3-4079-abfe-bb1b6eb6dc2f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a1509a9-5a1e-41e2-980b-ef7bd61ee884",
+        "spoolmandb_id": "novtau/marble/pla/white"
+      },
+      "hex": "#C1BFC0",
+      "id": "novtau-pla-marble-white-marble",
+      "name": "White Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f9c4eec-b917-4b63-b6f5-1d76da76db53"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

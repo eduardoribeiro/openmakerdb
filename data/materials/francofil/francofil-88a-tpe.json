@@ -1,0 +1,70 @@
+{
+  "brand_id": "francofil",
+  "external_ids": {
+    "ofd_path": "francofil/TPE/88a_tpe",
+    "ofd_uuid": "024d13f8-f5f7-4832-a94f-92cc06b2456a"
+  },
+  "id": "francofil-88a-tpe",
+  "material_class": "TPE",
+  "name": "88A TPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "024d13f8-f5f7-4832-a94f-92cc06b2456a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/francofil/TPE/88a_tpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 30,
+      "min": 0
+    },
+    "density_g_cm3": 1.17,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8504f195-a08c-408c-be6b-f75c65f1591c"
+      },
+      "hex": "#A2AAAD",
+      "id": "francofil-88a-tpe-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "133c39a4-5a74-4936-b277-977a43684f5b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96a3be2e-239a-4652-b197-56f3ed93c962"
+      },
+      "hex": "#F9F3E5",
+      "id": "francofil-88a-tpe-virgin",
+      "name": "Virgin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61d1e806-6f50-452c-9bfc-dd987cc98854"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "brand_id": "bambu-lab",
+  "discontinued": true,
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/silk_pla",
+    "ofd_uuid": "a9758861-358e-4a9c-81f4-ccb433cc44d8",
+    "spoolmandb_id": "bambu-lab/silk/pla"
+  },
+  "id": "bambu-lab-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a9758861-358e-4a9c-81f4-ccb433cc44d8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/aurora-purple-blue-purple"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-aurora-purple-blue-purple",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#7F3696",
+        "#006EC9"
+      ],
+      "name": "Aurora Purple (Blue-Purple)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58b86c8e-567b-460b-8414-0973535c1e9b",
+        "spoolmandb_id": "bambu-lab/silk/pla/blue"
+      },
+      "finish": "silk",
+      "hex": "#147BD1",
+      "id": "bambu-lab-pla-silk-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6d374d6-2a81-47de-b86f-7c058a43b0a6"
+          },
+          "net_weight_g": 1000,
+          "sku": "13601",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/blue-hawaii-blue-green"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-blue-hawaii-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#60A4E8",
+        "#4CE4A0"
+      ],
+      "name": "Blue Hawaii (Blue-Green)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44e99b41-8813-47d8-8cd8-42ba952c771d",
+        "spoolmandb_id": "bambu-lab/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#5E4B3C",
+      "id": "bambu-lab-pla-silk-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff65e847-1a2f-4f91-a358-8497bce808d8"
+          },
+          "net_weight_g": 1000,
+          "sku": "13300",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/dawn-radiance"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-dawn-radiance",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#EC984C",
+        "#6CD4BC",
+        "#A66EB9",
+        "#D87694"
+      ],
+      "name": "Dawn Radiance",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/gilded-rose-pink-gold"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-gilded-rose-pink-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FF9425",
+        "#FCA2BF"
+      ],
+      "name": "Gilded Rose (Pink-Gold)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e89ad70-fc20-40bd-9aed-486641ba2b74",
+        "spoolmandb_id": "bambu-lab/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#E5B03D",
+      "id": "bambu-lab-pla-silk-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e247c19-31d3-45b9-8780-a7392f1828a7"
+          },
+          "net_weight_g": 1000,
+          "sku": "13401",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a7bbd3c-faac-4e2e-8494-6cfbaf24e3f0",
+        "spoolmandb_id": "bambu-lab/silk/pla/green"
+      },
+      "finish": "silk",
+      "hex": "#4CE4A0",
+      "id": "bambu-lab-pla-silk-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32e73ae5-eafc-4bc8-9338-979644568011"
+          },
+          "net_weight_g": 1000,
+          "sku": "13502",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/midnight-blaze-blue-red"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-midnight-blaze-blue-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0047BB",
+        "#7D1B49"
+      ],
+      "name": "Midnight Blaze (Blue-Red)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/mystic-magenta-green-purple"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-mystic-magenta-green-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#720062",
+        "#3A913F"
+      ],
+      "name": "Mystic Magenta (Green-Purple)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/neon-city-blue-magenta"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-neon-city-blue-magenta",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0047BB",
+        "#BB22A3"
+      ],
+      "name": "Neon City (Blue-Magenta)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/phantom-blue-blue-black"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-phantom-blue-blue-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#00629B",
+        "#000000"
+      ],
+      "name": "Phantom Blue (Blue-Black)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a53c9eea-eb0d-4e7a-b904-06d7c4d14fec",
+        "spoolmandb_id": "bambu-lab/silk/pla/pink"
+      },
+      "finish": "silk",
+      "hex": "#EEB1C1",
+      "id": "bambu-lab-pla-silk-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b09d8882-e46c-4910-b162-11008aca7293"
+          },
+          "net_weight_g": 1000,
+          "sku": "13202",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7674cf18-ba05-44a2-b98d-76087827b395",
+        "spoolmandb_id": "bambu-lab/silk/pla/purple"
+      },
+      "finish": "silk",
+      "hex": "#854CE4",
+      "id": "bambu-lab-pla-silk-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f39d4311-add7-4544-8b18-6afe35d83674"
+          },
+          "net_weight_g": 1000,
+          "sku": "13701",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89f6abc8-8564-4718-ba77-ed8d13d54dc3",
+        "spoolmandb_id": "bambu-lab/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#EAECEB",
+      "id": "bambu-lab-pla-silk-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66d7adb1-96fb-4eea-85ac-ad1d2bbadc3b"
+          },
+          "net_weight_g": 1000,
+          "sku": "13104",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/south-beach"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-south-beach",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#F772A4",
+        "#00918B"
+      ],
+      "name": "South Beach",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/silk/pla/velvet-eclipse-black-red"
+      },
+      "finish": "glossy",
+      "id": "bambu-lab-pla-silk-velvet-eclipse-black-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#A34342"
+      ],
+      "name": "Velvet Eclipse (Black-Red)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "676c6143-0467-4f96-9d35-e5ead454b66a",
+        "spoolmandb_id": "bambu-lab/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-pla-silk-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00000d18-0f0e-4cb3-a491-b6fa17fd7d20"
+          },
+          "net_weight_g": 1000,
+          "sku": "13105",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

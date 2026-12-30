@@ -1,0 +1,93 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PC/pc_cf",
+    "ofd_uuid": "879049ce-3ad1-464a-bcb4-5b47a88e1f4f"
+  },
+  "id": "prusament-pc-cf",
+  "material_class": "PC",
+  "name": "PC-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "879049ce-3ad1-464a-bcb4-5b47a88e1f4f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PC/pc_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "min": 60
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 295,
+      "min": 275
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9f93947a-7ecc-45a7-a7d3-67731def18a9"
+      },
+      "hex": "#2B2B2B",
+      "id": "prusament-pc-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2397b7c-19ce-45eb-bebf-8d4db89a77cb"
+          },
+          "net_weight_g": 25
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92154507-3fcb-4b9e-9380-dc8ac5de3471"
+          },
+          "net_weight_g": 800
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf7855be-577c-4e45-b594-cc4b889533d9"
+      },
+      "hex": "#262727",
+      "id": "prusament-pc-cf-blend-carbon-fiber-black",
+      "name": "Blend Carbon Fiber Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2ed0037-28da-49ac-9077-e77b28472f79"
+          },
+          "gtin": {
+            "spool": "8594173675551"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cde3a60a-7e33-4c00-bda5-d6e5b945bb85"
+          },
+          "gtin": {
+            "spool": "8594173676213"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "brand_id": "prografen",
+  "external_ids": {
+    "ofd_path": "prografen/PETG/graphene_light",
+    "ofd_uuid": "e13352dd-8705-45bc-979a-77d1b9734770"
+  },
+  "id": "prografen-petg-graphene-light",
+  "material_class": "PETG",
+  "name": "PETG Graphene Light",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e13352dd-8705-45bc-979a-77d1b9734770",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prografen/PETG/graphene_light"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ca10c0c4-721e-440e-add9-677fbfe0575c"
+      },
+      "hex": "#0C0C0E",
+      "id": "prografen-petg-graphene-light-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ba34f16-a565-4711-b81b-7ff2aef66a10"
+          },
+          "gtin": {
+            "spool": "5904433780179"
+          },
+          "net_weight_g": 1000,
+          "sku": "PG_5008"
+        }
+      ]
+    }
+  ]
+}

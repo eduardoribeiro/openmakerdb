@@ -1,0 +1,175 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/wood_pla",
+    "ofd_uuid": "5a8d393b-ab60-4d2f-9663-fdc9652226f1",
+    "spoolmandb_id": "snapmaker/wood/pla"
+  },
+  "id": "snapmaker-wood-pla",
+  "material_class": "PLA",
+  "name": "Wood PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5a8d393b-ab60-4d2f-9663-fdc9652226f1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/wood_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/wood/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 50
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.17,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "flags": [
+      "wood-fill"
+    ],
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7a9112cd-7371-42e0-9512-ec79b707c871",
+        "spoolmandb_id": "snapmaker/wood/pla/maple"
+      },
+      "hex": "#F2C6A2",
+      "id": "snapmaker-wood-pla-maple",
+      "name": "Maple",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "tare_weight_g": 154
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebc46a9b-581d-43d5-912e-f64c14c3f92e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e855b7e7-6548-4106-9a4b-e598fa4d55f5",
+        "spoolmandb_id": "snapmaker/wood/pla/oak"
+      },
+      "hex": "#C0A086",
+      "id": "snapmaker-wood-pla-oak",
+      "name": "Oak",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "tare_weight_g": 154
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bea4f517-6df7-4cc0-b783-11e0d8168886"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d957fa13-6292-4d35-86e0-6073c870e817",
+        "spoolmandb_id": "snapmaker/wood/pla/rosewood"
+      },
+      "hex": "#AE7575",
+      "id": "snapmaker-wood-pla-rosewood",
+      "name": "Rosewood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "tare_weight_g": 154
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "473d2ea9-ea1d-468d-8264-ae4472251c05"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce0a1f37-3c7e-4ec8-bcfd-a7442be45df6",
+        "spoolmandb_id": "snapmaker/wood/pla/walnut"
+      },
+      "hex": "#775C50",
+      "id": "snapmaker-wood-pla-walnut",
+      "name": "Walnut",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "tare_weight_g": 154
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "854dbf9d-c2b1-46b3-a4ca-12382cc19128"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7e46ab0-43f2-42db-b2e6-8a7180271795"
+      },
+      "hex": "#BA8C63",
+      "id": "snapmaker-wood-pla-wood",
+      "name": "Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22a7ec94-8565-4e37-b14e-8082e0b3b37b"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

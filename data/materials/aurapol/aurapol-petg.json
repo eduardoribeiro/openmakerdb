@@ -1,0 +1,466 @@
+{
+  "brand_id": "aurapol",
+  "external_ids": {
+    "ofd_path": "aurapol/PETG/petg",
+    "ofd_uuid": "958270c1-547e-4e46-96f2-86931d46a5f5",
+    "spoolmandb_id": "aurapol/petg/petg"
+  },
+  "id": "aurapol-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "958270c1-547e-4e46-96f2-86931d46a5f5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/aurapol/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "aurapol/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/aurapol.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 245
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cfa89a95-a420-4b22-83a7-4ced9d4f961d"
+      },
+      "hex": "#FF8E24",
+      "id": "aurapol-petg-bright-orange",
+      "name": "Bright Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54463d41-74e1-4d82-8c67-bcebd0ff0974"
+          },
+          "gtin": {
+            "spool": "712221718458"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718458"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb04dc72-ca90-49ac-a2fc-4b6d831bc793"
+          },
+          "gtin": {
+            "spool": "739988436098"
+          },
+          "net_weight_g": 2500,
+          "sku": "PETG436098"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "510c75b7-cae7-48d1-be56-b5e3d2739cfe"
+      },
+      "hex": "#C06341",
+      "id": "aurapol-petg-copper-brown",
+      "name": "Copper brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "843af13f-ef6b-4156-b1f9-50d17cb96b8f"
+          },
+          "gtin": {
+            "spool": "731093606908"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG606908"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc545696-bbe4-4c2d-8e2a-f1cc7b09745d",
+        "spoolmandb_id": "aurapol/petg/petg/graphite-black"
+      },
+      "hex": "#1D1D1D",
+      "id": "aurapol-petg-graphite-black",
+      "name": "Graphite black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c3506b3-f885-43b9-8fb6-be116b9075ff"
+          },
+          "gtin": {
+            "spool": "712221718472"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718472",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "013ad53b-b832-4de8-bab0-6d89e170e3b0"
+          },
+          "gtin": {
+            "spool": "731093606700"
+          },
+          "net_weight_g": 2500,
+          "sku": "PETG606700"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e880138-c043-49a1-9ffd-87025f4b8b04"
+          },
+          "gtin": {
+            "spool": "0739988436623"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0dda0b6-b3a2-4fa2-9b54-a19d53a0506f",
+        "spoolmandb_id": "aurapol/petg/petg/green-mint"
+      },
+      "hex": "#26A648",
+      "id": "aurapol-petg-green-mint",
+      "name": "Green Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd0d62c1-cf1b-47cf-9792-9f2cb2d87fa0"
+          },
+          "gtin": {
+            "spool": "712221718489"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718489",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "695969aa-fd46-4a32-9809-4db284e709a0"
+      },
+      "hex": "#5CADBF",
+      "id": "aurapol-petg-machine-blue",
+      "name": "Machine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6c134ba-625a-48d0-89b8-629199221942"
+          },
+          "gtin": {
+            "spool": "731093606724"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG606724"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ffbb2b0-b4ef-4623-a4b0-013f5b1d2f49",
+        "spoolmandb_id": "aurapol/petg/petg/natural-transparent"
+      },
+      "hex": "#DEE2DA",
+      "id": "aurapol-petg-natural-transparent",
+      "name": "Natural transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0b6323f-799b-4dad-8cc8-13e01fdd57aa"
+          },
+          "gtin": {
+            "spool": "748367684685"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG684685",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d941f09-293d-4443-8ff8-6801324949a5"
+          },
+          "gtin": {
+            "spool": "0739988436395"
+          },
+          "net_weight_g": 2500,
+          "sku": "PETG436395"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00e4566c-42d5-4a0a-a6a1-dcaa3eb01a01"
+      },
+      "hex": "#FF6600",
+      "id": "aurapol-petg-nuclear-orange",
+      "name": "Nuclear Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f66d68c7-34f3-4430-bed6-6ffa993063f1"
+          },
+          "gtin": {
+            "spool": "731093606595"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG606595"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2bb96c33-a175-4683-ac27-a95a8c1259b7"
+      },
+      "hex": "#364429",
+      "id": "aurapol-petg-park-side",
+      "name": "PARK-SIDE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04590123-cb37-4f10-acaa-d7065fe5e02d"
+          },
+          "gtin": {
+            "spool": "731093606731"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG606731"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89e47992-70fd-41a8-ab49-a3979b7c91a3",
+        "spoolmandb_id": "aurapol/petg/petg/signal-blue"
+      },
+      "hex": "#346CE3",
+      "id": "aurapol-petg-signal-blue",
+      "name": "Signal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f955d59c-078a-47c8-a624-6ab1592720b9"
+          },
+          "gtin": {
+            "spool": "712221718434"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718434",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "424ca912-44fc-47b3-bd74-7bc18c80efad",
+        "spoolmandb_id": "aurapol/petg/petg/signal-grey"
+      },
+      "hex": "#DED9D4",
+      "id": "aurapol-petg-signal-grey",
+      "name": "Signal Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc7d7ced-c7ad-43d3-ab1c-1cd5329401ff"
+          },
+          "gtin": {
+            "spool": "712221718496"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718496",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dece3463-d0bd-4c5d-91e6-5d1abe050de8"
+          },
+          "gtin": {
+            "spool": "731093606854"
+          },
+          "net_weight_g": 2500,
+          "sku": "PETG606854"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f216dd3-308f-457a-bf1c-a9c21aa058d5"
+      },
+      "hex": "#ABACB0",
+      "id": "aurapol-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ceb3ff80-1f4c-4e97-97ac-5088680b0495"
+          },
+          "gtin": {
+            "spool": "712221718502"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718502"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d27b331-8b20-4551-a706-ba70bc934f63",
+        "spoolmandb_id": "aurapol/petg/petg/sulfur-yellow"
+      },
+      "hex": "#E4FF33",
+      "id": "aurapol-petg-sulfur-yellow",
+      "name": "Sulfur Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f00a69a9-7b63-4d9e-98cd-152410b083f5"
+          },
+          "gtin": {
+            "spool": "712221718465"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718465",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "928bece5-57e2-46c9-84a2-a96ae0387da1",
+        "spoolmandb_id": "aurapol/petg/petg/traffic-red"
+      },
+      "hex": "#E03F26",
+      "id": "aurapol-petg-traffic-red",
+      "name": "Traffic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07b61c83-2ba2-40d8-874e-e3555558cfc5"
+          },
+          "gtin": {
+            "spool": "712221718441"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG718441",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb7fb506-ca03-4443-be65-a8dc9c40a3f8"
+      },
+      "hex": "#0066D9",
+      "id": "aurapol-petg-ultramarine-blue-transparent",
+      "name": "Ultramarine Blue Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ccf4bccf-b6c3-4b23-9236-5ec7624a3bfc"
+          },
+          "gtin": {
+            "spool": "748367684692"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG684692"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b392cf2-76c2-477e-8520-363865a36c49",
+        "spoolmandb_id": "aurapol/petg/petg/white"
+      },
+      "hex": "#EFEFEF",
+      "id": "aurapol-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d57e9e0e-ff96-4395-9978-5915aac3ced5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b210fed-a855-49ea-8f39-88ad1b1fb052"
+          },
+          "gtin": {
+            "spool": "0739988436371"
+          },
+          "net_weight_g": 2500,
+          "sku": "PETG436371"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a53fdd83-b922-4191-bc41-8ca1399a64b9"
+          },
+          "gtin": {
+            "spool": "0739988436630"
+          },
+          "net_weight_g": 5000,
+          "sku": "PETG436630"
+        }
+      ]
+    }
+  ]
+}

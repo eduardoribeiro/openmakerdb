@@ -1,0 +1,216 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/PETG/standard",
+    "ofd_uuid": "1781281f-4558-4a6e-a242-68d628ef2e63",
+    "spoolmandb_id": "ambrosia/petg/petg"
+  },
+  "id": "ambrosia-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1781281f-4558-4a6e-a242-68d628ef2e63",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/PETG/standard"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 65
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 225
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e951090a-25a4-4123-9e14-19855c567c9b",
+        "spoolmandb_id": "ambrosia/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "382232d4-9297-4893-8254-512d7e9ee443"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f816492-1b2b-462b-ae8a-bb668b7d05f1",
+        "spoolmandb_id": "ambrosia/petg/petg/blue"
+      },
+      "hex": "#143D90",
+      "id": "ambrosia-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f65f4a7-fd41-493d-8eac-e8c997e9bf6f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "67efd61d-a2e1-4dbe-8563-234b2443e3c8",
+        "spoolmandb_id": "ambrosia/petg/petg/clear"
+      },
+      "hex": "#FFFFFF",
+      "id": "ambrosia-petg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5039c21a-e26f-4615-b651-d98fee2154e0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ff85b770-7df2-41a4-8fec-20cd4a83532d",
+        "spoolmandb_id": "ambrosia/petg/petg/grey"
+      },
+      "hex": "#5B6670",
+      "id": "ambrosia-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96f429c0-8c5c-4f13-8259-34df324e12f7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "571eaae0-0057-4454-b16d-169ff16854e2",
+        "spoolmandb_id": "ambrosia/petg/petg/orange"
+      },
+      "hex": "#F26B0F",
+      "id": "ambrosia-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "593fdb46-2d80-4d22-bdf6-ceeb83631fc3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/petg/petg/rainbow-fusion"
+      },
+      "id": "ambrosia-petg-rainbow-fusion",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#A0B574",
+        "#57C8B7",
+        "#657997"
+      ],
+      "name": "Rainbow Fusion",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e541d190-cafd-4468-bf3f-c8ae05fc6bfc",
+        "spoolmandb_id": "ambrosia/petg/petg/red"
+      },
+      "hex": "#B81D13",
+      "id": "ambrosia-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9552edc-744e-496c-b6a4-6922ad337846"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "99029df1-b712-44a9-8141-bd2e56f88321",
+        "spoolmandb_id": "ambrosia/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "ambrosia-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2972f88d-b9ac-460a-b60f-524748a92120"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

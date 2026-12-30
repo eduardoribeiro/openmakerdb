@@ -1,0 +1,133 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/TPU/tpu_75a",
+    "ofd_uuid": "02600b9e-d6b6-4ff8-9c29-f0deff7dae62"
+  },
+  "id": "novtau-tpu-75a",
+  "material_class": "TPU",
+  "name": "TPU 75A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "02600b9e-d6b6-4ff8-9c29-f0deff7dae62",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/TPU/tpu_75a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "84c61c10-7d6a-4413-b315-a0bad6f6d228"
+      },
+      "hex": "#2E2E2E",
+      "id": "novtau-tpu-75a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc603d17-f09f-4d6a-93e9-d2ad22898047"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf819f33-8b6c-4d0c-ab0a-fa2b4fa725aa"
+      },
+      "hex": "#E5E6E2",
+      "id": "novtau-tpu-75a-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17db1ac4-92f1-4723-902c-f3f1d93fcf18"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9a941b1-0e7c-4eb5-98e0-b757b16c9e48"
+      },
+      "hex": "#959698",
+      "id": "novtau-tpu-75a-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56f4878f-6f5e-4d5b-b0c2-d53d60ea04a6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bdfc8d7e-9050-4c8e-a0ab-bfbf516dd9d2"
+      },
+      "hex": "#FAF422",
+      "id": "novtau-tpu-75a-translucent-yellow",
+      "name": "Translucent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ba3c0fb-3d2e-4e5e-839d-5421543d55aa"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c986644-b121-4d28-8e5f-7407645dc034"
+      },
+      "hex": "#F2F2F0",
+      "id": "novtau-tpu-75a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d85efbd-7b2e-48f4-86e1-7c700ee12b01"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

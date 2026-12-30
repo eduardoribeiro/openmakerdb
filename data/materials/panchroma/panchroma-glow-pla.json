@@ -1,0 +1,142 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/glow_pla",
+    "ofd_uuid": "8e4cde48-b30e-495b-9bb8-baddd9d020f0"
+  },
+  "id": "panchroma-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8e4cde48-b30e-495b-9bb8-baddd9d020f0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9539e816-bb0c-412f-b70d-8f50cae3eb2f"
+      },
+      "hex": "#0277C5",
+      "id": "panchroma-glow-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ffcb2a6-ab2a-4628-900a-242f90d7c755"
+          },
+          "gtin": {
+            "spool": "6938936707639"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02029",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 22.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d48b945-6fe0-49d2-b1fb-bdbae402d431"
+      },
+      "hex": "#29C14C",
+      "id": "panchroma-glow-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "595f96ff-d6e7-4543-906c-342611c6dde6"
+          },
+          "gtin": {
+            "spool": "6938936709893"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ee459f0-d873-4b33-b566-b4b17b7cf47e"
+      },
+      "hex": "#FEBE5F",
+      "id": "panchroma-glow-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ce40829-dabe-4a9b-871e-a903c87b7b3c"
+          },
+          "gtin": {
+            "spool": "6938936707646"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA02078",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f50285e-7c8e-4178-b104-1970b078d769"
+      },
+      "hex": "#EEDC48",
+      "id": "panchroma-glow-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40c648eb-503e-4b32-9397-f82716a4b9dd"
+          },
+          "gtin": {
+            "spool": "6938936714774"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02035",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 12.4
+    }
+  ]
+}

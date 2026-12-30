@@ -1,0 +1,54 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PPE/atar_fst1_ppe",
+    "ofd_uuid": "14355fdd-c7e1-44a8-af68-759fcbb87fd0",
+    "spoolmandb_id": "tectonic-3d/atar-fst1/ppe"
+  },
+  "id": "tectonic-3d-atar-fst1-ppe",
+  "material_class": "PPE",
+  "name": "Atar FST1 PPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "14355fdd-c7e1-44a8-af68-759fcbb87fd0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PPE/atar_fst1_ppe"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/atar-fst1/ppe",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "52173bb5-f72a-42ff-b841-96cf11b5e2be",
+        "spoolmandb_id": "tectonic-3d/atar-fst1/ppe/black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-atar-fst1-ppe-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dda5b4ae-14bc-47e5-b3ec-b577320e4f67"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "brand_id": "xzn",
+  "external_ids": {
+    "ofd_path": "xzn/PLA/silk_pla",
+    "ofd_uuid": "8e2812cb-a25a-470a-9f74-54145c000dc1",
+    "spoolmandb_id": "xzn/silk/pla"
+  },
+  "id": "xzn-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8e2812cb-a25a-470a-9f74-54145c000dc1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/xzn/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "xzn/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/xzn.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "35e287d8-7e0a-4e02-98e1-af057cb83f24",
+        "spoolmandb_id": "xzn/silk/pla/black"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "xzn-silk-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66ee0031-1772-4be1-be0d-b4578a989db7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91b30e0c-5706-411b-b03b-19c2f7bf080d",
+        "spoolmandb_id": "xzn/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#863D2E",
+      "id": "xzn-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ec3716e-301f-4727-8140-be3ac4abbbae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ea546a1-236e-4f88-8bce-c49ada681aca",
+        "spoolmandb_id": "xzn/silk/pla/dark-green"
+      },
+      "finish": "silk",
+      "hex": "#263E0F",
+      "id": "xzn-silk-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3aae5491-d6e9-4867-a3e2-f5a40217563f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2cecebcb-fc87-4a5f-9baf-e3c9b89fc32e",
+        "spoolmandb_id": "xzn/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#CEAF4C",
+      "id": "xzn-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14092595-c525-4fa8-b014-c11c33c0b5dd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b840eae-4d23-4749-be48-ae9b3d30e894",
+        "spoolmandb_id": "xzn/silk/pla/magenta"
+      },
+      "finish": "silk",
+      "hex": "#E16B9A",
+      "id": "xzn-silk-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4a0959e-3828-43f0-93c5-ae4c8ea130dd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a6f60be-ad7d-4f33-a73c-8daaac3f0967",
+        "spoolmandb_id": "xzn/silk/pla/purple"
+      },
+      "finish": "silk",
+      "hex": "#6F477E",
+      "id": "xzn-silk-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ddae5ad0-57f4-4f42-8dc0-13e9e87c9b8d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fb7f931-b86f-465a-b6a5-8e74f2145f35",
+        "spoolmandb_id": "xzn/silk/pla/rainbow"
+      },
+      "finish": "silk",
+      "hex": "#FF0000",
+      "id": "xzn-silk-pla-rainbow",
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8af30a70-41ca-4d4a-bbf2-1aed82c32e4f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45d76e44-ef21-48b6-9791-1489dc781faf",
+        "spoolmandb_id": "xzn/silk/pla/royal-blue"
+      },
+      "finish": "silk",
+      "hex": "#002AFF",
+      "id": "xzn-silk-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25a4f45a-5412-402b-8f55-1eb2c8f1adda"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0df4dea4-4419-45a6-a45b-bf6c54565159",
+        "spoolmandb_id": "xzn/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#838893",
+      "id": "xzn-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c66e96b7-05b7-4754-bd6d-db18449cbaa4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "811490ea-b706-45cf-9eaa-5c62067d3eff",
+        "spoolmandb_id": "xzn/silk/pla/sky-blue"
+      },
+      "finish": "silk",
+      "hex": "#59FCFF",
+      "id": "xzn-silk-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77666b15-4638-4312-8ac9-485b2fcda68f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e03914dd-a52f-43f0-bcd5-3359ea2adbe9",
+        "spoolmandb_id": "xzn/silk/pla/tri-gold-silver-copper"
+      },
+      "finish": "silk",
+      "hex": "#FFD700",
+      "id": "xzn-silk-pla-tri-gold-silver-copper",
+      "name": "Tri Gold Silver Copper",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c75bc49-d8c7-4388-86bf-c6a1d01c63a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5a7b4ca-cb25-4b0f-bbc9-a34cfa99e668",
+        "spoolmandb_id": "xzn/silk/pla/tri-orange-blue-green"
+      },
+      "finish": "silk",
+      "hex": "#E38A0D",
+      "id": "xzn-silk-pla-tri-orange-blue-green",
+      "name": "Tri Orange Blue Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3540b0c0-42ac-4fee-81b1-1e5542637776"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d830338-f595-4986-a3dc-d19b6927dbf3",
+        "spoolmandb_id": "xzn/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#F5F7F9",
+      "id": "xzn-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f424ba8-7612-4def-a269-0235912cd3ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

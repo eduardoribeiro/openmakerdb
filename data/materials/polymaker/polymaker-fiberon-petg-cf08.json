@@ -1,0 +1,69 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "spoolmandb_id": "polymaker/fiberon/petg-cf08"
+  },
+  "id": "polymaker-fiberon-petg-cf08",
+  "material_class": "PETG-CF08",
+  "name": "Fiberon™",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "polymaker/fiberon/petg-cf08",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/polymaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 190,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 425,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "polymaker/fiberon/petg-cf08/black"
+      },
+      "hex": "#302E2F",
+      "id": "polymaker-fiberon-petg-cf08-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 425
+        }
+      ]
+    }
+  ]
+}

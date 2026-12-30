@@ -1,0 +1,1335 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PETG/petg",
+    "ofd_uuid": "3da80c24-3afb-413d-801d-fffa838f54cc"
+  },
+  "id": "polymaker-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3da80c24-3afb-413d-801d-fffa838f54cc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3cfd89ab-eeea-4c67-a8c0-4a58f9a5d987"
+      },
+      "hex": "#070908",
+      "id": "polymaker-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c95032a-864d-42f7-a6cb-e23d7dc1034c"
+          },
+          "gtin": {
+            "spool": "6938936717065"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01001",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4d72f6fa-0727-46dc-bfde-193863648d3a"
+          },
+          "gtin": {
+            "spool": "6938936711124"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01014",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e9e509b-b154-4842-b4fd-c1f77d022ac3"
+          },
+          "gtin": {
+            "spool": "6938936707271"
+          },
+          "net_weight_g": 3000,
+          "sku": "PB01043"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "20b5111f-1922-4df8-82d3-5825b3853a16"
+          },
+          "gtin": {
+            "spool": "6938936712602"
+          },
+          "net_weight_g": 3000,
+          "sku": "PB01037"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94dff59f-8e46-4e8a-85be-67ae963196a9"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "d68644da-3820-403e-b35f-2f2176f23c94"
+          },
+          "gtin": {
+            "spool": "6938936707370"
+          },
+          "net_weight_g": 5000,
+          "sku": "PB01045"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b73d22fc-dda4-46ed-84da-209f6396ec81"
+      },
+      "hex": "#1B3B99",
+      "id": "polymaker-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "570e165f-d708-4ecf-8f15-7696a1cb56bf"
+          },
+          "gtin": {
+            "spool": "6938936710097"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01007",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dd2e7100-0649-48c5-becf-512c89cced4d"
+          },
+          "gtin": {
+            "spool": "6938936711186"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01020",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "50f05b7d-2a57-4a08-a72e-d29f3417583b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "075b2017-1736-4c3c-83ed-71e2466c519b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "6d0a7b34-71f7-44fe-b26e-ad74e219bf46"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a475cd88-1f20-4454-9c76-059cec11c598"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "087ff1ae-f673-44df-af7f-5ad4c262eb57"
+      },
+      "hex": "#081B36",
+      "id": "polymaker-petg-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62c0e23b-260c-431c-b07c-a1faefcefb6e"
+          },
+          "gtin": {
+            "spool": "6938936712398"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01034",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "99fd5aa1-7b86-419f-b19e-da01b574fb4f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e3827c72-8f60-4c60-8281-93bcc29669c3"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e68fa678-96d8-4ddc-a57b-1a65a521c740"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f249f787-27eb-41b2-a081-39a8ff767fcf"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8113fa91-5449-42c0-8660-42652181ba03"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae08e471-b7f7-465b-a1dd-e8d2309c4c9c"
+      },
+      "hex": "#223622",
+      "id": "polymaker-petg-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "726aaeec-770e-4a46-9ea9-3a432e8fa8b6"
+          },
+          "gtin": {
+            "spool": "6938936712404"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01035",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "915455fc-d005-4c16-9005-971ce9a00ee5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "59b28f03-00f0-40c6-803a-6f0df8abab9b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "04fff42f-7013-43f8-92c1-b183d5a373de"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "db30cde7-2462-4e03-abca-b98b68f0bef6"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a25cfea0-6432-4d7d-a73e-52bfb1ff28b5"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a42c125-99bd-4746-b200-79b2508aab99"
+      },
+      "hex": "#363D40",
+      "id": "polymaker-petg-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa4302c0-24b7-407e-95e4-87436578c340"
+          },
+          "gtin": {
+            "spool": "6938936713784"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01056",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "841b13fd-9c7a-4863-819b-e65ee551273d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8b91952e-3062-43c0-b970-ab04229ba8dd"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "4128d126-31e8-49c2-a8c3-8cb62d8c1c3b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "28d0adce-bb56-412f-a804-71f6e1730502"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e1ce98d8-0422-4039-9ce0-09ddce6232a6"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fd79ea6d-fd0c-4220-a40d-e67620a45179"
+      },
+      "hex": "#352A3B",
+      "id": "polymaker-petg-dark-purple",
+      "name": "Dark Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba202feb-43ee-4bcf-b39f-e1a828bbf064"
+          },
+          "gtin": {
+            "spool": "6938936713791"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01057",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "7360c970-2828-4a39-9f34-3a5c14ba2eb7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8e273264-b2aa-437c-8cd8-c156a650dd2d"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "ac3c786a-8d83-4dfe-aa45-a6aff40d2fc7"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e7083ab9-9397-4c55-86d1-74c54e2228f6"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a736385f-3729-4942-864f-61c1c32be485"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f18c4b9-b61d-4746-b923-5aea5ceaf216"
+      },
+      "hex": "#3E8CE4",
+      "id": "polymaker-petg-electric-blue",
+      "name": "Electric Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ba0549f-0612-465e-897c-bc9ee2f20e72"
+          },
+          "gtin": {
+            "spool": "6938936707202"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01042",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "7a7cfaec-4817-45f3-afcf-2776547991cf"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "647a4077-ea43-4427-85f9-c5045e848975"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "2cf3c05c-8643-48a6-b049-a985f1b0db58"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "0c0ada78-e2c1-49b4-80a4-aaf5c84273c6"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "2d9777e8-65eb-4c43-a4f9-99c696169c81"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eced517d-0f3d-4eaf-9fec-8294539710dd"
+      },
+      "hex": "#000000",
+      "id": "polymaker-petg-fiberon-esd-black",
+      "name": "Fiberon™ -ESD Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7f7da62-b5bb-48c7-b81c-91b300258664"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5096fa32-f409-4ebf-afd1-dfdd7208dfee"
+      },
+      "hex": "#38B837",
+      "id": "polymaker-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f23e2dc1-ea86-425f-9478-765816624ebb"
+          },
+          "gtin": {
+            "spool": "6938936710073"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01005",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "68565820-888b-4845-8794-43f4d4e12365"
+          },
+          "gtin": {
+            "spool": "6938936711162"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01018",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "90af5975-1003-4d96-b2c1-f0ed0425b844"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "4870c51f-8932-4d38-8f4a-66e754103771"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "98f626e0-b90d-430e-97f3-40d1ae2b29d9"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c4c8f070-32e5-4952-9c17-24a236afe05c"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a34e9a22-9a6d-46e0-ae98-ad026767b216"
+      },
+      "hex": "#A7AEB2",
+      "id": "polymaker-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d61eda7d-1fce-4e3d-a969-f02871d24df4"
+          },
+          "gtin": {
+            "spool": "6938936710059"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01003",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2e2f2958-6857-4bdb-b4ba-9e61a4708cad"
+          },
+          "gtin": {
+            "spool": "6938936711148"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01016",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "6dcb42ac-32e3-425c-859d-3695fdd1aedc"
+          },
+          "gtin": {
+            "spool": "6938936709336"
+          },
+          "net_weight_g": 3000,
+          "sku": "PB01053"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "716a2d42-0fcd-433e-ae80-c32c5ca956c5"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24c28e98-afa1-44f6-8b85-0343e8882cdf"
+          },
+          "gtin": {
+            "spool": "6938936709244"
+          },
+          "net_weight_g": 5000,
+          "sku": "PB01050"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9d4f7703-51f2-4396-9b64-b2c5cfd5fa0c"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "01d25476-0ea7-43f0-91ab-dd1612bb786c"
+      },
+      "hex": "#F8FF6B",
+      "id": "polymaker-petg-lime",
+      "name": "Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd102884-d188-4c4b-82e5-b24fb6807bff"
+          },
+          "gtin": {
+            "spool": "6938936707196"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01041",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "534039fd-a7eb-4974-bd5e-6a42ea2f5b19"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "acd3fa32-bd3f-4fa8-a4a5-a2420950cbd6"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "99a3e58c-3f72-4505-bcb6-4664d3a89270"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9357158d-8006-45f7-a82a-30a873bc0881"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "50d8058f-54c3-4e2b-b79a-408c8e4e9bc9"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "26d10d4a-7b2b-467d-b3c2-d68ef7a921e8"
+      },
+      "hex": "#DC5D8C",
+      "id": "polymaker-petg-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45e25f11-ccff-459d-a7ac-05d319ffeca0"
+          },
+          "gtin": {
+            "spool": "6938936707172"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01039",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "37e4c159-1524-4b8c-bf63-26856b159555"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "89b9547e-dc71-4aac-8a26-b4ba79ead239"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "7f6866f2-aeae-433d-9c58-60c8bad18b92"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "1c8f2f35-7fa4-4986-813c-065b0e59163a"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "5c3a7ae7-23d3-45b7-9afb-92d6e6b362aa"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9fcb5e3-3a17-44aa-9e83-9c5a0c693a3e"
+      },
+      "hex": "#DC7C40",
+      "id": "polymaker-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fd4b98f-bbb2-4ae6-ad6f-8d6dc9189bf5"
+          },
+          "gtin": {
+            "spool": "6938936710110"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01009",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b5a3b3de-a99c-4995-b544-244edf73f9d4"
+          },
+          "gtin": {
+            "spool": "6938936711209"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01022",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d84b57ec-575d-4486-9bdb-f5e844fb840b"
+          },
+          "gtin": {
+            "spool": "6938936707806"
+          },
+          "net_weight_g": 3000,
+          "sku": "PB01047"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a031718d-40d4-452c-8ed2-19b204f7a55b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "515df383-ad7b-48f8-8e24-0e0b2aa30ea9"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "062f8452-1bf9-4ea0-bcb2-d2da60319bf4"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfe3ceda-fc8e-49b8-9f15-bbd9ac0a7f68"
+      },
+      "hex": "#F5BEE9",
+      "id": "polymaker-petg-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "434d6f28-de04-4cb8-b949-48212880a09e"
+          },
+          "gtin": {
+            "spool": "6938936707189"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01040",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "d542a761-cb85-46e9-b27d-7d902581b22c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "99b4ea4e-5286-47ba-a4b8-9c21ee6983a0"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "5b79b2b2-7ba0-4003-9ed3-dfa5a457ab21"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f822955b-7065-4660-aa85-f9b9c311a1e3"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "2ed3e990-737d-4ce2-a09c-cf396afb9a74"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6de29421-7a51-46a1-8560-5b348ef21edf"
+      },
+      "hex": "#000000",
+      "id": "polymaker-petg-polylite",
+      "name": "PolyLite™",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f8a2779-79eb-4a81-a140-175b32a0b832"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7b04dc1-507a-46ff-9984-6b0baa1df433"
+      },
+      "hex": "#6947B8",
+      "id": "polymaker-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77415283-5cd6-4136-9342-09c44a3f49bd"
+          },
+          "gtin": {
+            "spool": "6938936710103"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01008",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ad28058b-3ee6-4ef3-a67a-e15d441e78d7"
+          },
+          "gtin": {
+            "spool": "6938936711193"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01021",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e4fcaa93-1a7d-4d82-b074-b30c6239a178"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "6eadddd2-b64a-4f80-8c27-682c75cb9b7f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "7b66ea19-4e82-42ff-8652-bc5ff252198a"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "47352078-352d-40a7-92ff-fcf1797613be"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6cac74f-a6b8-4fb0-bdc6-78009e7c69bf"
+      },
+      "hex": "#C23320",
+      "id": "polymaker-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89c1ea62-c05c-4d50-a8ec-015c2cb2d5a4"
+          },
+          "gtin": {
+            "spool": "6938936710066"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01004",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0db11893-a610-4d82-abc0-1923421fecd1"
+          },
+          "gtin": {
+            "spool": "6938936711155"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01017",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f1be086-b234-4299-8c6b-50d2b14abefa"
+          },
+          "gtin": {
+            "spool": "6938936707813"
+          },
+          "net_weight_g": 3000,
+          "sku": "PB01048"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "bcc0172c-8aec-4d5b-9ffe-2d74e278fa48"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f014641d-3728-4ffa-ac9d-05fefac5e52d"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "1fa21827-e519-41aa-9c65-fa37bf1c6621"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28c12a25-ce52-4753-aea8-a78f0b865060"
+      },
+      "hex": "#707478",
+      "id": "polymaker-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41d17b07-7899-4680-b229-f42448ca55e7"
+          },
+          "gtin": {
+            "spool": "6938936710141"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01012",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c14aafcb-06ef-4290-be16-dd1233fefa79"
+          },
+          "gtin": {
+            "spool": "6938936711230"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01025",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "078ab1a9-be2c-4e6c-8742-d974dc27a679"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e359e47e-ef0d-4762-b60f-ef8d9414cee6"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "2e6a5474-077d-4103-8cfd-9646c1ea249b"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a06c6757-35ba-4118-a316-5fca2f7af2ea"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37efa5f2-1e0e-4421-af1c-e233fc8d563b"
+      },
+      "hex": "#74CABF",
+      "id": "polymaker-petg-teal",
+      "name": "Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95cb58be-0038-4912-9007-a4b23d669fc5"
+          },
+          "gtin": {
+            "spool": "6938936710127"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01010",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2b961222-f05d-44d0-a24d-72b3f7a589cf"
+          },
+          "gtin": {
+            "spool": "6938936711216"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01023",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "d24399c7-5ee3-4376-9112-9c073a5785f8"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "ea0583e7-f42b-4385-8b62-95580ea35fec"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c4e6c79b-0ff9-43d2-b7ff-7c7fb03694cc"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "330770db-af06-4108-8706-74be9830267f"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "747ec849-c25a-4705-ace2-6bf6513cc9eb"
+      },
+      "hex": "#F8FAF8",
+      "id": "polymaker-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba7a36a1-1c11-4c1c-8a10-2a66cf7068df"
+          },
+          "gtin": {
+            "spool": "6938936710042"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01002",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8b416ca6-55b4-489e-a3a7-8be418db3857"
+          },
+          "gtin": {
+            "spool": "6938936711131"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01015",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "796e9301-6d30-4e12-bbde-5e9193b35fa0"
+          },
+          "gtin": {
+            "spool": "6938936709329"
+          },
+          "net_weight_g": 3000,
+          "sku": "PB01052"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e8ecf738-9fe1-4989-acce-206308b2438e"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c04ade2-4d1c-4aa1-aa1d-fef74a86b634"
+          },
+          "gtin": {
+            "spool": "6938936709237"
+          },
+          "net_weight_g": 5000,
+          "sku": "PB01049"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a5ddd0e7-97ca-47a2-ae6d-0f008e1f10e2"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "040e699b-9bb6-4685-b4ca-aff290251137"
+      },
+      "hex": "#FBE95C",
+      "id": "polymaker-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c09dca05-acb1-470b-8f4c-094cb05f51fe"
+          },
+          "gtin": {
+            "spool": "6938936710080"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01006",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "28fd748a-e970-4d94-b24e-65d647b9db8a"
+          },
+          "gtin": {
+            "spool": "6938936711179"
+          },
+          "net_weight_g": 1000,
+          "sku": "PB01019",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "dd3c77b4-b136-482e-868e-2cddb022b829"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "3e9e69cd-a023-4cdf-8ea6-ec43862d16cc"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "616c420d-b4f0-4b4f-a6fa-dc4f533786b6"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "64f00776-5114-417a-8ac5-f15f04fbe051"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

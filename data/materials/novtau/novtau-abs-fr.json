@@ -1,0 +1,97 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/ABS/abs_fr",
+    "ofd_uuid": "4b54dc5b-ba0f-4d28-b0e5-b3f10a3e2223",
+    "spoolmandb_id": "novtau/fr/abs"
+  },
+  "id": "novtau-abs-fr",
+  "material_class": "ABS",
+  "name": "ABS FR",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4b54dc5b-ba0f-4d28-b0e5-b3f10a3e2223",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/ABS/abs_fr"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/fr/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 235
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d341f917-a2aa-4f26-a3f6-3c362ab8e368",
+        "spoolmandb_id": "novtau/fr/abs/black"
+      },
+      "hex": "#414241",
+      "id": "novtau-abs-fr-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d408742b-e2ed-4385-8dd2-9601a896d262"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "597bb76c-1532-418f-a633-d58e11d2c14e",
+        "spoolmandb_id": "novtau/fr/abs/white"
+      },
+      "hex": "#F6F3EC",
+      "id": "novtau-abs-fr-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a314c26a-7e7a-411e-b0d0-e5feeba29f4e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "brand_id": "fillamentum",
+  "external_ids": {
+    "ofd_path": "fillamentum/HIPS/extrafill",
+    "ofd_uuid": "e5173dca-844a-4799-9333-43749c1d9292"
+  },
+  "id": "fillamentum-hips-extrafill",
+  "material_class": "HIPS",
+  "name": "HIPS Extrafill",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e5173dca-844a-4799-9333-43749c1d9292",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fillamentum/HIPS/extrafill"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "17acdea8-3e05-46b9-a377-13c6f076a310"
+      },
+      "hex": "#9B2423",
+      "id": "fillamentum-hips-extrafill-signal-red",
+      "name": "Signal Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e538250d-b7f6-4392-a2e3-cb782ec3d4ac"
+          },
+          "gtin": {
+            "spool": "8595632822011"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "27ae0f75-b553-452a-9c2a-2b2d95d7fe3a"
+          },
+          "gtin": {
+            "spool": "8595632823018"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1d84209-ef8a-420a-90b9-7c845ac0a0d4"
+      },
+      "hex": "#2874B2",
+      "id": "fillamentum-hips-extrafill-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e0dff5e-385b-4dd0-951a-876fbf53f056"
+          },
+          "gtin": {
+            "spool": "8595632822028"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f31686b3-12ba-4a72-a2b0-334e452a5d81"
+          },
+          "gtin": {
+            "spool": "8595632823025"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0f2db43-7550-4e51-8aa9-cb05ef7f305a"
+      },
+      "hex": "#2A2D2F",
+      "id": "fillamentum-hips-extrafill-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3183da6-b53a-4187-a16c-d68e149c2a10"
+          },
+          "gtin": {
+            "spool": "8595632822042"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "47ea6893-0864-45ee-86cd-a1af2aa9e7f5"
+          },
+          "gtin": {
+            "spool": "8595632823049"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

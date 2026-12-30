@@ -1,0 +1,54 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/PLA/glow_pla",
+    "ofd_uuid": "546fd98e-4f3f-45e9-be88-32814845015c"
+  },
+  "id": "gizmo-dorks-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "546fd98e-4f3f-45e9-be88-32814845015c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3cf99d4e-e5f9-4d69-afcc-15c61d555e4b"
+      },
+      "glow": true,
+      "hex": "#F1E6B2",
+      "id": "gizmo-dorks-glow-pla-in-the-dark",
+      "name": "In the Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "771f4d0c-34be-4993-a8e3-e8dc423d6a85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

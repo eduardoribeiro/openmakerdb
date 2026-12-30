@@ -1,0 +1,56 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/ASA/gf_asa",
+    "ofd_uuid": "2bb34ed3-7049-43c0-b057-5ebcd50057bf"
+  },
+  "id": "rosa3d-filaments-asa-gf",
+  "material_class": "ASA",
+  "name": "ASA GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2bb34ed3-7049-43c0-b057-5ebcd50057bf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/ASA/gf_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 70
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "36efa3cb-d61f-4df3-b4de-d2bb201f10e0"
+      },
+      "hex": "#292B2B",
+      "id": "rosa3d-filaments-asa-gf-10gf-black",
+      "name": "10GF BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c991c48-76f1-4cf3-81a1-3fe752d6ce8f"
+          },
+          "gtin": {
+            "spool": "5907753136718"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

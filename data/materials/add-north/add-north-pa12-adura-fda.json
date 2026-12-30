@@ -1,0 +1,71 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PA12/adura_fda",
+    "ofd_uuid": "62b177a5-100f-4538-bc5e-868ecb246cf8"
+  },
+  "id": "add-north-pa12-adura-fda",
+  "material_class": "PA12",
+  "name": "PA12 Adura FDA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "62b177a5-100f-4538-bc5e-868ecb246cf8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PA12/adura_fda"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 245
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 175,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ea4f70cc-08c7-4a37-8ffc-d06a829f3ec4"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-pa12-adura-fda-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83c22d9f-71e5-4740-82cc-e0690289340e"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27422193-724c-4bcd-93f8-2158876b412a"
+          },
+          "gtin": {
+            "spool": "7340182901980"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANAF14PLC"
+        }
+      ]
+    }
+  ]
+}

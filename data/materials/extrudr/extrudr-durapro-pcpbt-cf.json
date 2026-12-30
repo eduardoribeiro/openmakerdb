@@ -1,0 +1,48 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "spoolmandb_id": "extrudr/durapro/pcpbt-cf"
+  },
+  "id": "extrudr-durapro-pcpbt-cf",
+  "material_class": "PCPBT-CF",
+  "name": "DuraPro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "extrudr/durapro/pcpbt-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/extrudr.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/durapro/pcpbt-cf/black"
+      },
+      "hex": "#1E1E1E",
+      "id": "extrudr-durapro-pcpbt-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 700,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    }
+  ]
+}

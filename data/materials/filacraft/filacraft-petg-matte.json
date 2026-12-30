@@ -1,0 +1,61 @@
+{
+  "brand_id": "filacraft",
+  "external_ids": {
+    "ofd_path": "filacraft/PETG/petg_matte",
+    "ofd_uuid": "69e7a7ab-b2ca-4c32-a5f2-1e3e2b978396"
+  },
+  "id": "filacraft-petg-matte",
+  "material_class": "PETG",
+  "name": "PETG Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "69e7a7ab-b2ca-4c32-a5f2-1e3e2b978396",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filacraft/PETG/petg_matte"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 213,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b1a7240c-28f0-4d0f-9eeb-5d24d0074ed5"
+      },
+      "hex": "#1A1A1A",
+      "id": "filacraft-petg-matte-matte-black",
+      "name": "Matte Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da4d7dbb-bc19-4b04-9cb2-7739bcc36b18"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-175-1K-MAT-JUODAS",
+          "tare_weight_g": 213
+        }
+      ]
+    }
+  ]
+}

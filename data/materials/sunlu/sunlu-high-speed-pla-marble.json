@@ -1,0 +1,779 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/high_speed_pla_marble",
+    "ofd_uuid": "1ca6e4ce-b686-4eaf-8f53-c825b556a5bd",
+    "spoolmandb_id": "sunlu/high-speed-marble/pla"
+  },
+  "id": "sunlu-high-speed-pla-marble",
+  "material_class": "PLA",
+  "name": "High Speed PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1ca6e4ce-b686-4eaf-8f53-c825b556a5bd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/high_speed_pla_marble"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/high-speed-marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/high-speed-marble/pla/ashen"
+      },
+      "hex": "#838383",
+      "id": "sunlu-high-speed-pla-marble-ashen",
+      "name": "Ashen",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "006abc59-069c-4c56-98ac-33a04dfac761"
+      },
+      "hex": "#757474",
+      "id": "sunlu-high-speed-pla-marble-ashen-concrete",
+      "name": "Ashen Concrete",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b11be876-6ba3-48aa-bdf5-955b162f945e"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "62b92504-675a-4b82-89d4-49f8d6ecc8d4"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec9201d7-a13e-4312-9ae5-3fa1da5e5db7"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "89ecf99d-7007-4ae9-91ba-f08edd6cabf7"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f1fb216-f38d-4bcf-af1d-5be1a1dbc120"
+          },
+          "gtin": {
+            "spool": "6933582313944"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "01fc5559-2b35-459b-a015-f669d06cfba8"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83a57190-6a80-4d3d-9f10-4c437f3661d7"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c60e40a2-4c60-489d-b3c7-be2a62687bfb"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc10126e-c311-42c1-b48d-0e8c61d8f731"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "615d2bba-7195-46c3-9d50-42f02214a0e6"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da5eadae-2da5-4d14-a367-b177469b2e02"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f033a04f-f332-453b-b230-1b05742565be"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb9aa273-3cd5-4ef8-ac2d-f4e4cd943ecc",
+        "spoolmandb_id": "sunlu/high-speed-marble/pla/brick-red"
+      },
+      "hex": "#512424",
+      "id": "sunlu-high-speed-pla-marble-brick-red",
+      "name": "Brick Red",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f7f5c7a-1c63-4137-aa41-d1c0948aeb14"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "16918978-d169-43c5-b256-b28a1015acc8"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55238da7-af13-413a-a46e-03b23c10ad8a"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "db2e6717-0437-4c30-84c1-649cf426e47c"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c70a73e9-4c39-49af-b11f-ee3685271cdf"
+          },
+          "gtin": {
+            "spool": "6933582313999"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b6368977-04e2-4a90-a2e6-de99db76611e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9eac7b46-dc64-4894-b8b4-6398722737b1"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2234f589-8d87-436c-ac4e-619527fc1a92"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79d1dd63-430f-47a1-b1b2-7c642630f215"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c045032a-d34a-4508-91b1-1179ee91d9c3"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50975197-6544-4bd3-88c9-59cd2365014e"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ad7a275d-9d6f-4751-b588-3e14f985ef84"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0fce064a-668b-4ac9-ba30-fc9fd4805be4",
+        "spoolmandb_id": "sunlu/high-speed-marble/pla/chestnut-brown"
+      },
+      "hex": "#3E2B2E",
+      "id": "sunlu-high-speed-pla-marble-chestnut-brown",
+      "name": "Chestnut Brown",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3114cc98-2d87-493d-a551-0af7c1ea7069"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "27bc368e-f3df-48c5-9d2c-d7694db8afa4"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50833837-83dd-4ae0-bc1d-ffb6054a8770"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4cd12b05-4c18-40b7-b1b5-fc9d6929e417"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "318747c6-a292-4388-bb83-3f697f882d51"
+          },
+          "gtin": {
+            "spool": "6933582313975"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "12b49575-ddd9-40de-85d3-a6049065bdfb"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa9c12ea-f371-4e43-af60-3f4686d3f1c1"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "11b003d3-58a6-44d2-96a0-8e4bfd221ebf"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc75bb3e-7564-4569-adbd-4a5d70f202e3"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "24eae012-9a32-4431-9c8f-4832ec125e13"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88719f29-1a2f-458f-902d-0949da15c109"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6c38d908-71da-441c-a82e-93625ae8a974"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "daee5a86-50e1-466e-af93-bfe3db7c1887",
+        "spoolmandb_id": "sunlu/high-speed-marble/pla/forest-green"
+      },
+      "hex": "#DBE4DF",
+      "id": "sunlu-high-speed-pla-marble-forest-green",
+      "name": "Forest Green",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b9c6b16-524e-44ea-9385-86b4ff0eadf2"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "18c1c20d-7c50-4ae7-b7ee-e33e16e3d435"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53e58d9a-fda0-47b2-9022-bbfca56c6955"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a4c9fad0-5de3-4a04-b7e1-72e8c3cb61d8"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52f967e9-f1ae-492a-9289-5008c6833219"
+          },
+          "gtin": {
+            "spool": "6933582313982"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "75864ff9-44c4-45bf-b914-03b3c725086f"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e5f7133-bea6-4de0-a216-19b9772396fc"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "73a82bb0-0ff6-4c6a-b3b1-905306fef0ad"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca764e8b-875d-419b-92ad-58b17255610e"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "149a144b-add5-4300-90fd-e51d3b577890"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6306c57-f8de-4264-aa67-a5f4134fe2d2"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "516a3bb1-93b9-4f20-95a9-db40959f2e61"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/high-speed-marble/pla/oreo"
+      },
+      "hex": "#DDDFE3",
+      "id": "sunlu-high-speed-pla-marble-oreo",
+      "name": "Oreo",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "321147b5-770a-4add-8d72-54c8af8181f1"
+      },
+      "hex": "#E1E1E1",
+      "id": "sunlu-high-speed-pla-marble-oreo-marble",
+      "name": "Oreo Marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc136c37-8689-43fe-89d5-ab660ba80d87"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3f62991c-6396-4421-84d7-0fb3d70f947d"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fec66925-fa9e-4aaa-9043-b6f432e3de4c"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3e9b4a74-64b1-43a4-81fa-796eaccf20fa"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b42cc6a-b07f-4632-bd6c-a615fb865d7b"
+          },
+          "gtin": {
+            "spool": "6933582313968"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2fb0813d-69c0-4b3e-8e10-16df46136a5b"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c7bc55e-5532-470a-bbbf-26b90375ebaa"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5eda58df-d5da-444e-8c9f-d3c34a67a4d6"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ef7c4ae-08ca-48ba-bd31-d535355fc42a"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d37830c6-4e6c-429f-bfa1-7ef5d8d05754"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94e4200f-e531-42be-975f-b461d984ea1a"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "658d5d27-9aa0-44c5-badf-9e168b5d4c69"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "892a1b62-46a9-4945-a7f0-5e1682c79080"
+      },
+      "hex": "#3E2B2E",
+      "id": "sunlu-high-speed-pla-marble-roasted-chestnut",
+      "name": "Roasted Chestnut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f6c0f4f-dcdc-4324-87cc-6036d74fb148"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "925b1f13-f757-4fa1-8964-6ada8faecad9"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4cd9a457-8937-472f-8fef-a5efe6f6db2a"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1c3d749f-dc6b-46d7-86c2-e0a174a89e84"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9952244f-aac9-402d-92fa-60a30b77516b"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e79c0cd8-4355-44a9-8181-1dcb2d807361"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6072130-5d6f-4830-8eca-e2d70a0fc8e1"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1b56ae86-92f9-40c0-a6eb-0ca0a76e25bf"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14457ec8-05dd-419e-8778-ff3a381b5fde"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c170f429-cc84-4e56-8187-50cadbf71171"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30562479-6063-426f-90d3-7dbbad018da2"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e4ad53d4-29be-4f28-8e5b-a1b349a11095"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19359c3a-0920-42b8-b83e-93fa44889001",
+        "spoolmandb_id": "sunlu/high-speed-marble/pla/shadow-storm"
+      },
+      "hex": "#E1E1DF",
+      "id": "sunlu-high-speed-pla-marble-shadow-storm",
+      "name": "Shadow Storm",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2aece22-d437-4828-9b39-5c081f5a3893"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "24073b17-1c0d-4388-91b3-d771b6cb0b71"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4bda29bd-cc72-4cfa-8152-982c032e5d5b"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1e368903-f8e6-4f75-82ec-8a9dbd2dff06"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce81de55-17c3-4abd-a59c-4ca93af2f004"
+          },
+          "gtin": {
+            "spool": "6933582313951"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bc970e5e-22ea-4a0c-b12d-c42f60ab1e12"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "455e5bff-55f7-43ae-8320-84ef088d4e1c"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ca919272-80b4-4078-90fa-8eac3d08b379"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e06bc433-75dd-45f5-9b39-a4352730db2e"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8854e522-f9e3-4633-ac48-9810fdffd063"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "022e7d62-0fd4-4472-9308-371c68362559"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "23725f70-9be6-4320-b890-50addf30e567"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

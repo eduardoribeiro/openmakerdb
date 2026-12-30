@@ -1,0 +1,57 @@
+{
+  "brand_id": "das-filament",
+  "external_ids": {
+    "ofd_path": "das_filament/PLA/glow_pla",
+    "ofd_uuid": "30521a05-2b6f-4d19-b74e-d40070ffe27f"
+  },
+  "id": "das-filament-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "30521a05-2b6f-4d19-b74e-d40070ffe27f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/das_filament/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 205
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "017b9eba-612e-4934-b6c0-584cad49c099"
+      },
+      "glow": true,
+      "id": "das-filament-glow-pla-glow-grun-v2",
+      "multi_color_hexes": [
+        "#70FA00",
+        "#DFDFD3"
+      ],
+      "name": "Glow-Grün V2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f01e02ff-be61-47b4-a99e-cf181746ac40"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

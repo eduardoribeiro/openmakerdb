@@ -1,0 +1,74 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/ASA/fibreheart_asa_gf",
+    "ofd_uuid": "748d5b43-3059-4040-b0b5-13e2d56b786d"
+  },
+  "id": "siraya-tech-fibreheart-asa-gf",
+  "material_class": "ASA",
+  "name": "Fibreheart ASA-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "748d5b43-3059-4040-b0b5-13e2d56b786d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/ASA/fibreheart_asa_gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e067da26-a705-4377-92c1-d34570886227"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-fibreheart-asa-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04b54a60-3553-46f0-856e-000a32ce19e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3d37131d-c817-4c01-901e-5c748098c7b4"
+      },
+      "hex": "#FFFFFF",
+      "id": "siraya-tech-fibreheart-asa-gf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba149385-c424-4465-95cd-9a671943f3b4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

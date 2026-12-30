@@ -1,0 +1,138 @@
+{
+  "brand_id": "ic3d",
+  "external_ids": {
+    "ofd_path": "ic3d/ABS/abs",
+    "ofd_uuid": "431f74b0-d121-4b89-baa0-dd61fca250b0"
+  },
+  "id": "ic3d-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "431f74b0-d121-4b89-baa0-dd61fca250b0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ic3d/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 110
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cb5d0a48-59ae-4f00-a832-3f4332e48341"
+      },
+      "hex": "#000000",
+      "id": "ic3d-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d334251f-deb8-4772-a0c8-e3d23ef36dea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98513220-45de-42af-b045-c22bf3fe6c03"
+      },
+      "hex": "#0022FF",
+      "id": "ic3d-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc3957c1-7835-4c4a-95e3-ca39b896f6de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1372cbba-f992-4e49-ac9e-f832beb7f33e"
+      },
+      "hex": "#6F727E",
+      "id": "ic3d-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f7c6f7e-7468-4393-852c-c085da8a24b7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0d348a9-dee3-409f-a290-ef61c004f935"
+      },
+      "hex": "#FADCA4",
+      "id": "ic3d-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d0872ea-7345-498f-8c66-2ed7fd114557"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6386838e-16f3-4069-9c71-53ee877137b4"
+      },
+      "hex": "#FFFFFF",
+      "id": "ic3d-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19691b1a-debb-4334-86ac-4e45b1331bdb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e4d992e-a90e-4538-bc43-f28f1e851fda"
+      },
+      "hex": "#FFC946",
+      "id": "ic3d-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eebcdc19-b629-446b-b8a1-3d6cc943323c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

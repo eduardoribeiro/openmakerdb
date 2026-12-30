@@ -1,0 +1,96 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/ASA/gf",
+    "ofd_uuid": "34b44787-060e-4356-aed9-21f88231a4ce"
+  },
+  "id": "ambrosia-asa-gf",
+  "material_class": "ASA",
+  "name": "ASA-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "34b44787-060e-4356-aed9-21f88231a4ce",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/ASA/gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "59d7c154-e6a4-4354-9172-7ded0187b4a8"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-asa-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "281eb978-d6de-4329-ac88-87b3da66f90a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c6d6f99b-2d81-45e2-b272-cdfeaddd13a8"
+      },
+      "hex": "#E0D9CD",
+      "id": "ambrosia-asa-gf-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c15a5e4-47df-4b3b-9f09-fd4fe9834b46"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3473a96-88ec-4d48-8669-ec2db4d48b2a"
+      },
+      "hex": "#A12336",
+      "id": "ambrosia-asa-gf-voron-red",
+      "name": "Voron Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41fed716-aac7-42cd-8842-7a9951f6aab0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

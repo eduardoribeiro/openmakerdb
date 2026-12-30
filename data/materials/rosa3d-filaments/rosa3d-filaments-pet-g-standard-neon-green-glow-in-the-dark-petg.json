@@ -1,0 +1,57 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PETG/pet_g_standard_neon_green_glow_in_the_dark",
+    "ofd_uuid": "9d802f25-cd47-446f-a2a8-4743bf7139ca"
+  },
+  "id": "rosa3d-filaments-pet-g-standard-neon-green-glow-in-the-dark-petg",
+  "material_class": "PETG",
+  "name": "PET-G Standard Neon Green Glow in the Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9d802f25-cd47-446f-a2a8-4743bf7139ca",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PETG/pet_g_standard_neon_green_glow_in_the_dark"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a3103f9a-7a10-45a0-989b-2e3c5f4ebec4"
+      },
+      "glow": true,
+      "hex": "#00FF6F",
+      "id": "rosa3d-filaments-pet-g-standard-neon-green-glow-in-the-dark-petg-uv-glow",
+      "name": "UV Glow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9627a94-1f5b-4e00-b545-5b2caad82a05"
+          },
+          "gtin": {
+            "spool": "5907753137814"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

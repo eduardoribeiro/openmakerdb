@@ -1,0 +1,369 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/ABS/abs",
+    "ofd_uuid": "d5077fab-86bf-4204-b18e-5f3bacbbec1d",
+    "spoolmandb_id": "overture/abs/abs"
+  },
+  "id": "overture-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d5077fab-86bf-4204-b18e-5f3bacbbec1d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "overture/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/overture.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 245
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 147,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bcc0412f-8a61-43ac-a23b-abd1c8ae4103",
+        "spoolmandb_id": "overture/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "overture-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ad9284f-dcad-4608-a529-739af37b40ad"
+          },
+          "gtin": {
+            "spool": "810031292110"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "273a4148-b450-46c4-9ccf-efd822ba9f8f",
+        "spoolmandb_id": "overture/abs/abs/blue"
+      },
+      "hex": "#0E21AE",
+      "id": "overture-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b51cfe2-2723-451a-a3e7-f26b71e1bdfd"
+          },
+          "gtin": {
+            "spool": "810031292141"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8eb80f5-1f8a-4afb-910b-113eedc9f0a1",
+        "spoolmandb_id": "overture/abs/abs/dark-red"
+      },
+      "hex": "#DE1619",
+      "id": "overture-abs-dark-red",
+      "name": "Dark Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55c63f94-d42a-429e-a2e9-7b73a8bea3cd"
+          },
+          "gtin": {
+            "spool": "810031296224"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e84c0f1b-6626-48c6-b6eb-a9cc626dddd9",
+        "spoolmandb_id": "overture/abs/abs/diamond-gray"
+      },
+      "hex": "#697272",
+      "id": "overture-abs-diamond-gray",
+      "name": "Diamond Gray",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "228444ae-e4e2-4918-9afb-09bd4d8cef2f"
+          },
+          "gtin": {
+            "spool": "840302803264"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aaf6f399-e9ee-4198-8aef-a66c09369d74",
+        "spoolmandb_id": "overture/abs/abs/diamond-orange"
+      },
+      "hex": "#FF8133",
+      "id": "overture-abs-diamond-orange",
+      "name": "Diamond Orange",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4df88ff-7823-45ec-9c07-0e0c5e35a5b3"
+          },
+          "gtin": {
+            "spool": "840302803240"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b65accac-a240-4050-9e59-82f9cb1516be",
+        "spoolmandb_id": "overture/abs/abs/diamond-purple"
+      },
+      "hex": "#8873C7",
+      "id": "overture-abs-diamond-purple",
+      "name": "Diamond Purple",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e503832c-a3bd-430d-9bf9-daece5eb1baa"
+          },
+          "gtin": {
+            "spool": "840302803257"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "overture/abs/abs/glow-green"
+      },
+      "glow": true,
+      "hex": "#EBEFEE",
+      "id": "overture-abs-glow-green",
+      "name": "Glow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b45c7717-2e14-465e-a875-5c1fdb1546ef",
+        "spoolmandb_id": "overture/abs/abs/gray"
+      },
+      "hex": "#94A7B7",
+      "id": "overture-abs-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26e6c382-30cb-46ef-8126-e3b2a5eb901a"
+          },
+          "gtin": {
+            "spool": "810031292158"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb7db5c1-b46a-4814-8eb0-03d3f1815376",
+        "spoolmandb_id": "overture/abs/abs/green"
+      },
+      "hex": "#3D9441",
+      "id": "overture-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b482822-128f-4673-8df5-bf3dc2263cf5"
+          },
+          "gtin": {
+            "spool": "840302803172"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "898d6183-af21-4a60-b0fd-1caa07abd73a",
+        "spoolmandb_id": "overture/abs/abs/natural"
+      },
+      "hex": "#D9D8DE",
+      "id": "overture-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "167f01d8-a50b-42b4-a1ff-ae1897c05e81"
+          },
+          "gtin": {
+            "spool": "840302803165"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23127add-1c6d-43a8-a612-bc71a4c83c26",
+        "spoolmandb_id": "overture/abs/abs/purple"
+      },
+      "hex": "#8D65C7",
+      "id": "overture-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25289d9f-76b3-47cc-8b49-fce3e2d697fe"
+          },
+          "gtin": {
+            "spool": "840302803189"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ad5d83b-985b-4c0d-ba0d-62853ab710c2",
+        "spoolmandb_id": "overture/abs/abs/slate-gray"
+      },
+      "hex": "#7D8EAA",
+      "id": "overture-abs-slate-gray",
+      "name": "Slate Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15173ea3-b913-4659-a16d-87024d08537f"
+          },
+          "gtin": {
+            "spool": "810031296194"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b32d6a6-42c9-4177-9849-c9b224608db6",
+        "spoolmandb_id": "overture/abs/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "overture-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0373bea1-d284-44b7-9198-8081f182615b"
+          },
+          "gtin": {
+            "spool": "810031292127"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d0d2ce0-3f8b-4c58-8f56-bb43e51bd21d",
+        "spoolmandb_id": "overture/abs/abs/yellow"
+      },
+      "hex": "#EEEA44",
+      "id": "overture-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b88824e1-49d3-4b1c-984f-7a9c5527c423"
+          },
+          "gtin": {
+            "spool": "810031296170"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 147
+        }
+      ]
+    }
+  ]
+}

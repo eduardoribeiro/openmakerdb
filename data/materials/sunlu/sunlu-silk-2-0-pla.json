@@ -1,0 +1,346 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/silk_2_0",
+    "ofd_uuid": "b57ef434-2675-4727-b736-b1bb2aba53f9",
+    "spoolmandb_id": "sunlu/silk-2-0/pla"
+  },
+  "id": "sunlu-silk-2-0-pla",
+  "material_class": "PLA",
+  "name": "Silk 2.0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b57ef434-2675-4727-b736-b1bb2aba53f9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/silk_2_0"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/silk-2-0/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 205
+    },
+    "shore_hardness": "78D",
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/black"
+      },
+      "finish": "glossy",
+      "hex": "#000000",
+      "id": "sunlu-silk-2-0-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/copper-red"
+      },
+      "finish": "glossy",
+      "hex": "#A55F49",
+      "id": "sunlu-silk-2-0-pla-copper-red",
+      "name": "Copper Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/glossy-lake-cyan"
+      },
+      "finish": "glossy",
+      "hex": "#009CA6",
+      "id": "sunlu-silk-2-0-pla-glossy-lake-cyan",
+      "name": "Glossy Lake Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0f45e21-de51-4513-8215-0bafa36abc34",
+        "spoolmandb_id": "sunlu/silk-2-0/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#F1BE48",
+      "id": "sunlu-silk-2-0-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb49ed07-a601-4e2e-ac05-60fdfbda0683"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef851a74-a88f-49d8-9e96-dec1752fe29b",
+        "spoolmandb_id": "sunlu/silk-2-0/pla/light-gilded-gold"
+      },
+      "finish": "silk",
+      "hex": "#AC906A",
+      "id": "sunlu-silk-2-0-pla-light-gilded-gold",
+      "name": "Light Gilded Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d414605-e52a-4c5d-b7ee-edfb8b76da2f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/luxury-bright-red"
+      },
+      "finish": "glossy",
+      "hex": "#D6001C",
+      "id": "sunlu-silk-2-0-pla-luxury-bright-red",
+      "name": "Luxury Bright Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/metallic-green"
+      },
+      "finish": "glossy",
+      "hex": "#679A6F",
+      "id": "sunlu-silk-2-0-pla-metallic-green",
+      "name": "Metallic Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/satin-glow-orange"
+      },
+      "finish": "glossy",
+      "hex": "#FF6720",
+      "id": "sunlu-silk-2-0-pla-satin-glow-orange",
+      "name": "Satin Glow Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/shiny-blue"
+      },
+      "finish": "glossy",
+      "hex": "#0072CE",
+      "id": "sunlu-silk-2-0-pla-shiny-blue",
+      "name": "Shiny Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/silver"
+      },
+      "finish": "glossy",
+      "hex": "#919CAC",
+      "id": "sunlu-silk-2-0-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/soft-satin-pink"
+      },
+      "finish": "glossy",
+      "hex": "#F8B5C4",
+      "id": "sunlu-silk-2-0-pla-soft-satin-pink",
+      "name": "Soft Satin Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "330bd7c8-a1b3-48d0-9bf1-a8e8061e6e05",
+        "spoolmandb_id": "sunlu/silk-2-0/pla/streamer-blue"
+      },
+      "finish": "silk",
+      "hex": "#A7C6ED",
+      "id": "sunlu-silk-2-0-pla-streamer-blue",
+      "name": "Streamer Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0f4fac8-9a5f-411d-abd2-7290ec71d71e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/titanium-steel"
+      },
+      "finish": "glossy",
+      "hex": "#8C8B89",
+      "id": "sunlu-silk-2-0-pla-titanium-steel",
+      "name": "Titanium Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/violet"
+      },
+      "finish": "glossy",
+      "hex": "#753BBD",
+      "id": "sunlu-silk-2-0-pla-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/vivid-rose"
+      },
+      "finish": "glossy",
+      "hex": "#E31C79",
+      "id": "sunlu-silk-2-0-pla-vivid-rose",
+      "name": "Vivid Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/silk-2-0/pla/white"
+      },
+      "finish": "glossy",
+      "hex": "#FFFFFF",
+      "id": "sunlu-silk-2-0-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

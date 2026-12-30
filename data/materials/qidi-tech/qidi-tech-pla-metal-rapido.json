@@ -1,0 +1,126 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PLA/metal_rapido",
+    "ofd_uuid": "5969c5b0-8606-4fee-9976-5ac9ba3b4ce1",
+    "spoolmandb_id": "qidi-tech/metal-rapido/pla"
+  },
+  "id": "qidi-tech-pla-metal-rapido",
+  "material_class": "PLA",
+  "name": "PLA Metal Rapido",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5969c5b0-8606-4fee-9976-5ac9ba3b4ce1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PLA/metal_rapido"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/metal-rapido/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "63f08fb7-d3fd-4c4b-8bb0-25a70391a959",
+        "spoolmandb_id": "qidi-tech/metal-rapido/pla/blue"
+      },
+      "hex": "#4A6992",
+      "id": "qidi-tech-pla-metal-rapido-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "331bacfa-acd2-4a21-bc5a-9f489bb8ca53"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "04bfa330-f145-4c7f-8fcb-717b4f2e1c3c",
+        "spoolmandb_id": "qidi-tech/metal-rapido/pla/coffee-gold"
+      },
+      "hex": "#876249",
+      "id": "qidi-tech-pla-metal-rapido-coffee-gold",
+      "name": "Coffee Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7932f3d3-c5eb-489d-9c1c-4d8493b60f1a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "725bc8a8-8f6e-4a39-bec8-5b805d54627b",
+        "spoolmandb_id": "qidi-tech/metal-rapido/pla/midnight-green"
+      },
+      "hex": "#46756A",
+      "id": "qidi-tech-pla-metal-rapido-midnight-green",
+      "name": "Midnight Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e14ae3ab-582d-4d1b-a634-6102945c8ce4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8d957fd-6552-4a69-811f-fab47e28cb7b",
+        "spoolmandb_id": "qidi-tech/metal-rapido/pla/silver"
+      },
+      "hex": "#DDDDDD",
+      "id": "qidi-tech-pla-metal-rapido-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5124e243-bea2-42e0-b560-96b02e6fc7b6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "brand_id": "dremel",
+  "external_ids": {
+    "ofd_path": "dremel/PLA/df_pla",
+    "ofd_uuid": "eab0fec2-8e35-4e30-8bc0-6d72677434a3"
+  },
+  "id": "dremel-df-pla",
+  "material_class": "PLA",
+  "name": "Df PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "eab0fec2-8e35-4e30-8bc0-6d72677434a3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/dremel/PLA/df_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4e671e90-a671-445d-9da4-dada00b0b45c"
+      },
+      "hex": "#E3B145",
+      "id": "dremel-df-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "898eefdb-b670-4a14-b317-56914f4b1d01"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e763093f-847b-40dd-b903-0fa4e7f6827a"
+      },
+      "hex": "#06924D",
+      "id": "dremel-df-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "155a29cc-6996-4f51-a825-835781e6b878"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1edaaa97-6ec3-41f3-8ed3-89050490c831"
+      },
+      "hex": "#F67405",
+      "id": "dremel-df-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e72a953-cabb-4a2b-862b-7fb59a2c3bec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1628a32f-7a67-4438-8fa2-25fcaeef48d5"
+      },
+      "hex": "#771B6B",
+      "id": "dremel-df-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5519728-13c9-4890-9dab-bbfaa075e5ec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

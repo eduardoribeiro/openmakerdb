@@ -1,0 +1,170 @@
+{
+  "brand_id": "polyflex",
+  "external_ids": {
+    "ofd_path": "polyflex/TPU/tpu95_hf",
+    "ofd_uuid": "b293b01e-35ae-4333-94fe-8622fbac8163"
+  },
+  "id": "polyflex-tpu95-hf-tpu",
+  "material_class": "TPU",
+  "name": "TPU95-HF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b293b01e-35ae-4333-94fe-8622fbac8163",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polyflex/TPU/tpu95_hf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 25
+    },
+    "density_g_cm3": 1.16,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "87fa7df7-b7e0-43c2-be24-28d88e40704b"
+      },
+      "hex": "#101820",
+      "id": "polyflex-tpu95-hf-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c86bea65-20ea-4ea3-9b27-241912012e88"
+          },
+          "gtin": {
+            "spool": "6938936710660"
+          },
+          "net_weight_g": 1000,
+          "sku": "PD03001",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "73b06730-3a93-4aa8-80da-21cb33a06306"
+          },
+          "gtin": {
+            "spool": "6938936711902"
+          },
+          "net_weight_g": 1000,
+          "sku": "PD03004",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f056d54-e74c-4592-bbef-5f5c44da442e"
+      },
+      "hex": "#DBD5D6",
+      "id": "polyflex-tpu95-hf-tpu-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d3acc30-9205-467b-a160-5d3b6ffb2bef"
+          },
+          "gtin": {
+            "spool": "6938936711643"
+          },
+          "net_weight_g": 1000,
+          "sku": "PD03003",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "20e8d47e-d394-4bde-8561-0f5c0f5d26a5"
+          },
+          "gtin": {
+            "spool": "6938936711926"
+          },
+          "net_weight_g": 1000,
+          "sku": "PD03006",
+          "spool_type": "cardboard"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aeb2951e-dbd6-4040-a2b0-ac3a26a9d0d6"
+      },
+      "hex": "#B14241",
+      "id": "polyflex-tpu95-hf-tpu-translucent-red",
+      "name": "Translucent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "884695ca-c6ac-48c4-a782-99745f0aa91f"
+          },
+          "gtin": {
+            "spool": "6938936712183"
+          },
+          "net_weight_g": 1000,
+          "sku": "PD03007",
+          "spool_type": "cardboard"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "786d024b-9e45-4153-9c18-286cb57783d8"
+      },
+      "hex": "#FFFFFF",
+      "id": "polyflex-tpu95-hf-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a6d75c9-b11f-47a8-8375-58a908256c9a"
+          },
+          "gtin": {
+            "spool": "6938936710677"
+          },
+          "net_weight_g": 1000,
+          "sku": "PD03002",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "41b9e8e7-b674-4030-9b94-e28153b4a7a8"
+          },
+          "gtin": {
+            "spool": "6938936711919"
+          },
+          "net_weight_g": 1000,
+          "sku": "PD03005",
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

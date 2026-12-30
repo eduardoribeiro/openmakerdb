@@ -1,0 +1,86 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/plus_prospeedimpact_pla",
+    "ofd_uuid": "db0baa36-3ced-4583-a500-d2baa3f1141b"
+  },
+  "id": "rosa3d-filaments-plus-prospeed-impact-pla",
+  "material_class": "PLA",
+  "name": "Plus ProSpeed Impact PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "db0baa36-3ced-4583-a500-d2baa3f1141b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/plus_prospeedimpact_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "852f90c4-6870-494c-9538-de975c1dfed4"
+      },
+      "hex": "#000000",
+      "id": "rosa3d-filaments-plus-prospeed-impact-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7cb9be32-229d-4895-9af0-026d7da6c817"
+          },
+          "gtin": {
+            "spool": "5907753131027"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f18323d-4b63-47ca-a905-20279d136234"
+      },
+      "hex": "#F5F5F5",
+      "id": "rosa3d-filaments-plus-prospeed-impact-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c700af7d-6e3d-4b4c-aeae-1eb1aa2f179a"
+          },
+          "gtin": {
+            "spool": "5907753132024"
+          },
+          "net_weight_g": 100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1dfda477-1922-418b-ba5f-ec2e4b6103d6"
+          },
+          "gtin": {
+            "spool": "5907753136763"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

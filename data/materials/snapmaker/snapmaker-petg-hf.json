@@ -1,0 +1,514 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PETG/petg_hf",
+    "ofd_uuid": "bb6d7c6c-06c7-4a4e-8be5-91f33af8b155",
+    "spoolmandb_id": "snapmaker/hf/petg"
+  },
+  "id": "snapmaker-petg-hf",
+  "material_class": "PETG",
+  "name": "PETG HF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bb6d7c6c-06c7-4a4e-8be5-91f33af8b155",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PETG/petg_hf"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/hf/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 148,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "90a1a709-7f95-4de5-a3d5-c1f500169935",
+        "spoolmandb_id": "snapmaker/hf/petg/apple-green"
+      },
+      "hex": "#9DF48F",
+      "id": "snapmaker-petg-hf-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ffb7f55-2744-4dcc-96d4-45a029637cfc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "181a51bd-9d6a-45c6-85eb-4f7ba720d286",
+        "spoolmandb_id": "snapmaker/hf/petg/aquamarine"
+      },
+      "hex": "#53EECA",
+      "id": "snapmaker-petg-hf-aquamarine",
+      "name": "Aquamarine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67daaa8a-640f-4d2f-b05d-274e17beb458"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16de0291-1ba1-46b2-8db2-777ea7f5d892",
+        "spoolmandb_id": "snapmaker/hf/petg/avocado-green"
+      },
+      "hex": "#436E42",
+      "id": "snapmaker-petg-hf-avocado-green",
+      "name": "Avocado Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa00f2b9-b095-47f0-9c6b-efdb97ac6c14"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d54977e-e15e-4b15-a5b6-d21e76208bf9",
+        "spoolmandb_id": "snapmaker/hf/petg/black"
+      },
+      "hex": "#16171B",
+      "id": "snapmaker-petg-hf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9000a567-f28b-49a0-b33c-25cbad275055"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40307323-1d2a-42de-afd2-b3628ac180d3",
+        "spoolmandb_id": "snapmaker/hf/petg/cobalt-blue"
+      },
+      "hex": "#0049B8",
+      "id": "snapmaker-petg-hf-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ff9505e-8fc4-4973-a528-a2a74f8c79f4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a70322e-0ed9-420e-88a9-45b4d7cce9ef",
+        "spoolmandb_id": "snapmaker/hf/petg/cocoa-brown"
+      },
+      "hex": "#6B504C",
+      "id": "snapmaker-petg-hf-cocoa-brown",
+      "name": "Cocoa Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3eb0b563-7472-4e9b-a113-76e753d62855"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e89c50f-362a-428d-b06a-1c3d9d929eea",
+        "spoolmandb_id": "snapmaker/hf/petg/cornflower-blue"
+      },
+      "hex": "#4895F9",
+      "id": "snapmaker-petg-hf-cornflower-blue",
+      "name": "Cornflower Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f2bd901-8e3a-40aa-b8de-09c319df2bd2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "475d9365-a138-462e-81b8-74c8d507c81b",
+        "spoolmandb_id": "snapmaker/hf/petg/dark-green"
+      },
+      "hex": "#223622",
+      "id": "snapmaker-petg-hf-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9584bd46-1067-4b6a-9e68-e96a1489714f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3381518-ddce-4aee-916b-99c130efba15",
+        "spoolmandb_id": "snapmaker/hf/petg/deep-purple"
+      },
+      "hex": "#473378",
+      "id": "snapmaker-petg-hf-deep-purple",
+      "name": "Deep Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "809306aa-eff0-4006-9324-fe03e1bf2027"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db5b232f-990a-450f-aa43-7910a0ecb09c",
+        "spoolmandb_id": "snapmaker/hf/petg/green"
+      },
+      "hex": "#38B837",
+      "id": "snapmaker-petg-hf-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ea548e2-e371-41cf-8648-8e3bf8833223"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6bd0ea4-3ba5-42d5-859f-1a92c348a624",
+        "spoolmandb_id": "snapmaker/hf/petg/ice-blue"
+      },
+      "hex": "#B1E4E3",
+      "id": "snapmaker-petg-hf-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0062a08-b504-4b7c-8da3-37652a177658"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80d32a8a-c7e1-43c4-970b-aefa5c595b55",
+        "spoolmandb_id": "snapmaker/hf/petg/ink-blue"
+      },
+      "hex": "#1A4E8A",
+      "id": "snapmaker-petg-hf-ink-blue",
+      "name": "Ink Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2026c2c-8b5e-43cd-8b85-6521a5cdb561"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a611815e-aac8-4fdb-bf0f-a1415cadc747",
+        "spoolmandb_id": "snapmaker/hf/petg/iris-purple"
+      },
+      "hex": "#685BC7",
+      "id": "snapmaker-petg-hf-iris-purple",
+      "name": "Iris Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4e0da4a-18eb-4656-904b-9a2aab64f086"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e669aa9-7002-4943-a9df-382d4135ac58",
+        "spoolmandb_id": "snapmaker/hf/petg/light-gray"
+      },
+      "hex": "#ACB8C5",
+      "id": "snapmaker-petg-hf-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e7d18c5-d395-4064-b9a5-53d17c982be5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9a34e1a-126b-4785-a71a-9e84252a0f76",
+        "spoolmandb_id": "snapmaker/hf/petg/light-pink"
+      },
+      "hex": "#F5BEE9",
+      "id": "snapmaker-petg-hf-light-pink",
+      "name": "Light Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39eb8481-ae41-471a-b238-c2b621d893d1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "03c0c9a6-13b8-4d77-b780-2e834474d425",
+        "spoolmandb_id": "snapmaker/hf/petg/maroon"
+      },
+      "hex": "#7E2D40",
+      "id": "snapmaker-petg-hf-maroon",
+      "name": "Maroon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bc6e84c-26d7-4c92-8f59-3de62be7084d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e23ba2e-02e0-4688-be82-ea0f7b1c8b37",
+        "spoolmandb_id": "snapmaker/hf/petg/ocean-blue"
+      },
+      "hex": "#4EC3E0",
+      "id": "snapmaker-petg-hf-ocean-blue",
+      "name": "Ocean Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27dbb9c5-ede1-4e31-871d-70101776009c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4147d482-6e4b-41c7-a297-e5d755e55d71",
+        "spoolmandb_id": "snapmaker/hf/petg/orange"
+      },
+      "hex": "#FB7E1B",
+      "id": "snapmaker-petg-hf-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2b6d823-bb64-45b6-b704-b36b1bfdb91f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87ebcdcc-fa37-453b-9178-3e1b13e6d45a",
+        "spoolmandb_id": "snapmaker/hf/petg/red"
+      },
+      "hex": "#FF1523",
+      "id": "snapmaker-petg-hf-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25925a9b-47ed-4192-bee6-0bcb8e4bd35c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ca5177d-0810-455b-8256-1843d473412b",
+        "spoolmandb_id": "snapmaker/hf/petg/saga-green"
+      },
+      "hex": "#A3B2A4",
+      "id": "snapmaker-petg-hf-saga-green",
+      "name": "Saga Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94a394c6-9eb6-4b16-8003-8cef7a599678"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cff2dbaa-973c-4703-9a54-b7266ca7a43e",
+        "spoolmandb_id": "snapmaker/hf/petg/silver-gray"
+      },
+      "hex": "#7C818E",
+      "id": "snapmaker-petg-hf-silver-gray",
+      "name": "Silver Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5119b33-3816-48de-bf97-1c92e6acd61a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "645489fe-d3ed-4a2f-9177-055720f95591",
+        "spoolmandb_id": "snapmaker/hf/petg/violet"
+      },
+      "hex": "#493AB2",
+      "id": "snapmaker-petg-hf-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77cf6612-01db-42ac-8439-c1480b4e40e2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00e7fd11-1bbc-4165-ac36-7ccc86f5e871",
+        "spoolmandb_id": "snapmaker/hf/petg/white"
+      },
+      "hex": "#F4F9FF",
+      "id": "snapmaker-petg-hf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8972b14-92ac-4703-876a-c89b1b0b79b5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45c34a26-fd92-48a2-93af-e6029ccd0eff",
+        "spoolmandb_id": "snapmaker/hf/petg/yellow"
+      },
+      "hex": "#FBE95C",
+      "id": "snapmaker-petg-hf-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cbd42fd9-82bd-4494-9ea6-cc049f8d94a0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 148
+        }
+      ]
+    }
+  ]
+}

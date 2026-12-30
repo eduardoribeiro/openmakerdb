@@ -1,0 +1,54 @@
+{
+  "brand_id": "fiberthree",
+  "discontinued": true,
+  "external_ids": {
+    "ofd_path": "fiberthree/PA12/f3_pa_pure_lite",
+    "ofd_uuid": "94cc8e3d-af7e-452d-a837-3d114c83a0e7"
+  },
+  "id": "fiberthree-f3-pa-pure-lite-pa12",
+  "material_class": "PA12",
+  "name": "F3 PA Pure Lite",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "94cc8e3d-af7e-452d-a837-3d114c83a0e7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberthree/PA12/f3_pa_pure_lite"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 0
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c5ca9031-5dd4-48d0-ba57-925c778963a6"
+      },
+      "hex": "#E3E0D3",
+      "id": "fiberthree-f3-pa-pure-lite-pa12-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "275f926f-9c75-46f4-956b-ee5b90590640"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

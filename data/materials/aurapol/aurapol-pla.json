@@ -1,0 +1,1312 @@
+{
+  "brand_id": "aurapol",
+  "external_ids": {
+    "ofd_path": "aurapol/PLA/pla",
+    "ofd_uuid": "35383b44-3613-4e6a-96b4-9831250cd32b",
+    "spoolmandb_id": "aurapol/pla/pla"
+  },
+  "id": "aurapol-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "35383b44-3613-4e6a-96b4-9831250cd32b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/aurapol/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "aurapol/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/aurapol.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ac490ed3-39e0-4b32-a483-5cf8c55e63d8"
+      },
+      "hex": "#0099E6",
+      "id": "aurapol-pla-aqua-dream-partially-transparent",
+      "name": "Aqua dream partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9438995-5b9f-4fc3-bcf4-3a2ff2645ad2"
+          },
+          "gtin": {
+            "spool": "739988435770"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435770"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51bf038d-817b-4e06-8e73-99173aa5fbc5"
+      },
+      "hex": "#5A7D5A",
+      "id": "aurapol-pla-army-highland-green",
+      "name": "ARMY Highland GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d431af01-88d1-4659-a9ff-46577626b39a"
+          },
+          "gtin": {
+            "spool": "731093606564"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606564"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61ac7650-6f27-45be-8bec-726de0f76935"
+      },
+      "hex": "#F9E352",
+      "id": "aurapol-pla-banana-peel",
+      "name": "Banana peel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1d337ff-0299-4efb-9f38-be0faada4cc1"
+          },
+          "gtin": {
+            "spool": "739988435817"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435817"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b7ed2ad4-9212-4465-a3fe-f6006e0dbe4b",
+        "spoolmandb_id": "aurapol/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "aurapol-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7fb4f814-6300-4e9c-915f-1594564059ba"
+          },
+          "gtin": {
+            "spool": "748367684807"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA684807",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1d315de6-9dee-41e9-a47a-e1ed79e3c96b"
+          },
+          "gtin": {
+            "spool": "0739988436463"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA436463"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "99c15746-ec29-47a7-954a-ae886d8a1a89"
+          },
+          "gtin": {
+            "spool": "731093606601"
+          },
+          "net_weight_g": 2500,
+          "sku": "PLA606601"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "26f39475-3d9b-4d0e-b3a4-49f163a5f45d"
+          },
+          "gtin": {
+            "spool": "0739988436470"
+          },
+          "net_weight_g": 2500,
+          "sku": "PLA436470"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "584a96ff-c8b5-4e1e-92a1-199dfa996529"
+          },
+          "gtin": {
+            "spool": "0739988436647"
+          },
+          "net_weight_g": 5000,
+          "sku": "PLA436647"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89d924a1-acbf-4210-8a27-3be156f3c2d2"
+      },
+      "hex": "#4C5051",
+      "id": "aurapol-pla-black-grey",
+      "name": "Black-grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97f951b1-dadb-4afc-8a05-4bc62df4f982"
+          },
+          "gtin": {
+            "spool": "739988435442"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435442"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0817e3c-87ce-446a-aeae-71b78ba5073b"
+      },
+      "hex": "#D8CF8C",
+      "id": "aurapol-pla-body-color",
+      "name": "Body color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f0e0315-33dd-44f4-8d15-ec79f299cb9f"
+          },
+          "gtin": {
+            "spool": "712221718571"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA718571"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a068562-3aac-45c0-9a6e-1e43a8f49454"
+      },
+      "hex": "#C4C67D",
+      "id": "aurapol-pla-bondi-beach",
+      "name": "BONDI BEACH",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ae1f8bc-7e9e-4d7e-943d-baac8a947856"
+          },
+          "gtin": {
+            "spool": "739988435510"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435510"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3c1cbe1c-7a2e-44b4-bb7e-12d0f126f1a7"
+      },
+      "hex": "#FF7A33",
+      "id": "aurapol-pla-bright-orange",
+      "name": "Bright Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1a23229-1d91-494c-8f2b-39d9445489e2"
+          },
+          "gtin": {
+            "spool": "731093606571"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606571"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05e43725-9466-44df-94b2-09a326fe4e6f"
+      },
+      "hex": "#FBE9B8",
+      "id": "aurapol-pla-caramel-champagne",
+      "name": "Caramel Champagne",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09f61396-028e-489a-b574-f9a7887b38a8"
+          },
+          "gtin": {
+            "spool": "739988435688"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435688"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "847cc6a1-5011-4619-8bc8-dbf5831d5dc9"
+      },
+      "hex": "#D3C6FF",
+      "id": "aurapol-pla-crazy-mauve",
+      "name": "CRAZY MAUVE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55357650-f987-4f0c-90c3-7f727247535c"
+          },
+          "gtin": {
+            "spool": "739988435664"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435664"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94abb4c5-c89f-4384-83ee-ae65923b47ab"
+      },
+      "hex": "#E5BADF",
+      "id": "aurapol-pla-cyber-ballerina",
+      "name": "CYBER BALLERINA",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "579e2d7b-cd87-4188-bea6-c30946cf7818"
+          },
+          "gtin": {
+            "spool": "739988435657"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435657"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05b757b1-1ac2-4f7d-909d-dc58fd2e21d0"
+      },
+      "hex": "#A38D00",
+      "id": "aurapol-pla-dark-gold-powder",
+      "name": "Dark Gold Powder",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cefa45c0-6b5e-4338-a0f9-9d78b3422250"
+          },
+          "gtin": {
+            "spool": "739988435435"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435435"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2158dd62-1195-4d5d-9a8e-95511f4ca67a"
+      },
+      "hex": "#F300EA",
+      "id": "aurapol-pla-fuchsia-dream-partially-transparent",
+      "name": "Fuchsia dream partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd92fb63-fb1a-42da-8fda-c9205b781f4b"
+          },
+          "gtin": {
+            "spool": "739988435787"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435787"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f28c991-8195-4c3e-80c1-a5187d412b66"
+      },
+      "hex": "#3E413F",
+      "id": "aurapol-pla-galaxy-black",
+      "name": "Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "094649fe-bda5-4c21-8328-1b98caf21653"
+          },
+          "gtin": {
+            "spool": "731093606885"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606885"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ace6731f-3693-4317-9ff9-210c0ff69660"
+      },
+      "hex": "#B4BAB0",
+      "id": "aurapol-pla-grandma-gray",
+      "name": "GRANDMA GRAY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5afe7fa3-4aa2-41fe-bf22-170face2328e"
+          },
+          "gtin": {
+            "spool": "739988435527"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435527"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1fa3640-99cc-4c7b-9967-cf2ea861af45"
+      },
+      "hex": "#26A648",
+      "id": "aurapol-pla-green-pearl",
+      "name": "Green pearl",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ee90e2e-2ea7-45fc-b8ac-63d0139a1be3"
+          },
+          "gtin": {
+            "spool": "731093606939"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606939"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "008f4aff-4b8a-46f2-94c6-83d170381f2a",
+        "spoolmandb_id": "aurapol/pla/pla/grey"
+      },
+      "hex": "#C5C7C4",
+      "id": "aurapol-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09c00e4a-d40e-4dc8-9001-f80498d6fb03"
+          },
+          "gtin": {
+            "spool": "748367684777"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA684777",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8291b6fb-53c2-48b8-945e-0c081dc9ee65"
+      },
+      "hex": "#C5A900",
+      "id": "aurapol-pla-honey-partially-transparent",
+      "name": "Honey partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1e99d60-29e6-45cf-81fa-799fe2d07198"
+          },
+          "gtin": {
+            "spool": "748367684753"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA684753"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "aurapol/pla/pla/l-ego-blue"
+      },
+      "hex": "#0000FF",
+      "id": "aurapol-pla-l-ego-blue",
+      "name": "L-EGO blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "aurapol/pla/pla/l-ego-green"
+      },
+      "hex": "#00FF00",
+      "id": "aurapol-pla-l-ego-green",
+      "name": "L-EGO green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "aurapol/pla/pla/l-ego-red"
+      },
+      "hex": "#FF0000",
+      "id": "aurapol-pla-l-ego-red",
+      "name": "L-EGO red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "aurapol/pla/pla/l-ego-yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "aurapol-pla-l-ego-yellow",
+      "name": "L-EGO yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91954527-0e0b-497e-a63f-43fed043c1d9"
+      },
+      "hex": "#B894E2",
+      "id": "aurapol-pla-lavender-field-partially-transparent",
+      "name": "Lavender field partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d901428d-8b18-433a-9521-2fc72a6921c1"
+          },
+          "gtin": {
+            "spool": "739988435824"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435824"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74627497-83e2-4c27-a106-859d135afe25",
+        "spoolmandb_id": "aurapol/pla/pla/leaf-green"
+      },
+      "hex": "#446B20",
+      "id": "aurapol-pla-leaf-green",
+      "name": "leaf green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f33158ec-cd25-4240-be4e-fe1e5c6e7c93"
+          },
+          "gtin": {
+            "spool": "712221718564"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA718564",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2cf6b689-543b-4136-a1d4-aa32dd184bff"
+      },
+      "hex": "#F4E3E5",
+      "id": "aurapol-pla-light-blush",
+      "name": "Light Blush",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33c0fee4-1af8-46e5-b6a0-96a8c779c290"
+          },
+          "gtin": {
+            "spool": "739988435671"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435671"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cf70a29e-c207-4ab8-a0c6-e96846495bd4"
+      },
+      "hex": "#C9BAD3",
+      "id": "aurapol-pla-lilac-lily",
+      "name": "LILAC LILY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "76147527-9bc9-4090-86ad-dda54937caaa"
+          },
+          "gtin": {
+            "spool": "739988435534"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435534"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "12a7a7e5-a054-4f51-9c92-038dbc1efae5"
+      },
+      "hex": "#988DE7",
+      "id": "aurapol-pla-lilac-mist-partially-transparent",
+      "name": "Lilac mist partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46ef03d2-b105-43d6-9070-3426feb680f5"
+          },
+          "gtin": {
+            "spool": "739988435794"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435794"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd82a6ef-3115-4ab5-a9e4-dfd29e05e7bb"
+      },
+      "hex": "#5CADBF",
+      "id": "aurapol-pla-machine-blue",
+      "name": "Machine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d542874-0f30-4fa3-91f9-764570844666"
+          },
+          "gtin": {
+            "spool": "731093606588"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606588"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad4d7a7f-dfae-4db5-9b74-9b6b5a94aab4"
+          },
+          "gtin": {
+            "spool": "731093606618"
+          },
+          "net_weight_g": 2500,
+          "sku": "PLA606618"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "091570df-5935-466d-8e0a-d80cef798106"
+      },
+      "hex": "#AE8A2D",
+      "id": "aurapol-pla-mango-tango",
+      "name": "MANGO TANGO",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "934e84a8-58e8-4ed7-b111-b8878f143b8a"
+          },
+          "gtin": {
+            "spool": "739988435541"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435541"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "985f6202-74a7-4aab-a4eb-50ca7404c162"
+      },
+      "hex": "#ECEFED",
+      "id": "aurapol-pla-marble",
+      "name": "MARBLE",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1638a447-cb0e-4983-bf8f-e6027fc9d7db"
+          },
+          "gtin": {
+            "spool": "731093606748"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606748"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "aurapol/pla/pla/metallic-brick"
+      },
+      "hex": "#FF4010",
+      "id": "aurapol-pla-metallic-brick",
+      "name": "Metallic Brick",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4e15e27-5d2d-441a-8886-8498c9c465d6"
+      },
+      "hex": "#97D7D0",
+      "id": "aurapol-pla-mint-breeze-partially-transparent",
+      "name": "Mint breeze partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "951746d6-85b9-4b4f-92a0-edfd5601d127"
+          },
+          "gtin": {
+            "spool": "739988435831"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435831"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d604989-8393-46b1-bcd3-2b6914bb96a2"
+      },
+      "hex": "#E3B145",
+      "id": "aurapol-pla-mustard-field",
+      "name": "Mustard Field",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6d63bbd-c9c6-4683-b62e-84b231b6d06e"
+          },
+          "gtin": {
+            "spool": "739988435718"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435718"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "438ec22b-2a0a-4d74-aaf1-4463852d0bb8"
+      },
+      "hex": "#E4E7E5",
+      "id": "aurapol-pla-mystic-clear-uv",
+      "name": "MYSTIC CLEAR UV",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd28b1b9-8785-4e85-9c1e-c737481c0a56"
+          },
+          "gtin": {
+            "spool": "739988435558"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435558"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7214b033-dfb6-4a93-9f6e-a1df0605042c",
+        "spoolmandb_id": "aurapol/pla/pla/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "aurapol-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3832ab74-3b03-47b6-8265-4e83486f0a9e"
+          },
+          "gtin": {
+            "spool": "748367684821"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA684821",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "535e786f-6b9b-4be4-8217-336cf9492ba7"
+          },
+          "gtin": {
+            "spool": "731093606649"
+          },
+          "net_weight_g": 2500,
+          "sku": "PLA606649"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4072fa8a-6ffa-4b72-ade4-be9f4c667982"
+      },
+      "hex": "#F47D59",
+      "id": "aurapol-pla-neon-coral-partially-transparent",
+      "name": "Neon coral partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf0d6ebc-6296-4ee3-8ef0-fefc3eb7e22e"
+          },
+          "gtin": {
+            "spool": "739988435800"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435800"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a2d6f9f-823d-4b48-96a0-732304259bd1"
+      },
+      "hex": "#97B2D2",
+      "id": "aurapol-pla-nordic-blue",
+      "name": "Nordic Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5df1893e-3c3b-497a-a8a7-0646446ec574"
+          },
+          "gtin": {
+            "spool": "739988435725"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435725"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce52bed4-9b23-44a1-bd79-38d082d70ce7"
+      },
+      "hex": "#ADB092",
+      "id": "aurapol-pla-olive-powder",
+      "name": "Olive Powder",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e0f282f-b655-4a52-a257-2be9d3b9dc99"
+          },
+          "gtin": {
+            "spool": "739988435428"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435428"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0f05a52-663c-46d9-b1ec-63fc4c4f0a8a"
+      },
+      "hex": "#364429",
+      "id": "aurapol-pla-park-side",
+      "name": "PARK-SIDE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73cfa8d2-5b51-4960-b6d9-c0ad76979c0c"
+          },
+          "gtin": {
+            "spool": "731093606717"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606717"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ae1c94b-bac4-45eb-ad3e-b56a9498af41"
+      },
+      "hex": "#F6A25C",
+      "id": "aurapol-pla-peach-flame-partially-transparent",
+      "name": "Peach flame partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14d30065-37c2-4c6c-bc42-4f2cf1e80a28"
+          },
+          "gtin": {
+            "spool": "739988435848"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435848"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58030bb6-5f58-455f-bf22-20922d1cb1d7"
+      },
+      "hex": "#C4DC00",
+      "id": "aurapol-pla-pick-your-poison",
+      "name": "PICK YOUR POISON",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a97e70c2-8dbe-4d10-82c6-fe744be45dda"
+          },
+          "gtin": {
+            "spool": "739988435565"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435565"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8bc8eebd-a980-4162-8b1e-e7574014beba"
+      },
+      "hex": "#D2AFB5",
+      "id": "aurapol-pla-pink-powder",
+      "name": "Pink Powder",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da781bf8-ced7-49dd-9df8-3eb28b2cff9d"
+          },
+          "gtin": {
+            "spool": "739988435411"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435411"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46bc6ced-aeca-4a85-bd07-fbc06fb97e20"
+      },
+      "hex": "#963877",
+      "id": "aurapol-pla-purple-pearl",
+      "name": "Purple pearl",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "466c867e-00ba-48d3-9d97-e76732f95fd8"
+          },
+          "gtin": {
+            "spool": "731093606946"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606946"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0bf43d02-3a10-4bb1-a87a-dfe94c2054ea",
+        "spoolmandb_id": "aurapol/pla/pla/raspberry-partially-transparent"
+      },
+      "hex": "#B13566",
+      "id": "aurapol-pla-raspberry-partially-transparent",
+      "name": "Raspberry partially transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e3624c3-7449-4cb8-999e-f20b9cba2198"
+          },
+          "gtin": {
+            "spool": "748367684760"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA684760",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f7c5fbd-51e9-45f8-a00f-f13ed3c2d807"
+          },
+          "gtin": {
+            "spool": "731093606632"
+          },
+          "net_weight_g": 2500,
+          "sku": "PLA606632"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab215f4b-f87a-4b43-8de3-f321461b5723"
+      },
+      "hex": "#C25C56",
+      "id": "aurapol-pla-royal-red",
+      "name": "Royal Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "749956a6-735d-4db6-b8e3-815a5acd87d2"
+          },
+          "gtin": {
+            "spool": "731093606861"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606861"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "759919a8-2dcd-4541-a722-014c8d1a5386"
+      },
+      "hex": "#FF9C66",
+      "id": "aurapol-pla-sandy-blush",
+      "name": "Sandy Blush",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53d17c02-b61a-499f-b6fa-75671df54250"
+          },
+          "gtin": {
+            "spool": "739988435701"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435701"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "161e6e03-faa9-4733-b639-f7717bb10adb"
+      },
+      "hex": "#949597",
+      "id": "aurapol-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd7e6a12-94bd-4d02-acbe-8da4d75ab815"
+          },
+          "gtin": {
+            "spool": "748367684784"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA684784"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b187fdb6-15da-4f7e-bb7e-faa01468c744"
+      },
+      "hex": "#F5CF6F",
+      "id": "aurapol-pla-soft-linen",
+      "name": "Soft Linen",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb07de67-63e3-48c1-ab92-2575a5e10885"
+          },
+          "gtin": {
+            "spool": "739988435695"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435695"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09fa3425-5d04-4aeb-9ba0-16f73b914405"
+      },
+      "hex": "#8CC6E4",
+      "id": "aurapol-pla-summer-sky",
+      "name": "SUMMER SKY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef74e6f3-8ba3-4b24-8015-223009676c1e"
+          },
+          "gtin": {
+            "spool": "739988435572"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435572"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d74325c-551c-4663-9261-4eb296590524",
+        "spoolmandb_id": "aurapol/pla/pla/white"
+      },
+      "hex": "#F5F5F5",
+      "id": "aurapol-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1481fa2-6060-461e-b226-209252f32463"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8468e328-a3d2-4ca2-855a-72695f7380c8"
+          },
+          "gtin": {
+            "spool": "0739988436487"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA436487"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "adc92d99-81a4-4e31-9d0d-5d6d78fb5acd"
+          },
+          "gtin": {
+            "spool": "731093606625"
+          },
+          "net_weight_g": 2500,
+          "sku": "PLA606625"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5cb8ce05-b55f-4933-a940-fc84d5b4f4b3"
+          },
+          "gtin": {
+            "spool": "0739988436494"
+          },
+          "net_weight_g": 2500,
+          "sku": "PLA436494"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8cd97c9c-e0b0-4cc4-8d6c-32728aae5b43"
+          },
+          "gtin": {
+            "spool": "0739988436654"
+          },
+          "net_weight_g": 5000,
+          "sku": "PLA436654"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02aeff4f-0388-47c9-8f74-215e65a3a8d3"
+      },
+      "hex": "#BCD69B",
+      "id": "aurapol-pla-wild-sage",
+      "name": "Wild Sage",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9da1a3d1-f93e-4eab-925a-817c2caff0ae"
+          },
+          "gtin": {
+            "spool": "739988435732"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435732"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0df7a155-0f22-4a66-9e25-5538fc4e378c"
+      },
+      "hex": "#D1AABA",
+      "id": "aurapol-pla-wisteria-winds",
+      "name": "WISTERIA WINDS",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "993b1dc0-73ee-4afb-b42b-960bff6de1db"
+          },
+          "gtin": {
+            "spool": "739988435589"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA435589"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "025d8bac-2eeb-4b9c-b892-e3e4724bcf07",
+        "spoolmandb_id": "aurapol/pla/pla/yellow-green"
+      },
+      "hex": "#00CC00",
+      "id": "aurapol-pla-yellow-green",
+      "name": "Yellow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "913ee108-4f90-47b4-a127-cd6340ac911c"
+          },
+          "gtin": {
+            "spool": "731093606687"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606687",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c9da052-ca8a-4b36-9d48-7e7445e25bed"
+      },
+      "hex": "#FFFB00",
+      "id": "aurapol-pla-yellow-marble",
+      "name": "YELLOW MARBLE",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fd67677-ee5d-4812-b107-75be58035101"
+          },
+          "gtin": {
+            "spool": "731093606977"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA606977"
+        }
+      ]
+    }
+  ]
+}

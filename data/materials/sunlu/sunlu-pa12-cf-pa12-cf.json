@@ -1,0 +1,59 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "spoolmandb_id": "sunlu/pa12-cf/pa12-cf"
+  },
+  "id": "sunlu-pa12-cf-pa12-cf",
+  "material_class": "PA12-CF",
+  "name": "PA12-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/pa12-cf/pa12-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/pa12-cf/pa12-cf/black"
+      },
+      "hex": "#000000",
+      "id": "sunlu-pa12-cf-pa12-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

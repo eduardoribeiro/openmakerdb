@@ -1,0 +1,662 @@
+{
+  "brand_id": "elegoo",
+  "external_ids": {
+    "ofd_path": "elegoo/PLA/silk_pla",
+    "ofd_uuid": "4c713a29-deb8-4409-9ad4-b34c91fc5a29",
+    "spoolmandb_id": "elegoo/silk/pla"
+  },
+  "id": "elegoo-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4c713a29-deb8-4409-9ad4-b34c91fc5a29",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/elegoo/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "elegoo/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/elegoo.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 35
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 174,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b926f186-e5cd-4e03-aa2e-071725622f8b"
+      },
+      "finish": "silk",
+      "hex": "#4B4B4C",
+      "id": "elegoo-silk-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebfbe249-3d30-4c1f-a47c-16c00d8a4485"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0068e95b-a9ba-4d3c-9aa7-d4d04b109bf6"
+      },
+      "finish": "silk",
+      "hex": "#668000",
+      "id": "elegoo-silk-pla-black-green",
+      "name": "Black Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61427db7-b64b-4156-95a1-1310bcf42aa0"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0707",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e13645b4-5e46-4f65-a223-5b56080029ef",
+        "spoolmandb_id": "elegoo/silk/pla/black-purple"
+      },
+      "finish": "silk",
+      "id": "elegoo-silk-pla-black-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#AE00FF"
+      ],
+      "name": "Black Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9943207a-219b-42d2-a4c6-a3062a90eddb"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0466",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed64d060-e639-449e-8807-0bc048f17746",
+        "spoolmandb_id": "elegoo/silk/pla/black-red"
+      },
+      "finish": "silk",
+      "id": "elegoo-silk-pla-black-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#C80181"
+      ],
+      "name": "Black Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5134e22-e397-4fb4-83cb-f1e2c7a203ec"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0335",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "652b4a51-4233-46f5-af79-c0fc713a0b24",
+        "spoolmandb_id": "elegoo/silk/pla/blue-green"
+      },
+      "finish": "silk",
+      "id": "elegoo-silk-pla-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#41A840"
+      ],
+      "name": "Blue Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d21b3f23-8bee-4362-9db5-aef0b1c855fc"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0467",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42a54dab-f6b4-4f37-b5df-95b3381f09ea",
+        "spoolmandb_id": "elegoo/silk/pla/blue-green-orange"
+      },
+      "finish": "silk",
+      "id": "elegoo-silk-pla-blue-green-orange",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#3D9441",
+        "#FA8423"
+      ],
+      "name": "Blue Green Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "100dd762-9222-4ad8-a7be-8b07f0839025"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0337",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8a59398-9f1e-4252-89a2-5824f706a8f1",
+        "spoolmandb_id": "elegoo/silk/pla/blue-magenta"
+      },
+      "finish": "silk",
+      "hex": "#77398B",
+      "id": "elegoo-silk-pla-blue-magenta",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#294FBA",
+        "#A92D6F"
+      ],
+      "name": "Blue Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d0a0f5c-d187-4ac6-a38e-50744eb8bd59"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0663",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80f48d1f-dfca-45ff-b8d4-982f50eb0ee3"
+      },
+      "finish": "silk",
+      "id": "elegoo-silk-pla-blue-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#B645A9"
+      ],
+      "name": "Blue Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0bab3e66-78a7-423d-acf6-27f713b3a2d7"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0662",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a44f68d-3cc4-4be3-8cd5-6abe9048848c",
+        "spoolmandb_id": "elegoo/silk/pla/blue-purple-black"
+      },
+      "finish": "silk",
+      "id": "elegoo-silk-pla-blue-purple-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#6C47B2",
+        "#000000"
+      ],
+      "name": "Blue Purple Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3bc96bf-1719-4758-afbc-98d90f7c25f2"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0336",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f3f5868a-a7aa-45b6-a8af-22772c9ef159"
+      },
+      "finish": "silk",
+      "hex": "#6054CF",
+      "id": "elegoo-silk-pla-bluish-purple",
+      "name": "Bluish Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e36d2d4a-f6bb-40ff-85a3-c3b2fce266b2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15c745ba-afc6-433c-8e41-22c1eec69283",
+        "spoolmandb_id": "elegoo/silk/pla/bronze"
+      },
+      "finish": "silk",
+      "hex": "#A45B27",
+      "id": "elegoo-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c28fb55a-b856-40e8-8a63-e74242add810"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c25e6d0-bdec-4518-8b57-42ded0b3f44e"
+      },
+      "finish": "silk",
+      "hex": "#B2744F",
+      "id": "elegoo-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbd11181-2117-4afc-b369-393ad5235751"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62857ae2-d5a3-4541-83be-3f95d02ce720",
+        "spoolmandb_id": "elegoo/silk/pla/coral-pink"
+      },
+      "finish": "silk",
+      "hex": "#FC8397",
+      "id": "elegoo-silk-pla-coral-pink",
+      "name": "Coral Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a232af45-bbb2-4c6d-8149-db153d1f2c19"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0285",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec1c0181-eb8a-4c9e-8535-6006302efebd",
+        "spoolmandb_id": "elegoo/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#FFD10E",
+      "id": "elegoo-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e145c1b7-36b1-407b-8623-4dd93aa517fd"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0091",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cd76aaa-821b-41c4-a303-1564f98ad798"
+      },
+      "finish": "silk",
+      "hex": "#E1BB31",
+      "id": "elegoo-silk-pla-golden-yellow",
+      "name": "Golden Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3da4e230-4c73-46f7-8cf4-162aecd33e34"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2c8c174-edc5-49b5-bb82-3266095aca65",
+        "spoolmandb_id": "elegoo/silk/pla/green-red"
+      },
+      "finish": "silk",
+      "id": "elegoo-silk-pla-green-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#3D9441",
+        "#ED1536"
+      ],
+      "name": "Green Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19473a08-39c6-4f32-9a41-b9f7e1432644"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0090",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "084755da-6ff6-4b03-9283-32e291d8ca40",
+        "spoolmandb_id": "elegoo/silk/pla/holly-green"
+      },
+      "finish": "silk",
+      "hex": "#408E67",
+      "id": "elegoo-silk-pla-holly-green",
+      "name": "Holly Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "299b5b1d-496e-47a6-931f-35d72fb73189"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0339",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10e5eb69-586c-401f-a9d4-035e89b4e6a2",
+        "spoolmandb_id": "elegoo/silk/pla/mint-green"
+      },
+      "finish": "silk",
+      "hex": "#9AE0DD",
+      "id": "elegoo-silk-pla-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d816ee7-237f-46aa-9f10-878a78b65dbf"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0286",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f72ac869-5b45-4aea-8528-764bb762a985"
+      },
+      "finish": "silk",
+      "hex": "#F7CFD4",
+      "id": "elegoo-silk-pla-peach-pink",
+      "name": "Peach Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e574e829-a9a1-456e-80b2-f207e6b14a18"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29ecdb8d-8bfa-47a9-a4d4-d8250a97f93b",
+        "spoolmandb_id": "elegoo/silk/pla/red"
+      },
+      "finish": "silk",
+      "hex": "#F2BBBE",
+      "id": "elegoo-silk-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01561afa-1634-436b-a819-b4a73df83d5d"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0338",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88c1130e-ab0a-4094-abd5-b083ef569a19"
+      },
+      "finish": "silk",
+      "hex": "#FAEFF3",
+      "id": "elegoo-silk-pla-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c83d4852-a0ee-48c9-8825-b40a5debe2aa"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "874d0f24-0c51-40a3-ba6f-96e4d75208f4"
+      },
+      "finish": "silk",
+      "hex": "#E74804",
+      "id": "elegoo-silk-pla-silk-red-copper",
+      "name": "Silk Red Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe4c4e73-c08a-43a6-b4ba-f9183f3f4ba1"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0309",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cbe4d488-299a-4719-a0c6-8b0f628b2053",
+        "spoolmandb_id": "elegoo/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#C9D0D4",
+      "id": "elegoo-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df82763b-fd77-40ca-b7ef-58ae4aca4313"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0692",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d05280e-f1b8-414d-873a-3bfc9a0f9e87"
+      },
+      "finish": "silk",
+      "hex": "#62A0EA",
+      "id": "elegoo-silk-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8aecc13-898e-447b-9be6-13a40cc6978f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19a6629e-3a7a-4091-90fd-76852c6da695"
+      },
+      "finish": "silk",
+      "hex": "#C31C31",
+      "id": "elegoo-silk-pla-true-red",
+      "name": "True Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19d8d5f9-7823-45e0-88c5-edaa6a883972"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5ca56cf-0335-432b-92d8-b3b95599fa83",
+        "spoolmandb_id": "elegoo/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#FFFFFF",
+      "id": "elegoo-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14649c6b-5e43-40c4-b505-b3e56ad250e4"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0468",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9e70f79-c2f8-4b87-a28f-ec021ce60af1"
+      },
+      "finish": "silk",
+      "hex": "#E68080",
+      "id": "elegoo-silk-pla-yellow-purple",
+      "name": "Yellow Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c436dbbb-611e-49d9-857b-b9eff6078a3d"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0706",
+          "spool_type": "plastic",
+          "tare_weight_g": 174
+        }
+      ]
+    }
+  ]
+}

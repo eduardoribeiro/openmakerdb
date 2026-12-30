@@ -1,0 +1,82 @@
+{
+  "brand_id": "printedsolid",
+  "external_ids": {
+    "ofd_path": "printedsolid/PLA/shiny_gradient_silk_pla",
+    "ofd_uuid": "be262606-7d0a-4ca8-8227-a79e41511a39"
+  },
+  "id": "printedsolid-shiny-gradient-silk-pla",
+  "material_class": "PLA",
+  "name": "Shiny Gradient Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "be262606-7d0a-4ca8-8227-a79e41511a39",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/printedsolid/PLA/shiny_gradient_silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c6830d17-a129-4384-9231-4d3f75ae132c"
+      },
+      "finish": "silk",
+      "id": "printedsolid-shiny-gradient-silk-pla-gold-green-black",
+      "multi_color_hexes": [
+        "#000000",
+        "#E3B145",
+        "#3D9441"
+      ],
+      "name": "Gold-Green-Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c8e9c40-3aca-4152-870a-85e676b368cc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4534d39f-5015-43fd-b223-22c756e2b2ce"
+      },
+      "finish": "silk",
+      "id": "printedsolid-shiny-gradient-silk-pla-red-purple-blue",
+      "multi_color_hexes": [
+        "#AC1A17",
+        "#7142A3",
+        "#033877"
+      ],
+      "name": "Red-Purple-Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa8459a2-d2d4-438a-9063-0173ba48eee1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

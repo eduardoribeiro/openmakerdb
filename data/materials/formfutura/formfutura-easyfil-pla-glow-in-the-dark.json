@@ -1,0 +1,75 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PLA/easyfil_pla_glow_in_the_dark",
+    "ofd_uuid": "e20ae727-e846-4086-9e33-8e26b12001bd"
+  },
+  "id": "formfutura-easyfil-pla-glow-in-the-dark",
+  "material_class": "PLA",
+  "name": "EasyFil PLA - Glow in the Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e20ae727-e846-4086-9e33-8e26b12001bd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PLA/easyfil_pla_glow_in_the_dark"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "be59a8e4-7ab5-41b6-89c9-6b1619e1d55d"
+      },
+      "glow": true,
+      "hex": "#00C26B",
+      "id": "formfutura-easyfil-pla-glow-in-the-dark-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9715a642-e4b4-460d-a3e1-ccfa405996c2"
+          },
+          "net_weight_g": 750,
+          "sku": "EPLG-175GREN-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bc034d7-f131-4f66-8e09-4df056c9bfc1"
+          },
+          "net_weight_g": 2300,
+          "sku": "EPLG-175GREN-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

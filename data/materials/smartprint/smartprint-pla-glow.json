@@ -1,0 +1,91 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/PLA/pla_glow",
+    "ofd_uuid": "bf35beac-4aa3-4208-bf93-92357f8f817a"
+  },
+  "id": "smartprint-pla-glow",
+  "material_class": "PLA",
+  "name": "PLA Glow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bf35beac-4aa3-4208-bf93-92357f8f817a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/PLA/pla_glow"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e6cb3223-e2c3-41df-bdf5-cd92fda33734"
+      },
+      "hex": "#00FDFF",
+      "id": "smartprint-pla-glow-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a82186af-9723-4b29-8d2c-67f20cc635b1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32d5c476-a8e6-441a-a789-3e4366c63918"
+      },
+      "hex": "#00F900",
+      "id": "smartprint-pla-glow-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdfb34bb-a66e-42b2-809a-92da465d3520"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfbc8613-dbcb-494a-b33f-f5253a454db6"
+      },
+      "hex": "#FFFB00",
+      "id": "smartprint-pla-glow-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f404edb-8fc0-4ca8-ada8-59ee36600292"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "fiberon",
+  "external_ids": {
+    "ofd_path": "fiberon/PPS/pps_cf10",
+    "ofd_uuid": "5ffdcca0-8391-4b1e-932a-3e7bb420f4ff"
+  },
+  "id": "fiberon-pps-cf10",
+  "material_class": "PPS",
+  "name": "PPS-CF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5ffdcca0-8391-4b1e-932a-3e7bb420f4ff",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberon/PPS/pps_cf10"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 80
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 10,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 350,
+      "min": 310
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b5666556-0ed3-4c8e-b2be-f01ddceb21c8"
+      },
+      "hex": "#161618",
+      "id": "fiberon-pps-cf10-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1be4ba3a-031d-432a-8a2c-c4c45c1d2da2"
+          },
+          "gtin": {
+            "spool": "6938936714583"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89ca3dd0-9b8c-40e6-8758-98c89d86c45a"
+          },
+          "gtin": {
+            "spool": "6938936716129"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

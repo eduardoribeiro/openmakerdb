@@ -1,0 +1,114 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PETG/gf",
+    "ofd_uuid": "fe03665b-26ff-4599-bd83-afe86b4613b3"
+  },
+  "id": "qidi-tech-petg-gf",
+  "material_class": "PETG",
+  "name": "PETG-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fe03665b-26ff-4599-bd83-afe86b4613b3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PETG/gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4cc7d672-a1e3-4549-9b3a-ffb250a31442"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-petg-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "484f73ec-0849-4eac-8fcb-16dc8cec209b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e6d8778-d465-4142-a961-7a2e43265f2e"
+      },
+      "hex": "#AC8266",
+      "id": "qidi-tech-petg-gf-macchiato-brown",
+      "name": "Macchiato Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f26c12f-03e0-468b-a15f-99be424ffab8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e4df599-15e7-489e-8ffc-929bcb6079ba"
+      },
+      "hex": "#C8E0E0",
+      "id": "qidi-tech-petg-gf-skylight-blue",
+      "name": "Skylight Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e49e6f0-33fa-4b4b-a8dd-8208433c50d8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00354e43-0289-427d-98bf-10729f8062c9"
+      },
+      "hex": "#FFFFFF",
+      "id": "qidi-tech-petg-gf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "beca5f73-828b-4b7f-b838-49eb8b7beec9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

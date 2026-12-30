@@ -1,0 +1,336 @@
+{
+  "brand_id": "3djake",
+  "external_ids": {
+    "ofd_path": "3djake/PCTG/pctg",
+    "ofd_uuid": "57935fbf-8340-458a-8d00-22de65130b09",
+    "spoolmandb_id": "3djake/pctg/pctg"
+  },
+  "id": "3djake-pctg",
+  "material_class": "PCTG",
+  "name": "PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "57935fbf-8340-458a-8d00-22de65130b09",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3djake/PCTG/pctg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3djake/pctg/pctg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3djake.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 231,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2b64f2cd-7e8d-4571-8135-7e3e52cf15a6",
+        "spoolmandb_id": "3djake/pctg/pctg/black"
+      },
+      "hex": "#292824",
+      "id": "3djake-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2c3eba3-cffd-430a-b3c8-ed0310852311"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "810116e7-d96f-4733-972e-3bef76de9df2",
+        "spoolmandb_id": "3djake/pctg/pctg/dark-blue"
+      },
+      "hex": "#09048E",
+      "id": "3djake-pctg-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82b1568b-4c6d-45aa-9dab-fb9a6f9a1cb6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97fdc25f-44b2-4316-9ab8-ff8186b0fe3e",
+        "spoolmandb_id": "3djake/pctg/pctg/dark-green"
+      },
+      "hex": "#37823F",
+      "id": "3djake-pctg-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5eb8483-6811-47ea-92a1-ff93b4028b08"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "affdb7fc-9d0e-4ccd-9698-71ff4821bf42",
+        "spoolmandb_id": "3djake/pctg/pctg/light-blue"
+      },
+      "hex": "#0078BF",
+      "id": "3djake-pctg-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b804d3cf-015c-405c-b0ee-38bc146be462"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7d41b24-a6a7-43f2-be7d-83d500c3fe1a",
+        "spoolmandb_id": "3djake/pctg/pctg/light-green"
+      },
+      "hex": "#26A648",
+      "id": "3djake-pctg-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d7d90d9-2d40-4563-8cf2-bca8d45c72e8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b88600d8-70b7-4405-9b19-0207e6a09082"
+      },
+      "hex": "#C63DBA",
+      "id": "3djake-pctg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "064402f9-7905-4e5a-9579-14e372459173"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d9c30c2-12ff-4af6-a3b3-22a4a87a4400",
+        "spoolmandb_id": "3djake/pctg/pctg/red"
+      },
+      "hex": "#C01616",
+      "id": "3djake-pctg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f0d0c6e-9a7b-42ff-9075-c1eb6aeb2644"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "491f9e7a-2ba3-4fd8-ab05-acaf7a642d48",
+        "spoolmandb_id": "3djake/pctg/pctg/silver"
+      },
+      "hex": "#9C9D9D",
+      "id": "3djake-pctg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d416fcca-a10d-4884-b765-93b2553c5042"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a75121e-d690-4b50-8bf0-1c0462814eb6",
+        "spoolmandb_id": "3djake/pctg/pctg/transparent"
+      },
+      "hex": "#DEE2DA",
+      "id": "3djake-pctg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "76e819ea-907b-40af-9e59-2b642553c669"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "512e3823-8542-4cd4-a53a-d2703a060879",
+        "spoolmandb_id": "3djake/pctg/pctg/transparent-blue"
+      },
+      "hex": "#0078BF",
+      "id": "3djake-pctg-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c4029ad-6f51-46c8-87ec-7ea5e19bfe57"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be9717d5-ac7a-4dd1-adfb-79264671a9cd",
+        "spoolmandb_id": "3djake/pctg/pctg/transparent-green"
+      },
+      "hex": "#62E480",
+      "id": "3djake-pctg-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e2401b3-7b32-4929-95ce-b094062a8215"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c289b6f-6b6c-4b20-a456-84e32a9cb655",
+        "spoolmandb_id": "3djake/pctg/pctg/transparent-red"
+      },
+      "hex": "#EC0000",
+      "id": "3djake-pctg-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53dab17e-e855-40a3-8647-021b4cd86e74"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b15c265-65b4-473e-a291-dad2898bb08a",
+        "spoolmandb_id": "3djake/pctg/pctg/transparent-yellow"
+      },
+      "hex": "#FFFC6A",
+      "id": "3djake-pctg-transparent-yellow",
+      "name": "Transparent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0068bdf-f951-4241-9caa-2cf8e75492d2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9f0fd06-e266-48c5-9d55-d10a526889d1",
+        "spoolmandb_id": "3djake/pctg/pctg/white"
+      },
+      "hex": "#F5F5F5",
+      "id": "3djake-pctg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1792ada5-ae89-42e0-ace3-6702dbdab876"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "834da43f-e49d-4294-b2a8-e43637efd066"
+      },
+      "hex": "#F8CC00",
+      "id": "3djake-pctg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe768919-8e35-40d7-97b7-9c2c7702d025"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

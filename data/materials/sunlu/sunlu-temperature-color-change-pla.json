@@ -1,0 +1,56 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/temperature_color_change_pla",
+    "ofd_uuid": "8f7f7694-017e-468c-83e2-06842c01a993"
+  },
+  "id": "sunlu-temperature-color-change-pla",
+  "material_class": "PLA",
+  "name": "Temperature Color Change PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8f7f7694-017e-468c-83e2-06842c01a993",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/temperature_color_change_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0827818d-fd78-4983-be15-58a9cd5a5687"
+      },
+      "id": "sunlu-temperature-color-change-pla-orange-to-white",
+      "multi_color_hexes": [
+        "#F67405",
+        "#FFFFFF"
+      ],
+      "name": "Orange to White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df33b6d7-01f7-4993-89e6-1c10a0e2b895"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

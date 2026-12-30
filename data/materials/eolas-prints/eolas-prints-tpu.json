@@ -1,0 +1,57 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/TPU/tpu",
+    "ofd_uuid": "679a6546-2a06-4ecc-b2ba-a6a550a0cc41"
+  },
+  "id": "eolas-prints-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "679a6546-2a06-4ecc-b2ba-a6a550a0cc41",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 0
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.08,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 195
+    },
+    "shore_hardness": "93A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "07c1fa5a-9741-44d4-a0ec-e2659491cbe7"
+      },
+      "id": "eolas-prints-tpu-transition",
+      "multi_color_hexes": [
+        "#FFCCCD",
+        "#567BAC"
+      ],
+      "name": "Transition",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51ab7ed7-a40e-4b88-8b3a-89ba9d603126"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

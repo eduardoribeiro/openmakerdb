@@ -1,10 +1,36 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "esun-pla-plus--enclosed-fdm",
   "name": "eSUN PLA+ in an enclosed printer",
   "material_id": "esun-pla-plus",
-  "machine_match": { "tech_type": "fdm", "enclosure": ["full"] },
-  "environment": { "ambient_temp_c": { "min": 28 }, "enclosure_closed": true },
-  "settings": { "nozzle_temp_c": 210, "bed_temp_c": 50, "part_fan_pct": 100, "max_volumetric_speed_mm3_s": 18 },
-  "notes": "Seed values. Lowered temps to limit heat creep when the chamber warms up."
+  "machine_match": {
+    "tech_type": "fdm",
+    "enclosure": [
+      "full"
+    ]
+  },
+  "environment": {
+    "ambient_temp_c": {
+      "min": 28
+    },
+    "enclosure_state": "closed"
+  },
+  "settings": {
+    "nozzle_temp_c": 210,
+    "bed_temp_c": 50,
+    "part_fan_pct": 100,
+    "max_volumetric_speed_mm3_s": 18
+  },
+  "notes": "Seed values. Lowered temps to limit heat creep when the chamber warms up.",
+  "tech_type": "fdm",
+  "trust": {
+    "tier": "community_unverified"
+  },
+  "provenance": [
+    {
+      "source": "maintainer",
+      "license": "CC0-1.0",
+      "last_synced": "2026-12-30"
+    }
+  ]
 }

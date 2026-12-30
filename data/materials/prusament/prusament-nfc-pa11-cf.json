@@ -1,0 +1,56 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/nfc/pa11-cf"
+  },
+  "id": "prusament-nfc-pa11-cf",
+  "material_class": "PA11-CF",
+  "name": "(NFC)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/nfc/pa11-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 295,
+      "min": 275
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 278,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/nfc/pa11-cf/black"
+      },
+      "hex": "#0D250D",
+      "id": "prusament-nfc-pa11-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    }
+  ]
+}

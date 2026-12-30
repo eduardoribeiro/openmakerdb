@@ -1,0 +1,142 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/PETG/petg",
+    "ofd_uuid": "10fce110-2f93-4583-b23c-d6c7aba1d00e"
+  },
+  "id": "gizmo-dorks-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "10fce110-2f93-4583-b23c-d6c7aba1d00e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e0056526-6e95-4149-8105-823697dce4a6"
+      },
+      "hex": "#000000",
+      "id": "gizmo-dorks-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3573f3bf-fdfd-4912-89d9-62ec8f4ae33a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96a7a515-9641-41b8-bd53-a2b8c394b491"
+      },
+      "hex": "#2E56F1",
+      "id": "gizmo-dorks-petg-translucent-blue",
+      "name": "Translucent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd69e9c3-61e7-453c-ae9b-d86f8ff3b864"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8f63f85-3606-46ea-a2ea-8bd2445b3521"
+      },
+      "hex": "#58C91B",
+      "id": "gizmo-dorks-petg-translucent-green",
+      "name": "Translucent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df559ef4-a01a-4ae4-ad32-0186a79e7ec1"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34ea6743-cd37-4b9c-9626-5a540b489e4d"
+      },
+      "hex": "#E20010",
+      "id": "gizmo-dorks-petg-translucent-red",
+      "name": "Translucent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a44ee3eb-d64a-49c9-8942-b828f862df75"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cba4c7a0-fcdf-4038-8002-6e6305d0668e"
+      },
+      "hex": "#E4E7E5",
+      "id": "gizmo-dorks-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff54b227-4078-448f-8b7a-a2401983448c"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7cb10885-f403-4420-ae45-167dbb07f4ee"
+      },
+      "hex": "#FFFFFF",
+      "id": "gizmo-dorks-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3e2e247-72cd-4495-ad62-c652080768ef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

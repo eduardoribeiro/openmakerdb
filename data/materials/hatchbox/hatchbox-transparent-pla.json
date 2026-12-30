@@ -1,0 +1,197 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/PLA/transparent_pla",
+    "ofd_uuid": "e8eb0659-e5a9-45e1-9b60-cba4f6486fcd",
+    "spoolmandb_id": "hatchbox/transparent/pla"
+  },
+  "id": "hatchbox-transparent-pla",
+  "material_class": "PLA",
+  "name": "Transparent PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e8eb0659-e5a9-45e1-9b60-cba4f6486fcd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/PLA/transparent_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "hatchbox/transparent/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/hatchbox.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 180
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 251,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0d8f6128-59d3-4ccb-9fb3-dbf1fd880096",
+        "spoolmandb_id": "hatchbox/transparent/pla/black"
+      },
+      "hex": "#373737",
+      "id": "hatchbox-transparent-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13803b82-fe6a-43ed-b53d-11ab7b27bcb5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea4a3b88-e3da-4d5f-9fad-684264432f5d",
+        "spoolmandb_id": "hatchbox/transparent/pla/blue"
+      },
+      "hex": "#0E21AE",
+      "id": "hatchbox-transparent-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2de8bc5-e5d4-4226-a1fc-99ffb4021457"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ebad78d-20cc-4a6e-8a3d-bd8fa2a141d1",
+        "spoolmandb_id": "hatchbox/transparent/pla/green"
+      },
+      "hex": "#06B100",
+      "id": "hatchbox-transparent-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9b2a824-f8be-4418-94f5-702a067c1392"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ceb518d0-5c51-4c05-9853-3bbfe6d51396",
+        "spoolmandb_id": "hatchbox/transparent/pla/orange"
+      },
+      "hex": "#FF7A33",
+      "id": "hatchbox-transparent-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0e54167-1508-4b42-b40e-08d3750316f4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2efa452-6986-4a5a-9455-b7e3df7f8f4f",
+        "spoolmandb_id": "hatchbox/transparent/pla/red"
+      },
+      "hex": "#EC0000",
+      "id": "hatchbox-transparent-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00611ec5-312d-49bf-81c2-021bb73e5cda"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14c48453-4217-494f-a161-fb498183a364",
+        "spoolmandb_id": "hatchbox/transparent/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "hatchbox-transparent-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35a77e6b-39fb-4b67-aec5-fccc33d9f0df"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8dd8d31d-4ffb-429f-9c6f-6aa9660da367",
+        "spoolmandb_id": "hatchbox/transparent/pla/yellow"
+      },
+      "hex": "#FBE200",
+      "id": "hatchbox-transparent-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f923ef9-c51c-462c-8cec-eb6cf9893c6d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 251
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

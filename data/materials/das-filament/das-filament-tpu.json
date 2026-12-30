@@ -1,0 +1,77 @@
+{
+  "brand_id": "das-filament",
+  "external_ids": {
+    "spoolmandb_id": "das-filament/tpu/tpu"
+  },
+  "id": "das-filament-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "das-filament/tpu/tpu",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/dasfilament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 214,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "das-filament/tpu/tpu/natur"
+      },
+      "hex": "#E4E7E5",
+      "id": "das-filament-tpu-natur",
+      "name": "Natur",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "das-filament/tpu/tpu/schwarz"
+      },
+      "hex": "#0A0A0A",
+      "id": "das-filament-tpu-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "das-filament/tpu/tpu/wei"
+      },
+      "hex": "#FFFFFF",
+      "id": "das-filament-tpu-wei",
+      "name": "Weiß",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    }
+  ]
+}

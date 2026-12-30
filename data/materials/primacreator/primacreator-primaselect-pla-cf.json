@@ -1,0 +1,104 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PLA/primaselect_cf_pla",
+    "ofd_uuid": "06777b96-c0a4-4eb2-9608-3a28d34b5b7e"
+  },
+  "id": "primacreator-primaselect-pla-cf",
+  "material_class": "PLA",
+  "name": "Primaselect PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "06777b96-c0a4-4eb2-9608-3a28d34b5b7e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PLA/primaselect_cf_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "93cc8d51-6e91-4815-be24-e2dc8e8c1ffd"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primaselect-pla-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff62109f-8e38-48b1-93d4-b92fabee3dc0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9473b6c2-ea1c-4207-888c-2797fa49c92a"
+      },
+      "hex": "#033877",
+      "id": "primacreator-primaselect-pla-cf-carbon-blue",
+      "name": "Carbon Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c507dbcb-e1ca-4226-a5f8-d28b29efde59"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3622c1dd-ff72-4a19-964c-f34c43620672"
+      },
+      "hex": "#6E4325",
+      "id": "primacreator-primaselect-pla-cf-carbon-dark-brown",
+      "name": "Carbon Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a74146e1-de95-43d4-a898-668d35ce0c4b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd6e13cc-5dfa-487e-bb01-88199d96be38"
+      },
+      "hex": "#165158",
+      "id": "primacreator-primaselect-pla-cf-carbon-dark-green",
+      "name": "Carbon Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e403272-4c06-4a2d-801e-881ad793558e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

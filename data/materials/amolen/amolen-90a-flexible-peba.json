@@ -1,0 +1,104 @@
+{
+  "brand_id": "amolen",
+  "external_ids": {
+    "ofd_path": "amolen/PEBA/90a_flexible_peba",
+    "ofd_uuid": "86b02342-2cfb-4c45-b2f7-2def78dd0f9c"
+  },
+  "id": "amolen-90a-flexible-peba",
+  "material_class": "PEBA",
+  "name": "90A Flexible PEBA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "86b02342-2cfb-4c45-b2f7-2def78dd0f9c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/amolen/PEBA/90a_flexible_peba"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e6680d66-8344-4366-914b-608d75ebc677"
+      },
+      "hex": "#000000",
+      "id": "amolen-90a-flexible-peba-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ddd0d91-b8cb-460a-9421-2d16ba448fa8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9eeb7582-fe8f-492b-9a91-9fdac5434ad1"
+      },
+      "hex": "#0378D0",
+      "id": "amolen-90a-flexible-peba-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "978086cd-dd8a-4ba0-8b76-d3d36e1bf5f3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "33b3838b-7303-48e4-b5bf-f9392a6c472e"
+      },
+      "hex": "#CB4726",
+      "id": "amolen-90a-flexible-peba-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2dec0997-23f4-47c5-a6f5-833be9199a19"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c1896fb-2818-4dc1-915b-f91ddae1b524"
+      },
+      "hex": "#E8E8E6",
+      "id": "amolen-90a-flexible-peba-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b58e601-752f-4b20-b52c-8a187dea0a5a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

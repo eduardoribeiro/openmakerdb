@@ -1,0 +1,105 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/TPE/88_rubberjet_flex",
+    "ofd_uuid": "1bc1c828-0b34-4c38-9aa9-ecfc9207e59e"
+  },
+  "id": "filamentpm-tpe-88-rubberjet-flex",
+  "material_class": "TPE",
+  "name": "TPE 88 Rubberjet Flex",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1bc1c828-0b34-4c38-9aa9-ecfc9207e59e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/TPE/88_rubberjet_flex"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 0,
+      "min": 0
+    },
+    "density_g_cm3": 0.89,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.1,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b4460b60-23b9-478c-98ef-40caf8b54932"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-tpe-88-rubberjet-flex-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35bd7b9b-d94e-4f46-ae51-945bcab908c5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e46d290-1478-44b9-ace7-f68f98c7d44b"
+      },
+      "hex": "#0099E6",
+      "id": "filamentpm-tpe-88-rubberjet-flex-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5232ab70-fe16-48c2-a446-876a9e3d6cd1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ccc1e826-2dba-4db1-9afe-d79d33ad19af"
+      },
+      "hex": "#E72F1D",
+      "id": "filamentpm-tpe-88-rubberjet-flex-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71934e65-3f83-4580-bbf5-c2e90816874f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf8d3046-1104-4122-aa70-c58f0cd2e18f"
+      },
+      "hex": "#DFDFD3",
+      "id": "filamentpm-tpe-88-rubberjet-flex-translucent",
+      "name": "Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60b8c528-f162-4dfe-b793-edc2943f3b64"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

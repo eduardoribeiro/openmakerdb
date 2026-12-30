@@ -1,0 +1,74 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/ABS/abs_gf",
+    "ofd_uuid": "0fcd99f2-972a-433c-a2ff-1816e99561d2"
+  },
+  "id": "eryone-abs-gf",
+  "material_class": "ABS",
+  "name": "ABS-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0fcd99f2-972a-433c-a2ff-1816e99561d2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/ABS/abs_gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2f02ed04-7a36-45f3-bf37-453d0663eee8"
+      },
+      "hex": "#313131",
+      "id": "eryone-abs-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7dacbfe0-3f31-4f4e-b552-d8ee820d0b4f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe3d1ccd-f938-4a57-b42a-72d9ae5ee6ec"
+      },
+      "hex": "#FAF2E7",
+      "id": "eryone-abs-gf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91471348-c54f-44bd-818c-82fca12a339a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

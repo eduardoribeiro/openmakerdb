@@ -3,7 +3,7 @@
   "$id": "https://openmakerdb.org/schemas/machine.schema.json",
   "title": "Machine",
   "type": "object",
-  "required": ["schema_version", "id", "name", "brand_id", "tech_type", "kinematics", "enclosure", "heated_chamber", "build_volume_mm"],
+  "required": ["schema_version", "id", "name", "brand_id", "tech_type", "build_volume_mm", "provenance"],
   "additionalProperties": false,
   "properties": {
     "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
@@ -58,7 +58,7 @@
             "required": ["type", "slots"],
             "additionalProperties": false,
             "properties": {
-              "type": { "type": "string", "description": "e.g. cfs, ams, mmu, toolchanger" },
+              "type": { "type": "string", "description": "e.g. cfs, ams, mmu, toolchanger, builtin" },
               "name": { "type": "string" },
               "slots": { "type": "integer", "minimum": 1, "maximum": 16 },
               "max_units": { "type": "integer", "minimum": 1, "description": "How many of this unit can be chained" },
@@ -66,6 +66,23 @@
             }
           }
         }
+      }
+    },
+    "sla": {
+      "type": "object",
+      "description": "Resin printer specifics.",
+      "required": ["screen_type"],
+      "additionalProperties": false,
+      "properties": {
+        "screen_type": { "enum": ["mono-lcd", "rgb-lcd", "dlp", "laser", "other"] },
+        "resolution_px": {
+          "type": "object",
+          "required": ["x", "y"],
+          "additionalProperties": false,
+          "properties": { "x": { "type": "integer", "minimum": 1 }, "y": { "type": "integer", "minimum": 1 } }
+        },
+        "pixel_size_um": { "type": "number", "exclusiveMinimum": 0 },
+        "wavelength_nm": { "type": "number", "minimum": 300, "maximum": 500 }
       }
     },
     "connectivity": {
@@ -76,6 +93,18 @@
         "adapter_hint": { "enum": ["moonraker", "bambu-lan", "octoprint", "prusalink", "other"] }
       }
     },
-    "url": { "$ref": "common.schema.json#/$defs/url" }
-  }
+    "url": { "$ref": "common.schema.json#/$defs/url" },
+    "locked_fields": { "$ref": "common.schema.json#/$defs/lockedFields" },
+    "provenance": { "$ref": "common.schema.json#/$defs/provenance" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "tech_type": { "const": "fdm" } } },
+      "then": { "required": ["kinematics", "enclosure", "heated_chamber"], "not": { "required": ["sla"] } }
+    },
+    {
+      "if": { "properties": { "tech_type": { "const": "sla" } } },
+      "then": { "required": ["sla"] }
+    }
+  ]
 }

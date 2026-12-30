@@ -1,0 +1,188 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/ASA/asa",
+    "ofd_uuid": "a640b18d-292f-4a0a-9cda-6637ed220098",
+    "spoolmandb_id": "tinmorry/asa/asa"
+  },
+  "id": "tinmorry-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a640b18d-292f-4a0a-9cda-6637ed220098",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "18e50c97-8b5a-443c-b728-bb596688645d",
+        "spoolmandb_id": "tinmorry/asa/asa/black"
+      },
+      "hex": "#000000",
+      "id": "tinmorry-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f007dbef-00f8-44c6-a4f6-04ca16e67288"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62829099-b8e8-49b9-a394-1d98b7285d48",
+        "spoolmandb_id": "tinmorry/asa/asa/gray"
+      },
+      "hex": "#B2B8B8",
+      "id": "tinmorry-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad9fd2a0-db39-4549-9acf-69d80fc374ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7630cc05-5a6c-4a3c-951c-4f6760cab97b",
+        "spoolmandb_id": "tinmorry/asa/asa/navy-blue"
+      },
+      "hex": "#2941BD",
+      "id": "tinmorry-asa-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "881e75a7-2160-43eb-8ed2-218745bcad37"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09a26968-742f-4940-93c5-6773ceccba69",
+        "spoolmandb_id": "tinmorry/asa/asa/olive-green"
+      },
+      "hex": "#748C45",
+      "id": "tinmorry-asa-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22465c52-7fc3-4c14-b638-4a9ff6c8f7a4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39168a00-21d6-4592-8b10-ae2be7ded36b",
+        "spoolmandb_id": "tinmorry/asa/asa/orange"
+      },
+      "hex": "#FA8423",
+      "id": "tinmorry-asa-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b6bc73c-b93e-4dda-97c7-c373f8972f9a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ebef77e5-7430-4d74-bc16-65771b43b318",
+        "spoolmandb_id": "tinmorry/asa/asa/purple"
+      },
+      "hex": "#7142A3",
+      "id": "tinmorry-asa-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dc72326-9f35-42de-9024-d5d3ca4ea341"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "426c4282-e69e-4945-b850-1ee24a993499",
+        "spoolmandb_id": "tinmorry/asa/asa/red"
+      },
+      "hex": "#D32E1A",
+      "id": "tinmorry-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b67f075e-b145-44d8-81ac-8688eef72811"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de4ef6ab-a88f-43d5-94c4-83cc734c9fa6",
+        "spoolmandb_id": "tinmorry/asa/asa/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tinmorry-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97e6ca22-c221-4432-9e48-2f97367d5a0b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

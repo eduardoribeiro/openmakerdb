@@ -1,0 +1,64 @@
+{
+  "brand_id": "siddament",
+  "external_ids": {
+    "ofd_path": "siddament/PLA/pla_cf",
+    "ofd_uuid": "1c1ea6cd-e825-4e96-9916-d036b2de8462"
+  },
+  "id": "siddament-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1c1ea6cd-e825-4e96-9916-d036b2de8462",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/PLA/pla_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "230ed827-f96f-4af3-a0be-05ffef395657"
+      },
+      "hex": "#0F0F0F",
+      "id": "siddament-pla-cf-carbon-fiber",
+      "name": "Carbon Fiber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "547af897-595e-46cb-a3aa-cffe967987e7"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.002",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

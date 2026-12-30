@@ -1,0 +1,64 @@
+{
+  "brand_id": "proteor-print",
+  "external_ids": {
+    "ofd_path": "proteor_print/PP/cpx_kyronmax",
+    "ofd_uuid": "20e74583-e1e8-4018-ab5c-6dc82be70ec8"
+  },
+  "id": "proteor-print-cpx-kyronmax-pp",
+  "material_class": "PP",
+  "name": "CPX-KyronMax",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "20e74583-e1e8-4018-ab5c-6dc82be70ec8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/proteor_print/PP/cpx_kyronmax"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 85
+    },
+    "density_g_cm3": 0.9,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.1,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 310,
+      "min": 295
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 810,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b7afd37e-e2a5-4e96-8161-e0063b307945"
+      },
+      "finish": "matte",
+      "hex": "#1A1A1A",
+      "id": "proteor-print-cpx-kyronmax-pp-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "688fa058-8a92-4248-a05f-84b9e79f6b83"
+          },
+          "net_weight_g": 4010,
+          "tare_weight_g": 810
+        }
+      ]
+    }
+  ]
+}

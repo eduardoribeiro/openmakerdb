@@ -1,0 +1,70 @@
+{
+  "brand_id": "fiberon",
+  "external_ids": {
+    "ofd_path": "fiberon/PA6/pa6_gf25",
+    "ofd_uuid": "fe0c31f3-f6db-4ea4-9387-ac7e2b704e09"
+  },
+  "id": "fiberon-pa6-gf25",
+  "material_class": "PA6",
+  "name": "PA6-GF25",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fe0c31f3-f6db-4ea4-9387-ac7e2b704e09",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberon/PA6/pa6_gf25"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 40
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 10,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 280
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fceb596c-0a74-4897-95c2-f3cb5ecd9bd4"
+      },
+      "hex": "#615D5C",
+      "id": "fiberon-pa6-gf25-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00e61156-62d5-4b42-b307-d2302acebc3f"
+          },
+          "gtin": {
+            "spool": "6938936714620"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c36c85dd-1305-46e9-a7f9-6b1c2417d7d9"
+          },
+          "gtin": {
+            "spool": "6938936716167"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

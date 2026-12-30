@@ -1,0 +1,126 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/TPU/mattflex_40d_matte_tpu",
+    "ofd_uuid": "c1e9399e-7d12-493c-a899-8b2b679d17a5"
+  },
+  "id": "fiberlogy-mattflex-40d-matte-tpu",
+  "material_class": "TPU",
+  "name": "Mattflex 40D Matte TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c1e9399e-7d12-493c-a899-8b2b679d17a5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/TPU/mattflex_40d_matte_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2e802a52-439b-4d39-8fda-f91e07d23e38"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "fiberlogy-mattflex-40d-matte-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0908336-5aac-403a-acf0-b18a579946af"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb1d9d89-cf86-4c30-be25-4a12cb4661df"
+      },
+      "finish": "matte",
+      "hex": "#39B9DB",
+      "id": "fiberlogy-mattflex-40d-matte-tpu-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c603819-1179-4d5e-816d-f912ee2abbef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98c5e281-f3e1-4bdf-8169-f3148262b7cb"
+      },
+      "finish": "matte",
+      "hex": "#959FA1",
+      "id": "fiberlogy-mattflex-40d-matte-tpu-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5470d02d-c0ed-47b1-b1ba-85e28de1c81c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c9f9933-b604-491c-bc3d-90dd11bd5ca7"
+      },
+      "finish": "matte",
+      "hex": "#F00C00",
+      "id": "fiberlogy-mattflex-40d-matte-tpu-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "723bbe9a-9b0d-4d56-90df-801ddc9a3375"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ec9747f-007e-4a16-ad87-9ad9a935179b"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "fiberlogy-mattflex-40d-matte-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "088de314-d48f-4a9d-aba9-abcf925c8bad"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

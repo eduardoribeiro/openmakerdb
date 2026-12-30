@@ -1,0 +1,328 @@
+{
+  "brand_id": "jayo",
+  "external_ids": {
+    "ofd_path": "jayo/PETG/petg",
+    "ofd_uuid": "593fe3d2-9099-4114-a410-967087f5bbb3",
+    "spoolmandb_id": "jayo/petg/petg"
+  },
+  "id": "jayo-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "593fe3d2-9099-4114-a410-967087f5bbb3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/jayo/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "jayo/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/jayo.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 85,
+      "min": 75
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 120,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 126,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0d3ca2a3-668c-41e0-9b47-f07fd57996b6",
+        "spoolmandb_id": "jayo/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "jayo-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15c0e380-b500-4c74-a382-0b9c7eb08b10"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b11dbba-7404-40e4-a901-6e95f5097bf6"
+      },
+      "hex": "#0000FF",
+      "id": "jayo-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b1bac55-d333-46d7-8175-470222e84634"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37b52e80-2064-491c-82af-25d67cbe7ce1"
+      },
+      "hex": "#CD001A",
+      "id": "jayo-petg-cherry-red",
+      "name": "Cherry Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14ed7045-e6f5-400d-89c3-0bd8209e9bb5"
+          },
+          "net_weight_g": 110,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8cd7c7a9-8e96-4336-b2dc-d53a9a6f128f"
+      },
+      "hex": "#1ADAFB",
+      "id": "jayo-petg-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef180d33-aafa-459e-889d-b38f41611519"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "jayo/petg/petg/gray"
+      },
+      "hex": "#656565",
+      "id": "jayo-petg-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1100,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9afe9566-14c1-42cb-83c3-4cf2edb03de1"
+      },
+      "hex": "#1FD44C",
+      "id": "jayo-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f653992d-fd9b-40c3-b134-c7170efe5be8"
+          },
+          "net_weight_g": 1100,
+          "sku": "03560313A",
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "937713d0-512b-4ee5-9145-37bfaa01b363"
+      },
+      "hex": "#F7EF4F",
+      "id": "jayo-petg-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4a6a0ed-6ba2-4e10-a62b-3150e674722b"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eea52a9a-aed5-4ae1-be87-6aec46ab7c91",
+        "spoolmandb_id": "jayo/petg/petg/mint-green"
+      },
+      "hex": "#22F4D3",
+      "id": "jayo-petg-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cc7c5b5-98ea-41c4-98ed-393062be9a1c"
+          },
+          "net_weight_g": 1100,
+          "sku": "03860319A",
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a2a18d3-4475-46b9-b69e-2cb2d1135825",
+        "spoolmandb_id": "jayo/petg/petg/orange"
+      },
+      "hex": "#FF8F41",
+      "id": "jayo-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "407c095e-a568-44b2-9072-b2ca533ee140"
+          },
+          "net_weight_g": 1100,
+          "sku": "03860212A",
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e355bdd3-82bc-496e-931b-2a3cda4b75de",
+        "spoolmandb_id": "jayo/petg/petg/red"
+      },
+      "hex": "#FF0000",
+      "id": "jayo-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e99455a6-1170-4e07-95c3-1cf294d3f58e"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3c7702cc-be74-42f6-b85a-38c2d1770b8c"
+      },
+      "hex": "#FFB7C5",
+      "id": "jayo-petg-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "425620cd-d688-4ebf-9887-772d45f419d0"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20095ae8-0d7e-4753-aea4-f296ff8fc21d"
+      },
+      "hex": "#A8B0BD",
+      "id": "jayo-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f539c35-be9a-4541-a8ad-d5b2aab599e6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1dbf817a-2120-4436-a847-48b5b2abcdc4"
+      },
+      "hex": "#87CEEB",
+      "id": "jayo-petg-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fb164e0-a789-42f4-95ef-ac8cba223254"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e890176e-c7d4-4bf4-b4e6-8468f67e8258",
+        "spoolmandb_id": "jayo/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "jayo-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81c896b9-6ceb-4aba-894e-0c8bff1019a7"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "82e97912-f97f-42e7-968b-251b9911fc12"
+      },
+      "hex": "#FED600",
+      "id": "jayo-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59000418-7bfe-4d40-8ee6-ce3964abbb3b"
+          },
+          "net_weight_g": 1100,
+          "sku": "03660313A",
+          "tare_weight_g": 126
+        }
+      ]
+    }
+  ]
+}

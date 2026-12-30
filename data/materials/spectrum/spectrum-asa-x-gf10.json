@@ -1,0 +1,100 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/ASA/asa_x_gf10",
+    "ofd_uuid": "acfa55e5-63c0-4062-8557-1e0cdc0df375"
+  },
+  "id": "spectrum-asa-x-gf10",
+  "material_class": "ASA",
+  "name": "ASA-X GF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "acfa55e5-63c0-4062-8557-1e0cdc0df375",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/ASA/asa_x_gf10"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "64d4fa00-c4c4-4e77-a79d-e0f04c4451c3"
+      },
+      "hex": "#EDEAE1",
+      "id": "spectrum-asa-x-gf10-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "113c8966-6930-43ac-b873-afc10017af71"
+          },
+          "gtin": {
+            "spool": "5905991400134"
+          },
+          "net_weight_g": 500,
+          "sku": "80953"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9488495-a2a8-47c9-aea3-3e17cdc1b89d"
+          },
+          "gtin": {
+            "spool": "5905991400172"
+          },
+          "net_weight_g": 1000,
+          "sku": "80949"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "56862fe1-40ed-48b2-981c-a75d8c5f8536"
+      },
+      "hex": "#191A1C",
+      "id": "spectrum-asa-x-gf10-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd830d08-97cf-4bae-87b3-378e60e166b4"
+          },
+          "gtin": {
+            "spool": "5905991400141"
+          },
+          "net_weight_g": 500,
+          "sku": "80952"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5306489-3049-42ee-85a3-322d05663a0c"
+          },
+          "gtin": {
+            "spool": "5905991400189"
+          },
+          "net_weight_g": 1000,
+          "sku": "80948"
+        }
+      ]
+    }
+  ]
+}

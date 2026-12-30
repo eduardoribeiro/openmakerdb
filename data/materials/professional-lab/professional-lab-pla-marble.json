@@ -1,0 +1,113 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/PLA/pla_marble",
+    "ofd_uuid": "2c9d0be6-2d81-4706-9c37-c3c67f4bb12e",
+    "spoolmandb_id": "professional-lab/marble/pla"
+  },
+  "id": "professional-lab-pla-marble",
+  "material_class": "PLA",
+  "name": "PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2c9d0be6-2d81-4706-9c37-c3c67f4bb12e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/PLA/pla_marble"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e717a307-b4a2-461f-979b-5b39d18a9ba1",
+        "spoolmandb_id": "professional-lab/marble/pla/brick-red"
+      },
+      "hex": "#B55239",
+      "id": "professional-lab-pla-marble-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "041742be-6d6e-47ce-822c-350949ebca7c"
+          },
+          "gtin": {
+            "spool": "5903707923168"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P182-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2912cd2-b7ca-4d75-a15b-1d2240ad04f4",
+        "spoolmandb_id": "professional-lab/marble/pla/concrete"
+      },
+      "hex": "#B0B0B0",
+      "id": "professional-lab-pla-marble-concrete",
+      "name": "Concrete",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e402a656-fa70-49b4-b10d-66470ac1bbd2"
+          },
+          "gtin": {
+            "spool": "5903707923151"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P181-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43683b34-7c55-4210-8ff4-0b4e3df882de"
+      },
+      "hex": "#D6D6D6",
+      "id": "professional-lab-pla-marble-marble",
+      "name": "Marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "205d3344-c979-4a31-960f-989883acf089"
+          },
+          "gtin": {
+            "spool": "5903707918973"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P73-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

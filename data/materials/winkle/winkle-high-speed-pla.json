@@ -1,0 +1,152 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/PLA/high_speed_pla",
+    "ofd_uuid": "ac4046f8-16c9-43ec-8567-821d2c5016b1",
+    "spoolmandb_id": "winkle/high-speed/pla"
+  },
+  "id": "winkle-high-speed-pla",
+  "material_class": "PLA",
+  "name": "High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ac4046f8-16c9-43ec-8567-821d2c5016b1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/PLA/high_speed_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "winkle/high-speed/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/winkle.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a7e21c04-b68b-41cf-8005-b76f60800ca0",
+        "spoolmandb_id": "winkle/high-speed/pla/ash-gray"
+      },
+      "hex": "#9F9F9F",
+      "id": "winkle-high-speed-pla-ash-gray",
+      "name": "Ash Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d61b7457-3260-4295-9090-7717f168bfac"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bfd92490-8c90-4b78-aaad-741907ad02b2",
+        "spoolmandb_id": "winkle/high-speed/pla/canary-yellow"
+      },
+      "hex": "#FADB24",
+      "id": "winkle-high-speed-pla-canary-yellow",
+      "name": "Canary Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79624a93-e11f-46b9-9f7a-350377b77d1a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae1b82b9-0244-431f-9e56-4677d6d5e81c",
+        "spoolmandb_id": "winkle/high-speed/pla/devil-red"
+      },
+      "hex": "#BB2E33",
+      "id": "winkle-high-speed-pla-devil-red",
+      "name": "Devil Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "892a67b8-4a6c-4ae4-a505-a414a4f96485"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14718f61-b074-4389-afbc-1df819ff2252",
+        "spoolmandb_id": "winkle/high-speed/pla/glacier-white"
+      },
+      "hex": "#F5F5F5",
+      "id": "winkle-high-speed-pla-glacier-white",
+      "name": "Glacier White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e32953e0-79dc-4cd8-97b0-fdaf78dba4cd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "68528065-b763-4486-b3bf-6297ef9b29e5",
+        "spoolmandb_id": "winkle/high-speed/pla/jet-black"
+      },
+      "hex": "#292824",
+      "id": "winkle-high-speed-pla-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfd12ace-443f-43d6-93ed-164019b12852"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae0b3aef-6302-4a14-a367-b44fecfe3f14",
+        "spoolmandb_id": "winkle/high-speed/pla/sky-blue"
+      },
+      "hex": "#0099E6",
+      "id": "winkle-high-speed-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96be969b-09ec-423c-a739-ed458891ec79"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

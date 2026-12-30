@@ -1,0 +1,73 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/PLA/pla_galaxy",
+    "ofd_uuid": "dae6c897-9a8f-49a3-a995-297a49dac0ee"
+  },
+  "id": "smartprint-pla-galaxy",
+  "material_class": "PLA",
+  "name": "PLA Galaxy",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dae6c897-9a8f-49a3-a995-297a49dac0ee",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/PLA/pla_galaxy"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1b1ee330-d310-4e35-a102-9b3f376799c3"
+      },
+      "hex": "#000000",
+      "id": "smartprint-pla-galaxy-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e76aa850-abd7-43bf-8810-e60be070da07"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7cc7b545-62fe-48e7-a18a-8c6b07687ccb"
+      },
+      "hex": "#0056D6",
+      "id": "smartprint-pla-galaxy-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a88e050-5708-4e38-95a4-fa5efc86f343"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

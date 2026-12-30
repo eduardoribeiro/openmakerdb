@@ -1,0 +1,70 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PETG/petg_v0",
+    "ofd_uuid": "9e8b96ef-5ee9-4f41-b665-cfbf1303f682"
+  },
+  "id": "prusament-petg-v0",
+  "material_class": "PETG",
+  "name": "PETG V0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9e8b96ef-5ee9-4f41-b665-cfbf1303f682",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PETG/petg_v0"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "83e4c5af-9885-49c8-a9b6-71e72106b6b9"
+      },
+      "hex": "#24292A",
+      "id": "prusament-petg-v0-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7672b1cb-8abb-47ed-a54a-788addc21b77"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "708d7175-bcb4-4983-a7b8-ae5e9b862cfd"
+      },
+      "hex": "#DFDFD3",
+      "id": "prusament-petg-v0-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2ac867c-701d-428f-9631-9cbc72be4a27"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

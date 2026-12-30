@@ -1,0 +1,57 @@
+{
+  "brand_id": "sovb-3d",
+  "external_ids": {
+    "ofd_path": "sovb_3d/ABS/glow_abs",
+    "ofd_uuid": "ef854c23-c8a0-4cdf-a24f-4af63e0fcdc5"
+  },
+  "id": "sovb-3d-glow-abs",
+  "material_class": "ABS",
+  "name": "Glow ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ef854c23-c8a0-4cdf-a24f-4af63e0fcdc5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sovb_3d/ABS/glow_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.03,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "857a12f9-71be-4cdb-933e-0a2ab7c62569"
+      },
+      "glow": true,
+      "id": "sovb-3d-glow-abs-fil-phosphorescent",
+      "multi_color_hexes": [
+        "#70FA00",
+        "#EFEADF"
+      ],
+      "name": "Fil Phosphorescent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7eeeb34e-7439-4141-aa53-ec359391e898"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

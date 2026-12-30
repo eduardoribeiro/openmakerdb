@@ -1,0 +1,60 @@
+{
+  "brand_id": "american-filament",
+  "external_ids": {
+    "ofd_path": "american_filament/PLA/tough_pro",
+    "ofd_uuid": "bb1db057-d103-4d8f-8e7f-598fbbe94439"
+  },
+  "id": "american-filament-tough-pro-pla",
+  "material_class": "PLA",
+  "name": "Tough Pro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bb1db057-d103-4d8f-8e7f-598fbbe94439",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/american_filament/PLA/tough_pro"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5fd3ee45-b6a2-4e52-8526-6a5c59bb8a02"
+      },
+      "hex": "#A9000F",
+      "id": "american-filament-tough-pro-pla-american-red-af",
+      "name": "American Red AF",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7d84e3b-d429-47f3-bcff-fa31c7002f7c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

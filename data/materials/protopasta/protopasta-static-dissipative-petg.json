@@ -1,0 +1,79 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PETG/static_dissipative_petg",
+    "ofd_uuid": "e84e6672-1290-4b7f-b737-cc0ccd6e249e",
+    "spoolmandb_id": "protopasta/static-dissipative/petg"
+  },
+  "id": "protopasta-static-dissipative-petg",
+  "material_class": "PETG",
+  "name": "Static Dissipative PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e84e6672-1290-4b7f-b737-cc0ccd6e249e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PETG/static_dissipative_petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/static-dissipative/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9b93cf50-0e55-4dfb-a713-e79fa44a9c2d",
+        "spoolmandb_id": "protopasta/static-dissipative/petg/black"
+      },
+      "hex": "#010204",
+      "id": "protopasta-static-dissipative-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "672e54c9-8db1-4fbc-b202-4dd6d5f851e4"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56a88895-ebb6-4521-b802-b756a83888af"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

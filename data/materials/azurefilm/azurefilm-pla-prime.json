@@ -1,0 +1,183 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/PLA/prime_pla",
+    "ofd_uuid": "aaf3693f-2f88-4fa7-afc8-fd970c560cd8",
+    "spoolmandb_id": "azurefilm/prime/pla"
+  },
+  "id": "azurefilm-pla-prime",
+  "material_class": "PLA",
+  "name": "PLA Prime",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aaf3693f-2f88-4fa7-afc8-fd970c560cd8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/PLA/prime_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/prime/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dc5c60f9-231d-42de-afc7-1fd0682932be",
+        "spoolmandb_id": "azurefilm/prime/pla/black"
+      },
+      "hex": "#303030",
+      "id": "azurefilm-pla-prime-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c4c663d-2e88-48b3-a012-4862b8cc41ec"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cc87039-8695-47af-9e93-378b2f624d3d",
+        "spoolmandb_id": "azurefilm/prime/pla/dark-blue"
+      },
+      "hex": "#284773",
+      "id": "azurefilm-pla-prime-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "070da2bb-e788-406f-829b-694f54ff65eb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49c01ca4-09ce-4ddb-af17-df3267047213",
+        "spoolmandb_id": "azurefilm/prime/pla/dark-grey"
+      },
+      "hex": "#787774",
+      "id": "azurefilm-pla-prime-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "456a9d06-b559-4362-90f5-5cde046434d1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50f2c446-c3cb-4c99-a250-c3b62882a88f",
+        "spoolmandb_id": "azurefilm/prime/pla/light-grey"
+      },
+      "hex": "#959CA2",
+      "id": "azurefilm-pla-prime-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e6a7cff-9c90-4129-965b-21d584fb475c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5141870d-327c-4100-a62d-55fa51954c4f",
+        "spoolmandb_id": "azurefilm/prime/pla/nature"
+      },
+      "hex": "#E8E7E2",
+      "id": "azurefilm-pla-prime-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89b5e710-4020-4d5c-acf8-92473fc2ca1a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6551cf63-2094-4334-a687-5436507a2c38",
+        "spoolmandb_id": "azurefilm/prime/pla/red"
+      },
+      "hex": "#D14137",
+      "id": "azurefilm-pla-prime-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2514e67e-f766-4262-8c15-55eb92cfa322"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0cf5163-10ee-4150-b47e-9a49c42c688c",
+        "spoolmandb_id": "azurefilm/prime/pla/white"
+      },
+      "hex": "#E4E4E4",
+      "id": "azurefilm-pla-prime-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5aad1b34-bf06-468c-9ada-3a364d66edfe"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    }
+  ]
+}

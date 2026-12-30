@@ -1,0 +1,245 @@
+{
+  "brand_id": "teqstone",
+  "external_ids": {
+    "ofd_path": "teqstone/PLA/pla",
+    "ofd_uuid": "90528459-de98-4a57-9d64-1fc15fea1ec3",
+    "spoolmandb_id": "teqstone/pla/pla"
+  },
+  "id": "teqstone-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "90528459-de98-4a57-9d64-1fc15fea1ec3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/teqstone/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "teqstone/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/teqstone.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "621fa557-4bb5-4871-9716-b93173c3a501",
+        "spoolmandb_id": "teqstone/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "teqstone-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "679eeefe-b515-419a-a011-262c5e645a15"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d9af456-2fd8-48b6-82fb-c5a8bba79a35",
+        "spoolmandb_id": "teqstone/pla/pla/blue"
+      },
+      "hex": "#0000CC",
+      "id": "teqstone-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53022b25-06d5-40e3-a0c9-bdc397479cb3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39e01d85-970b-4798-aca8-75724ece704d",
+        "spoolmandb_id": "teqstone/pla/pla/brown"
+      },
+      "hex": "#8B4513",
+      "id": "teqstone-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b30b392-99e3-4c32-b5e6-aac5e8cff980"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94e65f63-b739-46c1-bc8b-56c052691c41",
+        "spoolmandb_id": "teqstone/pla/pla/green"
+      },
+      "hex": "#00AA00",
+      "id": "teqstone-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae146f2a-f94e-418e-bd71-b8e0889a229b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ad4aff4-ae13-40d9-9df3-8a40a2abd97c",
+        "spoolmandb_id": "teqstone/pla/pla/grey"
+      },
+      "hex": "#808080",
+      "id": "teqstone-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b4d26a0-26cf-4589-8f2a-9a3a9e5f94ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ccfc18e3-07d7-41d9-ba93-dca6f07c2750",
+        "spoolmandb_id": "teqstone/pla/pla/orange"
+      },
+      "hex": "#FF6600",
+      "id": "teqstone-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "491b6e4e-1e6d-4981-9486-694ee010b396"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b76998b4-d2d5-4300-85c5-6a85c3712f8d",
+        "spoolmandb_id": "teqstone/pla/pla/pink"
+      },
+      "hex": "#FF69B4",
+      "id": "teqstone-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dccfd731-7303-4f9e-b41b-84f3254f7b7e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a6a2f08-756e-4e3c-b76c-d6d0a27d0ba3",
+        "spoolmandb_id": "teqstone/pla/pla/red"
+      },
+      "hex": "#CC0000",
+      "id": "teqstone-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "380d6ba7-7c1a-4d39-b9ae-8f4241d38b9e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa45f5cc-0158-4431-a54e-75be72f3e0af",
+        "spoolmandb_id": "teqstone/pla/pla/silver"
+      },
+      "hex": "#C0C0C0",
+      "id": "teqstone-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0fd2a1f9-9538-4734-9a15-d4f15bb07708"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42baec80-03bd-4acd-81e1-9366cc7f834c",
+        "spoolmandb_id": "teqstone/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "teqstone-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c515cc5b-58fc-4c0b-9228-65f81ea6cd81"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ef81483-9574-4da7-8dbf-b64f2600de61",
+        "spoolmandb_id": "teqstone/pla/pla/yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "teqstone-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ec05a89-bdde-45a7-9de4-7bfe0a8faa06"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

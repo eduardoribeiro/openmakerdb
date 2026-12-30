@@ -1,0 +1,70 @@
+{
+  "brand_id": "paramount-3d",
+  "external_ids": {
+    "ofd_path": "paramount_3d/PETG/cf_petg",
+    "ofd_uuid": "30ae7de1-1c86-4b33-b60a-863e432c4f41"
+  },
+  "id": "paramount-3d-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "30ae7de1-1c86-4b33-b60a-863e432c4f41",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/paramount_3d/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cee83b6d-c74f-4de2-88cd-d03bcf809f30"
+      },
+      "hex": "#262727",
+      "id": "paramount-3d-petg-cf-black",
+      "name": "(Black)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f70d5b2b-0fd4-49ba-a077-a58419bbb1c6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8648309-1b63-4601-9a7e-9b33a2fcf326"
+      },
+      "hex": "#5C5B59",
+      "id": "paramount-3d-petg-cf-steampunk",
+      "name": "(Steampunk)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a721b47-f532-451f-b2a8-7ff283d36fb3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

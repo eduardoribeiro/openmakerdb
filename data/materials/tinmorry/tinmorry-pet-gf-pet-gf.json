@@ -1,0 +1,51 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "spoolmandb_id": "tinmorry/pet-gf/pet-gf"
+  },
+  "id": "tinmorry-pet-gf-pet-gf",
+  "material_class": "PET-GF",
+  "name": "PET-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/pet-gf/pet-gf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "flags": [
+      "glass-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pet-gf/pet-gf/black"
+      },
+      "hex": "#3E413F",
+      "id": "tinmorry-pet-gf-pet-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

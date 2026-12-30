@@ -1,0 +1,291 @@
+{
+  "brand_id": "xzn",
+  "external_ids": {
+    "ofd_path": "xzn/PLA/pla",
+    "ofd_uuid": "dfe0d0fa-3dd8-46b2-aa58-38f24a17da7b",
+    "spoolmandb_id": "xzn/pla/pla"
+  },
+  "id": "xzn-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dfe0d0fa-3dd8-46b2-aa58-38f24a17da7b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/xzn/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "xzn/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/xzn.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "41cd3810-13aa-41b3-8b8a-e703c96a7c6d",
+        "spoolmandb_id": "xzn/pla/pla/apple-green"
+      },
+      "hex": "#C8FD77",
+      "id": "xzn-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22220a8d-bf92-465e-ad59-b2ce1edbc6c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a36f3e01-c006-4b81-bea7-cd1e89e8ad28",
+        "spoolmandb_id": "xzn/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "xzn-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8af33a8f-d935-474e-b224-af8f937628f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "568b3ec8-8347-4b36-b089-35a101fb2ce1",
+        "spoolmandb_id": "xzn/pla/pla/blue"
+      },
+      "hex": "#0000CC",
+      "id": "xzn-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0eb5ffed-62e8-40be-87cc-1c4fc16da1ae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "xzn/pla/pla/brick-red"
+      },
+      "hex": "#CB4154",
+      "id": "xzn-pla-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2cf02b12-71a4-4ecc-9afd-992ad028ccca",
+        "spoolmandb_id": "xzn/pla/pla/brown"
+      },
+      "hex": "#8B4513",
+      "id": "xzn-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7baa909-9980-4580-865a-2ad6c820c68c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96aa34ea-ff51-4fbc-8c32-3f5c328a2d74",
+        "spoolmandb_id": "xzn/pla/pla/green"
+      },
+      "hex": "#00AA00",
+      "id": "xzn-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a8c1d2e-31b9-469f-93ba-17ba1a8de127"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a37884e9-6ee9-4970-8d0d-d92d32ee779a",
+        "spoolmandb_id": "xzn/pla/pla/grey"
+      },
+      "hex": "#808080",
+      "id": "xzn-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c9edc20-553c-467c-b8b2-274046ec2943"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "xzn/pla/pla/matcha-green"
+      },
+      "hex": "#38571A",
+      "id": "xzn-pla-matcha-green",
+      "name": "Matcha Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51e931af-a288-4967-b40b-254ed06bc7cb",
+        "spoolmandb_id": "xzn/pla/pla/orange"
+      },
+      "hex": "#FF6600",
+      "id": "xzn-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c4f41b7-0055-41b6-9922-74b30ad2ba85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db9f4fe7-0259-4b7d-b61e-eb21924e2f8e",
+        "spoolmandb_id": "xzn/pla/pla/pink"
+      },
+      "hex": "#FF69B4",
+      "id": "xzn-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b8ddc6c-da16-4fb9-abff-5ddc942a13a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4ab65b60-37cc-4dc4-8ab3-20b59b813d57",
+        "spoolmandb_id": "xzn/pla/pla/purple"
+      },
+      "hex": "#800080",
+      "id": "xzn-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "944c4600-bce0-435f-b0bb-a480369e9770"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8a9b629-2517-4ea1-9847-2fe057d46a93",
+        "spoolmandb_id": "xzn/pla/pla/red"
+      },
+      "hex": "#CC0000",
+      "id": "xzn-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01edde25-d547-4d7e-998a-e451a512b90b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbe0e62f-48fc-4cbe-b000-2fe0f13f6eeb",
+        "spoolmandb_id": "xzn/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "xzn-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f49dfbc1-4d38-4578-9c5b-c8658b8ed25a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3cbc619-54a1-4c42-b81c-2fe5246827c5",
+        "spoolmandb_id": "xzn/pla/pla/yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "xzn-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56e1f6c2-c681-47a2-9b37-0fc75421bc09"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

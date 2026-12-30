@@ -1,0 +1,70 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PC/3dxmax",
+    "ofd_uuid": "b13f469e-c727-4d3f-be4c-0034dd3b6275"
+  },
+  "id": "3dxtech-pc-3dxmax",
+  "material_class": "PC",
+  "name": "PC 3DXMax",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b13f469e-c727-4d3f-be4c-0034dd3b6275",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PC/3dxmax"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 110
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 310,
+      "min": 280
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0658980d-8467-4236-8e19-9e7cb564a0c9"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pc-3dxmax-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0e707d9-1571-4bb2-b969-daea38da4fd1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f7539cc-11c4-4e21-8418-3a65f2d8a814"
+      },
+      "hex": "#FFFFFF",
+      "id": "3dxtech-pc-3dxmax-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "557b8351-adca-4e7c-8345-36888edc27a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

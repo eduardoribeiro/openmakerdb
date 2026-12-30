@@ -1,0 +1,796 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_translucent",
+    "ofd_uuid": "4c71d870-ae13-4fb8-9425-8d69a8e2cfb3",
+    "spoolmandb_id": "novtau/translucent/pla"
+  },
+  "id": "novtau-pla-translucent",
+  "material_class": "PLA",
+  "name": "PLA Translucent",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4c71d870-ae13-4fb8-9425-8d69a8e2cfb3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_translucent"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/translucent/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "70531cdc-b11f-4dcb-87c0-cf18afaec46b",
+        "spoolmandb_id": "novtau/translucent/pla/blue"
+      },
+      "hex": "#1188F2",
+      "id": "novtau-pla-translucent-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27d405d3-d713-4fab-a86b-929a475a1e99"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/translucent/pla/blue-white-orange"
+      },
+      "hex": "#D3CA9E",
+      "id": "novtau-pla-translucent-blue-white-orange",
+      "name": "Blue-White-Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "48effb70-a559-40ad-a762-fc80461e8d3f",
+        "spoolmandb_id": "novtau/translucent/pla/cherry-pink"
+      },
+      "hex": "#F68090",
+      "id": "novtau-pla-translucent-cherry-pink",
+      "name": "Cherry Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3118024-d56a-49fa-87f5-32860a154210"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "585b88d7-5e6b-4912-832f-6acaa49ccbe3",
+        "spoolmandb_id": "novtau/translucent/pla/clear"
+      },
+      "hex": "#C9C9CA",
+      "id": "novtau-pla-translucent-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c21b511f-cdcc-4853-bf98-4f000686fa9a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ae39da5-c4c0-4348-8d3b-4c0841786957",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-blue-green"
+      },
+      "hex": "#68D1CF",
+      "id": "novtau-pla-translucent-crystal-rainbow-blue-green",
+      "multi_color_hexes": [
+        "#5EC8DA",
+        "#6BDBCC"
+      ],
+      "name": "Crystal Rainbow (Blue-Green)",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42121aed-201e-458b-8c2f-3d8c46b9bb9f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8816238-e7e2-4f15-9150-4b6d16eb37d9",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-blue-phantom"
+      },
+      "hex": "#9DB1E2",
+      "id": "novtau-pla-translucent-crystal-rainbow-blue-phantom",
+      "multi_color_hexes": [
+        "#63B1E0",
+        "#B384D0",
+        "#8C98DF"
+      ],
+      "name": "Crystal Rainbow Blue Phantom",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3753d0cf-a725-420f-b61c-165eb05eb6a9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a4b84fe-f968-4aec-97e4-ce8625ec108c",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-blue-purple"
+      },
+      "hex": "#A5A7E9",
+      "id": "novtau-pla-translucent-crystal-rainbow-blue-purple",
+      "multi_color_hexes": [
+        "#93A3E6",
+        "#A188CB"
+      ],
+      "name": "Crystal Rainbow (Blue-Purple)",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74076aab-bae3-432e-b485-859825e3e49f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3c369882-42ca-4ae6-9e50-104084ee7ad2",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-blue-purple-yellow"
+      },
+      "hex": "#BDB7C3",
+      "id": "novtau-pla-translucent-crystal-rainbow-blue-purple-yellow",
+      "multi_color_hexes": [
+        "#59B0E7",
+        "#F0BE65",
+        "#C47CBB"
+      ],
+      "name": "Crystal Rainbow Blue-Purple-Yellow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0937ceb-725d-4b1e-ad86-99c54468c842"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86e410c3-3def-49d1-843a-89250761308c",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-green"
+      },
+      "hex": "#8ADDBD",
+      "id": "novtau-pla-translucent-crystal-rainbow-green",
+      "multi_color_hexes": [
+        "#6ED2B0",
+        "#A5E8C5"
+      ],
+      "name": "Crystal Rainbow Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcab23ea-ee42-4f27-a178-b480023438f1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94c311a9-5602-4706-b600-170acb082f86",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-orange"
+      },
+      "hex": "#FAA76A",
+      "id": "novtau-pla-translucent-crystal-rainbow-orange",
+      "multi_color_hexes": [
+        "#FA828E",
+        "#F59E45",
+        "#FCE058"
+      ],
+      "name": "Crystal Rainbow Orange",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "784b6143-e2bf-4967-9a0d-53ff02813a05"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6bfd795f-32c9-4ced-bb0a-3b8610e78f32",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-pink"
+      },
+      "hex": "#F6A9AE",
+      "id": "novtau-pla-translucent-crystal-rainbow-pink",
+      "multi_color_hexes": [
+        "#F47E96",
+        "#FAD2D8"
+      ],
+      "name": "Crystal Rainbow Pink",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c1941ae-5fff-474c-88e7-f8ca4b666758"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0e7d19b-2043-438b-9ba6-9304878637fb",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-pink-green-orange"
+      },
+      "hex": "#C3BF9B",
+      "id": "novtau-pla-translucent-crystal-rainbow-pink-green-orange",
+      "multi_color_hexes": [
+        "#3BCA9B",
+        "#EF9C2B",
+        "#F277A2"
+      ],
+      "name": "Crystal Rainbow Pink-Green-Orange",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f67b9b43-f0d3-4878-b4b4-f91a95823b48"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d443c4bf-c4e8-4147-9301-57678a8e200c",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-pink-yellow"
+      },
+      "hex": "#F3A688",
+      "id": "novtau-pla-translucent-crystal-rainbow-pink-yellow",
+      "multi_color_hexes": [
+        "#EC9087",
+        "#F0A875"
+      ],
+      "name": "Crystal Rainbow (Pink-Yellow)",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d72b6ac-994c-49a0-93ab-8901095c4e64"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23fbeb6d-f08a-4f06-a386-c545e3b9acd6",
+        "spoolmandb_id": "novtau/translucent/pla/crystal-rainbow-red-yellow-blue"
+      },
+      "hex": "#E0C8A0",
+      "id": "novtau-pla-translucent-crystal-rainbow-red-yellow-blue",
+      "multi_color_hexes": [
+        "#F3AE7E",
+        "#F5D991",
+        "#92CCDD"
+      ],
+      "name": "Crystal Rainbow (Red-Yellow-Blue)",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ffcbd738-8ee1-43c5-8102-2ed54cc87bdf"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0f1b3a7-87db-4566-b944-bc011827b71d",
+        "spoolmandb_id": "novtau/translucent/pla/ice-blue"
+      },
+      "hex": "#84CFDF",
+      "id": "novtau-pla-translucent-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9798345-24d8-440d-ba10-3bb79d5646b9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74f03ad6-e9a2-4091-995f-d2d5ac6617c9",
+        "spoolmandb_id": "novtau/translucent/pla/lavender"
+      },
+      "hex": "#BC9FCF",
+      "id": "novtau-pla-translucent-lavender",
+      "name": "Lavender",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "347d6b59-4d74-44c0-bc40-89ba7318f39b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0b9ccb72-7688-4dfa-9aff-358b783e0686",
+        "spoolmandb_id": "novtau/translucent/pla/light-jade"
+      },
+      "hex": "#7FD6AF",
+      "id": "novtau-pla-translucent-light-jade",
+      "name": "Light Jade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93f94aa2-1d66-4091-9045-eebd3756db87"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9469eef5-8c58-49cb-b54c-13ce11aef0a7",
+        "spoolmandb_id": "novtau/translucent/pla/mellow-yellow"
+      },
+      "hex": "#E7C33E",
+      "id": "novtau-pla-translucent-mellow-yellow",
+      "name": "Mellow Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1619e54-d0e1-474c-83ab-ba6dafce2526"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8dee861a-8e62-4bea-a71b-4e1911d9bc98",
+        "spoolmandb_id": "novtau/translucent/pla/orange"
+      },
+      "hex": "#C93D27",
+      "id": "novtau-pla-translucent-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1470466c-bdd0-4254-9e1a-7a8ec9f9f4d8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/translucent/pla/pink-white"
+      },
+      "hex": "#E4A3B8",
+      "id": "novtau-pla-translucent-pink-white",
+      "name": "Pink-White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1bf3aaf-e5ec-4c17-b3b9-08397ce425f9",
+        "spoolmandb_id": "novtau/translucent/pla/purple"
+      },
+      "hex": "#905ACF",
+      "id": "novtau-pla-translucent-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20f43a75-049d-4459-a62b-e4587887d8aa"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02b4c307-f853-4e23-9172-2597d8026105",
+        "spoolmandb_id": "novtau/translucent/pla/red"
+      },
+      "hex": "#AB1D21",
+      "id": "novtau-pla-translucent-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "522e2d19-f0e1-4c7a-ac4d-d8782ba4f9e8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bee90ec0-3e5a-4c98-84ae-3699decd20ba",
+        "spoolmandb_id": "novtau/translucent/pla/teal"
+      },
+      "hex": "#39C8BF",
+      "id": "novtau-pla-translucent-teal",
+      "name": "Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "645f4e47-b7f3-4f83-860a-e28c8999b3e1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a315ea78-a726-40a5-8ef5-eaa133b9ca53",
+        "spoolmandb_id": "novtau/translucent/pla/black"
+      },
+      "hex": "#343434",
+      "id": "novtau-pla-translucent-translucent-black",
+      "name": "Translucent Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c44d4080-52e4-483e-b137-57ae2cc9d4cd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c1a079f-d9ce-4641-84f1-053394389ee7"
+      },
+      "id": "novtau-pla-translucent-translucent-blue-white-orange",
+      "multi_color_hexes": [
+        "#D1DFCE",
+        "#EDB55D",
+        "#52C1D6"
+      ],
+      "name": "Translucent Blue-White-Orange",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "668e1ae9-fb4a-4f01-bd10-52928280dfe5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "682fcc8f-fa4c-453f-985a-220f45ae401e",
+        "spoolmandb_id": "novtau/translucent/pla/deep-blue"
+      },
+      "hex": "#1D439B",
+      "id": "novtau-pla-translucent-translucent-deep-blue",
+      "name": "Translucent Deep Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01eb7645-8cd2-4ad5-822b-48cc56c33ea8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8285f885-394c-427b-858c-2921d750c336",
+        "spoolmandb_id": "novtau/translucent/pla/green"
+      },
+      "hex": "#17BAB2",
+      "id": "novtau-pla-translucent-translucent-green",
+      "name": "Translucent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "984f5fa0-7156-40ef-b95f-9af25a3f431a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d575625-9469-4432-8121-7ded686e0849",
+        "spoolmandb_id": "novtau/translucent/pla/lime-green"
+      },
+      "hex": "#6CC23F",
+      "id": "novtau-pla-translucent-translucent-lime-green",
+      "name": "Translucent Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5dbaa808-a5b7-45ab-ad12-a7eb7d02ee78"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0019bab1-1feb-4f11-bfef-7fe8e3371cec",
+        "spoolmandb_id": "novtau/translucent/pla/mint"
+      },
+      "hex": "#8DD8C4",
+      "id": "novtau-pla-translucent-translucent-mint",
+      "name": "Translucent Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c8f8d6a-9143-4ae2-8156-44203c45d2d0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c3e36d8-6dc0-49a0-99f9-2f28850a87d0"
+      },
+      "id": "novtau-pla-translucent-translucent-pink-white",
+      "multi_color_hexes": [
+        "#E3D2D4",
+        "#E096AF"
+      ],
+      "name": "Translucent Pink-White",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad14e754-793e-462f-a531-8182c3b51267"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a537af45-69de-441c-a204-ec4ab5e0e444",
+        "spoolmandb_id": "novtau/translucent/pla/deep-purple"
+      },
+      "hex": "#6C2F88",
+      "id": "novtau-pla-translucent-translucent-purple",
+      "name": "Translucent Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c8693e1-1233-4a6f-a87a-54367285b70d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78b9498c-f39e-4c39-b1f3-1eb5ce3b6fc4",
+        "spoolmandb_id": "novtau/translucent/pla/smoke-gray"
+      },
+      "hex": "#9C9D9E",
+      "id": "novtau-pla-translucent-translucent-smoke-gray",
+      "name": "Translucent Smoke Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "047b5138-900d-45f8-af72-d8e41dfad85f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ffeb4f36-76dd-48e4-89f2-3779de40d609",
+        "spoolmandb_id": "novtau/translucent/pla/yellow-green"
+      },
+      "hex": "#B7DC37",
+      "id": "novtau-pla-translucent-translucent-yellow-green",
+      "name": "Translucent Yellow-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68c90de2-b891-4d83-a049-3c03a055df90"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

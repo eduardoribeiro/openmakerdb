@@ -1,0 +1,76 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/TPU/tpu_95a",
+    "ofd_uuid": "23371a5c-12ae-4570-a520-f7586b3c3c99"
+  },
+  "id": "prusament-tpu-95a",
+  "material_class": "TPU",
+  "name": "TPU 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "23371a5c-12ae-4570-a520-f7586b3c3c99",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/TPU/tpu_95a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 55
+    },
+    "chamber_temp_c": {
+      "max": 40
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.06,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "321b97c3-9425-4ec9-9a72-8745e4944d6a"
+      },
+      "hex": "#232323",
+      "id": "prusament-tpu-95a-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65474bf0-187e-4756-8efa-4a4d34ad4a07"
+          },
+          "gtin": {
+            "spool": "8594173676411"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ff8a55d6-579d-48bd-a4a0-184d7b504630"
+      },
+      "hex": "#E8DCC6",
+      "id": "prusament-tpu-95a-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4380b153-6a5c-4988-a243-3d9eac18eceb"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    }
+  ]
+}

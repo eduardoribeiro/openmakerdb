@@ -1,0 +1,76 @@
+{
+  "brand_id": "landu",
+  "external_ids": {
+    "ofd_path": "landu/PLA/pla_metal",
+    "ofd_uuid": "ebb9578c-7cb1-46b0-a3eb-d08561ee33b8",
+    "spoolmandb_id": "landu/metal/pla"
+  },
+  "id": "landu-pla-metal",
+  "material_class": "PLA",
+  "name": "PLA Metal",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ebb9578c-7cb1-46b0-a3eb-d08561ee33b8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/landu/PLA/pla_metal"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "landu/metal/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/landu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 45
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9e58a585-6306-423a-b95c-3fb1c443a358",
+        "spoolmandb_id": "landu/metal/pla/aurora-green"
+      },
+      "hex": "#3A8D88",
+      "id": "landu-pla-metal-aurora-green",
+      "name": "Aurora Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a945b230-87b5-4f87-9993-b5e9ed0959b9"
+          },
+          "gtin": {
+            "spool": "6979801400507"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLAMI175AG1",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/PLA/pla_refill",
+    "ofd_uuid": "d6853c4a-a2de-41db-8aa3-176db62b2439"
+  },
+  "id": "overture-pla-refill",
+  "material_class": "PLA",
+  "name": "PLA Refill",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d6853c4a-a2de-41db-8aa3-176db62b2439",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/PLA/pla_refill"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d5b0e9f2-3c30-4670-8031-b06fa3438f9d"
+      },
+      "hex": "#000000",
+      "id": "overture-pla-refill-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7122df5c-9912-4c38-b10a-8dac3c4813c3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

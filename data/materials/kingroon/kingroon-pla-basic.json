@@ -1,0 +1,512 @@
+{
+  "brand_id": "kingroon",
+  "external_ids": {
+    "ofd_path": "kingroon/PLA/basic",
+    "ofd_uuid": "c8020105-fa2b-4d0e-b5cd-8613b53036c8",
+    "spoolmandb_id": "kingroon/basic/pla"
+  },
+  "id": "kingroon-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c8020105-fa2b-4d0e-b5cd-8613b53036c8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kingroon/PLA/basic"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "kingroon/basic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/kingroon.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 142,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/apple-green"
+      },
+      "hex": "#B8C048",
+      "id": "kingroon-pla-basic-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c70cb0c-603b-4120-87f2-fc9f592dac1a",
+        "spoolmandb_id": "kingroon/basic/pla/black"
+      },
+      "hex": "#000000",
+      "id": "kingroon-pla-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb78a879-be63-4806-a12a-0177095f2bf3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f969ad0-62e1-4d23-a7b8-dd942d785c28",
+        "spoolmandb_id": "kingroon/basic/pla/blue"
+      },
+      "hex": "#0353BA",
+      "id": "kingroon-pla-basic-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "406c11f0-bf3b-4915-9485-f4a318e49bb0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8183cb2e-8644-4093-b6ea-354f28913b2f",
+        "spoolmandb_id": "kingroon/basic/pla/brown"
+      },
+      "hex": "#E5B7A0",
+      "id": "kingroon-pla-basic-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d7c302b-2dbc-4aa8-8a70-afee32dbb7f2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/cyan"
+      },
+      "hex": "#2A94CE",
+      "id": "kingroon-pla-basic-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7585d474-2587-4204-9aa2-f1b9c44dec9f",
+        "spoolmandb_id": "kingroon/basic/pla/gray"
+      },
+      "hex": "#9C9D9D",
+      "id": "kingroon-pla-basic-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c34db417-19ae-4b56-849f-8af24cb96d2e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b651370-c827-473e-8f17-b9b2e6069bbe",
+        "spoolmandb_id": "kingroon/basic/pla/green"
+      },
+      "hex": "#5AEB90",
+      "id": "kingroon-pla-basic-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d7fb825-317b-4c8a-ae48-6cdbcf377bde"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/light-apricot"
+      },
+      "hex": "#D2C8BA",
+      "id": "kingroon-pla-basic-light-apricot",
+      "name": "Light Apricot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/light-pink"
+      },
+      "hex": "#C19498",
+      "id": "kingroon-pla-basic-light-pink",
+      "name": "Light Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/lilac-purple"
+      },
+      "hex": "#625697",
+      "id": "kingroon-pla-basic-lilac-purple",
+      "name": "Lilac Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/meteor-silver"
+      },
+      "hex": "#696D71",
+      "id": "kingroon-pla-basic-meteor-silver",
+      "name": "Meteor Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/mint-green"
+      },
+      "hex": "#03AA92",
+      "id": "kingroon-pla-basic-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b309ef05-22b5-4160-a7f2-6b1709d6dc12",
+        "spoolmandb_id": "kingroon/basic/pla/orange"
+      },
+      "hex": "#FFB031",
+      "id": "kingroon-pla-basic-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e51d905e-3883-445e-a269-46248d0659f8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "686bdfb7-860d-4799-83da-7ad442fe8c56",
+        "spoolmandb_id": "kingroon/basic/pla/pink"
+      },
+      "hex": "#F09BB5",
+      "id": "kingroon-pla-basic-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25d8d85a-1459-441e-9b75-ca624a0b56d9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a84c825-5ce4-45b9-bb02-b9e588f3aa66",
+        "spoolmandb_id": "kingroon/basic/pla/purple"
+      },
+      "hex": "#BE2ED6",
+      "id": "kingroon-pla-basic-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08dcb897-86e2-4364-8e26-ea20d7db27d9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3219dc87-ad06-4ab5-92f0-e30f787812aa",
+        "spoolmandb_id": "kingroon/basic/pla/red"
+      },
+      "hex": "#C01616",
+      "id": "kingroon-pla-basic-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48c3d25f-bc45-45e1-834c-b4b75872697c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/retro-red"
+      },
+      "hex": "#623538",
+      "id": "kingroon-pla-basic-retro-red",
+      "name": "Retro Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/sakura-pink"
+      },
+      "hex": "#C75358",
+      "id": "kingroon-pla-basic-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/sea-blue"
+      },
+      "hex": "#148FD1",
+      "id": "kingroon-pla-basic-sea-blue",
+      "name": "Sea Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55e6b156-9c11-48dc-9140-7e63df28926d",
+        "spoolmandb_id": "kingroon/basic/pla/silver"
+      },
+      "hex": "#6F727E",
+      "id": "kingroon-pla-basic-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "300a1106-90ac-44bb-b3a3-b89db3bbd0c8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "73a3dc4f-fe03-4095-ac4e-ba6385878352",
+        "spoolmandb_id": "kingroon/basic/pla/skin"
+      },
+      "hex": "#F3CEA6",
+      "id": "kingroon-pla-basic-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9586b0d-81a2-4926-bc40-1f2916dc32ea"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77e977fb-d976-4554-a562-f72b155155ce",
+        "spoolmandb_id": "kingroon/basic/pla/transparent"
+      },
+      "hex": "#F5F5F5",
+      "id": "kingroon-pla-basic-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f33ee534-3953-41d3-97b7-c522f04ae11b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/turquoise-green"
+      },
+      "hex": "#01A096",
+      "id": "kingroon-pla-basic-turquoise-green",
+      "name": "Turquoise Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/vibrant-orange"
+      },
+      "hex": "#D9691D",
+      "id": "kingroon-pla-basic-vibrant-orange",
+      "name": "Vibrant Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79a79b1f-0286-4ef7-a86f-ce2f278b56c0",
+        "spoolmandb_id": "kingroon/basic/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "kingroon-pla-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4782c3e0-3c3b-4554-a262-157d0ef7f8f9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "kingroon/basic/pla/wood"
+      },
+      "hex": "#766950",
+      "id": "kingroon-pla-basic-wood",
+      "name": "Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e3ba0f9-5175-4c54-96a2-881a4b77c2f7",
+        "spoolmandb_id": "kingroon/basic/pla/yellow"
+      },
+      "hex": "#E2FF4D",
+      "id": "kingroon-pla-basic-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20e76eb6-2ef2-431f-b3a1-8af1b98490b9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 142
+        }
+      ]
+    }
+  ]
+}

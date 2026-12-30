@@ -1,0 +1,319 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/PETG/petg",
+    "ofd_uuid": "234ef789-1a26-4f1b-9fba-e85793577559",
+    "spoolmandb_id": "winkle/petg/petg"
+  },
+  "id": "winkle-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "234ef789-1a26-4f1b-9fba-e85793577559",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "winkle/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/winkle.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "eb344d23-3711-4cc9-a285-5a35df36d200",
+        "spoolmandb_id": "winkle/petg/petg/ash-grey"
+      },
+      "hex": "#9C9D9D",
+      "id": "winkle-petg-ash-grey",
+      "name": "Ash Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3da780b-a20b-40be-bcd6-f9645eb571ed"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "winkle/petg/petg/carbon-black"
+      },
+      "hex": "#545252",
+      "id": "winkle-petg-carbon-black",
+      "name": "Carbon Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7b852bd-70e8-4796-98aa-9d2fb6389d88",
+        "spoolmandb_id": "winkle/petg/petg/cristal-amber-orange"
+      },
+      "hex": "#F55928",
+      "id": "winkle-petg-cristal-amber-orange",
+      "name": "Cristal Amber Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a02a2056-242c-426d-9f97-b3b4920ed4aa"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac059db9-0dbb-4779-a03e-6b79d99a6ee7",
+        "spoolmandb_id": "winkle/petg/petg/cristal-aquamarine-blue"
+      },
+      "hex": "#32CABD",
+      "id": "winkle-petg-cristal-aquamarine-blue",
+      "name": "Cristal Aquamarine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c785798-4a66-4a3e-b975-74a41e048ab4"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09b79fc9-c281-41e8-ad71-f38f234be185",
+        "spoolmandb_id": "winkle/petg/petg/cristal-dark-mauve"
+      },
+      "hex": "#916676",
+      "id": "winkle-petg-cristal-dark-mauve",
+      "name": "Cristal Dark Mauve",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c08a080-37cd-4d0f-889f-b81c6a035eb2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f100585f-fd32-4722-89e5-d0c636133150",
+        "spoolmandb_id": "winkle/petg/petg/cristal-lime-green"
+      },
+      "hex": "#91DB01",
+      "id": "winkle-petg-cristal-lime-green",
+      "name": "Cristal Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58a27c18-bc52-438a-8162-e8e5fb16091d"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3457de4c-ce12-41d1-a4a9-fd6cb33b4272",
+        "spoolmandb_id": "winkle/petg/petg/devil-red"
+      },
+      "hex": "#CC2616",
+      "id": "winkle-petg-devil-red",
+      "name": "Devil Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4b83f46-2ccd-419a-8c0a-294a207211de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd342e54-d2d1-4e20-afb7-7113142b4ac0",
+        "spoolmandb_id": "winkle/petg/petg/glacier-white"
+      },
+      "hex": "#EFEFEF",
+      "id": "winkle-petg-glacier-white",
+      "name": "Glacier White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29615b9f-eed4-405c-b0bf-81d0ada1df0c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba438e46-cdd7-4acb-b99f-b606081dd538",
+        "spoolmandb_id": "winkle/petg/petg/jet-black"
+      },
+      "hex": "#3E413F",
+      "id": "winkle-petg-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a2b3d3b-ffad-48cd-872c-df9760d1b034"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1093d8c3-c0d6-4c3a-a9ec-abe22b5014de",
+        "spoolmandb_id": "winkle/petg/petg/lemon-yellow"
+      },
+      "hex": "#F6FB38",
+      "id": "winkle-petg-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b992a7a-fe78-4090-988d-e99e622bdf30"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c72ce2b5-bba8-4a08-a6aa-3dcf84721587",
+        "spoolmandb_id": "winkle/petg/petg/pine-green"
+      },
+      "hex": "#3D9441",
+      "id": "winkle-petg-pine-green",
+      "name": "Pine Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50d6033d-7248-4806-a756-e4604ca60d02"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "783bf2d7-2e47-4b0e-95d2-e0dcabc3f7bb",
+        "spoolmandb_id": "winkle/petg/petg/prototype-transparent"
+      },
+      "hex": "#F2ECE9",
+      "id": "winkle-petg-prototype-transparent",
+      "name": "Prototype Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f06bf3d-0c81-4137-849e-429805e4b02b"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "feabc5d3-f214-4735-b51e-f4fda5b0aa36",
+        "spoolmandb_id": "winkle/petg/petg/royal-blue"
+      },
+      "hex": "#2C3294",
+      "id": "winkle-petg-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d2f3af5-be58-4efc-99de-0fb547affe2a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b993c7ae-8a1c-4eaa-98cd-d1eedc42a1fb",
+        "spoolmandb_id": "winkle/petg/petg/silver"
+      },
+      "hex": "#AEB8C1",
+      "id": "winkle-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b86f82c-2577-435d-8452-712c65380730"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b01bf4ab-e921-49ae-8866-1fa6c003bfd0",
+        "spoolmandb_id": "winkle/petg/petg/transparent"
+      },
+      "hex": "#F2ECE9",
+      "id": "winkle-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ef93f4f-c79e-4a0d-a896-be324b7242b1"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

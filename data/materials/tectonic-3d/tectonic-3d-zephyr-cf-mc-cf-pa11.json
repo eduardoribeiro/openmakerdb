@@ -1,0 +1,53 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PA11/zephyr_cf_mc_cf_pa11",
+    "ofd_uuid": "0873300c-4a75-415c-9592-d8075847f110"
+  },
+  "id": "tectonic-3d-zephyr-cf-mc-cf-pa11",
+  "material_class": "PA11",
+  "name": "Zephyr CF MC CF PA11",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0873300c-4a75-415c-9592-d8075847f110",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PA11/zephyr_cf_mc_cf_pa11"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 0.85,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "08df9563-cef4-469c-a22f-7ea5920fad26"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-zephyr-cf-mc-cf-pa11-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13e3ae5d-a7e7-4e38-b742-8181fab1f99c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

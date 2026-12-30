@@ -1,0 +1,70 @@
+{
+  "brand_id": "recreus",
+  "external_ids": {
+    "ofd_path": "recreus/PP/pp_gf",
+    "ofd_uuid": "99dbd459-7569-4463-82e3-88a21d88a7d0"
+  },
+  "id": "recreus-pp-gf",
+  "material_class": "PP",
+  "name": "PP GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "99dbd459-7569-4463-82e3-88a21d88a7d0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/recreus/PP/pp_gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 0.9,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b940acfd-ee28-4795-a412-d2697773f5b3"
+      },
+      "hex": "#000000",
+      "id": "recreus-pp-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07235e08-54a9-402f-bbb4-2e5d929947a4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ec83712-77cf-420b-9d2f-c270485ae97d"
+      },
+      "hex": "#F5F5F5",
+      "id": "recreus-pp-gf-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "413feb8b-f57c-4b19-8b7a-71f924243030"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

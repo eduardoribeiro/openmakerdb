@@ -1,0 +1,81 @@
+{
+  "brand_id": "ziro-3d",
+  "external_ids": {
+    "ofd_path": "ziro_3d/PLA/pla",
+    "ofd_uuid": "6cdf456c-2078-4ddf-a8fb-25cc425e92ee"
+  },
+  "id": "ziro-3d-gradient-twinkling-pla",
+  "material_class": "PLA",
+  "name": "Gradient Twinkling PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6cdf456c-2078-4ddf-a8fb-25cc425e92ee",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ziro_3d/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c4c81417-f940-4ef6-bdcc-abcf67888d98"
+      },
+      "id": "ziro-3d-gradient-twinkling-pla-flower-sunflower",
+      "multi_color_hexes": [
+        "#D27A00",
+        "#AE6F2F"
+      ],
+      "name": "Flower-Sunflower",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0ea9279-5b09-42f9-bc80-9d045378908a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e36d37b8-bd8e-4169-b623-0d1aadeafdc7"
+      },
+      "hex": "#0000A0",
+      "id": "ziro-3d-gradient-twinkling-pla-galaxy",
+      "name": "Galaxy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6225ab2b-0f87-4d26-a3c6-a283a1b94be2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

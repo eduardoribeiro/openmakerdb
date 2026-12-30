@@ -1,0 +1,69 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PVDF/adamant_s1",
+    "ofd_uuid": "213e6de7-5ff0-42a8-aa91-bf3a736c6a46",
+    "spoolmandb_id": "add-north/adamant-s1/pvdf"
+  },
+  "id": "add-north-pvdf-adamant-s1",
+  "material_class": "PVDF",
+  "name": "PVDF Adamant S1",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "213e6de7-5ff0-42a8-aa91-bf3a736c6a46",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PVDF/adamant_s1"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/adamant-s1/pvdf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.8,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 40
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ac4d764d-4a7b-4b96-8745-0c02af7794ad",
+        "spoolmandb_id": "add-north/adamant-s1/pvdf/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-pvdf-adamant-s1-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e4171c8-7503-4ba3-8397-f18564a20a72"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        }
+      ]
+    }
+  ]
+}

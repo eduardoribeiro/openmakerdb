@@ -1,0 +1,127 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PETG/cf_petg",
+    "ofd_uuid": "8b5220cb-7a3e-48b4-b19f-263fa5b948fc"
+  },
+  "id": "protopasta-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8b5220cb-7a3e-48b4-b19f-263fa5b948fc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b58eeca3-70fc-48e3-b95a-b8adbc293a3f"
+      },
+      "hex": "#0F0F0F",
+      "id": "protopasta-petg-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e15cede-5086-4580-80f4-cb90850a904e"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b06d432-75da-42f5-9447-603ce9475ca4"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f4222a3-6e10-454a-a970-089e107e4878"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7be25e44-0b48-45c3-b967-586e41cd0f5d"
+      },
+      "hex": "#000000",
+      "id": "protopasta-petg-cf-carbon-fiber",
+      "name": "Carbon Fiber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af46a0c4-b768-427a-9de2-198596753f17"
+          },
+          "gtin": {
+            "spool": "640970864846"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fa3be87-2920-41aa-b515-322478079fa4"
+          },
+          "gtin": {
+            "spool": "640970864853"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed366e48-cb69-4c50-b01e-d82700ad1d55"
+          },
+          "gtin": {
+            "spool": "640970865058"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da36b734-f0e9-4342-8b91-ec26cc640e41"
+      },
+      "hex": "#000000",
+      "id": "protopasta-petg-cf-recycled-carbon-fiber",
+      "name": "Recycled Carbon Fiber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "916dc581-a1ac-4234-9a46-20e87f1bbccf"
+          },
+          "gtin": {
+            "spool": "640970862262"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

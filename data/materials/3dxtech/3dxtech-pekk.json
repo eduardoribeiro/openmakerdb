@@ -1,0 +1,87 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PEKK/pekk",
+    "ofd_uuid": "8da4025a-88fa-4290-98d3-1e41691b39ef"
+  },
+  "id": "3dxtech-pekk",
+  "material_class": "PEKK",
+  "name": "PEKK",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8da4025a-88fa-4290-98d3-1e41691b39ef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PEKK/pekk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 140,
+      "min": 120
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 375,
+      "min": 345
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6f76f3f2-9fa3-48d0-b96f-2fd6c0d4c2bf"
+      },
+      "hex": "#B38F6E",
+      "id": "3dxtech-pekk-ceramix-natural",
+      "name": "CeramiX Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b18ffec-3ce4-46db-89dc-c6656d57d9fd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94d20e6e-8e76-447f-b41c-2e592a20960d"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pekk-thermax-a-black",
+      "name": "THERMAX A Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9208063-cf20-445f-b40e-e10cb2c63c98"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "59039be1-4c68-4988-a716-6f319cf11d80"
+      },
+      "hex": "#EADAC2",
+      "id": "3dxtech-pekk-thermax-a-natural",
+      "name": "THERMAX A Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "108a4bea-f6bb-4fb2-bb71-3125e7461c80"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

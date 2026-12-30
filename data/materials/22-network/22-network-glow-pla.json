@@ -1,0 +1,72 @@
+{
+  "brand_id": "22-network",
+  "external_ids": {
+    "ofd_path": "22_network/PLA/glow_pla",
+    "ofd_uuid": "b286b220-6125-402a-add4-6b8c801fd7ba"
+  },
+  "id": "22-network-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b286b220-6125-402a-add4-6b8c801fd7ba",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/22_network/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 22
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d338c691-6ed5-4e9f-b1d2-1480a5d7f1fe"
+      },
+      "glow": true,
+      "hex": "#00BFFF",
+      "id": "22-network-glow-pla-luminous-blue",
+      "name": "Luminous Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec91001e-92c9-4553-a426-6c2752a361e7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df2bfd5f-1e02-4f9b-9d4a-692a64d51ae0"
+      },
+      "glow": true,
+      "hex": "#39FF14",
+      "id": "22-network-glow-pla-luminous-green",
+      "name": "Luminous Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40ee07bd-0da0-471a-8142-ad4243b517b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

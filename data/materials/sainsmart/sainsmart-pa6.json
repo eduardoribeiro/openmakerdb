@@ -1,0 +1,53 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/PA6/pa6",
+    "ofd_uuid": "fd791687-4b6a-4738-a584-5af2c3d788b5"
+  },
+  "id": "sainsmart-pa6",
+  "material_class": "PA6",
+  "name": "PA6",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fd791687-4b6a-4738-a584-5af2c3d788b5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/PA6/pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0040c407-7eaa-4751-ad90-6eae1a54297f"
+      },
+      "hex": "#FFFFFF",
+      "id": "sainsmart-pa6-nylon-white",
+      "name": "Nylon White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3db88e44-9c15-4d8d-9061-4d365e122e9b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

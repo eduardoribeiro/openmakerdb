@@ -1,0 +1,53 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/ASA/asa",
+    "ofd_uuid": "49da2579-912c-4c6e-852c-b86d62867f7d"
+  },
+  "id": "primacreator-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "49da2579-912c-4c6e-852c-b86d62867f7d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "053fa632-8277-434a-abe9-63c5577ca21c"
+      },
+      "hex": "#000000",
+      "id": "primacreator-asa-primaselect",
+      "name": "PrimaSelect",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40de4ea0-0a6d-4446-82b8-896dec7faa00"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "atomic-filament",
+  "external_ids": {
+    "ofd_path": "atomic_filament/ASA/cf_asa",
+    "ofd_uuid": "04457316-0b43-4ebe-b482-e07e77ff1e2b"
+  },
+  "id": "atomic-filament-asa-cf",
+  "material_class": "ASA",
+  "name": "ASA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "04457316-0b43-4ebe-b482-e07e77ff1e2b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/atomic_filament/ASA/cf_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 110
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "95fa2875-def7-47e0-82db-74de726e1c93"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-asa-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8724673a-2963-4235-81c4-3a6e44588aef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

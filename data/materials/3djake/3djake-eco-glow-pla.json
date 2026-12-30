@@ -1,0 +1,57 @@
+{
+  "brand_id": "3djake",
+  "external_ids": {
+    "ofd_path": "3djake/PLA/eco_glow_pla",
+    "ofd_uuid": "b7727f35-1ff8-4f77-b25e-6ddf5ddf4ff3"
+  },
+  "id": "3djake-eco-glow-pla",
+  "material_class": "PLA",
+  "name": "eco Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b7727f35-1ff8-4f77-b25e-6ddf5ddf4ff3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3djake/PLA/eco_glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f1a717ce-0708-43f3-8c55-ddcf500406f6"
+      },
+      "glow": true,
+      "id": "3djake-eco-glow-pla-glow",
+      "multi_color_hexes": [
+        "#B3FF94",
+        "#EFEADF"
+      ],
+      "name": "Glow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d78f415d-04a5-4b34-b182-85547c8369ce"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

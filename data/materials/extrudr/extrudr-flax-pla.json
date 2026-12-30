@@ -1,0 +1,96 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/PLA/flax_pla",
+    "ofd_uuid": "cc1f1040-d70a-4012-bf7b-2fae09775d68"
+  },
+  "id": "extrudr-flax-pla",
+  "material_class": "PLA",
+  "name": "Flax PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cc1f1040-d70a-4012-bf7b-2fae09775d68",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/PLA/flax_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.45,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 180
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b483f6a0-bb9b-47fe-a3f1-62f2b4e32335"
+      },
+      "hex": "#EADAC2",
+      "id": "extrudr-flax-pla-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a633d1d8-5ad4-400f-9679-a243fb37e3d8"
+          },
+          "gtin": {
+            "spool": "9010241383030"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3a642a58-1022-4e18-a67f-2151dfb4efde"
+          },
+          "gtin": {
+            "spool": "9010241393039"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfc2477c-35d3-4086-a2cd-5ed01ca8dce1"
+          },
+          "gtin": {
+            "spool": "9010241384037"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ade55f53-8771-47b4-9433-50c33906ca99"
+          },
+          "gtin": {
+            "spool": "9010241394036"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "085a2edf-1c3c-4ba3-955c-6aa5a8b60b3b"
+          },
+          "gtin": {
+            "spool": "9010241385034"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "brand_id": "siddament",
+  "external_ids": {
+    "ofd_path": "siddament/ASA/asa_cf_n3d",
+    "ofd_uuid": "52761e30-5d4d-4023-b9d5-a7eb743b55b8"
+  },
+  "id": "siddament-asa-cf-n3d",
+  "material_class": "ASA",
+  "name": "ASA CF N3D",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "52761e30-5d4d-4023-b9d5-a7eb743b55b8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/ASA/asa_cf_n3d"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 240,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "951ef6ff-4b64-42bb-a888-4542851ccaaa"
+      },
+      "hex": "#0A0A0A",
+      "id": "siddament-asa-cf-n3d-carbon-fiber",
+      "name": "Carbon Fiber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f91e25cc-ce24-48e3-8fb0-8e640e2e9a88"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.057",
+          "tare_weight_g": 240
+        }
+      ]
+    }
+  ]
+}

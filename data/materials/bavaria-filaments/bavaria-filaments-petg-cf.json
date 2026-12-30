@@ -1,0 +1,53 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PETG/petg_cf",
+    "ofd_uuid": "8777cf77-fab4-4ac7-982b-88359e07fd7f"
+  },
+  "id": "bavaria-filaments-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8777cf77-fab4-4ac7-982b-88359e07fd7f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PETG/petg_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.34,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "84f99a48-3271-444f-a29b-b79d2022e234"
+      },
+      "hex": "#000000",
+      "id": "bavaria-filaments-petg-cf-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8136bea2-b3f3-4fbd-9b1d-ee3af4002bc0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

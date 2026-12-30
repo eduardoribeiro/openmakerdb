@@ -1,0 +1,103 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/PLA/pla_wood",
+    "ofd_uuid": "1d21d616-fef2-4501-a911-c271464a48c7"
+  },
+  "id": "smartprint-pla-wood",
+  "material_class": "PLA",
+  "name": "PLA Wood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1d21d616-fef2-4501-a911-c271464a48c7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/PLA/pla_wood"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "df6296f9-898f-4162-a399-3357c6557e82"
+      },
+      "hex": "#745036",
+      "id": "smartprint-pla-wood-black-walnut",
+      "name": "Black Walnut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3ccb078-0737-4f4d-a601-c886134d4874"
+          },
+          "gtin": {
+            "spool": "5903707918690"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P45-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b61b9d0-ffed-4b5e-bad4-f6729e61c8da"
+      },
+      "hex": "#EAD2A0",
+      "id": "smartprint-pla-wood-maple",
+      "name": "Maple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a34d04b-b080-464f-9127-0e5e3bf64e43"
+          },
+          "gtin": {
+            "spool": "5903707922932"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P159-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f91eb72-f5bb-4125-94ec-faf0b826fe7f"
+      },
+      "hex": "#B1874F",
+      "id": "smartprint-pla-wood-wood",
+      "name": "Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60eda427-bd0a-4800-9750-c490a7c05681"
+          },
+          "gtin": {
+            "spool": "5903707918683"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P44-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

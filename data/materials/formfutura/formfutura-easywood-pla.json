@@ -1,0 +1,606 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PLA/easywood_pla",
+    "ofd_uuid": "27cc6749-3d8c-4a3a-b39f-53f252999e60"
+  },
+  "id": "formfutura-easywood-pla",
+  "material_class": "PLA",
+  "name": "EasyWood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "27cc6749-3d8c-4a3a-b39f-53f252999e60",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PLA/easywood_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "aa9bba00-7aac-4f54-aa20-adf404ad422d"
+      },
+      "hex": "#C9C6A7",
+      "id": "formfutura-easywood-pla-birch",
+      "name": "Birch",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "856cec7b-eb95-4362-9783-06205a7f577e"
+          },
+          "gtin": {
+            "spool": "8718924475805"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-175BRCH-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9ff91cde-c491-4414-916f-4358ac64308a"
+          },
+          "gtin": {
+            "spool": "8718924475812"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-285BRCH-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f29f49f-5638-4e14-884b-be77a075dcfa"
+          },
+          "gtin": {
+            "spool": "8718924478134"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-175BRCH-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3e06ae29-d794-480f-8431-3875a8911f66"
+          },
+          "gtin": {
+            "spool": "8718924478141"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-285BRCH-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "430f63c0-7dad-4c49-abea-74cf7b7fbeb9"
+          },
+          "gtin": {
+            "spool": "8719956552045"
+          },
+          "net_weight_g": 4500,
+          "sku": "EWOD-175BRCH-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25aa081a-4620-4bd2-95c0-cbde5e892bd5"
+          },
+          "gtin": {
+            "spool": "8719956553837"
+          },
+          "net_weight_g": 8000,
+          "sku": "EWOD-175BRCH-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7634080e-62bd-48ed-8caf-1e9c77ad216d"
+      },
+      "hex": "#C37C4F",
+      "id": "formfutura-easywood-pla-cedar",
+      "name": "Cedar",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06e23a48-5c00-4374-a772-525d78298748"
+          },
+          "gtin": {
+            "spool": "8718924475867"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-175CEDR-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e9618e2a-32dc-4616-89f0-9e343490c745"
+          },
+          "gtin": {
+            "spool": "8718924475874"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-285CEDR-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdd1fb5f-9bf2-407b-be5a-bba8d5f24df7"
+          },
+          "gtin": {
+            "spool": "8718924478158"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-175CEDR-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44534aca-ee26-4838-98e4-afbb0ee0f508"
+          },
+          "gtin": {
+            "spool": "8720574291698"
+          },
+          "net_weight_g": 4500,
+          "sku": "EWOD-175CEDR-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "786fde51-e35f-4f1b-89c3-97f02ec9ea4d"
+          },
+          "net_weight_g": 8000,
+          "sku": "EWOD-175CEDR-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "47e8edd0-730e-4f26-8358-47c862a8cd44"
+      },
+      "hex": "#503529",
+      "id": "formfutura-easywood-pla-coconut",
+      "name": "Coconut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e864287-5a73-47e9-91ce-2d09184ebac8"
+          },
+          "gtin": {
+            "spool": "8720574298161"
+          },
+          "net_weight_g": 250,
+          "sku": "EWOD-175COCO-00250"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5b4767ff-640a-4575-bb05-23d8131fc1c9"
+          },
+          "gtin": {
+            "spool": "8720574298154"
+          },
+          "net_weight_g": 250,
+          "sku": "EWOD-285COCO-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "234c6774-55cf-41f8-99f6-879a812fa6ef"
+          },
+          "gtin": {
+            "spool": "8718924471647"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-175COCO-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "78883c55-1117-4873-8a14-e97f3bb26836"
+          },
+          "gtin": {
+            "spool": "8718924471654"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-285COCO-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6a1a0a9-6dea-429e-a6bb-047e85871825"
+          },
+          "gtin": {
+            "spool": "8718924477946"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-175COCO-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "45149e72-684d-4b83-a94c-8cdefd8e345d"
+          },
+          "gtin": {
+            "spool": "8718924477953"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-285COCO-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "559d542f-4da2-4341-aadb-6166214db50f"
+          },
+          "gtin": {
+            "spool": "8720629062174"
+          },
+          "net_weight_g": 4500,
+          "sku": "EWOD-175COCO-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12a14fd3-4b23-4912-974c-f8fcc6593108"
+          },
+          "gtin": {
+            "spool": "8720629062181"
+          },
+          "net_weight_g": 8000,
+          "sku": "EWOD-175COCO-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e7eae24-0871-442d-acfc-36ef0aca6692"
+      },
+      "hex": "#50483D",
+      "id": "formfutura-easywood-pla-ebony",
+      "name": "Ebony",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1047bf78-97c2-41be-bab1-b38b61bd6465"
+          },
+          "gtin": {
+            "spool": "8718924472798"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-175EBNY-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2fe17706-939e-428d-843c-2f965ca19d45"
+          },
+          "gtin": {
+            "spool": "8718924472804"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-285EBNY-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ef3f9ad-1875-4216-854c-f604fe9c1e5a"
+          },
+          "gtin": {
+            "spool": "8718924478172"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-175EBNY-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "97b97416-bf1e-4b27-97a3-326c0a0a1cfc"
+          },
+          "gtin": {
+            "spool": "8718924478189"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-285EBNY-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0fa74bc4-ca3e-4cfc-b0dc-e106ad6991d1"
+          },
+          "net_weight_g": 4500,
+          "sku": "EWOD-175EBNY-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e55ca3de-208e-48a8-a85b-e6a8ba4ee292"
+          },
+          "gtin": {
+            "spool": "8720629062266"
+          },
+          "net_weight_g": 8000,
+          "sku": "EWOD-175EBNY-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c826ed52-f476-4248-bf1f-001d6826a2ab"
+      },
+      "hex": "#8C7547",
+      "id": "formfutura-easywood-pla-olive",
+      "name": "Olive",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ff5eb007-bdf9-481c-abec-665484695f4a"
+          },
+          "gtin": {
+            "spool": "8720574298086"
+          },
+          "net_weight_g": 250,
+          "sku": "EWOD-285OLVE-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08c32073-f6ec-4d2d-babf-d0a7f32caa7d"
+          },
+          "gtin": {
+            "spool": "8718924473078"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-175OLVE-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e337e2f6-262b-4a9d-b84f-f09ddfd9deaf"
+          },
+          "gtin": {
+            "spool": "8718924473085"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-285OLVE-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f790c80-125a-4abb-bd3f-3a78aaaed7a1"
+          },
+          "gtin": {
+            "spool": "8718924478196"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-175OLVE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5ecc31b2-d9f3-4ab4-ac56-a708f94e5ee0"
+          },
+          "gtin": {
+            "spool": "8718924478202"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-285OLVE-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "890cfd2c-ece8-4831-9104-7a6402c60b1d"
+      },
+      "hex": "#C6AD74",
+      "id": "formfutura-easywood-pla-pine",
+      "name": "Pine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89ec761c-0427-445f-a86f-270328d4f700"
+          },
+          "gtin": {
+            "spool": "8718924475829"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-175PINE-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40b1c971-f1cf-4745-9994-2364d7a7fc69"
+          },
+          "gtin": {
+            "spool": "8718924477922"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-175PINE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dad4aa77-5a00-4079-a6a3-ff6671b1104a"
+          },
+          "gtin": {
+            "spool": "8718924477939"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-285PINE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f5ad95d-7296-4b85-8751-67f2f7d6b1dc"
+          },
+          "gtin": {
+            "spool": "8720629063300"
+          },
+          "net_weight_g": 4500,
+          "sku": "EWOD-175PINE-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5a797de-9169-43e7-9c23-d6a862dd5486"
+          },
+          "gtin": {
+            "spool": "8720629063317"
+          },
+          "net_weight_g": 8000,
+          "sku": "EWOD-175PINE-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bef9e079-37df-43c8-9c4f-69dc49dc98f2"
+      },
+      "hex": "#AB9925",
+      "id": "formfutura-easywood-pla-willow",
+      "name": "Willow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b8a85b0-2443-4554-a721-ca6d2821156c"
+          },
+          "gtin": {
+            "spool": "8720574298093"
+          },
+          "net_weight_g": 250,
+          "sku": "EWOD-175WLLW-00250"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1f5f111b-3cfa-45ab-8484-dedb79d6f511"
+          },
+          "gtin": {
+            "spool": "8720574298109"
+          },
+          "net_weight_g": 250,
+          "sku": "EWOD-285WLLW-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fbb25ba-ec66-40c6-949e-69cb830abf68"
+          },
+          "gtin": {
+            "spool": "8718924475843"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-175WLLW-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ca903230-c06c-4ace-afe3-9f454a0c6d6c"
+          },
+          "gtin": {
+            "spool": "8718924475850"
+          },
+          "net_weight_g": 500,
+          "sku": "EWOD-285WLLW-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "05148c71-4cf0-4620-b3c4-e31b391e0be7"
+          },
+          "gtin": {
+            "spool": "8718924478219"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-175WLLW-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "118c2cc1-7407-4be5-a115-88b6cac0a5f7"
+          },
+          "gtin": {
+            "spool": "8718924478226"
+          },
+          "net_weight_g": 2300,
+          "sku": "EWOD-285WLLW-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/multicolor_pla",
+    "ofd_uuid": "d1a82f37-9ef8-4274-8d58-deee11543b00",
+    "spoolmandb_id": "protopasta/multicolor/pla"
+  },
+  "id": "protopasta-multicolor-pla",
+  "material_class": "PLA",
+  "name": "Multicolor PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d1a82f37-9ef8-4274-8d58-deee11543b00",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/multicolor_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/multicolor/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/amethyst-aria"
+      },
+      "id": "protopasta-multicolor-pla-amethyst-aria",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#D2629C",
+        "#EE2679"
+      ],
+      "name": "Amethyst Aria",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/candy-rainbow"
+      },
+      "id": "protopasta-multicolor-pla-candy-rainbow",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#C0D0D2",
+        "#C28EBF",
+        "#A5DFF7"
+      ],
+      "name": "Candy Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/citrus-sunrise-orange"
+      },
+      "id": "protopasta-multicolor-pla-citrus-sunrise-orange",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#FBA122",
+        "#F15A25"
+      ],
+      "name": "Citrus Sunrise Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/erratic-indigo"
+      },
+      "id": "protopasta-multicolor-pla-erratic-indigo",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#6473B1",
+        "#585E95"
+      ],
+      "name": "Erratic Indigo",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/fading-rainbow"
+      },
+      "id": "protopasta-multicolor-pla-fading-rainbow",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#D8D3DA",
+        "#B6E2EB"
+      ],
+      "name": "Fading Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/forest-fantasy-green"
+      },
+      "id": "protopasta-multicolor-pla-forest-fantasy-green",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#49AF6C",
+        "#148C8B"
+      ],
+      "name": "Forest Fantasy Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/kermie-green"
+      },
+      "id": "protopasta-multicolor-pla-kermie-green",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#96CB50",
+        "#74C26E"
+      ],
+      "name": "Kermie Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/mango-medley"
+      },
+      "id": "protopasta-multicolor-pla-mango-medley",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#FF582C",
+        "#EF3942"
+      ],
+      "name": "Mango Medley",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/marine-dream-blue"
+      },
+      "id": "protopasta-multicolor-pla-marine-dream-blue",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#00AFC0",
+        "#0A8CC0"
+      ],
+      "name": "Marine Dream Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/midnight"
+      },
+      "id": "protopasta-multicolor-pla-midnight",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#005470",
+        "#005B7C"
+      ],
+      "name": "Midnight",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/nebula"
+      },
+      "id": "protopasta-multicolor-pla-nebula",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#8C78BB",
+        "#DF88B9"
+      ],
+      "name": "Nebula",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/nebula-cotton-candy-pastel"
+      },
+      "id": "protopasta-multicolor-pla-nebula-cotton-candy-pastel",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#B8AADB",
+        "#CB7DB4"
+      ],
+      "name": "Nebula Cotton Candy Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/nebula-gold-dust"
+      },
+      "id": "protopasta-multicolor-pla-nebula-gold-dust",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#94808E",
+        "#95819D"
+      ],
+      "name": "Nebula Gold Dust",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/nebula-night-glow-fluorescent"
+      },
+      "id": "protopasta-multicolor-pla-nebula-night-glow-fluorescent",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#5F4D75",
+        "#726981"
+      ],
+      "name": "Nebula Night Glow Fluorescent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/nebula-rainbow"
+      },
+      "id": "protopasta-multicolor-pla-nebula-rainbow",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#505178",
+        "#4D5C7D"
+      ],
+      "name": "Nebula Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/nebula-silver-silk"
+      },
+      "id": "protopasta-multicolor-pla-nebula-silver-silk",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#9D81A2",
+        "#6978A1"
+      ],
+      "name": "Nebula Silver Silk",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/nebula-stardust"
+      },
+      "id": "protopasta-multicolor-pla-nebula-stardust",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#525BA0",
+        "#8260A1"
+      ],
+      "name": "Nebula Stardust",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/partly-cloudy-blue"
+      },
+      "id": "protopasta-multicolor-pla-partly-cloudy-blue",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#02A0E6",
+        "#4D7DBF"
+      ],
+      "name": "Partly Cloudy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/partly-sunny-yellow"
+      },
+      "id": "protopasta-multicolor-pla-partly-sunny-yellow",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#FEE25A",
+        "#FCE487"
+      ],
+      "name": "Partly Sunny Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2f670f9-5c8c-4d94-9b55-96ba4f0bb0c3",
+        "spoolmandb_id": "protopasta/multicolor/pla/scarlet-symphony"
+      },
+      "hex": "#FD5570",
+      "id": "protopasta-multicolor-pla-scarlet-symphony",
+      "name": "Scarlet Symphony",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "561bca77-84f1-4900-8986-b7af1521164b"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c55d0ce-9f64-41c6-87ff-60cf17f4941b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8e5d8e2-b5aa-4bde-afa7-2f9be193652f",
+        "spoolmandb_id": "protopasta/multicolor/pla/seafoam-green"
+      },
+      "hex": "#02C8A2",
+      "id": "protopasta-multicolor-pla-seafoam-green",
+      "name": "Seafoam Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "731de1cf-3788-4a07-bd85-1c57c26ffeb6"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b5b91da-eb7d-447c-b8e0-a227f5a695b0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/stratocumulus"
+      },
+      "id": "protopasta-multicolor-pla-stratocumulus",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#84CED5",
+        "#A6D8D6"
+      ],
+      "name": "Stratocumulus",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/multicolor/pla/tidal-turquoise"
+      },
+      "id": "protopasta-multicolor-pla-tidal-turquoise",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#02B5CC",
+        "#33BFC1"
+      ],
+      "name": "Tidal Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "brand_id": "fillamentum",
+  "external_ids": {
+    "ofd_path": "fillamentum/CPE/cpe_hg100",
+    "ofd_uuid": "d996e6ce-e1c2-4f77-afe6-5b719c7e7dcb"
+  },
+  "id": "fillamentum-cpe-hg100",
+  "material_class": "CPE",
+  "name": "CPE HG100",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d996e6ce-e1c2-4f77-afe6-5b719c7e7dcb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fillamentum/CPE/cpe_hg100"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 85,
+      "min": 70
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "759bdcb7-8194-4a67-aec1-dceea5e9b025"
+      },
+      "hex": "#2A2D2F",
+      "id": "fillamentum-cpe-hg100-black-soul",
+      "name": "Black Soul",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b46b39b-e148-4e4d-b3d3-f8e4d4740cc7"
+          },
+          "gtin": {
+            "spool": "8595632830016"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5f4ad675-19a8-46e8-b20e-82b4faa1f973"
+          },
+          "gtin": {
+            "spool": "8595632831013"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ecac348-01d0-45d2-b70a-1fb1334ebe1e"
+      },
+      "hex": "#EBE9E8",
+      "id": "fillamentum-cpe-hg100-ghost-white",
+      "name": "Ghost White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cbfb1698-9fe8-4691-8b24-5f5125dd668b"
+          },
+          "gtin": {
+            "spool": "8595632830221"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "66f6c4a5-fa74-40e3-ac2c-e3310fd627b0"
+          },
+          "gtin": {
+            "spool": "8595632831228"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af84aa8d-fa93-4c63-b44a-4c0e2c28c682"
+      },
+      "hex": "#B72628",
+      "id": "fillamentum-cpe-hg100-red-hood-transparent",
+      "name": "Red Hood Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ca22448-5a7e-4f8c-9c80-385b0f81eede"
+          },
+          "gtin": {
+            "spool": "8595632830023"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0a792ee5-5763-457c-baf7-44ed41697a7f"
+          },
+          "gtin": {
+            "spool": "8595632831020"
+          },
+          "net_weight_g": 750
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

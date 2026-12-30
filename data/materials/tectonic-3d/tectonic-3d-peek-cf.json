@@ -1,0 +1,53 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PEEK/cf_peek",
+    "ofd_uuid": "cfe29d5e-1b73-404f-b71d-9e0e4388e956"
+  },
+  "id": "tectonic-3d-peek-cf",
+  "material_class": "PEEK",
+  "name": "PEEK CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cfe29d5e-1b73-404f-b71d-9e0e4388e956",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PEEK/cf_peek"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 420,
+      "min": 360
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "648762cf-2e4c-41d7-b3ca-49e4b3cb74e6"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-peek-cf-kratir-r-cf-black",
+      "name": "KRATIR r CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22059aaf-6254-4b83-9a48-eb68e6e1a0cb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PET/cf",
+    "ofd_uuid": "30b443bf-bbc0-4565-b28d-aabf0e79b15f"
+  },
+  "id": "qidi-tech-pet-cf",
+  "material_class": "PET",
+  "name": "PET-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "30b443bf-bbc0-4565-b28d-aabf0e79b15f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PET/cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.34,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 270
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7ded1682-b72e-45c0-af90-177e761a88ef"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-pet-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4e14f85-7639-44e4-a2d4-e7495dc26ae6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

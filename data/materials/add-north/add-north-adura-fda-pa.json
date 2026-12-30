@@ -1,0 +1,49 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "spoolmandb_id": "add-north/adura-fda/pa"
+  },
+  "id": "add-north-adura-fda-pa",
+  "material_class": "PA",
+  "name": "Adura FDA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/adura-fda/pa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 175,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "add-north/adura-fda/pa/clear"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-adura-fda-pa-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 175
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

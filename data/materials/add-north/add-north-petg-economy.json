@@ -1,0 +1,109 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PETG/petg_economy",
+    "ofd_uuid": "6eda8af8-2b83-4cf5-987e-332c2b76951c",
+    "spoolmandb_id": "add-north/economy/petg"
+  },
+  "id": "add-north-petg-economy",
+  "material_class": "PETG",
+  "name": "PETG Economy",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6eda8af8-2b83-4cf5-987e-332c2b76951c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PETG/petg_economy"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/economy/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 65
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 238,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "115e1a30-1c62-44d4-bef1-454917db9872",
+        "spoolmandb_id": "add-north/economy/petg/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-petg-economy-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd584383-f4ff-4fd7-aa1d-999f6e71aa8d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b5f3e0f6-ec7d-416a-83ef-b947a9c10280",
+        "spoolmandb_id": "add-north/economy/petg/light-grey"
+      },
+      "hex": "#D3D3D3",
+      "id": "add-north-petg-economy-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6ac6c62-acbc-416a-a27e-6606916412e5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f65417bc-7c37-47dc-973c-d10302f33967",
+        "spoolmandb_id": "add-north/economy/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-petg-economy-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a04500b5-9a86-4543-9de1-e55a99adfa2d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

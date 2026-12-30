@@ -1,0 +1,68 @@
+{
+  "brand_id": "primaselect",
+  "external_ids": {
+    "ofd_path": "primaselect/PA6/nylonpower_glass_fibre",
+    "ofd_uuid": "53988132-735c-4e11-961d-1cad30e99e38"
+  },
+  "id": "primaselect-pa6-nylonpower-glass-fibre",
+  "material_class": "PA6",
+  "name": "PA6 NylonPower Glass Fibre",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "53988132-735c-4e11-961d-1cad30e99e38",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primaselect/PA6/nylonpower_glass_fibre"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9a1e99b0-ffdf-4b0c-8216-b889923a0498"
+      },
+      "hex": "#000000",
+      "id": "primaselect-pa6-nylonpower-glass-fibre-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "916cb45e-fe4c-4201-ad44-991c9d216d17"
+          },
+          "gtin": {
+            "spool": "7340002117652"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25620aeb-7072-4175-ba16-a10ebd346b2c"
+      },
+      "hex": "#FFFFFF",
+      "id": "primaselect-pa6-nylonpower-glass-fibre-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4267954-299d-49ff-adbd-d201172accbb"
+          },
+          "gtin": {
+            "spool": "7340002110547"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PA6/pa_cf",
+    "ofd_uuid": "da4443b0-30cf-4423-89c3-54715bae1a5e"
+  },
+  "id": "esun-3d-pa6-pa-cf",
+  "material_class": "PA6",
+  "name": "PA6 PA-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "da4443b0-30cf-4423-89c3-54715bae1a5e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PA6/pa_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0907b921-98c9-4e4f-92d2-48b19c3bdfe0"
+      },
+      "hex": "#2F2E36",
+      "id": "esun-3d-pa6-pa-cf-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58c0b9a1-5fec-46be-8e57-e3c3292b6bd7"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

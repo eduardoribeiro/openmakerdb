@@ -1,0 +1,51 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "spoolmandb_id": "novtau/pet-cf/pet-cf"
+  },
+  "id": "novtau-pet-cf-pet-cf",
+  "material_class": "PET-CF",
+  "name": "PET-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/pet-cf/pet-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "spool_types": [
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/pet-cf/pet-cf/black"
+      },
+      "hex": "#2D2D2D",
+      "id": "novtau-pet-cf-pet-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

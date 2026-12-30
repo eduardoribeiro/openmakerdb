@@ -1,0 +1,77 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/ABS/abs_esd",
+    "ofd_uuid": "dda2a992-70a8-4760-aad1-6149b2acf9b2",
+    "spoolmandb_id": "novtau/esd/abs"
+  },
+  "id": "novtau-abs-esd",
+  "material_class": "ABS",
+  "name": "ABS ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dda2a992-70a8-4760-aad1-6149b2acf9b2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/ABS/abs_esd"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/esd/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 95
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "796d3020-4607-4be9-b6da-df31d376beb8",
+        "spoolmandb_id": "novtau/esd/abs/black"
+      },
+      "hex": "#343434",
+      "id": "novtau-abs-esd-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b49e0b8-09d8-45c2-b2c9-b49ecd19d069"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

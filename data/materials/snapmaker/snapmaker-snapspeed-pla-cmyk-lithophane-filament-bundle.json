@@ -1,0 +1,116 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/snapspeed_cmyk_lithophane",
+    "ofd_uuid": "e9032d8c-a069-4c22-9173-f7ec60e66ece"
+  },
+  "id": "snapmaker-snapspeed-pla-cmyk-lithophane-filament-bundle",
+  "material_class": "PLA",
+  "name": "SnapSpeed PLA CMYK Lithophane Filament Bundle",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e9032d8c-a069-4c22-9173-f7ec60e66ece",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/snapspeed_cmyk_lithophane"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 25
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fbe153da-8f26-41ff-8620-611aeaa8c923"
+      },
+      "hex": "#0086D6",
+      "id": "snapmaker-snapspeed-pla-cmyk-lithophane-filament-bundle-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "932231b2-7001-4277-849a-eb48874eded4"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 1.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aff173d4-80da-4ef5-b64b-3ff575504bd7"
+      },
+      "hex": "#FCE300",
+      "id": "snapmaker-snapspeed-pla-cmyk-lithophane-filament-bundle-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5eb3a7d-fe2b-4887-ac82-51ff6d40ffbe"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 4.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cd3b713-793f-4fdc-99d9-6d8c3a237e4b"
+      },
+      "hex": "#FFFFFF",
+      "id": "snapmaker-snapspeed-pla-cmyk-lithophane-filament-bundle-pure-white",
+      "name": "Pure White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38298e5b-973f-4cd7-b76d-49c2ad7516bd"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 5.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f45f4953-53fd-4624-9195-cf18781188c2"
+      },
+      "hex": "#EC008C",
+      "id": "snapmaker-snapspeed-pla-cmyk-lithophane-filament-bundle-vivid-magenta",
+      "name": "Vivid Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51ca2efd-7a46-44ec-a3c2-afa7984ee2aa"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "transmission_distance_mm": 2.4
+    }
+  ]
+}

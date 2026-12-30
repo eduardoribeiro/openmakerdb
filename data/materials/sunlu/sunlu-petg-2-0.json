@@ -1,0 +1,554 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PETG/petg_2_0",
+    "ofd_uuid": "2acbd0db-4e66-49d5-83ec-afe16aede990",
+    "spoolmandb_id": "sunlu/2-0/petg"
+  },
+  "id": "sunlu-petg-2-0",
+  "material_class": "PETG",
+  "name": "PETG 2.0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2acbd0db-4e66-49d5-83ec-afe16aede990",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PETG/petg_2_0"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/2-0/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "chamber_temp_c": {
+      "max": 59,
+      "min": 0
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 230
+    },
+    "shore_hardness": "80D",
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e33ef1d9-410f-491d-b638-93ace3dbb956",
+        "spoolmandb_id": "sunlu/2-0/petg/aqua-blue"
+      },
+      "finish": "matte",
+      "hex": "#00C3C3",
+      "id": "sunlu-petg-2-0-aqua-blue",
+      "name": "Aqua Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4ce6b7f-bbb5-4d74-9b9f-8aa294b79eaa"
+          },
+          "gtin": {
+            "spool": "6933582327965"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/2-0/petg/beige"
+      },
+      "finish": "matte",
+      "hex": "#F3DFD5",
+      "id": "sunlu-petg-2-0-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7caf7a04-4958-44b3-a9be-680e15736e42"
+      },
+      "hex": "#F4DBCD",
+      "id": "sunlu-petg-2-0-beige-skin",
+      "name": "Beige (Skin)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39458848-3cce-4471-82c5-72a6a1c4f268"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b7a45db5-2609-4363-9df0-57c7cd480df1",
+        "spoolmandb_id": "sunlu/2-0/petg/black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "sunlu-petg-2-0-black",
+      "name": "BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f9af1ca-294f-4fd2-a9ab-9bfb79ef8d80"
+          },
+          "gtin": {
+            "spool": "6933582328023"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/2-0/petg/blue-klein-blue"
+      },
+      "finish": "matte",
+      "hex": "#1729AB",
+      "id": "sunlu-petg-2-0-blue-klein-blue",
+      "name": "Blue (Klein Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42a96a68-94e5-4dc8-8960-1ca5aff9ebbd",
+        "spoolmandb_id": "sunlu/2-0/petg/blush-pink"
+      },
+      "finish": "matte",
+      "hex": "#FFD3CD",
+      "id": "sunlu-petg-2-0-blush-pink",
+      "name": "Blush Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6d86bb0-1e56-40b5-9fee-43be9edfcff4"
+          },
+          "gtin": {
+            "spool": "6933582327880"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7cef1b4-6664-4dde-babc-fb43d2c233bd",
+        "spoolmandb_id": "sunlu/2-0/petg/bone-white"
+      },
+      "finish": "matte",
+      "hex": "#EBDFC5",
+      "id": "sunlu-petg-2-0-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "809e1927-7a34-4978-9245-89b66b572305"
+          },
+          "gtin": {
+            "spool": "6933582327866"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b23404a0-6b42-4af5-8b29-59b6215e99ba",
+        "spoolmandb_id": "sunlu/2-0/petg/coffee-brown"
+      },
+      "finish": "matte",
+      "hex": "#5A331C",
+      "id": "sunlu-petg-2-0-coffee-brown",
+      "name": "Coffee Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1983639-8ba3-4cec-ac04-637663becd54"
+          },
+          "gtin": {
+            "spool": "6933582328016"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6203d8be-92e1-4f44-9ab1-0a4fdba22263",
+        "spoolmandb_id": "sunlu/2-0/petg/cyan"
+      },
+      "finish": "matte",
+      "hex": "#009ED7",
+      "id": "sunlu-petg-2-0-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "faa18e06-7fa6-4dd4-b0bc-4dc6e667c46e"
+          },
+          "gtin": {
+            "spool": "6933582327972"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c2c1cae-f8cc-40cf-9db2-6f140cd15678",
+        "spoolmandb_id": "sunlu/2-0/petg/green"
+      },
+      "finish": "matte",
+      "hex": "#1DAA27",
+      "id": "sunlu-petg-2-0-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4d2abec-9c34-4023-877d-5f71291b8731"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3cc77d25-db23-423c-bbc5-f959934ca230",
+        "spoolmandb_id": "sunlu/2-0/petg/grey"
+      },
+      "finish": "matte",
+      "hex": "#6D7174",
+      "id": "sunlu-petg-2-0-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a44cc0a-74fd-4d1e-aa8c-2197eeadbd17"
+          },
+          "gtin": {
+            "spool": "6933582328030"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/2-0/petg/lavender-purple"
+      },
+      "finish": "matte",
+      "hex": "#685BC7",
+      "id": "sunlu-petg-2-0-lavender-purple",
+      "name": "Lavender Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f3112510-9e05-4eb9-9d68-e6d5234e62d6"
+      },
+      "hex": "#8875CD",
+      "id": "sunlu-petg-2-0-lavender-purple-purple",
+      "name": "Lavender Purple(Purple)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7525e11-b740-46fe-a924-bbee944d1214"
+          },
+          "gtin": {
+            "spool": "6933582327996"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66ece7fe-521b-4997-9f0c-6c091a9673da",
+        "spoolmandb_id": "sunlu/2-0/petg/magenta"
+      },
+      "finish": "matte",
+      "hex": "#C52E79",
+      "id": "sunlu-petg-2-0-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b58f439-28c0-413b-b794-4ff132b8ea6a"
+          },
+          "gtin": {
+            "spool": "6933582328009"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/2-0/petg/oak"
+      },
+      "finish": "matte",
+      "hex": "#C2B29A",
+      "id": "sunlu-petg-2-0-oak",
+      "name": "Oak",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da4e98a0-2755-4869-ad11-7e74f307a8f9"
+      },
+      "hex": "#BCA888",
+      "id": "sunlu-petg-2-0-oak-wood",
+      "name": "Oak (Wood)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fa5022a-97fe-4f25-ad1f-42469301a531"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/2-0/petg/olive-green"
+      },
+      "finish": "matte",
+      "hex": "#5A6D3D",
+      "id": "sunlu-petg-2-0-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad94f15c-c4ab-428d-add3-18ec6a5f6e46",
+        "spoolmandb_id": "sunlu/2-0/petg/peach-pink"
+      },
+      "finish": "matte",
+      "hex": "#FA9E89",
+      "id": "sunlu-petg-2-0-peach-pink",
+      "name": "Peach Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40b43321-6b94-46e2-a54b-795a7ede106f"
+          },
+          "gtin": {
+            "spool": "6933582327897"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "893cd8d1-9758-4676-9a9f-f1f629639ade",
+        "spoolmandb_id": "sunlu/2-0/petg/red"
+      },
+      "finish": "matte",
+      "hex": "#BC2726",
+      "id": "sunlu-petg-2-0-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15a71722-e016-4703-874e-df037b4f07bf"
+          },
+          "gtin": {
+            "spool": "6933582327903"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a6e9cfd-fe94-4cde-ab49-277a073ce156",
+        "spoolmandb_id": "sunlu/2-0/petg/sunny-orange"
+      },
+      "finish": "matte",
+      "hex": "#FD8433",
+      "id": "sunlu-petg-2-0-sunny-orange",
+      "name": "Sunny Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2178e86c-5778-4f34-b599-652fe3150f66"
+          },
+          "gtin": {
+            "spool": "6933582327910"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8997335a-389c-476e-8517-d2e3a61b6914",
+        "spoolmandb_id": "sunlu/2-0/petg/vivid-yellow"
+      },
+      "finish": "matte",
+      "hex": "#EAC642",
+      "id": "sunlu-petg-2-0-vivid-yellow",
+      "name": "Vivid Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "683b4783-acd0-44f8-bd27-6c56c9d4ca3d"
+          },
+          "gtin": {
+            "spool": "6933582327934"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f432a65a-a8e3-4b58-85b5-a9e7ea65e2fd",
+        "spoolmandb_id": "sunlu/2-0/petg/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "sunlu-petg-2-0-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90e17f44-3869-4999-bbee-49ab4b12f241"
+          },
+          "gtin": {
+            "spool": "6933582327859"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/2-0/petg/yellow"
+      },
+      "finish": "matte",
+      "hex": "#FEDD00",
+      "id": "sunlu-petg-2-0-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

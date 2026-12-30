@@ -1,0 +1,76 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PA6/luvocom_3f_paht_9825",
+    "ofd_uuid": "9b852e67-f4da-4bf1-b430-7f364c3358cd"
+  },
+  "id": "formfutura-luvocom-3f-paht-9825-pa6",
+  "material_class": "PA6",
+  "name": "LUVOCOM 3F PAHT 9825",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9b852e67-f4da-4bf1-b430-7f364c3358cd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PA6/luvocom_3f_paht_9825"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4628d70a-caf8-45d6-8999-b4fa8ad2d855"
+      },
+      "hex": "#FFFBE5",
+      "id": "formfutura-luvocom-3f-paht-9825-pa6-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61e8cca2-95a8-417e-8593-1b2675e4282a"
+          },
+          "gtin": {
+            "spool": "8720574297669"
+          },
+          "net_weight_g": 500,
+          "sku": "PH98-175NTRL-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "604bf72b-223a-428b-b0c4-a8b901214d77"
+          },
+          "gtin": {
+            "spool": "8720574297676"
+          },
+          "net_weight_g": 500,
+          "sku": "PH98-285NTRL-00500",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "recreus",
+  "external_ids": {
+    "ofd_path": "recreus/TPE/sebs_filaflex_tpe",
+    "ofd_uuid": "723fd96b-72ce-427a-a1da-4d56b478790b"
+  },
+  "id": "recreus-sebs-filaflex-tpe",
+  "material_class": "TPE",
+  "name": "Sebs Filaflex TPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "723fd96b-72ce-427a-a1da-4d56b478790b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/recreus/TPE/sebs_filaflex_tpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 245
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ac16bcdd-8b7e-43b8-8161-d2d38210441c"
+      },
+      "hex": "#000000",
+      "id": "recreus-sebs-filaflex-tpe-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "faee9541-40c6-4988-b119-0629c51727ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f38485f6-3071-40c0-81a5-aa72a5874928"
+      },
+      "hex": "#F5F5F5",
+      "id": "recreus-sebs-filaflex-tpe-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b45a916-c2f9-4d92-bcda-940b44ceff35"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

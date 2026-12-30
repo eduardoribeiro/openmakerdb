@@ -1,0 +1,94 @@
+{
+  "brand_id": "proteor-print",
+  "external_ids": {
+    "ofd_path": "proteor_print/EVA/eva_form",
+    "ofd_uuid": "1fc46c1d-1a18-491e-b9cd-37c1d452a60e"
+  },
+  "id": "proteor-print-eva-form",
+  "material_class": "EVA",
+  "name": "EVA-FORM",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1fc46c1d-1a18-491e-b9cd-37c1d452a60e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/proteor_print/EVA/eva_form"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80
+    },
+    "density_g_cm3": 0.92,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.1,
+    "nozzle_temp_c": {
+      "max": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 810,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "87395cbb-7189-4445-a647-86885d85f9d1"
+      },
+      "hex": "#0D0D0D",
+      "id": "proteor-print-eva-form-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ce32267d-f5b1-4b87-a4fc-b6710cc79b05"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fdd6cce-4cbf-401c-a897-81b87606d314"
+      },
+      "hex": "#00AAFF",
+      "id": "proteor-print-eva-form-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0ebb1f9e-36c5-401c-965b-5cfbb65f374e"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d271655-fb47-4fe1-9b83-f50ed70e0920"
+      },
+      "hex": "#FF57E9",
+      "id": "proteor-print-eva-form-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d3f6691c-5208-4c83-8c42-947cdb33826b"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    }
+  ]
+}

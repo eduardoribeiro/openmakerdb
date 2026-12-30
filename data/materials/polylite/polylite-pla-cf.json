@@ -1,0 +1,58 @@
+{
+  "brand_id": "polylite",
+  "external_ids": {
+    "ofd_path": "polylite/PLA/pla_cf",
+    "ofd_uuid": "de0f3f6f-9198-4d89-97ec-746d3df670b0"
+  },
+  "id": "polylite-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "de0f3f6f-9198-4d89-97ec-746d3df670b0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polylite/PLA/pla_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "48004b38-752b-4d1b-a1c6-12646bc1f753"
+      },
+      "hex": "#000000",
+      "id": "polylite-pla-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db42f9a2-3210-43dd-b019-cd9bbd8627a7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

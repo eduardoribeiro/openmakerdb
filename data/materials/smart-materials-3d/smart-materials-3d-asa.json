@@ -1,0 +1,155 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/ASA/asa",
+    "ofd_uuid": "6df31106-221d-4c4a-82e4-4f8cb8ec6fc1"
+  },
+  "id": "smart-materials-3d-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6df31106-221d-4c4a-82e4-4f8cb8ec6fc1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9e100fc3-8f32-43ac-b5db-503f6a3fe1fa"
+      },
+      "hex": "#06B100",
+      "id": "smart-materials-3d-asa-chlorophyll",
+      "name": "Chlorophyll",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6d3475f-8a9f-46f2-93b5-550a7a9c4672"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9ee3226-c0ee-4a40-9bf4-bf5dea9a8f99"
+      },
+      "hex": "#0353BA",
+      "id": "smart-materials-3d-asa-cobalt",
+      "name": "Cobalt",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "952a7ebd-2aca-4f98-b5a3-6b89a25c9103"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e874c6d7-6ccd-4e54-aaf0-3d5f2a500c7a"
+      },
+      "hex": "#DFDFD3",
+      "id": "smart-materials-3d-asa-default",
+      "name": "Default",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e3ebb55-f119-4445-a4ac-4afc82968087"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa516938-c9c4-470e-9475-f208b243d779"
+      },
+      "hex": "#EADAC2",
+      "id": "smart-materials-3d-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e87555b4-d7e4-44bd-b7d1-56286418f80e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "967ffce3-540d-4714-9e71-ae394fec1c62"
+      },
+      "hex": "#EEEA44",
+      "id": "smart-materials-3d-asa-orinoco",
+      "name": "Orinoco",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b0b3081-eafe-448c-8181-8c65e4edd135"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "92e36562-0b4c-429b-a852-e97b95fbdaca"
+      },
+      "hex": "#C00000",
+      "id": "smart-materials-3d-asa-ruby",
+      "name": "Ruby",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ee9b070-7b07-41e9-9ba2-ad65f37c163a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "853520f6-6937-457f-b3b5-7de893dc27b0"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-asa-true-black",
+      "name": "True black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e759c4f3-afca-4a45-ab6f-c2ea83e9a716"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

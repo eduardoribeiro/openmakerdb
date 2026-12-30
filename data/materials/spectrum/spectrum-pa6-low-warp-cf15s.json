@@ -1,0 +1,72 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PA6/pa6_low_warp_cf15s",
+    "ofd_uuid": "69764e40-1668-479a-ad75-1982a857f6a5"
+  },
+  "id": "spectrum-pa6-low-warp-cf15s",
+  "material_class": "PA6",
+  "name": "PA6 Low Warp CF15S",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "69764e40-1668-479a-ad75-1982a857f6a5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PA6/pa6_low_warp_cf15s"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 70
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2f6fb72e-8fed-4706-9224-8d62c8a5c8fa"
+      },
+      "hex": "#1F2326",
+      "id": "spectrum-pa6-low-warp-cf15s-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6345b2c-37f4-44c4-be01-ec6b35d1967a"
+          },
+          "gtin": {
+            "spool": "5903175654984"
+          },
+          "net_weight_g": 500,
+          "sku": "80719"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c383873-95ff-4378-9160-3827d43a302f"
+          },
+          "gtin": {
+            "spool": "5903175655004"
+          },
+          "net_weight_g": 1000,
+          "sku": "80720"
+        }
+      ]
+    }
+  ]
+}

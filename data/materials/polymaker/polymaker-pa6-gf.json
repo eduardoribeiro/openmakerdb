@@ -1,0 +1,54 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PA6/gf_pa6",
+    "ofd_uuid": "0cf9ac0c-6bf8-460a-8d31-89d49e243554"
+  },
+  "id": "polymaker-pa6-gf",
+  "material_class": "PA6",
+  "name": "PA6 GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0cf9ac0c-6bf8-460a-8d31-89d49e243554",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PA6/gf_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9ac2251b-b0ab-4cbe-ab56-90d3f042259e"
+      },
+      "hex": "#6A6C6E",
+      "id": "polymaker-pa6-gf-fiberon-gf25-grey",
+      "name": "Fiberon™ -GF25 Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0c1e98a-8fd9-40ee-a811-148020be02ee"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

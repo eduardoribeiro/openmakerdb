@@ -1,0 +1,1656 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/ASA/standard",
+    "ofd_uuid": "34732ed8-ea8c-4dec-b939-419741e0527d",
+    "spoolmandb_id": "ambrosia/asa/asa"
+  },
+  "id": "ambrosia-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "34732ed8-ea8c-4dec-b939-419741e0527d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/ASA/standard"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 100
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 632,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 632,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 819,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 819,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/armored-turtle-green"
+      },
+      "hex": "#0E945B",
+      "id": "ambrosia-asa-armored-turtle-green",
+      "name": "Armored Turtle Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "befba996-228c-479e-97b5-8fe9344bb7be",
+        "spoolmandb_id": "ambrosia/asa/asa/black-multi-color-glitter"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-asa-black",
+      "name": "Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13d5f639-dc57-4db9-9574-0e811b755a61"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85b36f92-08fe-49c5-b4e0-44a6a6ac7cf1"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53585404-4246-46dd-8486-d1863b540383"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/black"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-asa-black-2",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be0d73f3-5cfe-4100-9286-b041c7b799ca",
+        "spoolmandb_id": "ambrosia/asa/asa/bloody-murder"
+      },
+      "hex": "#AF231C",
+      "id": "ambrosia-asa-bloody-murder",
+      "name": "Bloody Murder",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbafcd00-7a80-4827-93ab-68dbe00efbc5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "819c4c26-288d-484e-9d9d-8a1a05417fdb",
+        "spoolmandb_id": "ambrosia/asa/asa/burnt-orange"
+      },
+      "hex": "#F93212",
+      "id": "ambrosia-asa-burnt-orange",
+      "name": "Burnt Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "876b6b71-a54c-4a22-b5ef-ea64ff20ac8c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af2a400a-c8de-4fe4-933e-76220c2abeec",
+        "spoolmandb_id": "ambrosia/asa/asa/camo-green"
+      },
+      "hex": "#556B2F",
+      "id": "ambrosia-asa-camo-green",
+      "name": "Camo Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "559427e3-19ec-4953-85e3-7018e42c67ab"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "107afedf-4cae-4396-9c51-afce5e718c60",
+        "spoolmandb_id": "ambrosia/asa/asa/camo-olive-drab"
+      },
+      "hex": "#695B24",
+      "id": "ambrosia-asa-camo-olive-drab",
+      "name": "Camo Olive Drab",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6cbe0a74-5a9e-4ce0-9d64-fb75e430324d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0790677f-e6fc-4324-8ebc-8024e9e4fd76",
+        "spoolmandb_id": "ambrosia/asa/asa/cardovan"
+      },
+      "hex": "#702F3B",
+      "id": "ambrosia-asa-cardovan",
+      "name": "Cardovan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17070c94-ba30-47a9-8e20-40e5f072de7b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69e5df02-7430-4605-8988-4672a65fd31e",
+        "spoolmandb_id": "ambrosia/asa/asa/creamsicle"
+      },
+      "hex": "#FA9C47",
+      "id": "ambrosia-asa-creamsicle",
+      "name": "Creamsicle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12161529-f18b-4038-a1a5-91727966ea3f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/easter-egg"
+      },
+      "id": "ambrosia-asa-easter-egg",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#E6B4BB",
+        "#64CFE0",
+        "#D4A69C"
+      ],
+      "name": "Easter Egg",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "137e3dc5-f43e-4fcf-b56b-790e191ccaeb",
+        "spoolmandb_id": "ambrosia/asa/asa/faded-desert-brown"
+      },
+      "hex": "#7C6F60",
+      "id": "ambrosia-asa-faded-desert-brown",
+      "name": "Faded Desert Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75a952ba-cf2f-422c-be9a-ca96c0b302ad"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "01f65876-91dc-4c86-a8f4-4b84c74f8ba4",
+        "spoolmandb_id": "ambrosia/asa/asa/fluorescent-neon-green"
+      },
+      "hex": "#53D132",
+      "id": "ambrosia-asa-fluorescent-neon-green",
+      "name": "Fluorescent Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22d2609c-5b13-4a62-8b72-af3af6ba9243"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-black"
+      },
+      "hex": "#352F38",
+      "id": "ambrosia-asa-galactic-black",
+      "name": "Galactic Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-glow"
+      },
+      "glow": true,
+      "hex": "#00ED60",
+      "id": "ambrosia-asa-galactic-glow",
+      "name": "Galactic Glow",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-green"
+      },
+      "hex": "#0AF53D",
+      "id": "ambrosia-asa-galactic-green",
+      "name": "Galactic Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-grey"
+      },
+      "hex": "#79797B",
+      "id": "ambrosia-asa-galactic-grey",
+      "name": "Galactic Grey",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-holiday-green"
+      },
+      "hex": "#C8D639",
+      "id": "ambrosia-asa-galactic-holiday-green",
+      "name": "Galactic Holiday Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-holiday-red"
+      },
+      "hex": "#EF2D1D",
+      "id": "ambrosia-asa-galactic-holiday-red",
+      "name": "Galactic Holiday Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-hot-pink"
+      },
+      "hex": "#FF3486",
+      "id": "ambrosia-asa-galactic-hot-pink",
+      "name": "Galactic Hot Pink",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-midnight-meteorite"
+      },
+      "hex": "#40298E",
+      "id": "ambrosia-asa-galactic-midnight-meteorite",
+      "name": "Galactic Midnight Meteorite",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-pink"
+      },
+      "hex": "#FF54AE",
+      "id": "ambrosia-asa-galactic-pink",
+      "name": "Galactic Pink",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-quadra-teal"
+      },
+      "hex": "#22AAC9",
+      "id": "ambrosia-asa-galactic-quadra-teal",
+      "name": "Galactic Quadra Teal",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-santa-s-robe"
+      },
+      "hex": "#FC3629",
+      "id": "ambrosia-asa-galactic-santa-s-robe",
+      "name": "Galactic Santa's Robe",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-super-blue"
+      },
+      "hex": "#2055E0",
+      "id": "ambrosia-asa-galactic-super-blue",
+      "name": "Galactic Super Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-super-red"
+      },
+      "hex": "#EE3329",
+      "id": "ambrosia-asa-galactic-super-red",
+      "name": "Galactic Super Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-voron-red"
+      },
+      "hex": "#BC2421",
+      "id": "ambrosia-asa-galactic-voron-red",
+      "name": "Galactic Voron Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-yellow"
+      },
+      "hex": "#D2DC22",
+      "id": "ambrosia-asa-galactic-yellow",
+      "name": "Galactic Yellow",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39837545-da59-4d30-864a-3e6a2a03f7ea",
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-grape"
+      },
+      "hex": "#A82A82",
+      "id": "ambrosia-asa-grape",
+      "name": "Grape",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f425e2ed-a73f-46e5-9eb0-e560a4a65222"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/grape"
+      },
+      "hex": "#A82A82",
+      "id": "ambrosia-asa-grape-2",
+      "name": "Grape",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc928096-ad9a-41e4-979e-030c2d69f159",
+        "spoolmandb_id": "ambrosia/asa/asa/grey"
+      },
+      "hex": "#5B6670",
+      "id": "ambrosia-asa-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "feda5c4c-868f-416d-b476-68549d871e4b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44923849-a19d-433b-a3f0-61bca8c46927",
+        "spoolmandb_id": "ambrosia/asa/asa/hot-pink"
+      },
+      "hex": "#FA008A",
+      "id": "ambrosia-asa-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d128c158-1336-4709-9529-8d64d0fa36ff"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8bb806a-5375-4e0a-8188-734c6591bfbe",
+        "spoolmandb_id": "ambrosia/asa/asa/kb3d-orange"
+      },
+      "hex": "#F27A2C",
+      "id": "ambrosia-asa-kb3d-orange",
+      "name": "KB3D Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d036ba7-b7ec-4f63-ac81-34223f3385ed"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5889473e-25ca-4e1a-9dba-2dee89bc080e",
+        "spoolmandb_id": "ambrosia/asa/asa/natural"
+      },
+      "hex": "#E0D9CD",
+      "id": "ambrosia-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65b71844-82d4-4e1a-97ce-c604d055d587"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "53601115-0e8e-4748-ac3d-e6783842bc65",
+        "spoolmandb_id": "ambrosia/asa/asa/orange"
+      },
+      "hex": "#FF8200",
+      "id": "ambrosia-asa-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0e88111-f885-4578-802f-06c3e1c4cf51"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9be175cf-ea90-41d4-9273-2f8e819177e0",
+        "spoolmandb_id": "ambrosia/asa/asa/galactic-planetary-blue"
+      },
+      "hex": "#23ADE9",
+      "id": "ambrosia-asa-planetary-blue",
+      "name": "Planetary Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "150fc556-953b-4a73-96d7-e25eca47905a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/planetary-blue"
+      },
+      "hex": "#23ADE9",
+      "id": "ambrosia-asa-planetary-blue-2",
+      "name": "Planetary Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6927d9e-9cbc-4e53-a751-e11cf105222d",
+        "spoolmandb_id": "ambrosia/asa/asa/polar-white"
+      },
+      "hex": "#FFFFFF",
+      "id": "ambrosia-asa-polar-white",
+      "name": "Polar White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f744497e-d5d4-48e9-8e16-61b844ded523"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db61ff5b-0b2f-477b-87a6-b58d7e2d60be",
+        "spoolmandb_id": "ambrosia/asa/asa/quadra-teal"
+      },
+      "hex": "#009CA6",
+      "id": "ambrosia-asa-quadra-teal",
+      "name": "Quadra Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61143dc7-d2a4-4a2b-b8b6-f1e46896ba99"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/rainbow-rush"
+      },
+      "id": "ambrosia-asa-rainbow-rush",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#9D322A",
+        "#DD6B42",
+        "#427A8F"
+      ],
+      "name": "Rainbow Rush",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "610bd3b6-988d-46b2-82f5-d34e7d48868c",
+        "spoolmandb_id": "ambrosia/asa/asa/red"
+      },
+      "hex": "#F12D43",
+      "id": "ambrosia-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a3bdb88-4f00-4103-82fe-b50e34096d37"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2b50382-0001-4f79-8ffb-c68969e8d2f4",
+        "spoolmandb_id": "ambrosia/asa/asa/skin-light"
+      },
+      "hex": "#DEA978",
+      "id": "ambrosia-asa-skin-light",
+      "name": "Skin (Light)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37438070-7463-4c65-a5fb-0dbd93abe16b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/skin-rash-light"
+      },
+      "hex": "#CE9E7E",
+      "id": "ambrosia-asa-skin-rash-light",
+      "name": "Skin Rash (Light)",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/stardust"
+      },
+      "id": "ambrosia-asa-stardust",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#B46BB4",
+        "#8F69B8",
+        "#5692C6"
+      ],
+      "name": "Stardust",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a7979bb-ad3a-42c4-98df-38bc304a9cc8",
+        "spoolmandb_id": "ambrosia/asa/asa/super-blue"
+      },
+      "hex": "#2253BB",
+      "id": "ambrosia-asa-super-blue",
+      "name": "Super Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9718b312-9525-4a42-86e9-5eca0351673b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00dd6716-cd6f-4721-b018-93b9a8d1ed68",
+        "spoolmandb_id": "ambrosia/asa/asa/super-grey"
+      },
+      "hex": "#5C5D5B",
+      "id": "ambrosia-asa-super-grey",
+      "name": "Super Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e2a0c34-fb04-455a-ba9c-c4cd69667a10"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa/asa/supernova-black"
+      },
+      "hex": "#2A292E",
+      "id": "ambrosia-asa-supernova-black",
+      "name": "Supernova Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61a4dcca-baba-4e25-a99d-3dcfad7aae42",
+        "spoolmandb_id": "ambrosia/asa/asa/terrestrial-blue"
+      },
+      "hex": "#118BC6",
+      "id": "ambrosia-asa-terrestrial-blue",
+      "name": "Terrestrial Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "078b1684-4373-43c7-ad4c-34a2c51cbceb"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "255da867-d45a-4361-9756-1cbce6603c56",
+        "spoolmandb_id": "ambrosia/asa/asa/voron-red"
+      },
+      "hex": "#A12336",
+      "id": "ambrosia-asa-voron-red",
+      "name": "Voron Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4721432-821e-4d06-910c-2b03c89d7d8d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02dc6405-62a5-4c49-befb-92abe6b63573"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a548706-c008-4034-83fe-5fe1fc1518db"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a8d5874-2e3d-4550-a3b0-5a3cf8f7bc40",
+        "spoolmandb_id": "ambrosia/asa/asa/west-green"
+      },
+      "hex": "#64A70B",
+      "id": "ambrosia-asa-west-green",
+      "name": "West Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70b544e5-4379-4e65-93d6-400b16cb6dae"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c1ef20a-42fa-449c-ad62-f47194722a5e",
+        "spoolmandb_id": "ambrosia/asa/asa/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "ambrosia-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d0dd102-ea1a-4bc3-bd0f-702ab66771b4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "530b42f4-4e9a-43e3-aa2f-5266cc3e88c6",
+        "spoolmandb_id": "ambrosia/asa/asa/yellow"
+      },
+      "hex": "#FFC72C",
+      "id": "ambrosia-asa-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "847f6ae0-df73-438c-a0af-25b04d3934f6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 632
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 819
+        }
+      ]
+    }
+  ]
+}

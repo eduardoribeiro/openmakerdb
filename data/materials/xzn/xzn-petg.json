@@ -1,0 +1,171 @@
+{
+  "brand_id": "xzn",
+  "external_ids": {
+    "ofd_path": "xzn/PETG/petg",
+    "ofd_uuid": "9ab51c16-7f8f-4084-a550-8c18dd5f0503",
+    "spoolmandb_id": "xzn/petg/petg"
+  },
+  "id": "xzn-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9ab51c16-7f8f-4084-a550-8c18dd5f0503",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/xzn/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "xzn/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/xzn.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "374fbb61-84e8-45eb-b0d0-998dfc073251",
+        "spoolmandb_id": "xzn/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "xzn-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07805cf2-d1be-4e71-91b7-612c0abd163d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ee6a6bc6-ca97-4864-b1fe-571fa1181436",
+        "spoolmandb_id": "xzn/petg/petg/green"
+      },
+      "hex": "#228B22",
+      "id": "xzn-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03c7600e-0375-44d5-bd7c-b3ae427c1ca2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30904361-f7aa-4cb1-b05d-2bec4e5c27b5",
+        "spoolmandb_id": "xzn/petg/petg/metallic-brown"
+      },
+      "hex": "#8B6914",
+      "id": "xzn-petg-metallic-brown",
+      "name": "Metallic Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58454038-53b3-473c-9d1b-90679be0d9b0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d36e201d-64ce-49df-9385-88ee03e59740",
+        "spoolmandb_id": "xzn/petg/petg/orange"
+      },
+      "hex": "#A35724",
+      "id": "xzn-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78150748-2d05-4bba-bbc6-e8dcd99ff739"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6b0af2d-2735-48fe-8d00-43c41cbf30cd",
+        "spoolmandb_id": "xzn/petg/petg/pink"
+      },
+      "hex": "#FF69B4",
+      "id": "xzn-petg-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1a76c58-1ff0-4abb-8220-511b4bea183d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2041ccda-e26b-45f4-a9c9-266f7626bef7",
+        "spoolmandb_id": "xzn/petg/petg/silver"
+      },
+      "hex": "#878B95",
+      "id": "xzn-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c58164fe-648d-4768-a585-a52a833014c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7257bf17-e809-45b0-a3f7-a878e248eeb2",
+        "spoolmandb_id": "xzn/petg/petg/transparent"
+      },
+      "hex": "#F5F5F5",
+      "id": "xzn-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b38fd4d-2329-42d1-a97e-88a647b1be8f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "brand_id": "colorfabb",
+  "external_ids": {
+    "ofd_path": "colorfabb/ASA/asa",
+    "ofd_uuid": "fef63748-d30f-44e9-86a1-90a2808271ab"
+  },
+  "id": "colorfabb-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fef63748-d30f-44e9-86a1-90a2808271ab",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/colorfabb/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "eb2243ea-7f4e-486c-ae5e-62381faac880"
+      },
+      "hex": "#000000",
+      "id": "colorfabb-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77ae2d96-9abc-4cce-a3cf-5f70d45b5fc2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a05d44cd-ec23-4ead-8a39-32613b9414e4"
+      },
+      "hex": "#000000",
+      "id": "colorfabb-asa-lw-black",
+      "name": "LW- Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8bad1de-4476-471d-82d8-4bea22ed0e65"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b1340f4-1ad4-4581-b7a8-d9c46fe56e9c"
+      },
+      "hex": "#F2EFE9",
+      "id": "colorfabb-asa-lw-natural",
+      "name": "LW- Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79e981bd-cb2b-4966-ad52-6a8513168e1c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfe0cdaf-60cb-4596-8676-80604b93a77e"
+      },
+      "hex": "#F2EFE9",
+      "id": "colorfabb-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b6053e2-8328-4d53-9499-8f88791fa131"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

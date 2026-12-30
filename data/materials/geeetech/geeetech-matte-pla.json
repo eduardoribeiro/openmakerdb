@@ -1,0 +1,295 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/PLA/matte_pla",
+    "ofd_uuid": "415825d4-ebbb-4d0c-8799-5dc00b799bd6",
+    "spoolmandb_id": "geeetech/matte/pla"
+  },
+  "id": "geeetech-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "415825d4-ebbb-4d0c-8799-5dc00b799bd6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/PLA/matte_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "geeetech/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/geeetech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a18498f0-c4d0-4520-80c1-812ca08de45f"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "geeetech-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b396bf8a-529c-4628-ad0f-9abe58e4979a"
+          },
+          "gtin": {
+            "spool": "6974994170527"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1360"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2551805e-adf1-441c-9a20-67b697af3d26"
+      },
+      "finish": "matte",
+      "hex": "#4C5975",
+      "id": "geeetech-matte-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6319106-6538-4081-a585-5ab1b5794447"
+          },
+          "gtin": {
+            "spool": "6974994170688"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1362"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "56a42e0c-ab86-474c-954b-f88ab3a48eb6"
+      },
+      "finish": "matte",
+      "hex": "#6E4325",
+      "id": "geeetech-matte-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e66bfcde-923f-4583-9d3c-86ac837d5655"
+          },
+          "gtin": {
+            "spool": "6974994174952"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1443"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "872a3910-0db7-4e4c-8df3-d1bc98b1eac4",
+        "spoolmandb_id": "geeetech/matte/pla/dark-grey"
+      },
+      "finish": "matte",
+      "hex": "#A2AAAD",
+      "id": "geeetech-matte-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5dbe124-dd24-4df9-897f-af60bb4b8c5c"
+          },
+          "gtin": {
+            "spool": "6974994174945"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1442",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5290497-0267-446a-a91d-7398e9f1daa8",
+        "spoolmandb_id": "geeetech/matte/pla/grey"
+      },
+      "finish": "matte",
+      "hex": "#959FA1",
+      "id": "geeetech-matte-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7cfe9445-4eae-4bb8-bf37-8a2b1771af09"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/matte/pla/light-gray"
+      },
+      "finish": "matte",
+      "hex": "#A8A5A3",
+      "id": "geeetech-matte-pla-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c66440c-6669-46e8-8ddf-314129fb79b0"
+      },
+      "finish": "matte",
+      "hex": "#003287",
+      "id": "geeetech-matte-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f67f052-0750-42b6-8d90-4a8cf3359fe8"
+          },
+          "gtin": {
+            "spool": "6974994174983"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1446"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da28b205-1f78-4e07-8595-68eed4d5381a"
+      },
+      "finish": "matte",
+      "hex": "#6C8C59",
+      "id": "geeetech-matte-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b07794c6-3619-4269-aa83-8e772c2c7a19"
+          },
+          "gtin": {
+            "spool": "6974994174990"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1447"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "08431868-be19-448f-b19f-de467f6fda4b",
+        "spoolmandb_id": "geeetech/matte/pla/orange"
+      },
+      "finish": "matte",
+      "hex": "#DD9879",
+      "id": "geeetech-matte-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a922a906-c1d5-4531-8bd6-cc73aeb32306"
+          },
+          "gtin": {
+            "spool": "6974994170978"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1364",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6df0ce64-e353-4833-8193-a68565792f69",
+        "spoolmandb_id": "geeetech/matte/pla/skin"
+      },
+      "finish": "matte",
+      "hex": "#E6BA83",
+      "id": "geeetech-matte-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "479cea50-c6b1-4b28-8a76-1d2f8c64dcf0"
+          },
+          "gtin": {
+            "spool": "6974994174976"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1445",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fef4cd12-0cfb-4295-ad5c-7ff50a8bb45a"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "geeetech-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec4da98a-c106-4968-a8ba-0ea2a1c3b97e"
+          },
+          "gtin": {
+            "spool": "6974994170718"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1361"
+        }
+      ]
+    }
+  ]
+}

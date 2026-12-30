@@ -1,0 +1,71 @@
+{
+  "brand_id": "polylite",
+  "external_ids": {
+    "ofd_path": "polylite/PLA/cospla_version_b",
+    "ofd_uuid": "5cc4f567-66dd-42aa-afcc-39edc5274165"
+  },
+  "id": "polylite-cospla-version-b-pla",
+  "material_class": "PLA",
+  "name": "CosPLA Version B",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5cc4f567-66dd-42aa-afcc-39edc5274165",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polylite/PLA/cospla_version_b"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "67ab6565-88b5-4cd9-9d03-db5dcac551b0"
+      },
+      "hex": "#979598",
+      "id": "polylite-cospla-version-b-pla-version-b",
+      "name": "Version B",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cc2e000-9985-4090-9493-e0c2f30560cd"
+          },
+          "gtin": {
+            "spool": "6938936707912"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd129faf-f092-482b-a5ff-a8e6aa55be1b"
+          },
+          "gtin": {
+            "spool": "6938936707929"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

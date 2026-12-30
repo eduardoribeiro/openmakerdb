@@ -1,0 +1,83 @@
+{
+  "brand_id": "jayo",
+  "external_ids": {
+    "ofd_path": "jayo/PLA/jayo_pla_wood_filaments",
+    "ofd_uuid": "57a0a596-60c4-4ca8-8d52-8ccb9f35c008"
+  },
+  "id": "jayo-jayo-pla-wood-filaments",
+  "material_class": "PLA",
+  "name": "Jayo PLA Wood Filaments",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "57a0a596-60c4-4ca8-8d52-8ccb9f35c008",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/jayo/PLA/jayo_pla_wood_filaments"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ff8ed22e-c9ca-4dde-af02-7b3e7c8ed16f"
+      },
+      "hex": "#B88E72",
+      "id": "jayo-jayo-pla-wood-filaments-maple",
+      "name": "Maple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1164064d-7d06-4eff-a034-d57b3fb195f3"
+          },
+          "net_weight_g": 1100,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8eb4c56-b56c-471f-9fd1-cfb045d98e7e"
+      },
+      "hex": "#6A4A34",
+      "id": "jayo-jayo-pla-wood-filaments-walnut",
+      "name": "Walnut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a3720b0-9446-4685-9518-4a474bdcae78"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

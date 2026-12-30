@@ -1,0 +1,139 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PETG/petg_flame_retardant_v0",
+    "ofd_uuid": "df52df06-f31c-4e62-8bc3-3f07d17d76ef",
+    "spoolmandb_id": "add-north/flame-retardant-v0/petg"
+  },
+  "id": "add-north-petg-flame-retardant-v0",
+  "material_class": "PETG",
+  "name": "PETG Flame Retardant V0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "df52df06-f31c-4e62-8bc3-3f07d17d76ef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PETG/petg_flame_retardant_v0"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/flame-retardant-v0/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 0
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "65ced26e-88ec-440c-b6a9-312aeff20d1e",
+        "spoolmandb_id": "add-north/flame-retardant-v0/petg/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-petg-flame-retardant-v0-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbdaa5c2-82a9-421d-9bcd-ac93ff324c88"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d9978f0-aac4-4fb9-aa27-1fd26fa6ea36"
+          },
+          "gtin": {
+            "spool": "7340182903977"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANPF14BLK"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "acf06a09-1190-4e1a-b56d-7da6e7931b09",
+        "spoolmandb_id": "add-north/flame-retardant-v0/petg/natural"
+      },
+      "hex": "#E5D3BF",
+      "id": "add-north-petg-flame-retardant-v0-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "965bc5f7-4717-45d0-abe9-584cf3b2289a"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f6891ce-8a48-4a8b-a89a-14a2d4e1ddf2",
+        "spoolmandb_id": "add-north/flame-retardant-v0/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-petg-flame-retardant-v0-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08a77a49-df40-4d89-bae0-88c09bdf5a77"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2119a53b-0a45-4b58-9137-9d18a6290347"
+          },
+          "gtin": {
+            "spool": "7340182903991"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANPF14WHT"
+        }
+      ]
+    }
+  ]
+}

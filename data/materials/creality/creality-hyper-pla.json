@@ -1,0 +1,652 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/PLA/hyper_pla",
+    "ofd_uuid": "269f124f-8dd0-4355-80cc-dc55b6b27e72",
+    "spoolmandb_id": "creality/hyper/pla"
+  },
+  "id": "creality-hyper-pla",
+  "material_class": "PLA",
+  "name": "Hyper PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "269f124f-8dd0-4355-80cc-dc55b6b27e72",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/PLA/hyper_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "creality/hyper/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/creality.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 120,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "48fdcbc5-1516-4217-8eb2-dcdc7c77527d"
+      },
+      "hex": "#EDCDB1",
+      "id": "creality-hyper-pla-apricot",
+      "name": "Apricot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a50b361-9898-479e-b43c-29335c89e5fc"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef59b7a8-724f-4087-a02f-7f565c9af1cf"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30add925-64a8-420c-a5b1-e5da313df74b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a5f83b1-3b18-452d-aacf-219a5837fd46",
+        "spoolmandb_id": "creality/hyper/pla/black"
+      },
+      "hex": "#282C2C",
+      "id": "creality-hyper-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74cca26b-b87b-4861-b133-7e9174950bf4"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb31ebc5-8152-45f4-966b-8475098fe460"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e23aa41-4775-4eda-8f56-e1841a2575fc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c6efe85-0e48-4e5e-ac4e-e486f67a1578",
+        "spoolmandb_id": "creality/hyper/pla/blue"
+      },
+      "hex": "#0081BF",
+      "id": "creality-hyper-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a613acb-722a-4bbb-b043-36cbf0b04e5e"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7cb6aefd-ad09-490e-80ef-ac65ec2dd440"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6c1cf4d-f5cd-41c2-8fce-f7dd3ae9a9ca"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32059c98-58b7-4593-a532-7d62bbc786bc",
+        "spoolmandb_id": "creality/hyper/pla/brown"
+      },
+      "hex": "#BC6C55",
+      "id": "creality-hyper-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "880bc514-ed6f-4b2e-b318-2cbb9f4832df"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90e03237-9c5a-43e5-9876-e06fe14be885"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95249285-0bad-4b12-824e-c1c0584c9b57"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "creality/hyper/pla/flesh"
+      },
+      "hex": "#FFE6E6",
+      "id": "creality-hyper-pla-flesh",
+      "name": "Flesh",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fd86a63-4fe9-42aa-ac7a-33be79f39a24",
+        "spoolmandb_id": "creality/hyper/pla/gold"
+      },
+      "hex": "#DAB255",
+      "id": "creality-hyper-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f7609a1-8e7e-472b-b9f8-170920ce6a90"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf8981f1-4445-4802-9d55-b4bf1cae6ce9"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "651e23b0-3626-4151-91d4-bc1919311ba8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a94fd73-8da0-4ed6-aa13-c78823c832a4",
+        "spoolmandb_id": "creality/hyper/pla/green"
+      },
+      "hex": "#40C04D",
+      "id": "creality-hyper-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d583b9d4-f014-473f-8667-f888561ab8b1"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "defe3dcc-b1b0-4d9c-bc31-04a4db62fcba"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aada6946-356b-4dea-b66d-324ed6c9c7d0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "60dd0636-6230-4164-86e9-e1cd357a76df",
+        "spoolmandb_id": "creality/hyper/pla/grey"
+      },
+      "hex": "#7A7C7D",
+      "id": "creality-hyper-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79a74fe5-c889-4a9c-893c-c7501fb84412"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b7460b2-7dec-44d3-8c60-8bedb2a89fff"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "745d7eae-5553-4adb-91e6-80df2f2006c8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9e54ad0-0b9d-4429-852e-828b0dd6a474"
+      },
+      "hex": "#76B16D",
+      "id": "creality-hyper-pla-mountain-green",
+      "name": "Mountain Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3fa6e036-cf34-4e5b-a7ae-19f2643e08b7"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b98f6ebc-4f90-42e7-8330-7512bfc509ef"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67f63044-92aa-40a2-848b-091d98d8b88f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a3049fa-9a18-4d79-a022-b2938ed2d633",
+        "spoolmandb_id": "creality/hyper/pla/orange"
+      },
+      "hex": "#FD9639",
+      "id": "creality-hyper-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8164350b-e31c-4e62-b552-37a1c9e7927d"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6cd50634-e377-45a8-baac-cee560154145"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3168a49-6ef9-411b-8f36-f622a7949bff"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f56e10cd-7cdc-466a-b825-f3ebe84bb5e3"
+      },
+      "hex": "#F2BDCD",
+      "id": "creality-hyper-pla-orchid-pink",
+      "name": "Orchid Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6432d7da-4d82-4060-b4a5-7610afe7cd31"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34990198-9f97-4325-949e-f30d6837fd96"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a05b82c5-802c-4362-bfb2-80bcef25c334"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3334408a-a8ff-4d84-887c-5e1c8999ae64",
+        "spoolmandb_id": "creality/hyper/pla/peach-fuzz"
+      },
+      "hex": "#FFCBB7",
+      "id": "creality-hyper-pla-peach-fuzz",
+      "name": "Peach Fuzz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6610b97-de9a-47ce-9d3f-26f05215024e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5d87f38-2b2c-4d4d-81dc-24ec50e88afc",
+        "spoolmandb_id": "creality/hyper/pla/purple"
+      },
+      "hex": "#B0347F",
+      "id": "creality-hyper-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6eff6f39-acaa-4846-808e-fadca3f17dd0"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3af33bc3-0b95-4cac-813f-7a59e2f03508"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "532c5872-95d0-41ab-9b0c-6cafb6dfb537"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf6e80f8-c2eb-4b8c-919a-945dffed3039",
+        "spoolmandb_id": "creality/hyper/pla/red"
+      },
+      "hex": "#C32D30",
+      "id": "creality-hyper-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4a68ca6-1a47-482e-b378-b1990fc0de32"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5cbe70e2-b4d4-4bf7-a0ea-6088ef3e88dc"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e0baac3-5362-41c3-8588-626f09c51ffc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfeac27c-edf1-415c-8525-d5f25ba1bbab"
+      },
+      "hex": "#E1C09D",
+      "id": "creality-hyper-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "026a8af4-8d68-44fb-997a-137918f8bb87"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1166218a-b28f-469a-9710-8c831378584d",
+        "spoolmandb_id": "creality/hyper/pla/very-peri"
+      },
+      "hex": "#6768D2",
+      "id": "creality-hyper-pla-very-peri",
+      "name": "Very Peri",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58f3306f-b647-4f6e-bc72-c756f089b25d"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "383bb584-d71a-4401-a573-2744005fe16f"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe0853cf-afbc-41a8-bdf4-39fbd5eae35e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43d116c4-9d16-417a-9d97-ef4a8dc5d45e"
+      },
+      "hex": "#7269F7",
+      "id": "creality-hyper-pla-violet-tulip",
+      "name": "Violet Tulip",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "111bea74-b418-41f8-9ebf-3358fa977df6"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a591729c-27bf-4606-b59b-bfde91246da5"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69640811-8475-4285-abb5-0c508abc75b8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a24f5eff-9987-47b9-b1dd-42a894018929",
+        "spoolmandb_id": "creality/hyper/pla/viva-magenta"
+      },
+      "hex": "#F26D97",
+      "id": "creality-hyper-pla-viva-magenta",
+      "name": "Viva Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb49301b-9f4c-44a2-8d7e-d5b6a784314f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a31e5bae-8a0e-4466-af05-3101637c46a4",
+        "spoolmandb_id": "creality/hyper/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "creality-hyper-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3447758f-745e-4c15-a0c5-7577c064ea4c"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a289313-3468-43f4-a5c4-ce0f0891b345"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a394b3d4-7e7f-491e-8727-34ab87ac8edc"
+          },
+          "gtin": {
+            "spool": "6971636405634"
+          },
+          "net_weight_g": 1000,
+          "sku": "3301010335",
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f54ad4a5-af31-4318-92cc-8a9105b7e242",
+        "spoolmandb_id": "creality/hyper/pla/yellow"
+      },
+      "hex": "#FFE044",
+      "id": "creality-hyper-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "860431ea-2a88-494f-a34f-e7e346936c3e"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "385dfcf7-6d9f-4184-8d24-a992c8b03a93"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4868da21-ebb0-41f7-83b4-97d256ef801b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/PC/professional",
+    "ofd_uuid": "fc81055a-f8c8-4c30-8573-4d9eb2fa8d2a"
+  },
+  "id": "overture-pc-professional",
+  "material_class": "PC",
+  "name": "PC Professional",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fc81055a-f8c8-4c30-8573-4d9eb2fa8d2a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/PC/professional"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9f4da554-daa1-4e67-9077-5403241ff828"
+      },
+      "hex": "#000000",
+      "id": "overture-pc-professional-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aac1d709-5cde-4063-820b-a118777a6520"
+          },
+          "gtin": {
+            "spool": "840302804971"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4e7f7967-14e3-4c14-8145-71e2c548ca9c"
+      },
+      "hex": "#0378D0",
+      "id": "overture-pc-professional-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22d6aebe-8d61-4e12-9299-9101053f9a36"
+          },
+          "gtin": {
+            "spool": "840302805008"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e400a7b3-01ad-4473-a6ff-97ec16662425"
+      },
+      "hex": "#F5F5F4",
+      "id": "overture-pc-professional-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "853da3a0-49f0-4e68-9ca8-a9d359c8635f"
+          },
+          "gtin": {
+            "spool": "840302805015"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e67842a-27c2-4cb9-b31f-0ecea9c1f827"
+      },
+      "hex": "#FFFFFF",
+      "id": "overture-pc-professional-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0dda1585-b331-43d5-afc7-d074579b92b2"
+          },
+          "gtin": {
+            "spool": "840302804964"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

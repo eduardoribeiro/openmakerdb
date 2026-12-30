@@ -1,0 +1,531 @@
+{
+  "brand_id": "zyltech",
+  "external_ids": {
+    "ofd_path": "zyltech/PETG/petg",
+    "ofd_uuid": "e294792c-b288-4443-83d7-5a9617790166",
+    "spoolmandb_id": "zyltech/petg/petg"
+  },
+  "id": "zyltech-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e294792c-b288-4443-83d7-5a9617790166",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/zyltech/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "zyltech/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/zyltech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 225
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c456cdba-9639-4503-b5be-6374235868d8",
+        "spoolmandb_id": "zyltech/petg/petg/army-green"
+      },
+      "hex": "#515234",
+      "id": "zyltech-petg-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bcff17d3-8bd8-47f2-80e1-141476743e9b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aeaed3e9-5ecb-43ce-b1c7-e08a79da9903",
+        "spoolmandb_id": "zyltech/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "zyltech-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e56b240c-e898-4206-a819-cb54ee607885"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9c29b4c-d406-4157-b77d-e6c5c6824079",
+        "spoolmandb_id": "zyltech/petg/petg/black-texas-size-spool"
+      },
+      "hex": "#000000",
+      "id": "zyltech-petg-black-texas-size-spool",
+      "name": "Black Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0202de4-1e93-402d-8a33-94dd641ed5e2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b358404-932e-4b1d-a80a-153a02a901ed",
+        "spoolmandb_id": "zyltech/petg/petg/bright-green"
+      },
+      "hex": "#58C91B",
+      "id": "zyltech-petg-bright-green",
+      "name": "Bright Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "811d8354-2e68-4207-b3ad-a2fd47e71bde"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b424bee1-4a9c-4826-9b00-daf7d8e2beab",
+        "spoolmandb_id": "zyltech/petg/petg/brown"
+      },
+      "hex": "#935C34",
+      "id": "zyltech-petg-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb1bd551-9b61-48c0-bcf8-52a3df72ad9a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1750233a-67fa-431f-9a0e-cf27ae0194f0",
+        "spoolmandb_id": "zyltech/petg/petg/brown-texas-size-spool"
+      },
+      "hex": "#724E3D",
+      "id": "zyltech-petg-brown-texas-size-spool",
+      "name": "Brown Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d2fedea-0c38-413d-8d52-8f04cdf32610"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "365666d3-5195-413c-984b-f638618e559f",
+        "spoolmandb_id": "zyltech/petg/petg/clear-texas-size-spool"
+      },
+      "hex": "#E4E7E5",
+      "id": "zyltech-petg-clear-texas-size-spool",
+      "name": "Clear Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de5e5088-4473-4a89-8155-1387d25c1adc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "59ef0bff-65cc-4030-984e-f4ff48831377",
+        "spoolmandb_id": "zyltech/petg/petg/deep-blue"
+      },
+      "hex": "#0066D9",
+      "id": "zyltech-petg-deep-blue",
+      "name": "Deep Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "135259dc-eba8-47ee-b7f8-a22877c3d909"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f976480-f4cb-4bf0-b074-934c8bad7b34",
+        "spoolmandb_id": "zyltech/petg/petg/deep-blue-texas-size-spool"
+      },
+      "hex": "#0066D9",
+      "id": "zyltech-petg-deep-blue-texas-size-spool",
+      "name": "Deep Blue Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdb5f4b1-6873-4c70-9c73-be8f98a5d246"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "18535e0c-3146-4381-8650-995383c37340",
+        "spoolmandb_id": "zyltech/petg/petg/gray"
+      },
+      "hex": "#949A9E",
+      "id": "zyltech-petg-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6911673e-96c3-4b92-b5e1-8ab662c0df8c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90964283-167e-4f9b-92aa-1a315948b8fd",
+        "spoolmandb_id": "zyltech/petg/petg/gray-texas-size-spool"
+      },
+      "hex": "#A9A8A0",
+      "id": "zyltech-petg-gray-texas-size-spool",
+      "name": "Gray Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d317e67-69e8-41b7-89fa-5b93d512c830"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bcbb0d75-17b6-4861-bcc7-4e0fcab25c56",
+        "spoolmandb_id": "zyltech/petg/petg/green"
+      },
+      "hex": "#06B100",
+      "id": "zyltech-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0abd15c-060f-4625-8842-38290ace7547"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5269ece9-9989-461e-8960-2c608b94148b",
+        "spoolmandb_id": "zyltech/petg/petg/gun-metal-silver-texas-size-spool"
+      },
+      "hex": "#6A6C6E",
+      "id": "zyltech-petg-gun-metal-silver-texas-size-spool",
+      "name": "Gun Metal Silver Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ccb0dfa1-89b8-4506-863d-4efc20cd97eb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2d9313d-b7db-49a8-83c9-bf5ecfac4a43",
+        "spoolmandb_id": "zyltech/petg/petg/maroon"
+      },
+      "hex": "#8B3A3A",
+      "id": "zyltech-petg-maroon",
+      "name": "Maroon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "717188f3-a7a2-441e-8c11-3122f6f3e81e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ad1f4ab-677d-42b9-9738-27e5c943394b",
+        "spoolmandb_id": "zyltech/petg/petg/maroon-texas-size-spool"
+      },
+      "hex": "#8A2D40",
+      "id": "zyltech-petg-maroon-texas-size-spool",
+      "name": "Maroon Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1a61b4c-9903-4693-b604-99c9c1f3606b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0dbd99bd-fdb9-4462-8c60-c0e7ad303bfd",
+        "spoolmandb_id": "zyltech/petg/petg/orange"
+      },
+      "hex": "#FF8E24",
+      "id": "zyltech-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73197fa8-cc17-4e7e-8928-0180297f02d4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d63ce20b-3de2-47a1-99d2-3dbd55170796",
+        "spoolmandb_id": "zyltech/petg/petg/orange-texas-size-spool"
+      },
+      "hex": "#FF7A33",
+      "id": "zyltech-petg-orange-texas-size-spool",
+      "name": "Orange Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fd27be2-2d24-4dc7-ada1-88184134097a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8759647a-8da1-49fd-ba2d-46c386413d75",
+        "spoolmandb_id": "zyltech/petg/petg/purple"
+      },
+      "hex": "#6802BC",
+      "id": "zyltech-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5e47d94-a6f5-4c55-9c01-04e0769fe13c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ecb38ea-31ba-4437-b88c-7550d72c23bc",
+        "spoolmandb_id": "zyltech/petg/petg/purple-texas-size-spool"
+      },
+      "hex": "#7142A3",
+      "id": "zyltech-petg-purple-texas-size-spool",
+      "name": "Purple Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0cfbd2e6-bbdd-4dab-9812-9c69601954ef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "feebb413-d8cb-4b55-8ff4-e1337ddb1051",
+        "spoolmandb_id": "zyltech/petg/petg/red"
+      },
+      "hex": "#E60000",
+      "id": "zyltech-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac89ab74-d792-438d-8ede-a0fb9f239c1f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14940370-6778-4616-b642-cc1284ba78d1",
+        "spoolmandb_id": "zyltech/petg/petg/red-texas-size-spool"
+      },
+      "hex": "#E60000",
+      "id": "zyltech-petg-red-texas-size-spool",
+      "name": "Red Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d449460-473a-41cb-8566-76c26e9ebdd5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e451de44-cc97-422a-b509-cf1052d16c10",
+        "spoolmandb_id": "zyltech/petg/petg/transparent"
+      },
+      "hex": "#E4E7E5",
+      "id": "zyltech-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b32ea53-2ae0-43f6-8595-24331cf2762b"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66dd316f-3545-452d-bdd5-971d10f70a1a",
+        "spoolmandb_id": "zyltech/petg/petg/uncle-jessy-s-gun-metal-silver"
+      },
+      "hex": "#A8B0BD",
+      "id": "zyltech-petg-uncle-jessy-s-gun-metal-silver",
+      "name": "Uncle Jessy's Gun Metal Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4786794-0b01-457b-bb0f-a8e163850c05"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe09d5dc-1f34-44dc-b59d-df3d18404ada",
+        "spoolmandb_id": "zyltech/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "zyltech-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c797880-a94e-4036-adeb-511605900837"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "428e4bfb-f39b-4412-bc7a-13e084efeb19",
+        "spoolmandb_id": "zyltech/petg/petg/white-texas-size-spool"
+      },
+      "hex": "#FFFFFF",
+      "id": "zyltech-petg-white-texas-size-spool",
+      "name": "White Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e278c42-5fc2-4c23-9333-6c151fb377c8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "737c75e6-7107-466a-bf98-67867d3e43fe",
+        "spoolmandb_id": "zyltech/petg/petg/yellow"
+      },
+      "hex": "#FFFB00",
+      "id": "zyltech-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "221a92f7-cf62-4dd3-874a-199feff9e8f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4dd8414f-3929-4166-9570-314a37af9909",
+        "spoolmandb_id": "zyltech/petg/petg/yellow-texas-size-spool"
+      },
+      "hex": "#FFFB00",
+      "id": "zyltech-petg-yellow-texas-size-spool",
+      "name": "Yellow Texas Size Spool",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afd2528a-1077-4706-9fd8-139d54576ea8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

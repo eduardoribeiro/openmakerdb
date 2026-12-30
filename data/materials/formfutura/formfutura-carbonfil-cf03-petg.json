@@ -1,0 +1,95 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PETG/carbonfil_cf03",
+    "ofd_uuid": "24f733ea-a5d9-4b17-aff9-97793c3e7723"
+  },
+  "id": "formfutura-carbonfil-cf03-petg",
+  "material_class": "PETG",
+  "name": "CarbonFil CF03",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "24f733ea-a5d9-4b17-aff9-97793c3e7723",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PETG/carbonfil_cf03"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 85,
+      "min": 75
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 40,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ebcf1710-c0ed-41cb-af04-76863fc4e8b5"
+      },
+      "hex": "#2B2B2B",
+      "id": "formfutura-carbonfil-cf03-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "746f7756-042e-4949-b4ff-7db486e205b8"
+          },
+          "gtin": {
+            "refill": "8720847060747"
+          },
+          "net_weight_g": 500,
+          "sku": "CFC3-175BLCK-00500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82d0287d-56d0-4ab9-9db3-b8e4cdcaee93"
+          },
+          "gtin": {
+            "refill": "8720847060754"
+          },
+          "net_weight_g": 1000,
+          "sku": "CFC3-175BLCK-01000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae4f8736-c60d-43c9-adf3-0dee85caf753"
+          },
+          "gtin": {
+            "refill": "8720847060761"
+          },
+          "net_weight_g": 2300,
+          "sku": "CFC3-175BLCK-02300",
+          "spool_type": "refill",
+          "tare_weight_g": 40
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla_silk_metal",
+    "ofd_uuid": "43dfce8b-0cf5-43b6-a87d-fa656cae2c6b"
+  },
+  "id": "esun-3d-pla-silk-metal",
+  "material_class": "PLA",
+  "name": "PLA-Silk Metal",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "43dfce8b-0cf5-43b6-a87d-fa656cae2c6b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla_silk_metal"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "acb4382c-3348-462b-b3f5-dc94373fa5d4"
+      },
+      "finish": "silk",
+      "hex": "#A79E82",
+      "id": "esun-3d-pla-silk-metal-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7676f37a-8aa4-4379-b1b4-bc6a045ea88c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7dc162dd-71ae-4439-b902-613cdacbdc76"
+      },
+      "finish": "silk",
+      "hex": "#C74B0A",
+      "id": "esun-3d-pla-silk-metal-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07e3d254-2139-4030-bad9-db66ebbd0448"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38c9d9dc-b67f-4ea8-bfa4-51deea7a7074"
+      },
+      "finish": "silk",
+      "hex": "#FDA90E",
+      "id": "esun-3d-pla-silk-metal-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e2912e5-cc06-4b0e-ba8d-94c73ce89306"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "774252af-a08b-4922-a00e-23de372817a0"
+      },
+      "finish": "silk",
+      "hex": "#9DA5AD",
+      "id": "esun-3d-pla-silk-metal-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "053d6b47-795a-400d-b57f-d3ed410846f4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

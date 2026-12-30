@@ -1,0 +1,61 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/pla_electrically_conductive",
+    "ofd_uuid": "2280ff5c-eb82-4172-a21c-1af5970655e7"
+  },
+  "id": "spectrum-pla-electrically-conductive",
+  "material_class": "PLA",
+  "name": "PLA Electrically Conductive",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2280ff5c-eb82-4172-a21c-1af5970655e7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/pla_electrically_conductive"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 40
+    },
+    "density_g_cm3": 1.35,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "19b1e3be-8482-41f3-afb8-794e65a8abb8"
+      },
+      "hex": "#060606",
+      "id": "spectrum-pla-electrically-conductive-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e91845c-79f8-4e47-b6f7-d27a97e30b72"
+          },
+          "gtin": {
+            "spool": "5907138402506"
+          },
+          "net_weight_g": 750,
+          "sku": "81595"
+        }
+      ]
+    }
+  ]
+}

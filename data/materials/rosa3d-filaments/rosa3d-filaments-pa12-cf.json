@@ -1,0 +1,96 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PA12/cf_pa12",
+    "ofd_uuid": "ad132a05-384f-4f59-98c8-b1f4e375864c"
+  },
+  "id": "rosa3d-filaments-pa12-cf",
+  "material_class": "PA12",
+  "name": "PA12 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ad132a05-384f-4f59-98c8-b1f4e375864c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PA12/cf_pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 70
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9dae9832-5430-4d5b-b6c4-e3042b6ae911"
+      },
+      "hex": "#292824",
+      "id": "rosa3d-filaments-pa12-cf-carbon-black",
+      "name": "Carbon Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2cad3e1-84f5-484e-a240-0339175b5fcd"
+          },
+          "gtin": {
+            "spool": "5907753136442"
+          },
+          "net_weight_g": 50
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "953dba7e-e50d-47ac-9d22-8b4f7bb34332"
+          },
+          "gtin": {
+            "spool": "5907753133854"
+          },
+          "net_weight_g": 300
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43c03434-ef57-436b-9387-659e1bd7391c"
+          },
+          "gtin": {
+            "spool": "5907753130068"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ac62377-89eb-455f-a910-bcc0e8b2e1bf"
+          },
+          "gtin": {
+            "spool": "5907753130181"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "974815ff-9426-4b82-b685-0dc3fd15dec7"
+          },
+          "gtin": {
+            "spool": "5907753130198"
+          },
+          "net_weight_g": 2500
+        }
+      ]
+    }
+  ]
+}

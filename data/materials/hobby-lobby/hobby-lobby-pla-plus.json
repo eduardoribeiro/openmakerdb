@@ -1,0 +1,80 @@
+{
+  "brand_id": "hobby-lobby",
+  "external_ids": {
+    "ofd_path": "hobby_lobby/PLA/pla_plus",
+    "ofd_uuid": "4af0060f-65da-427f-862a-60c12dec84db"
+  },
+  "id": "hobby-lobby-pla-plus",
+  "material_class": "PLA",
+  "name": "PLA+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4af0060f-65da-427f-862a-60c12dec84db",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hobby_lobby/PLA/pla_plus"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 172,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "54a6b6b3-a32e-4316-b370-08519b54fc5c"
+      },
+      "hex": "#000000",
+      "id": "hobby-lobby-pla-plus-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2bff1f2f-faea-42a9-8d27-663997932b1b"
+          },
+          "net_weight_g": 1000,
+          "sku": "2645398",
+          "tare_weight_g": 172
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10e970f6-4067-4cdf-9a46-2d9f1e03209c"
+      },
+      "hex": "#FFFFFF",
+      "id": "hobby-lobby-pla-plus-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24aa585e-8299-4811-a6b7-e9d3805f415c"
+          },
+          "net_weight_g": 1000,
+          "sku": "2645406",
+          "tare_weight_g": 172
+        }
+      ]
+    }
+  ]
+}

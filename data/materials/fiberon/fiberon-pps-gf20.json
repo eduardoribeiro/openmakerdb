@@ -1,0 +1,70 @@
+{
+  "brand_id": "fiberon",
+  "external_ids": {
+    "ofd_path": "fiberon/PPS/pps_gf20",
+    "ofd_uuid": "34cf5103-33f1-4f1f-bf71-2eb517e612d7"
+  },
+  "id": "fiberon-pps-gf20",
+  "material_class": "PPS",
+  "name": "PPS-GF20",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "34cf5103-33f1-4f1f-bf71-2eb517e612d7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberon/PPS/pps_gf20"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 80
+    },
+    "density_g_cm3": 1.36,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 10,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 350,
+      "min": 310
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "601c5a1a-880e-450b-9818-416bad23757d"
+      },
+      "hex": "#615D5C",
+      "id": "fiberon-pps-gf20-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fd9442d-a895-4926-9a8b-78d2ca1d7cf4"
+          },
+          "gtin": {
+            "spool": "6938936716471"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7727a8e7-21fa-470e-b472-38778803afdf"
+          },
+          "gtin": {
+            "spool": "6938936716488"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

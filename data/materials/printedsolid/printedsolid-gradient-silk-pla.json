@@ -1,0 +1,126 @@
+{
+  "brand_id": "printedsolid",
+  "external_ids": {
+    "ofd_path": "printedsolid/PLA/gradient_silk_pla",
+    "ofd_uuid": "93c5c2fa-1424-4bb0-b2a3-cc3b2c09b6a3"
+  },
+  "id": "printedsolid-gradient-silk-pla",
+  "material_class": "PLA",
+  "name": "Gradient Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "93c5c2fa-1424-4bb0-b2a3-cc3b2c09b6a3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/printedsolid/PLA/gradient_silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9f0dffd3-8aaa-49aa-aa15-1a1b8e6de3bd"
+      },
+      "finish": "silk",
+      "id": "printedsolid-gradient-silk-pla-blue-green",
+      "multi_color_hexes": [
+        "#005DA4",
+        "#1E5A4F"
+      ],
+      "name": "Blue-Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6bb08e0-0f9e-4335-9a02-961b711c9600"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ec9fdca-eb52-4546-a0aa-228264c85431"
+      },
+      "finish": "silk",
+      "id": "printedsolid-gradient-silk-pla-gold-bronze",
+      "multi_color_hexes": [
+        "#E3B145",
+        "#8C7354",
+        "#99A45F",
+        "#CAAA99"
+      ],
+      "name": "Gold-Bronze",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18a023bc-ec26-4a4f-a66b-fb04c36ee8c3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f45330c9-d72a-4671-8689-7bb1cd0571e5"
+      },
+      "finish": "silk",
+      "id": "printedsolid-gradient-silk-pla-gold-red",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#E72F1D"
+      ],
+      "name": "Gold-Red",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "edfa9036-8593-47ef-af6d-9cb3213a9078"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb952a3d-4fe7-4c24-921b-2edd91749da0"
+      },
+      "finish": "silk",
+      "id": "printedsolid-gradient-silk-pla-purple-black",
+      "multi_color_hexes": [
+        "#372B74",
+        "#000000"
+      ],
+      "name": "Purple-Black",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "357a48ab-7e9c-461a-b8ac-69844eb77a63"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

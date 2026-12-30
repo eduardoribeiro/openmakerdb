@@ -1,0 +1,120 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/TPU/luminous_high_speed_glow_tpu",
+    "ofd_uuid": "48e51b66-7046-431f-9f8a-08831909bb16"
+  },
+  "id": "overture-luminous-high-speed-glow-tpu",
+  "material_class": "TPU",
+  "name": "Luminous High Speed Glow TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "48e51b66-7046-431f-9f8a-08831909bb16",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/TPU/luminous_high_speed_glow_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a626c060-c6e1-4c72-8c0b-dbae7bb8f6ed"
+      },
+      "glow": true,
+      "id": "overture-luminous-high-speed-glow-tpu-blue",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#E4E7E5"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40078519-995e-4587-940b-f6ec6c7feec5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54e407e9-1ae5-4897-b03f-28d870e18198"
+      },
+      "glow": true,
+      "id": "overture-luminous-high-speed-glow-tpu-electric-indigo",
+      "multi_color_hexes": [
+        "#6711F2",
+        "#D6D7D8"
+      ],
+      "name": "Electric Indigo",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2dc12a40-92ca-4431-be89-8d790ee5e48c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fed8afc0-e4be-436a-987a-fdcdf7e2fd81"
+      },
+      "glow": true,
+      "id": "overture-luminous-high-speed-glow-tpu-green",
+      "multi_color_hexes": [
+        "#00FA9A",
+        "#E4E7E5"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40599377-8be7-46e2-b744-df6e223b4364"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "290af26f-c2c9-405a-bcee-b90c23acafa4"
+      },
+      "glow": true,
+      "id": "overture-luminous-high-speed-glow-tpu-orange",
+      "multi_color_hexes": [
+        "#FFAE62",
+        "#E4E7E5"
+      ],
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4055b9b5-1dd6-4737-b054-0219a5da0e90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PETG/petg_seidenmatt",
+    "ofd_uuid": "01535a8a-a2e8-47a1-bd01-2f214ca5f9ce"
+  },
+  "id": "bavaria-filaments-petg-seidenmatt",
+  "material_class": "PETG",
+  "name": "PETG Seidenmatt",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "01535a8a-a2e8-47a1-bd01-2f214ca5f9ce",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PETG/petg_seidenmatt"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "eabfd121-4397-4e63-a662-00a71da39258"
+      },
+      "finish": "matte",
+      "hex": "#293133",
+      "id": "bavaria-filaments-petg-seidenmatt-anthrazitgrau",
+      "name": "Anthrazitgrau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "160bd34f-9691-460b-912b-de354f44580e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a338252-fe29-4f79-bf7c-1c0d4f89f32c"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "bavaria-filaments-petg-seidenmatt-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bacedc2e-1830-4b9b-ae0a-171ffb59a73f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

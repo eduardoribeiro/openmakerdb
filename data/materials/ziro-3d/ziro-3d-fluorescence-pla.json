@@ -1,0 +1,170 @@
+{
+  "brand_id": "ziro-3d",
+  "external_ids": {
+    "ofd_path": "ziro_3d/PLA/fluorescence_pla",
+    "ofd_uuid": "2f5f290b-14e8-4f8d-a696-0ac2104a3ea8",
+    "spoolmandb_id": "ziro-3d/fluorescence/pla"
+  },
+  "id": "ziro-3d-fluorescence-pla",
+  "material_class": "PLA",
+  "name": "Fluorescence PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2f5f290b-14e8-4f8d-a696-0ac2104a3ea8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ziro_3d/PLA/fluorescence_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ziro-3d/fluorescence/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ziro3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a64f0294-7756-4a63-a803-d3955e4af555",
+        "spoolmandb_id": "ziro-3d/fluorescence/pla/fluo-blue"
+      },
+      "hex": "#2190E8",
+      "id": "ziro-3d-fluorescence-pla-fluo-blue",
+      "name": "Fluo Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "beaf4e07-a52c-4bc0-96e7-2867f7e2e740"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd6f2986-8cda-4816-afe8-fcfa56128074",
+        "spoolmandb_id": "ziro-3d/fluorescence/pla/fluo-green"
+      },
+      "hex": "#00E600",
+      "id": "ziro-3d-fluorescence-pla-fluo-green",
+      "name": "Fluo Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "417f3da7-4cfa-49e9-bad3-1315ff91db9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89c383ca-79ef-466b-884c-ab110935fc3b",
+        "spoolmandb_id": "ziro-3d/fluorescence/pla/fluo-orange"
+      },
+      "hex": "#FF6302",
+      "id": "ziro-3d-fluorescence-pla-fluo-orange",
+      "name": "Fluo Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "601a66c4-1ed8-482a-ad57-aa9c842479c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c62981e-ce0f-414f-9535-ba01bbdb13ce",
+        "spoolmandb_id": "ziro-3d/fluorescence/pla/fluo-pink"
+      },
+      "hex": "#FF85AF",
+      "id": "ziro-3d-fluorescence-pla-fluo-pink",
+      "name": "Fluo Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33942622-d06f-4ce8-bb02-73e98725a9e4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e189ce3-db68-4631-a044-313dc2e9b334",
+        "spoolmandb_id": "ziro-3d/fluorescence/pla/fluo-purple"
+      },
+      "hex": "#C404CB",
+      "id": "ziro-3d-fluorescence-pla-fluo-purple",
+      "name": "Fluo Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36ef7c82-d84b-4255-8c57-db15e2966bfe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7ee87f5-8f12-4299-8cc2-dfa542aeb456",
+        "spoolmandb_id": "ziro-3d/fluorescence/pla/fluo-red"
+      },
+      "hex": "#F62C2A",
+      "id": "ziro-3d-fluorescence-pla-fluo-red",
+      "name": "Fluo Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "689dfe5c-6496-4991-9724-81626e380090"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51ec6b68-f8ce-43e6-b133-8a8c62fc53b4",
+        "spoolmandb_id": "ziro-3d/fluorescence/pla/fluo-yellow"
+      },
+      "hex": "#F8FF02",
+      "id": "ziro-3d-fluorescence-pla-fluo-yellow",
+      "name": "Fluo Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53f83249-64cc-4784-9f84-88b2936b9b98"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

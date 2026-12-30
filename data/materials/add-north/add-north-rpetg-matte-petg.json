@@ -1,0 +1,154 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PETG/rpetg_matte",
+    "ofd_uuid": "da6e2f1e-1048-4fbd-95ac-05bf8591fd44",
+    "spoolmandb_id": "add-north/rpetg-matte/petg"
+  },
+  "id": "add-north-rpetg-matte-petg",
+  "material_class": "PETG",
+  "name": "rPETG Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "da6e2f1e-1048-4fbd-95ac-05bf8591fd44",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PETG/rpetg_matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/rpetg-matte/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 0
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ce2c0ea4-5bae-44f8-9277-afca2638263f",
+        "spoolmandb_id": "add-north/rpetg-matte/petg/black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "add-north-rpetg-matte-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a7dd921-0bf9-43d5-a244-1a9446aa7a7a"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6a44d89-c186-4821-8483-b125886b1064"
+          },
+          "gtin": {
+            "spool": "7340182904158"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANRM14BLA"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e2081ee-ce31-4b03-9ce9-dc172b58f12b",
+        "spoolmandb_id": "add-north/rpetg-matte/petg/grey"
+      },
+      "finish": "matte",
+      "hex": "#D3D3D3",
+      "id": "add-north-rpetg-matte-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c774a5f2-52f1-42bf-8698-1d6cce566998"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ed0d5b5-30ce-4575-9778-80d4dbe4b4cd"
+          },
+          "gtin": {
+            "spool": "7340182904165"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANRM14GRY"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43cbc674-cad9-497b-a36a-0be161452a61",
+        "spoolmandb_id": "add-north/rpetg-matte/petg/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "add-north-rpetg-matte-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78a6e53c-99be-46fe-931e-8a47e7f368bb"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b9fe49a-b11d-488e-a43f-5f2c20a30434"
+          },
+          "gtin": {
+            "spool": "7340182904172"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANRM14WHT"
+        }
+      ]
+    }
+  ]
+}

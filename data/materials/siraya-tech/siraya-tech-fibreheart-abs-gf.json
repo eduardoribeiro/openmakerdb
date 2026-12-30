@@ -1,0 +1,90 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/ABS/fibreheart_abs_gf",
+    "ofd_uuid": "a1b428ed-2a7b-43ef-a1e1-eb70dd283b10"
+  },
+  "id": "siraya-tech-fibreheart-abs-gf",
+  "material_class": "ABS",
+  "name": "Fibreheart ABS-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a1b428ed-2a7b-43ef-a1e1-eb70dd283b10",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/ABS/fibreheart_abs_gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2161a8a2-513b-4cab-a17e-70f6ace7246c"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-fibreheart-abs-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a213904-2a8d-4b1b-9b22-a2fb458c11da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef36b262-dad8-4039-a91f-c4f0b8b1999c"
+      },
+      "hex": "#808080",
+      "id": "siraya-tech-fibreheart-abs-gf-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea102e3a-3354-46ef-a9e9-978a04ddf400"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76737e9b-c750-4eea-81e0-79ff80398006"
+      },
+      "hex": "#FFFFFF",
+      "id": "siraya-tech-fibreheart-abs-gf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2104ff6-1a98-466d-9494-ddedc29796e0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

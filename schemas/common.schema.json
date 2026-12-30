@@ -3,11 +3,12 @@
   "$id": "https://openmakerdb.org/schemas/common.schema.json",
   "title": "Common definitions",
   "$defs": {
-    "id": { "type": "string", "pattern": "^[a-z0-9]+(-{1,2}[a-z0-9]+)*$", "minLength": 2, "maxLength": 96 },
-    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-{1,2}[a-z0-9]+)*$", "minLength": 2, "maxLength": 160 },
+    "schemaVersion": { "const": 2 },
     "techType": { "enum": ["fdm", "sla", "laser", "plotter", "cnc"] },
     "url": { "type": "string", "format": "uri" },
-    "hexColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "date": { "type": "string", "format": "date" },
+    "hexColor": { "type": "string", "pattern": "^#[0-9A-F]{6}$", "description": "Upper-case #RRGGBB" },
     "range": {
       "type": "object",
       "properties": { "min": { "type": "number" }, "max": { "type": "number" } },
@@ -19,6 +20,48 @@
       "properties": { "min": { "type": "number", "minimum": -50, "maximum": 600 }, "max": { "type": "number", "minimum": -50, "maximum": 600 } },
       "minProperties": 1,
       "additionalProperties": false
+    },
+    "gtinCode": { "type": "string", "pattern": "^[0-9]{8,14}$" },
+    "gtin": {
+      "type": "object",
+      "description": "Barcodes per packaging form.",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "spool": { "$ref": "#/$defs/gtinCode" },
+        "refill": { "$ref": "#/$defs/gtinCode" },
+        "bottle": { "$ref": "#/$defs/gtinCode" },
+        "sheet": { "$ref": "#/$defs/gtinCode" }
+      }
+    },
+    "provenanceEntry": {
+      "type": "object",
+      "required": ["source", "license", "last_synced"],
+      "additionalProperties": false,
+      "properties": {
+        "source": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Key in sources/sources.json, e.g. ofd, spoolmandb, maintainer, community" },
+        "upstream_id": { "type": ["string", "null"] },
+        "license": { "type": "string", "description": "SPDX identifier of the licence this record's data from that source is under" },
+        "last_synced": { "$ref": "#/$defs/date" },
+        "url": { "$ref": "#/$defs/url" }
+      }
+    },
+    "provenance": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/provenanceEntry" } },
+    "lockedFields": {
+      "type": "array",
+      "description": "JSON pointers that sync scripts must never change (community-curated values).",
+      "items": { "type": "string", "pattern": "^/" },
+      "uniqueItems": true
+    },
+    "trust": {
+      "type": "object",
+      "required": ["tier"],
+      "additionalProperties": false,
+      "properties": {
+        "tier": { "enum": ["manufacturer_tds", "community_verified", "community_unverified"] },
+        "verified_prints": { "type": "integer", "minimum": 0 },
+        "last_verified": { "$ref": "#/$defs/date" }
+      }
     }
   }
 }

@@ -1,0 +1,66 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/TPU/flex_hard_cf_tpu",
+    "ofd_uuid": "6cabb9df-d842-4797-bdb1-40b6176b952b"
+  },
+  "id": "extrudr-flex-hard-cf-tpu",
+  "material_class": "TPU",
+  "name": "FLEX Hard CF TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6cabb9df-d842-4797-bdb1-40b6176b952b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/TPU/flex_hard_cf_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 50
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "96af2f7d-abdf-45d0-b735-3b6612190a30"
+      },
+      "hex": "#000000",
+      "id": "extrudr-flex-hard-cf-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03162b82-a300-4a6f-b2c0-b95026fbc219"
+          },
+          "gtin": {
+            "spool": "9010241162970"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25b8c92a-7586-4051-a8ed-96b87110935b"
+          },
+          "gtin": {
+            "spool": "9010241161973"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    }
+  ]
+}

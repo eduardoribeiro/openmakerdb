@@ -1,0 +1,99 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/PETG/glow_petg",
+    "ofd_uuid": "5b2bbfb7-7177-4ca6-bbe6-baf9ec01ce4b"
+  },
+  "id": "sainsmart-glow-petg",
+  "material_class": "PETG",
+  "name": "Glow PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5b2bbfb7-7177-4ca6-bbe6-baf9ec01ce4b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/PETG/glow_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4e5b65dc-54c5-4d24-8153-dfd18991dd76"
+      },
+      "glow": true,
+      "id": "sainsmart-glow-petg-blue-3",
+      "multi_color_hexes": [
+        "#D9D8DE",
+        "#0099E6"
+      ],
+      "name": "Blue -3",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5909d2ca-7266-4ec1-8d78-309826ffded7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0181eaf-284f-46b4-bf33-2abb6ceec0e0"
+      },
+      "glow": true,
+      "id": "sainsmart-glow-petg-green-3",
+      "multi_color_hexes": [
+        "#62E480",
+        "#E3ECD3"
+      ],
+      "name": "Green -3",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "853a56cf-8b19-4cc0-a510-a6bfb86ab74e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "603030e1-e61b-433e-a9af-255ade43b67d"
+      },
+      "glow": true,
+      "id": "sainsmart-glow-petg-red-3",
+      "multi_color_hexes": [
+        "#E72F1D",
+        "#FF7D7A"
+      ],
+      "name": "Red -3",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35e7ea8a-5848-44b0-9792-d3ecb2a09870"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

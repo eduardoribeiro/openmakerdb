@@ -1,0 +1,95 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PLA/neon_pla",
+    "ofd_uuid": "d74c6aa8-fa0d-4f38-bb8f-80ee42cafd5f"
+  },
+  "id": "smart-materials-3d-neon-pla",
+  "material_class": "PLA",
+  "name": "Neon PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d74c6aa8-fa0d-4f38-bb8f-80ee42cafd5f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PLA/neon_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ebc33bb0-06ba-44aa-ac7e-aff762421692"
+      },
+      "hex": "#12D75C",
+      "id": "smart-materials-3d-neon-pla-neo-green",
+      "name": "Neo green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bec5c80e-1b0e-4959-8d51-f1a9d4567771"
+          },
+          "net_weight_g": 1000,
+          "sku": "MPLA0FL3A100",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cfb0d08-4b91-4599-80a5-e9e9cb8d51d1"
+      },
+      "hex": "#FB6066",
+      "id": "smart-materials-3d-neon-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57b9249f-a4bd-48ab-8cc5-4fe7c5de5ed8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89220ce8-1e0f-4ffb-bfed-66a3b22dddab"
+      },
+      "hex": "#EBFF57",
+      "id": "smart-materials-3d-neon-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba99ea70-e760-414d-b7c3-fe3579669e20"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

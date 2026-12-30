@@ -1,0 +1,54 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/HIPS/stuetzmaterial_psflex",
+    "ofd_uuid": "75ac2c17-a4fd-44c2-849a-a046d868d3e0"
+  },
+  "id": "bavaria-filaments-stutzmaterial-psflex-hips",
+  "material_class": "HIPS",
+  "name": "Stützmaterial PSflex",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "75ac2c17-a4fd-44c2-849a-a046d868d3e0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/HIPS/stuetzmaterial_psflex"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 80
+    },
+    "density_g_cm3": 1.02,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3313f5d2-1983-48c6-ac39-dbf07a337c04"
+      },
+      "hex": "#E4E7E5",
+      "id": "bavaria-filaments-stutzmaterial-psflex-hips-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe312e7a-65ca-4cfc-a55c-5670f354c3e0"
+          },
+          "net_weight_g": 750
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

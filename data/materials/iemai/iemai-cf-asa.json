@@ -1,0 +1,53 @@
+{
+  "brand_id": "iemai",
+  "external_ids": {
+    "ofd_path": "iemai/ASA/cf_asa",
+    "ofd_uuid": "ded7f8ee-f53d-484a-8557-6966cfdeb6f3"
+  },
+  "id": "iemai-cf-asa",
+  "material_class": "ASA",
+  "name": "CF-ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ded7f8ee-f53d-484a-8557-6966cfdeb6f3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iemai/ASA/cf_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.02,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "97aa5985-6095-4d5c-a960-be6925e55044"
+      },
+      "hex": "#000000",
+      "id": "iemai-cf-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8616344-a7a1-44b0-ac3a-826508174365"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

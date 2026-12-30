@@ -1,0 +1,54 @@
+{
+  "brand_id": "3djake",
+  "external_ids": {
+    "ofd_path": "3djake/PLA/eco_matte_pla",
+    "ofd_uuid": "f7e8eb17-fddb-45bf-a3ef-f19408daccef"
+  },
+  "id": "3djake-eco-matte-pla",
+  "material_class": "PLA",
+  "name": "eco Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f7e8eb17-fddb-45bf-a3ef-f19408daccef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3djake/PLA/eco_matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 35
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 205
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "369a6942-73cd-496f-a564-aaae8d96a2c7"
+      },
+      "finish": "matte",
+      "hex": "#8E8D71",
+      "id": "3djake-eco-matte-pla-matt-moss-grey",
+      "name": "Matt Moss Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c304c75b-c620-49e5-b514-e2307b464c72"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

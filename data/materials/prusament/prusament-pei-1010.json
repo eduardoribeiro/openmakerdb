@@ -1,0 +1,67 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PEI/pei_1010",
+    "ofd_uuid": "3fd13f81-85d8-44c6-8d39-2455250959cb"
+  },
+  "id": "prusament-pei-1010",
+  "material_class": "PEI",
+  "name": "PEI 1010",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3fd13f81-85d8-44c6-8d39-2455250959cb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PEI/pei_1010"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 140
+    },
+    "chamber_temp_c": {
+      "max": 90,
+      "min": 90
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "temp_c": 150
+    },
+    "nozzle_temp_c": {
+      "max": 420,
+      "min": 400
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d13e242f-4dc6-4cca-a76f-d2d2709bee25"
+      },
+      "hex": "#D69944",
+      "id": "prusament-pei-1010-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e2b7a89-96b3-4109-b50f-73bf8809ea13"
+          },
+          "net_weight_g": 25
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4162730e-056d-4f99-afd5-759ec214545d"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    }
+  ]
+}

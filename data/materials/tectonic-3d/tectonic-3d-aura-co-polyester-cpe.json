@@ -1,0 +1,80 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/CPE/aura_co_polyester_cpe",
+    "ofd_uuid": "cc93a38c-fd2c-493f-aa38-2a2ddc5eca43",
+    "spoolmandb_id": "tectonic-3d/aura-co-polyester/cpe"
+  },
+  "id": "tectonic-3d-aura-co-polyester-cpe",
+  "material_class": "CPE",
+  "name": "Aura Co Polyester Cpe",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cc93a38c-fd2c-493f-aa38-2a2ddc5eca43",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/CPE/aura_co_polyester_cpe"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/aura-co-polyester/cpe",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "94153fce-94d4-4f50-bbbd-1b92796a55da",
+        "spoolmandb_id": "tectonic-3d/aura-co-polyester/cpe/red-ral3020"
+      },
+      "hex": "#B81B0E",
+      "id": "tectonic-3d-aura-co-polyester-cpe-red-ral3020",
+      "name": "Red (RAL3020)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2fa5d28-1f5e-4c8b-b1b5-40923dd757aa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22c19d3e-7e36-4917-9984-8a7e81a1ad43",
+        "spoolmandb_id": "tectonic-3d/aura-co-polyester/cpe/yellow-ral1023"
+      },
+      "hex": "#F7B500",
+      "id": "tectonic-3d-aura-co-polyester-cpe-yellow-ral1023",
+      "name": "Yellow (RAL1023)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d25f74df-7b82-4485-976d-32ae505ac02f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

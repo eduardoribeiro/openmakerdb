@@ -1,0 +1,77 @@
+{
+  "brand_id": "bambu-lab",
+  "discontinued": true,
+  "external_ids": {
+    "ofd_path": "bambu_lab/TPU/tpu",
+    "ofd_uuid": "5328a2a1-3e05-41ca-8422-4b01821c1f71"
+  },
+  "id": "bambu-lab-tpu-95a",
+  "material_class": "TPU",
+  "name": "TPU 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5328a2a1-3e05-41ca-8422-4b01821c1f71",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 35,
+      "min": 30
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "407e77ae-b53b-430b-a348-91512510c498"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f10f7ab2-3fe4-466a-a66a-300ef9efd600"
+          },
+          "net_weight_g": 1000,
+          "sku": "50101"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81655041-e700-4532-9567-92df08c2276f"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-tpu-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46fd2326-c16a-498d-9ada-98e5921caa18"
+          },
+          "net_weight_g": 1000,
+          "sku": "50100"
+        }
+      ]
+    }
+  ]
+}

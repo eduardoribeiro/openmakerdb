@@ -1,0 +1,55 @@
+{
+  "brand_id": "hotfine",
+  "external_ids": {
+    "spoolmandb_id": "hotfine/basic/petg"
+  },
+  "id": "hotfine-basic-petg",
+  "material_class": "PETG",
+  "name": "Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "hotfine/basic/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/hotfine.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 168,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "hotfine/basic/petg/purple"
+      },
+      "hex": "#684387",
+      "id": "hotfine-basic-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168
+        }
+      ]
+    }
+  ]
+}

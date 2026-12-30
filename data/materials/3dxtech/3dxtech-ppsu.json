@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PPSU/ppsu",
+    "ofd_uuid": "6b417470-bd56-4420-a4d1-9c08100ea5dd"
+  },
+  "id": "3dxtech-ppsu",
+  "material_class": "PPSU",
+  "name": "PPSU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6b417470-bd56-4420-a4d1-9c08100ea5dd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PPSU/ppsu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 140
+    },
+    "density_g_cm3": 1.28,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 390,
+      "min": 360
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "188b80f3-62cb-48d7-8eb4-9b73d1e06113"
+      },
+      "hex": "#FADCA4",
+      "id": "3dxtech-ppsu-thermax-natural",
+      "name": "ThermaX Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "acd31faf-408c-41ef-8272-3341411d2e47"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

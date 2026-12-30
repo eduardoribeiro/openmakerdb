@@ -1,0 +1,165 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/ASA/prime",
+    "ofd_uuid": "2d1c8717-f06e-4482-b495-b0653f79143b",
+    "spoolmandb_id": "azurefilm/prime/asa"
+  },
+  "id": "azurefilm-asa-prime",
+  "material_class": "ASA",
+  "name": "ASA Prime",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2d1c8717-f06e-4482-b495-b0653f79143b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/ASA/prime"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/prime/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 90
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "51282608-8388-4f54-bca0-ea7a15d8776e",
+        "spoolmandb_id": "azurefilm/prime/asa/black"
+      },
+      "hex": "#373737",
+      "id": "azurefilm-asa-prime-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a61b7779-13f8-4394-8fae-4c3d506e8eb0"
+          },
+          "gtin": {
+            "spool": "3830063545715"
+          },
+          "net_weight_g": 1000,
+          "sku": "FSW171-9017",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "12c0410a-4da5-451b-be42-aa17bfd1ae5c",
+        "spoolmandb_id": "azurefilm/prime/asa/dark-blue"
+      },
+      "hex": "#456DAD",
+      "id": "azurefilm-asa-prime-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a40b9c11-618d-4c40-87bf-f92109fea64c"
+          },
+          "gtin": {
+            "spool": "3830063546088"
+          },
+          "net_weight_g": 1000,
+          "sku": "FSW171-5002",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "061e3dc1-7d80-45e4-856f-b806b22ed23f",
+        "spoolmandb_id": "azurefilm/prime/asa/red"
+      },
+      "hex": "#DB4940",
+      "id": "azurefilm-asa-prime-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4a09b7d-660c-443f-87d8-9e6ae19cfcf0"
+          },
+          "gtin": {
+            "spool": "3830063546095"
+          },
+          "net_weight_g": 1000,
+          "sku": "FSW171-3020",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ef031e5-64e8-4e6a-9c28-8f8294cd3f87",
+        "spoolmandb_id": "azurefilm/prime/asa/silver"
+      },
+      "hex": "#999999",
+      "id": "azurefilm-asa-prime-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c37d8f6-b8f6-4e71-b1b1-a966c977a8a0"
+          },
+          "gtin": {
+            "spool": "3830063546071"
+          },
+          "net_weight_g": 1000,
+          "sku": "FSW171-9006",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "53c96183-914f-4264-8acc-58fa1bb167bd",
+        "spoolmandb_id": "azurefilm/prime/asa/white"
+      },
+      "hex": "#EFEFEF",
+      "id": "azurefilm-asa-prime-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80a4393a-80d5-4fe7-a2a8-1bb9e70280ab"
+          },
+          "gtin": {
+            "spool": "3830063545746"
+          },
+          "net_weight_g": 1000,
+          "sku": "FSW171-9003",
+          "tare_weight_g": 164
+        }
+      ]
+    }
+  ]
+}

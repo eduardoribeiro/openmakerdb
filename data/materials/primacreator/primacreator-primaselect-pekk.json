@@ -1,0 +1,70 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PEKK/primaselect_pekk",
+    "ofd_uuid": "58d903bf-919d-44b4-b796-104dbd5993e9"
+  },
+  "id": "primacreator-primaselect-pekk",
+  "material_class": "PEKK",
+  "name": "Primaselect PEKK",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "58d903bf-919d-44b4-b796-104dbd5993e9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PEKK/primaselect_pekk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 400,
+      "min": 350
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0c281919-1c70-43a8-b767-fc91bbd1c134"
+      },
+      "hex": "#EADAC2",
+      "id": "primacreator-primaselect-pekk-luvocom-3f-50082-natural",
+      "name": "Luvocom 3F 50082 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7575714e-5425-4b76-98de-60e952c75d3a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b3b85a8-9748-430e-bdbb-012f390d038f"
+      },
+      "hex": "#F1E6B2",
+      "id": "primacreator-primaselect-pekk-pva-ht-high-temp-natural",
+      "name": "Pva Ht High Temp Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20fa2392-be96-4e0b-b820-2c0291c9f6d9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

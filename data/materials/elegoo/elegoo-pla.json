@@ -1,0 +1,958 @@
+{
+  "brand_id": "elegoo",
+  "external_ids": {
+    "ofd_path": "elegoo/PLA/pla",
+    "ofd_uuid": "0dc63d39-c92c-430c-a06d-3a4b088e1d55",
+    "spoolmandb_id": "elegoo/pla/pla"
+  },
+  "id": "elegoo-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0dc63d39-c92c-430c-a06d-3a4b088e1d55",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/elegoo/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "elegoo/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/elegoo.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 50
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 153,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 154,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 317,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 60,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d80200ee-a804-489b-9df0-9c6d3983e00b"
+      },
+      "hex": "#C2DE31",
+      "id": "elegoo-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0945e41c-b476-47e7-9c8b-027b18b910ce"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "750f6aa3-6f30-4ade-898f-bf4d5bba8258",
+        "spoolmandb_id": "elegoo/pla/pla/beige"
+      },
+      "hex": "#F4E0B8",
+      "id": "elegoo-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b455269-300e-4b5d-b8ce-d032ec4ac7c3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fd96883a-5aa4-463d-87fe-cd7ca7830b9c",
+        "spoolmandb_id": "elegoo/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "elegoo-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b938b9b-dfa4-43ae-b181-efca7a392538"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2033ef4f-c115-4ab5-a815-a9cb5954110c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62148915-32bf-43b2-9603-6a6fcfc3bb1d"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 317
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6008d2cd-3ae5-489f-af5a-c3f3b4f77914",
+        "spoolmandb_id": "elegoo/pla/pla/blue"
+      },
+      "hex": "#0E21AE",
+      "id": "elegoo-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02691939-7768-4c3e-85bc-cc2386825f7e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87590fc8-f5a7-4e48-87ea-4bf836355b2f",
+        "spoolmandb_id": "elegoo/pla/pla/bronze-filled"
+      },
+      "hex": "#895837",
+      "id": "elegoo-pla-bronze-filled",
+      "name": "Bronze filled",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71e5bd30-2157-4876-bd7a-8d8f97f8c402"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0465",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5fabc676-5100-4536-b359-c88945cf1a1c",
+        "spoolmandb_id": "elegoo/pla/pla/brown"
+      },
+      "hex": "#9E6A4B",
+      "id": "elegoo-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39c00c47-4ff5-4eba-89e2-eb4f8c0e1db0"
+          },
+          "gtin": {
+            "spool": "6932704912560"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0167",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3322675b-a80d-45b5-8f44-28d247c1adf8"
+      },
+      "hex": "#98282F",
+      "id": "elegoo-pla-burgundy-red",
+      "name": "Burgundy Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "857bf8d0-43c9-488a-a6f0-e2851564a829"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad613810-bb93-473b-b0eb-74fbfefdb5e1"
+      },
+      "hex": "#E4E7E5",
+      "id": "elegoo-pla-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8b3a922-27c3-44cf-a8e0-309abf22de33"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4edf290e-d76a-43a0-899e-7a547297b7b1"
+      },
+      "hex": "#1341D2",
+      "id": "elegoo-pla-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55ac996f-78ec-4a64-b0d5-2c349f7a2304"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "93ab7447-a37c-4237-8b32-3cf3c30b7739"
+      },
+      "hex": "#665345",
+      "id": "elegoo-pla-cocoa-brown",
+      "name": "Cocoa Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27e57b36-2df8-442c-95ab-9b451a731de5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "160ed8b7-bee5-4a5e-8c7c-5e9361567116"
+      },
+      "hex": "#3AA2FF",
+      "id": "elegoo-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58cf69d1-522f-4154-97cb-c1006afd0453"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "625e7178-f278-45a4-bf9c-18000cb69750",
+        "spoolmandb_id": "elegoo/pla/pla/dark-blue"
+      },
+      "hex": "#2240AF",
+      "id": "elegoo-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf058d63-000d-4271-985f-e5853f7b9e19"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02c606cb-1719-4f11-ad6e-6bc1c151fc03"
+          },
+          "gtin": {
+            "spool": "6932704901472"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0068",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a40c2d6-34d2-4726-b18f-2f2c5e9d5bd7"
+      },
+      "hex": "#000000",
+      "id": "elegoo-pla-galaxy-black",
+      "name": "Galaxy Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15cf45a1-3bf6-4bee-b943-3f8036eb7ac6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9117963-3c3c-48b6-b59b-41d0f1ee834e"
+      },
+      "hex": "#375680",
+      "id": "elegoo-pla-galaxy-peacock-blue",
+      "name": "Galaxy Peacock Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "593569a0-000f-4a22-a04d-f7a3eb1f4820"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f3aca1a-bf5e-40ca-8800-d7bead029141"
+      },
+      "hex": "#3A0A8C",
+      "id": "elegoo-pla-galaxy-purple",
+      "name": "Galaxy Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ddfb8a2-b92e-4f0a-b44d-c13d7a62077e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7651090-2f72-4aac-b608-dfc5023868d1"
+      },
+      "hex": "#96EEA3",
+      "id": "elegoo-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa95bc95-ac88-454d-9bdf-7e83a21ac81c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4e38d2a-ec80-4092-8899-5ccf42b9d02e",
+        "spoolmandb_id": "elegoo/pla/pla/grey"
+      },
+      "hex": "#8F949B",
+      "id": "elegoo-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c51dd36a-6d79-428c-98c5-3b82f73fb937"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25864491-648c-4397-95a2-e0ac4e81c44c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dee11fef-1ee5-4354-877e-a25571503a88"
+      },
+      "hex": "#FF5D8E",
+      "id": "elegoo-pla-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bd14abc-28bd-43ed-8bfd-86dde4b2cb38"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "697e7180-98ee-43ef-8d32-f502bfe38692"
+      },
+      "hex": "#0099E6",
+      "id": "elegoo-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3d76684-4bab-4931-9ee0-4b3a880e16d7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37bec360-d254-4336-8a57-1192a882fca4",
+        "spoolmandb_id": "elegoo/pla/pla/marble"
+      },
+      "hex": "#ACB1B1",
+      "id": "elegoo-pla-marble",
+      "name": "Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aad9f6c6-2a13-4455-8ced-2e3dee15dbe6"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0113",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9fafd12d-a3c4-419d-be64-dde1b683ff7f",
+        "spoolmandb_id": "elegoo/pla/pla/marble-brick-red"
+      },
+      "hex": "#A5472C",
+      "id": "elegoo-pla-marble-brick-red",
+      "name": "Marble Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3cb6523a-3aef-4128-abf5-cda97ab7ff3c"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0531",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d8951b7-9381-4e82-ba5c-82d340778453",
+        "spoolmandb_id": "elegoo/pla/pla/marble-cement-grey"
+      },
+      "hex": "#6C6C6C",
+      "id": "elegoo-pla-marble-cement-grey",
+      "name": "Marble Cement Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72c106aa-6e78-4490-9bd6-79f80d8eee59"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0532",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e0b9768-7a61-4500-a666-42e131324569",
+        "spoolmandb_id": "elegoo/pla/pla/neon-green"
+      },
+      "hex": "#08E327",
+      "id": "elegoo-pla-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b25210b-f91c-441e-aab0-8ea9d757fa44"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd16baa1-1a32-4c5e-9500-a168858064f7"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0069",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0b126055-ed99-4e7e-b501-30a1aef98e46",
+        "spoolmandb_id": "elegoo/pla/pla/orange"
+      },
+      "hex": "#FD7C18",
+      "id": "elegoo-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bece2cec-dc14-4bc6-8169-2ff5bf50e356"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84ff2937-2b3e-46d0-9b1c-bfe2bc1f67ad"
+          },
+          "gtin": {
+            "spool": "6932704901434"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0067",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a713aa6-3b8f-4afd-9169-b9f0278993cc",
+        "spoolmandb_id": "elegoo/pla/pla/pink"
+      },
+      "hex": "#F9B0BD",
+      "id": "elegoo-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "678b7ecb-c294-49e5-961b-f9f03d253d2e"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbd8b2fa-2037-452b-aa82-c8512661769e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41d69482-a73f-4279-b77c-a12633ca449a",
+        "spoolmandb_id": "elegoo/pla/pla/purple"
+      },
+      "hex": "#603BA0",
+      "id": "elegoo-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0bcdc23-9b88-4695-a513-fb54092aeb08"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "638504ab-ef89-4c44-96cb-c54f83288ccc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "31f2f57a-cacd-4531-a073-e3e71f6e3052",
+        "spoolmandb_id": "elegoo/pla/pla/red"
+      },
+      "hex": "#EA140E",
+      "id": "elegoo-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7cd50007-36a6-4c23-bcbd-fe62db1aabad"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46f2faf5-7eb2-4e75-9c57-02b15d517178"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "873990d3-0909-4c15-b58e-8d7b3e25fac5",
+        "spoolmandb_id": "elegoo/pla/pla/sea-green"
+      },
+      "hex": "#08B690",
+      "id": "elegoo-pla-sea-green",
+      "name": "Sea Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "428ac6ca-2ec6-425d-90f3-bd8aae9afa8a"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75637ca4-3466-4f43-bf56-167d4b3b66de"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0108",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eaaed424-cefc-48b1-9855-c19eab7bb191"
+      },
+      "hex": "#949597",
+      "id": "elegoo-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f189d98-1436-4682-8fbf-de6cd6707978"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97293777-be45-41dc-a55d-ddfcd220d275",
+        "spoolmandb_id": "elegoo/pla/pla/sky-blue"
+      },
+      "hex": "#32D0EC",
+      "id": "elegoo-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "220ce668-9131-4205-8db5-94c735daf1ef"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "749d9e9e-b204-464d-95a7-2684cbe8a03d"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0107",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80102e39-6940-4c30-a73f-5f981e155793",
+        "spoolmandb_id": "elegoo/pla/pla/space-grey"
+      },
+      "hex": "#7E7E7E",
+      "id": "elegoo-pla-space-grey",
+      "name": "Space Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0d3bc96-7fc9-402b-93c2-f910785a6875"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dcffd37-6b22-4f98-9cea-fb5ffe8b35b5"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0109",
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf4bdc66-8f77-4038-a963-f69f88784652"
+      },
+      "hex": "#FBB404",
+      "id": "elegoo-pla-sunflower-yellow",
+      "name": "Sunflower Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b11d7f56-dd3c-4a10-a5e8-4a97625c7812"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e1ebf91-0953-49c9-b34b-df6524af76ff",
+        "spoolmandb_id": "elegoo/pla/pla/translucent"
+      },
+      "hex": "#F5F5F5",
+      "id": "elegoo-pla-translucent",
+      "name": "Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cbbadbe-f05b-444a-9f27-9b5aa532a3a9"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "697e1bde-9de0-480c-9afd-f819e076035f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23a6c3ad-a7c1-4ced-b8fa-a5a2252c7409"
+      },
+      "hex": "#23C5C5",
+      "id": "elegoo-pla-turquoise-green",
+      "name": "Turquoise Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b57a359e-48dd-4612-8d2e-9d7c8a9b20d3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a58f7cb-e2f3-4a5f-b98b-647ae0c1c7b2",
+        "spoolmandb_id": "elegoo/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "elegoo-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95333f63-e71a-4c77-941a-026731875249"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "038fd633-e601-420f-9beb-b54ee58a6953"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce37e9a3-c264-4827-8846-aecb07fbcc37"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 317
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38a91892-6e17-488f-be64-b90e5d74d0c0",
+        "spoolmandb_id": "elegoo/pla/pla/wood-color"
+      },
+      "hex": "#B19870",
+      "id": "elegoo-pla-wood-color",
+      "name": "Wood Color",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80e18971-ad03-40c7-abe5-276929f42180"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fa0f971-af69-4ad8-9702-07ceb74cb169",
+        "spoolmandb_id": "elegoo/pla/pla/wood-filled"
+      },
+      "hex": "#9D8058",
+      "id": "elegoo-pla-wood-filled",
+      "name": "Wood filled",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3e24c49-30c0-453f-8231-347d67aa5277"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66aa7579-b1eb-4f1f-845a-0a875332430c",
+        "spoolmandb_id": "elegoo/pla/pla/yellow"
+      },
+      "hex": "#FBEC07",
+      "id": "elegoo-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efb3cfa2-d593-4a62-aa71-44d6f9146fc3"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 60
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3d145f8-ab66-4689-b619-7706551de43d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 153
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PA6/luvocom_3f_paht_cf_9742",
+    "ofd_uuid": "2e31fc2a-a1e1-4267-b9ef-341d527ae1f9"
+  },
+  "id": "formfutura-luvocom-3f-paht-cf-9742-pa6",
+  "material_class": "PA6",
+  "name": "LUVOCOM 3F PAHT CF 9742",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2e31fc2a-a1e1-4267-b9ef-341d527ae1f9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PA6/luvocom_3f_paht_cf_9742"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3131f45a-a2c7-4ad1-9741-7c5c1325a079"
+      },
+      "hex": "#000000",
+      "id": "formfutura-luvocom-3f-paht-cf-9742-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f945185f-3774-4715-9bed-b9851976c7a8"
+          },
+          "gtin": {
+            "spool": "8720629068206"
+          },
+          "net_weight_g": 500,
+          "sku": "PHC9-175BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4eb8b49c-e473-4bcc-98c3-6ad6d3aa7a97"
+          },
+          "gtin": {
+            "spool": "8720847069764"
+          },
+          "net_weight_g": 2300,
+          "sku": "PHC9-175BLCK-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

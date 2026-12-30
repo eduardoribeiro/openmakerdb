@@ -1,0 +1,53 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PETG/cf_petg",
+    "ofd_uuid": "64d9ff0e-5480-489e-bbd4-677e373754e8"
+  },
+  "id": "fiberlogy-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "64d9ff0e-5480-489e-bbd4-677e373754e8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 90
+    },
+    "density_g_cm3": 1.32,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6db63cc4-a365-4cbd-90fb-3d7a015795b1"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-petg-cf-pet-g-plus-cf-black",
+      "name": "PET-G+CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f066058-a091-4913-96b3-ea7e08c13cdc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

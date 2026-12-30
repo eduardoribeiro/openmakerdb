@@ -1,0 +1,108 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/PLA/matte_pla",
+    "ofd_uuid": "a4523cf7-8185-4f35-9b13-39a752d722d4"
+  },
+  "id": "eolas-prints-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a4523cf7-8185-4f35-9b13-39a752d722d4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "df8d93cc-d767-4532-8df8-31883fde212c"
+      },
+      "finish": "matte",
+      "hex": "#0E21AE",
+      "id": "eolas-prints-matte-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0981fda-64cb-4617-b174-5e4baf616aa3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfe4808d-f347-4d86-b7d8-0430c2fb7120"
+      },
+      "finish": "matte",
+      "hex": "#EC0000",
+      "id": "eolas-prints-matte-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5df64cfa-e311-4fee-bde5-84e35d7f03d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "314f9645-40ff-48f2-89eb-2a236d9161d6"
+      },
+      "finish": "matte",
+      "hex": "#F5F5F5",
+      "id": "eolas-prints-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7750262f-89bd-4075-870f-96bb889dc770"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "441a5315-7552-407a-be89-d30e046a3824"
+      },
+      "finish": "matte",
+      "hex": "#E2FF4D",
+      "id": "eolas-prints-matte-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ee3e174-4139-4f6b-bbca-de1df54a49e7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

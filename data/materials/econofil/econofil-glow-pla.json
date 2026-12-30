@@ -1,0 +1,78 @@
+{
+  "brand_id": "econofil",
+  "external_ids": {
+    "ofd_path": "econofil/PLA/pla_glow",
+    "ofd_uuid": "14120027-7ad5-44cc-9f40-b5ae6696dac2"
+  },
+  "id": "econofil-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "14120027-7ad5-44cc-9f40-b5ae6696dac2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/econofil/PLA/pla_glow"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3bb7cf8c-400f-4dac-a312-492d4b11feda"
+      },
+      "glow": true,
+      "id": "econofil-glow-pla-blue",
+      "multi_color_hexes": [
+        "#0066D9",
+        "#E5F1EA"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92a492fd-d272-463f-b75a-f5542b78dbd1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "abfc9691-bb1f-4b8d-b5a0-00a210d020d2"
+      },
+      "glow": true,
+      "id": "econofil-glow-pla-green",
+      "multi_color_hexes": [
+        "#00F03C",
+        "#E5F1EA"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0c65053-3dd0-4998-a0b7-3480deda609e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

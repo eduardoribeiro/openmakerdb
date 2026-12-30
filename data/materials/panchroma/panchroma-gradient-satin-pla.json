@@ -1,0 +1,68 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/gradient_satin_pla",
+    "ofd_uuid": "3b932133-e90f-408c-8858-97794bc21db9"
+  },
+  "id": "panchroma-gradient-satin-pla",
+  "material_class": "PLA",
+  "name": "Gradient Satin PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3b932133-e90f-408c-8858-97794bc21db9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/gradient_satin_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b90eebbc-28e4-49b1-bb01-8b2f22097ebc"
+      },
+      "hex": "#715C5A",
+      "id": "panchroma-gradient-satin-pla-rainbow",
+      "name": "Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c0f951c-b2f0-4fab-9e3b-1ab99f443ef9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

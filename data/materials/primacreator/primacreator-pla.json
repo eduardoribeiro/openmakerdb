@@ -1,0 +1,70 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PLA/pla",
+    "ofd_uuid": "145be1c5-7907-4b7a-a657-1bf1ea9cf3fd"
+  },
+  "id": "primacreator-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "145be1c5-7907-4b7a-a657-1bf1ea9cf3fd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "53f15bb6-f0cd-4ed0-9f7b-0fd6f12d02b7"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-pla-easyprint",
+      "name": "EasyPrint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a7eec9c-e3a2-4da0-8c75-1a55a482941a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f9d5262-fe63-4d97-9cd5-5c93b5b15ea1"
+      },
+      "hex": "#EBFF57",
+      "id": "primacreator-pla-primaselect",
+      "name": "PrimaSelect",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e97011e2-8245-457f-855b-c8ad715c83b4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

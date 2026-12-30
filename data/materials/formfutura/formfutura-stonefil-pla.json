@@ -1,0 +1,215 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PLA/stonefil_pla",
+    "ofd_uuid": "8a67718f-b7ba-4f29-b97d-3d78f71612eb"
+  },
+  "id": "formfutura-stonefil-pla",
+  "material_class": "PLA",
+  "name": "StoneFil PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8a67718f-b7ba-4f29-b97d-3d78f71612eb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PLA/stonefil_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 185
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "91efe9bc-289a-44a6-ae11-aed90dead7d1"
+      },
+      "hex": "#B6B9BD",
+      "id": "formfutura-stonefil-pla-concrete",
+      "name": "Concrete",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44f40f98-d974-4656-b112-c36fd22507e0"
+          },
+          "gtin": {
+            "spool": "8718924478370"
+          },
+          "net_weight_g": 500,
+          "sku": "STNF-175CNCT-00500"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5f37288-232c-485d-acf4-d0ec2fea2777"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6d31c61-88c5-44fe-b8a7-6de8229ea037"
+          },
+          "gtin": {
+            "spool": "8720629062204"
+          },
+          "net_weight_g": 2000,
+          "sku": "STNF-175CNCT-02000"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f8e653a-8728-4269-80e9-2349c5a0ffab"
+      },
+      "hex": "#ACB1BA",
+      "id": "formfutura-stonefil-pla-granite",
+      "name": "Granite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3cba8f6c-d211-4ddd-a7fa-885ece8137ac"
+          },
+          "gtin": {
+            "spool": "8718924478394"
+          },
+          "net_weight_g": 500,
+          "sku": "STNF-175GRNT-00500"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "737520b8-9d5d-4cff-b69d-def386a77310"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fa61743-dd63-464c-8661-d65a0b0583e0"
+          },
+          "gtin": {
+            "spool": "8719956553165"
+          },
+          "net_weight_g": 2000,
+          "sku": "STNF-175GRNT-02000"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88797896-a785-4dc7-9156-94863c738743"
+      },
+      "hex": "#E6DDDB",
+      "id": "formfutura-stonefil-pla-pottery-clay",
+      "name": "Pottery Clay",
+      "pattern": "stone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72c0d724-24bb-4d54-a36f-a8a86141a88e"
+          },
+          "gtin": {
+            "spool": "8718924478417"
+          },
+          "net_weight_g": 500,
+          "sku": "STNF-175PCLY-00500"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "aecd6263-7b26-4850-8e55-1d8db815f3d3"
+          },
+          "gtin": {
+            "spool": "8718924478424"
+          },
+          "net_weight_g": 500,
+          "sku": "STNF-285PCLY-00500"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97966e9e-2076-4962-9a19-a40d65950a47"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ef7403b-af74-4e27-b535-da7f1f589512"
+          },
+          "gtin": {
+            "spool": "8719956553172"
+          },
+          "net_weight_g": 2000,
+          "sku": "STNF-175PCLY-02000"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ea6fd6d-9dd0-40c7-9d60-8b7a2a99ac46"
+      },
+      "hex": "#CD5A2E",
+      "id": "formfutura-stonefil-pla-terracotta",
+      "name": "Terracotta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c100e49-3fc9-44d7-b009-46afc8b8879c"
+          },
+          "gtin": {
+            "spool": "8718924478431"
+          },
+          "net_weight_g": 500,
+          "sku": "STNF-175TRCT-00500"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a22e638f-3e5f-4e93-b494-8a819c145681"
+          },
+          "gtin": {
+            "spool": "8718924478448"
+          },
+          "net_weight_g": 500,
+          "sku": "STNF-285TRCT-00500"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bcbde771-43eb-4ea0-a36e-ea6ee3b11c29"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "76155865-3195-41c8-ac96-233ab11f6c0f"
+          },
+          "gtin": {
+            "spool": "8719956553189"
+          },
+          "net_weight_g": 2000,
+          "sku": "STNF-175TRCT-02000"
+        }
+      ]
+    }
+  ]
+}

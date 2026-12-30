@@ -1,0 +1,815 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/PLA/extrafill_pla",
+    "ofd_uuid": "06698897-4a3a-4620-8fb2-bba9babc1356"
+  },
+  "id": "filamentpm-extrafill-pla",
+  "material_class": "PLA",
+  "name": "Extrafill PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "06698897-4a3a-4620-8fb2-bba9babc1356",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/PLA/extrafill_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "aa210439-b79d-46dd-83b9-b5d41bb87736"
+      },
+      "hex": "#C6F3FD",
+      "id": "filamentpm-extrafill-pla-baby-blue",
+      "name": "Baby Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4b24de9-5334-4555-956e-d59ecc397d86"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8446b55-f9d1-482b-80a3-e1a4675f247e"
+      },
+      "hex": "#503529",
+      "id": "filamentpm-extrafill-pla-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2661afb2-fd2a-4b06-9adc-37d0a0931ccc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c41f8a0f-8f54-44b1-a153-0ccb0a70c744"
+      },
+      "hex": "#1E2F5A",
+      "id": "filamentpm-extrafill-pla-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66849456-fd73-42b4-a125-2042af32136c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "989b6027-c0fa-4db9-9e04-df6ec71615a9"
+      },
+      "hex": "#C5C5BF",
+      "id": "filamentpm-extrafill-pla-concrete-grey",
+      "name": "Concrete Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bbddd2cc-ca48-457b-a7fb-c02499ed4b98"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8f8f579-46fc-47a1-83e5-07349209db5e"
+      },
+      "hex": "#C5C5BF",
+      "id": "filamentpm-extrafill-pla-electric-grey",
+      "name": "Electric Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b56d204-61f7-4be6-93fc-0393098f2e64"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38bc3769-f057-4070-82ed-2d4c3e9f4aeb"
+      },
+      "hex": "#C80181",
+      "id": "filamentpm-extrafill-pla-everybody-s-magenta",
+      "name": "Everybody's Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d94eb4a8-8a0d-4460-a371-3790ce7c8fce"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed0ef0f8-197d-4824-b530-4e63a974cf44"
+      },
+      "hex": "#E3B145",
+      "id": "filamentpm-extrafill-pla-gold-happens",
+      "name": "Gold Happens",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26f37ecc-07e9-4460-9408-feeea4671879"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "03f94133-c4e8-49c1-84e8-bb274841c296"
+      },
+      "hex": "#41A840",
+      "id": "filamentpm-extrafill-pla-green-grass",
+      "name": "Green Grass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "755689ad-a403-4df5-8d8d-597e39917f88"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0286dd26-9d6b-43cd-a214-5304008fc2b1"
+      },
+      "hex": "#7B7B7B",
+      "id": "filamentpm-extrafill-pla-iron-grey",
+      "name": "Iron Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a9fac2d-9672-435a-b893-8dc40a98688e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df8093f4-3b98-42b3-b4c5-4b3176a2b7a9"
+      },
+      "hex": "#FFF5B5",
+      "id": "filamentpm-extrafill-pla-light-ivory",
+      "name": "Light Ivory",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4c47ec2-46e2-4ba5-9e8f-6edf239f53ae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83a2bf1e-7e26-45f7-89ae-a728b6fa27f9"
+      },
+      "hex": "#C7BCF8",
+      "id": "filamentpm-extrafill-pla-lilac",
+      "name": "Lilac",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84c3084f-488f-473c-b30c-744accb0bf16"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db7784a8-d6a6-42a9-85af-754e4d206bab"
+      },
+      "hex": "#00CC00",
+      "id": "filamentpm-extrafill-pla-luminous-green",
+      "name": "Luminous Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d740c94b-cc49-4185-ac98-e04133c2c796"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "47b733f2-c142-424f-9555-9f81bdc212ed"
+      },
+      "hex": "#F07821",
+      "id": "filamentpm-extrafill-pla-luminous-orange",
+      "name": "Luminous Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc034d4c-5bfc-4eb6-aea6-3adcfad8c174"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0647c3e-a603-48d4-a7c7-c0b0d2c94d96"
+      },
+      "hex": "#FFFB00",
+      "id": "filamentpm-extrafill-pla-luminous-yellow",
+      "name": "Luminous Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea02243b-0637-4558-8894-6bdeaa77de7e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8cad76a-946b-477d-a879-41057de1f8f6"
+      },
+      "hex": "#EA9E3F",
+      "id": "filamentpm-extrafill-pla-melon-yellow",
+      "name": "Melon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48dde502-60e4-4cf9-a4a3-f6483c8a59fe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db47d578-5084-4f66-a0df-d463ef95c9c3"
+      },
+      "hex": "#C5C5BF",
+      "id": "filamentpm-extrafill-pla-metallic-grey",
+      "name": "Metallic Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0367cf4f-8ac3-47f2-b121-4597844d0755"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a65933fa-cabf-4678-b208-23ae73d7f19c"
+      },
+      "hex": "#CAFBE6",
+      "id": "filamentpm-extrafill-pla-mint",
+      "name": "Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17fcdc8b-4e98-4c0b-98b4-d3385d3cc32f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d037b917-2db3-4abd-ae86-627ab648ed20"
+      },
+      "hex": "#CAAC78",
+      "id": "filamentpm-extrafill-pla-mukha",
+      "name": "Mukha",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "463072d2-a3af-4cb1-bd83-657b658ba0d3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29110ba4-4697-4926-883c-5246fe170614"
+      },
+      "hex": "#F1E6B2",
+      "id": "filamentpm-extrafill-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "121b85c5-147f-409d-bfd8-28d71e2407c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b6eee2c-e525-4764-ae58-1bdbff4d2adc"
+      },
+      "hex": "#9BCBEB",
+      "id": "filamentpm-extrafill-pla-noble-blue",
+      "name": "Noble Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24cdc93d-6eef-46de-96ac-d225052263b1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9bdf8210-90ac-40dd-bca6-c3c8bb9a33b3"
+      },
+      "hex": "#FA7F1B",
+      "id": "filamentpm-extrafill-pla-orange-orange",
+      "name": "Orange Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45a0deb4-daf8-4ed4-8969-090c7b1a3eee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1546f723-54fa-43e9-9c52-d7f6250fdfce"
+      },
+      "hex": "#033877",
+      "id": "filamentpm-extrafill-pla-pearl-night-blue",
+      "name": "Pearl Night Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b79be1b1-bbbb-4cef-92b9-7775a6ec7c85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "296f13fb-b4cd-4084-9a56-82f3c75df861"
+      },
+      "hex": "#AA0101",
+      "id": "filamentpm-extrafill-pla-pearl-ruby-red",
+      "name": "Pearl Ruby Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6dd168d2-cad1-4797-9987-b013ca0448e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a573e56d-edfd-4245-a880-ea80442e377c"
+      },
+      "hex": "#DC9C43",
+      "id": "filamentpm-extrafill-pla-peppered-mustard",
+      "name": "Peppered Mustard",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f26ddeea-e4ca-44a4-b934-4bd46e035cb6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "102df461-4aed-402d-aba9-b62ea148aacb"
+      },
+      "hex": "#8A2D40",
+      "id": "filamentpm-extrafill-pla-purple-red",
+      "name": "Purple Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e6b81f8-5349-4516-8291-507d17cc9bb1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fbb514f-3cbb-4433-9e83-50b18938a52d"
+      },
+      "hex": "#ABACB0",
+      "id": "filamentpm-extrafill-pla-rapunzel-silver",
+      "name": "Rapunzel Silver",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2037fbe-e578-430e-bd12-e880eeef6675"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aef6fec7-f9f7-41bc-a682-c11c6dc4752a"
+      },
+      "hex": "#DB3E14",
+      "id": "filamentpm-extrafill-pla-signal-red",
+      "name": "Signal Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a0579d6-238e-48cd-a0cf-64e96700a0b4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83423aa7-a423-4859-9cd1-060224529060"
+      },
+      "hex": "#40B6E4",
+      "id": "filamentpm-extrafill-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b70de59-0605-478e-87bf-3004f64c263b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1b508b4-3f17-46d0-997e-111b710333ec"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-extrafill-pla-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f79ad9c8-3f67-4ce5-8ebe-dc3d1caa3cc4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "acaeef2f-ce6b-49e5-b56b-793d5a3731a4"
+      },
+      "hex": "#B1407F",
+      "id": "filamentpm-extrafill-pla-traffic-purple",
+      "name": "Traffic Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "faa917c7-d63c-4caa-a48b-191972eed7d4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b16df6b-2b71-4ccd-a11b-e1614b42deea"
+      },
+      "hex": "#E72F1D",
+      "id": "filamentpm-extrafill-pla-traffic-red",
+      "name": "Traffic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0005cf9c-fdd9-4c04-859c-1ede9c05f0c9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f181b50-c9dc-422d-9859-134844673c7b"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentpm-extrafill-pla-traffic-white",
+      "name": "Traffic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f6decca-ac8b-4306-a309-8f7e0fa37dcc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9a07b58-0b07-4f78-8771-97b6d568dd20"
+      },
+      "hex": "#FFC946",
+      "id": "filamentpm-extrafill-pla-traffic-yellow",
+      "name": "Traffic Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f68896e4-993d-4970-a3f2-1df7a2a4f6bd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1e1ae8f-8675-49c0-9ebd-cda238103fe0"
+      },
+      "hex": "#C3CCD5",
+      "id": "filamentpm-extrafill-pla-turkey-egg",
+      "name": "Turkey Egg",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82bbc968-8e91-43b7-b8c3-6f2094a9a460"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fcdb928a-6f8b-43eb-a4d1-255a024e7464"
+      },
+      "hex": "#9AE0DD",
+      "id": "filamentpm-extrafill-pla-turquoise-blue",
+      "name": "Turquoise Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0ad94c4-b2e8-41d0-ab09-c8463fe73f6b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d89db6e-ab60-4873-914d-be031fb93747"
+      },
+      "hex": "#267F67",
+      "id": "filamentpm-extrafill-pla-turquoise-green",
+      "name": "Turquoise Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c7e3293-1073-4916-a78f-6123d9e89732"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c07e82b4-a4f5-4164-b2d1-16b7a444c16c"
+      },
+      "hex": "#8A2D40",
+      "id": "filamentpm-extrafill-pla-vertigo-cherry",
+      "name": "Vertigo Cherry",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c70b4533-9d8c-418a-be24-c631414722f1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "47750361-5549-4fcc-86cf-5a96b7ac1579"
+      },
+      "hex": "#6E4325",
+      "id": "filamentpm-extrafill-pla-vertigo-chocolate",
+      "name": "Vertigo Chocolate",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fec16e64-c322-4ecb-881c-46c8bffcdae8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf92b833-b855-4c21-b05c-655db8db3e31"
+      },
+      "hex": "#515234",
+      "id": "filamentpm-extrafill-pla-vertigo-galaxy",
+      "name": "Vertigo Galaxy",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8ecfa99-825c-4997-8aca-190b9cf737c5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7232c810-5eb1-486e-baa4-bda6c12d3931"
+      },
+      "hex": "#4C4E56",
+      "id": "filamentpm-extrafill-pla-vertigo-grey",
+      "name": "Vertigo Grey",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55f64407-206d-4328-9d8a-09dcb0298a17"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20d98724-c6eb-499a-92e2-1f3bdd50d762"
+      },
+      "hex": "#178B9F",
+      "id": "filamentpm-extrafill-pla-vertigo-jade",
+      "name": "Vertigo Jade",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "057a456a-11c3-4f6a-969e-2f78623377d8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec952f88-4142-42d5-8a7d-83e8d37b0869"
+      },
+      "hex": "#835476",
+      "id": "filamentpm-extrafill-pla-vertigo-mystique",
+      "name": "Vertigo Mystique",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8439a3a-14ec-413a-be96-5ef95e96b6c5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49929099-7817-4706-8d85-69bbe8651954"
+      },
+      "hex": "#2B3B61",
+      "id": "filamentpm-extrafill-pla-vertigo-starlight",
+      "name": "Vertigo Starlight",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b670fb10-3ef0-4288-96e6-288a40f54d5c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4963a9ab-796f-46dd-8f3b-02ee9d208b32"
+      },
+      "hex": "#6A6C6E",
+      "id": "filamentpm-extrafill-pla-volcanic-dust",
+      "name": "Volcanic Dust",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9733416-f61d-4c3a-b8e3-a0a6473db3f3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1fce5ca-a918-4982-9fec-ebaf06da819b"
+      },
+      "hex": "#003287",
+      "id": "filamentpm-extrafill-pla-wizard-s-voodoo",
+      "name": "Wizard's Voodoo",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0cb5dd3-ef31-4f04-89c8-1830611f16d9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

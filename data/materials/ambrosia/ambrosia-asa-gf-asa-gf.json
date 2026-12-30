@@ -1,0 +1,88 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "spoolmandb_id": "ambrosia/asa-gf/asa-gf"
+  },
+  "id": "ambrosia-asa-gf-asa-gf",
+  "material_class": "ASA-GF",
+  "name": "ASA-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/asa-gf/asa-gf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa-gf/asa-gf/black"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-asa-gf-asa-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa-gf/asa-gf/natural"
+      },
+      "hex": "#E0D9CD",
+      "id": "ambrosia-asa-gf-asa-gf-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/asa-gf/asa-gf/voron-red"
+      },
+      "hex": "#A12336",
+      "id": "ambrosia-asa-gf-asa-gf-voron-red",
+      "name": "Voron Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

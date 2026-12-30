@@ -1,0 +1,53 @@
+{
+  "brand_id": "kingroon",
+  "external_ids": {
+    "ofd_path": "kingroon/PETG/cf_petg",
+    "ofd_uuid": "c4778b07-152c-417a-ae6c-a28bb6474bc6"
+  },
+  "id": "kingroon-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c4778b07-152c-417a-ae6c-a28bb6474bc6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kingroon/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "671886e2-9938-4401-8316-7ca480ee7272"
+      },
+      "hex": "#292824",
+      "id": "kingroon-petg-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5e8ac4a-3d38-435f-bf4b-b577dd94c98e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

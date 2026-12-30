@@ -1,0 +1,91 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/glow_pla",
+    "ofd_uuid": "3021bf94-8390-416f-8f02-e6b6c2d3bf1a"
+  },
+  "id": "rosa3d-filaments-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3021bf94-8390-416f-8f02-e6b6c2d3bf1a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ac1fba34-1857-4e1b-b9ca-e6b57eb8428a"
+      },
+      "glow": true,
+      "id": "rosa3d-filaments-glow-pla-blue",
+      "multi_color_hexes": [
+        "#0378D0",
+        "#F9F3E5"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c07bcd03-64f2-401f-8fe4-906a64cc9de5"
+          },
+          "gtin": {
+            "spool": "5907753130976"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "166949e4-3506-4549-9b22-aa6778d77e5f"
+          },
+          "gtin": {
+            "spool": "5907753137807"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "beb2d6d6-b669-4dfb-b980-43ac511a67ec"
+      },
+      "glow": true,
+      "id": "rosa3d-filaments-glow-pla-green",
+      "multi_color_hexes": [
+        "#62E480",
+        "#F9F3E5"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "569b7134-6c6e-4d29-8295-94fa2c4c07de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

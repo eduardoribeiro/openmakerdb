@@ -1,0 +1,478 @@
+{
+  "brand_id": "buddy3d",
+  "external_ids": {
+    "ofd_path": "buddy3d/PLA/pla",
+    "ofd_uuid": "85ab71ad-2a0f-456a-9b17-56725a48a197"
+  },
+  "id": "buddy3d-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "85ab71ad-2a0f-456a-9b17-56725a48a197",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/buddy3d/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "chamber_temp_c": {
+      "max": 40,
+      "min": 18
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "03247235-1fac-4781-83e5-bd04d9647a18"
+      },
+      "hex": "#E9D1C1",
+      "id": "buddy3d-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74dd25b3-b4ae-4dff-b7c1-17762d42975a"
+          },
+          "gtin": {
+            "spool": "8594173673991"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cde58eb1-4b3a-4898-bef9-7c06be3c1a66"
+      },
+      "hex": "#000000",
+      "id": "buddy3d-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dd13520-25dd-413c-b6a2-e67b94ac239d"
+          },
+          "gtin": {
+            "spool": "8594173672987"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e60e40f6-8a05-4330-94d3-76ffcf624e32"
+          },
+          "gtin": {
+            "spool": "8594173673939"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "587da225-6731-4bd0-985b-f26669b6b09e"
+      },
+      "hex": "#0099E6",
+      "id": "buddy3d-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c8c6f07-a671-46f9-8873-bc535807bddb"
+          },
+          "gtin": {
+            "spool": "8594173673007"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49107482-cd98-49d9-a553-16a57fdd4262"
+      },
+      "hex": "#875117",
+      "id": "buddy3d-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "709e37f6-9fbb-480f-a821-e418fc2b5f55"
+          },
+          "gtin": {
+            "spool": "8594173673076"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64192199-2627-4109-ad28-e5ffab691303"
+      },
+      "hex": "#FF5786",
+      "id": "buddy3d-pla-chewi-gum-pink",
+      "name": "Chewi gum Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b259a52-81e3-4633-8f6e-300831c311c5"
+          },
+          "gtin": {
+            "spool": "8594173673854"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "deb40eaa-0dbd-489f-93dd-8273df7f3e38"
+      },
+      "hex": "#000000",
+      "id": "buddy3d-pla-glitter-black-gold",
+      "name": "Glitter Black/Gold",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a558f235-bc45-455b-bb30-2951fa154da2"
+          },
+          "gtin": {
+            "spool": "8594173673366"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d49461f9-5e36-4838-aae3-318b4cc8d974"
+      },
+      "hex": "#0066D9",
+      "id": "buddy3d-pla-glitter-blue",
+      "name": "Glitter Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3d74e6a-86f3-4942-8013-aaf2b703f780"
+          },
+          "gtin": {
+            "spool": "8594173673335"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02d1a4ff-2945-4860-a1e5-d9b1d9cf74f4"
+      },
+      "hex": "#1E5A4F",
+      "id": "buddy3d-pla-glitter-dark-green",
+      "name": "Glitter Dark Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ea39e95-4c45-4ec3-86dd-958b147a5411"
+          },
+          "gtin": {
+            "spool": "8594173673878"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8fd200a-76cb-4846-81d5-e62767ca6dba"
+      },
+      "hex": "#089A45",
+      "id": "buddy3d-pla-glitter-green",
+      "name": "Glitter Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "889b53d0-9214-4cce-a84d-32ad0d6cb993"
+          },
+          "gtin": {
+            "spool": "8594173673359"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "286177f5-19fb-4ff7-aa8d-3286d1f8de7b"
+      },
+      "hex": "#B7293E",
+      "id": "buddy3d-pla-glitter-red",
+      "name": "Glitter Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "147898c9-2c74-4f0a-980f-e4809c1d94b9"
+          },
+          "gtin": {
+            "spool": "8594173673342"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d9f6607-9d63-48e3-90f9-924d324486bf"
+      },
+      "hex": "#26A648",
+      "id": "buddy3d-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "876d5b5b-1ccd-4bf0-9b15-941cc97f6099"
+          },
+          "gtin": {
+            "spool": "8594173673038"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29d00068-7cb1-4897-9e25-d977fd7edfb6"
+      },
+      "hex": "#B8BAB8",
+      "id": "buddy3d-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e27fba6-4a19-4253-ba16-bd73d85d699c"
+          },
+          "gtin": {
+            "spool": "8594173673052"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "417f81a3-d001-459a-b071-67aa66220253"
+      },
+      "hex": "#7142A3",
+      "id": "buddy3d-pla-lila",
+      "name": "Lila",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2289a5a9-bbf7-494d-958d-6add5926f299"
+          },
+          "gtin": {
+            "spool": "8594173673014"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "caff6796-1942-40a0-a8f9-3382a867b72c"
+      },
+      "hex": "#F6ABD7",
+      "id": "buddy3d-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fcf6542-5b14-44ef-9c4e-f2b423f4cab1"
+          },
+          "gtin": {
+            "spool": "8594173673083"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ebed65e1-0e75-4e56-8984-09174aa0ac4c"
+      },
+      "hex": "#FF0505",
+      "id": "buddy3d-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d4cb642-6839-4db7-9025-c01502d82563"
+          },
+          "gtin": {
+            "spool": "8594173673021"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94cef66b-8bad-4b22-8be5-1c3e71dc43fb"
+      },
+      "hex": "#A8B0BD",
+      "id": "buddy3d-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50e536c3-0674-4e5d-894d-134454d26a35"
+          },
+          "gtin": {
+            "spool": "8594173673069"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9aecfa94-b30c-422f-ad7d-29bd6f593c9f"
+      },
+      "hex": "#C3CCD5",
+      "id": "buddy3d-pla-stone-marble-grey",
+      "name": "Stone Marble Grey",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7dc29517-38de-469d-b99b-c7e666040bf8"
+          },
+          "gtin": {
+            "spool": "8594173673281"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c90b801c-9c5d-420d-8ca7-279cd7512f2a"
+      },
+      "hex": "#F1E6B2",
+      "id": "buddy3d-pla-stone-sandstone",
+      "name": "Stone Sandstone",
+      "pattern": "stone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1b69385-ca11-4420-91e3-60d97a4546a7"
+          },
+          "gtin": {
+            "spool": "8594173673298"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f897dd25-116d-4197-9bf8-01734f19e196"
+      },
+      "hex": "#DFDFD3",
+      "id": "buddy3d-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "742da9c2-4f0e-450e-b2b2-03be7b5ab1ff"
+          },
+          "gtin": {
+            "spool": "8594173673960"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d0b9bce-cecf-41ad-8f90-29f551ac8ef8"
+      },
+      "hex": "#FFFFFF",
+      "id": "buddy3d-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f943b62e-1fdc-4bc7-988d-a4d75c6d9d91"
+          },
+          "gtin": {
+            "spool": "8594173672994"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1af1df13-ca1c-4ea8-b80e-782d49bad7bd"
+      },
+      "hex": "#F2DE00",
+      "id": "buddy3d-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72df7329-13da-4379-a5ec-437638a73d9f"
+          },
+          "gtin": {
+            "spool": "8594173673045"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

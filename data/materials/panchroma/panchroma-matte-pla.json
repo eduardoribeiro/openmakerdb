@@ -1,0 +1,2496 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/matte_pla",
+    "ofd_uuid": "203bb048-7ca1-4d0b-a30a-0da84e0c79ad"
+  },
+  "id": "panchroma-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "203bb048-7ca1-4d0b-a30a-0da84e0c79ad",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.37,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      },
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 250,
+        "tare_weight_g": 425,
+        "type": "unknown",
+        "width_mm": 117
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "188ceecb-88b6-43e6-aa7e-48def54eb65d"
+      },
+      "finish": "matte",
+      "hex": "#5AABB1",
+      "id": "panchroma-matte-pla-arctic-teal",
+      "name": "Arctic Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79058096-bb03-4d3a-9626-794077973050"
+          },
+          "gtin": {
+            "refill": "6938936717829",
+            "spool": "6938936708445"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04079",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "d2eb3661-fbd6-444b-8060-7fdfc1bc250f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "016f79ee-ae48-4e58-a19e-845637f6b3eb"
+          },
+          "gtin": {
+            "spool": "6938936702092"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "94f5424e-ba99-485e-b7c2-262f480b6a58"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b6f667e-881f-4986-9295-c0e94f6f175b"
+      },
+      "finish": "matte",
+      "hex": "#CCA897",
+      "id": "panchroma-matte-pla-army-beige",
+      "name": "Army Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d628671-a5a5-421a-b350-8bd3bb1a2f7c"
+          },
+          "gtin": {
+            "refill": "6938936717874",
+            "spool": "6938936709800"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04084",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "dc83c4fd-bf19-46a3-b4be-9c88ecfa68e8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "1292de23-01f3-4fc8-91a3-3725f72bdb0e"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f5c731e6-1238-4d33-b03d-24969c93acb9"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ce546c9-2198-4a26-83b7-d691f4421914"
+      },
+      "finish": "matte",
+      "hex": "#062B4D",
+      "id": "panchroma-matte-pla-army-blue",
+      "name": "Army Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb6db07e-22ac-4ff4-aa05-5806dab28c5c"
+          },
+          "gtin": {
+            "refill": "6938936717850",
+            "spool": "6938936709565"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04082",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f39c4bc5-6541-4198-8df1-4ba4ba3170fc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f7a31cdc-44c1-4f61-95d2-7ea5f44ebfec"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e61a2923-acda-4802-bbe7-7ae31e6fe63f"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f5b253b-32f9-43ab-b436-6f44b7b61c85"
+      },
+      "finish": "matte",
+      "hex": "#724E3D",
+      "id": "panchroma-matte-pla-army-brown",
+      "name": "Army Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88f36f99-ac43-4563-b656-f8c4db195813"
+          },
+          "gtin": {
+            "refill": "6938936719687",
+            "spool": "6938936709596"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002003",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "77836c29-2456-43dd-b627-1bd6d59adcbc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "09b5b7db-b0d8-44ce-ac41-f28f98f55a3a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f1be67e2-1e77-4eb6-9e2b-3fc95cc65047"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa47f787-8a8b-4e52-b4db-c534182ef4b8"
+      },
+      "finish": "matte",
+      "hex": "#515234",
+      "id": "panchroma-matte-pla-army-dark-green",
+      "name": "Army Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9a06b12-bbe6-492a-9b3d-440aba359b61"
+          },
+          "gtin": {
+            "refill": "6938936717744",
+            "spool": "6938936709572"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04071",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "955fa4c3-d587-4948-8664-c80a45197474"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "42d75fe5-3681-48e9-a80f-c02c9c7c118a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b69d46d1-517a-4123-98fb-947572d0ad4b"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f04c9c6a-ed1f-47d1-a7c6-f7f8de641c3f"
+      },
+      "hex": "#AB8C02",
+      "id": "panchroma-matte-pla-army-light-green",
+      "name": "Army Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6e0b327-cd3c-489e-83c3-016bf43e092e"
+          },
+          "gtin": {
+            "refill": "6938936719694",
+            "spool": "6938936709589"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002004",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "d8b3c703-a512-4543-b567-c3a5cebbdcd5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "19514b65-06c2-4019-b34b-79c6089e9602"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "fedc2372-91a5-4bb7-ab4b-d34db25ae992"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54b1b372-8065-4ce4-b603-e6452eb2235f"
+      },
+      "finish": "matte",
+      "hex": "#292036",
+      "id": "panchroma-matte-pla-army-purple",
+      "name": "Army Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e54a6dc6-c511-47cf-a71d-8e07c5a552ba"
+          },
+          "gtin": {
+            "refill": "6938936719700",
+            "spool": "6938936713838"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002005",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c42c00d5-6cec-449d-9355-1140ed1e8f6c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8d7a073f-bc6f-4f15-8775-2e129206d9f1"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "358e7dd7-47ad-4d68-80d1-c026f7d7e8d3"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a276159-c7bb-419d-b83b-f451e396ed09"
+      },
+      "finish": "matte",
+      "hex": "#AC1A17",
+      "id": "panchroma-matte-pla-army-red",
+      "name": "Army Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c90a06d-c2f9-4c7e-861c-b4f033526b03"
+          },
+          "gtin": {
+            "refill": "6938936717867",
+            "spool": "6938936709558"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04083",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "5f20036d-f389-4ffa-a73f-7a18e913f3c3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e4d4711d-d710-48af-b828-58289038d3a3"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b2c65d72-b645-4e5e-8c08-a27bcece0322"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22473732-aba2-41e8-89e1-c3de3667319a"
+      },
+      "finish": "matte",
+      "hex": "#575E75",
+      "id": "panchroma-matte-pla-ash-grey",
+      "name": "Ash Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97211f3f-26b7-4558-bd5d-b1c539cd73e8"
+          },
+          "gtin": {
+            "refill": "6938936719717",
+            "spool": "6938936713845"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002006",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e787e739-418d-459c-bc07-11d4a47ca95c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "1dbf2582-2614-4bd4-b087-94abd00a409c"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "7a1f448d-e448-4881-a084-d9ca9d600cb5"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39d14109-bb8c-43e8-99c4-6965aaa2b365"
+      },
+      "finish": "matte",
+      "hex": "#2F2E30",
+      "id": "panchroma-matte-pla-charcoal-black",
+      "name": "Charcoal Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e92d14b1-c54e-43e5-9660-21a1f05e90f4"
+          },
+          "gtin": {
+            "refill": "6938936717713",
+            "spool": "6938936708209"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04068",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "cab61cca-39ee-45fe-923a-cdc53ea4b68e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0de587ea-bbf8-4ac8-b791-d9f117839c02"
+          },
+          "gtin": {
+            "spool": "6938936701934"
+          },
+          "net_weight_g": 3000,
+          "sku": "PA04007",
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "ed4d000c-4f12-4f10-9c26-d15daa4a2e7e"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74b8efb1-d130-4417-be52-8a6e7466ff34"
+      },
+      "finish": "matte",
+      "hex": "#E6DDDB",
+      "id": "panchroma-matte-pla-cotton-white",
+      "name": "Cotton White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d70ae51f-ce24-4358-a907-25aad68c3828"
+          },
+          "gtin": {
+            "refill": "6938936717720",
+            "spool": "6938936708223"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04069",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e27015ac-99c3-46ec-b97d-d488cc85e178"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a39a084-ee28-426c-a761-6b00d03b28a9"
+          },
+          "gtin": {
+            "spool": "6938936702054"
+          },
+          "net_weight_g": 3000,
+          "sku": "PA04008",
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f673a3a9-dbc7-47ac-8948-4ef389cccf64"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 4.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b45fb87-216a-49d7-b803-c7083e41399f"
+      },
+      "finish": "matte",
+      "hex": "#7C594A",
+      "id": "panchroma-matte-pla-earth-brown",
+      "name": "Earth Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58b505ae-c2c5-451a-9881-01f5a2c5532a"
+          },
+          "gtin": {
+            "refill": "6938936717775",
+            "spool": "6938936709077"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04074",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "be7d5332-32fd-4f4a-9d8a-de7b9808cee7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b26ae052-8257-42cf-acf0-c927cc857428"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a4914824-e65e-4b29-87f1-a2aac2d2a037"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52002f7e-9572-4417-a6dc-8372262df7d3"
+      },
+      "finish": "matte",
+      "hex": "#764C99",
+      "id": "panchroma-matte-pla-electric-indigo",
+      "name": "Electric Indigo",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1906bddb-0509-426d-bb24-ea8991ed7d6b"
+          },
+          "gtin": {
+            "refill": "6938936719724",
+            "spool": "6938936714088"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002007",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "09154c29-fe01-4f1b-915b-3101ca70d8a6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9ff5bb5f-246a-4220-bb5c-1e4be8ec2b82"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b1220820-e47f-45e0-9bb3-8e7b0c4af6a9"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a840191-6533-4957-8f93-f416c942a53f"
+      },
+      "hex": "#F05B8F",
+      "id": "panchroma-matte-pla-electric-magenta",
+      "name": "Electric Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b60d920b-d097-4f0a-93a0-63deb74c2fa3"
+          },
+          "gtin": {
+            "refill": "6938936719878",
+            "spool": "6938936718239"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002022",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "13f4ac63-cd74-4672-a328-52960383ad1d"
+      },
+      "hex": "#22624F",
+      "id": "panchroma-matte-pla-emerald-green",
+      "name": "Emerald Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fc5442c-0502-40ac-97cb-2130d4abf25e"
+          },
+          "gtin": {
+            "refill": "6938936719922",
+            "spool": "6938936718284"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002027",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "901c8f52-7902-4249-990c-bccbbfc06ec2"
+      },
+      "finish": "matte",
+      "hex": "#519F61",
+      "id": "panchroma-matte-pla-forest-green",
+      "name": "Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d68f38d2-3249-49db-bbb9-e5dd9a616b43"
+          },
+          "gtin": {
+            "refill": "6938936717812",
+            "spool": "6938936708469"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04078",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9280222c-068a-4463-ba7b-b3ebb0000d0b"
+          },
+          "gtin": {
+            "spool": "6938936708476"
+          },
+          "net_weight_g": 1000,
+          "sku": "PM70847",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c255a447-66d9-48e1-b015-60d6eb4d72af"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e3084736-1953-463b-9936-9f59a1d1e664"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be28ea42-f4cb-4395-9603-0b11006872b1"
+      },
+      "finish": "matte",
+      "hex": "#6F727E",
+      "id": "panchroma-matte-pla-fossil-grey",
+      "name": "Fossil Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dda061de-7a34-497e-9e4d-3e6df6dc96ca"
+          },
+          "gtin": {
+            "refill": "6938936717737",
+            "spool": "6938936708247"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04070",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "cd922bc7-d625-4613-b537-4276fca168ff"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3951fcc7-912d-4f25-8f00-9d66adde309e"
+          },
+          "gtin": {
+            "spool": "6938936702061"
+          },
+          "net_weight_g": 3000,
+          "sku": "PA04009",
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "91da4e3f-7cea-404e-9743-d5b2b5637108"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ac5e450-f608-4763-89b5-084537e97d33"
+      },
+      "hex": "#32BC46",
+      "id": "panchroma-matte-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60cd12ac-0ea1-4a1f-b179-822a4d5f4a93"
+          },
+          "gtin": {
+            "refill": "6938936719885",
+            "spool": "6938936718246"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002023",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00aed261-fb3e-4d3a-b66d-3ff0a7d62e5e"
+      },
+      "finish": "matte",
+      "hex": "#DE1619",
+      "id": "panchroma-matte-pla-lava-red",
+      "name": "Lava Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89a9739d-b026-417f-9070-793d17438861"
+          },
+          "gtin": {
+            "refill": "6938936717768",
+            "spool": "6938936708261"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04073",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9fee2a96-91a0-441c-bc84-4e345e3a07e6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5dc2c5c7-a3a6-449f-9ba1-a7981c02212c"
+          },
+          "gtin": {
+            "spool": "6938936702078"
+          },
+          "net_weight_g": 3000,
+          "sku": "PA04010",
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "ca216e25-0ce8-40bd-9211-3868b40f5ac3"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 1.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3734ab74-64c1-4a3e-a016-9699c51d74bd"
+      },
+      "finish": "matte",
+      "hex": "#8A68B5",
+      "id": "panchroma-matte-pla-lavender-purple",
+      "name": "Lavender Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5b700b6-ed83-4573-bef1-61a629d3472a"
+          },
+          "gtin": {
+            "refill": "6938936717881",
+            "spool": "6938936708520"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04085",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1a0d040b-8f88-46c0-b8db-4b34225cdfe9"
+          },
+          "gtin": {
+            "spool": "6938936708537"
+          },
+          "net_weight_g": 1000,
+          "sku": "PM70853",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "2686f717-3209-4e91-ad3a-10c5c38ac7db"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c9586c17-100f-41ee-8c53-46a13568562c"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89991854-ba40-4a82-9ca5-ff80470133b7"
+      },
+      "finish": "matte",
+      "hex": "#D0E740",
+      "id": "panchroma-matte-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c5bdb12-ddc0-40d3-9d50-297e21253c43"
+          },
+          "gtin": {
+            "refill": "6938936719731",
+            "spool": "6938936713401"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002008",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "755b0614-80ad-49e7-90b4-8f17f718651b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "3623f298-41a5-48ea-9263-453afabbfabd"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "fcaf9dea-089e-4db9-a897-454dc10996b6"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 2.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3705374b-38a3-4bdc-a867-a7cf579f6dfe"
+      },
+      "finish": "matte",
+      "hex": "#DD76C0",
+      "id": "panchroma-matte-pla-lotus-pink",
+      "name": "Lotus Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37825d86-7d8c-430c-9efc-a8538bd32859"
+          },
+          "gtin": {
+            "refill": "6938936719670",
+            "spool": "6938936714545"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002002",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f8161d33-699b-4af5-81ae-cdf8df53f53a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "ade4b591-d6a4-4f09-b5dd-bea25f170cce"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "4db4ccbf-d237-4041-9b6c-37ce8cda1dd8"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71915118-c29f-4917-99ed-8d428619144d"
+      },
+      "hex": "#5F778E",
+      "id": "panchroma-matte-pla-muted-blue",
+      "name": "Muted Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b519ece7-13f9-4ebb-8b8a-1d2c2e188cf8"
+          },
+          "gtin": {
+            "refill": "6938936719748",
+            "spool": "6938936713111"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002009",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f7f4e5de-45c7-4e63-bc19-8ca69bfbd77c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "7c42e212-85fe-48bf-aebc-855a54a649a6"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "5ade2e8a-71fb-41bc-8ee1-234f4259b869"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "799ce5fc-a463-45a4-808b-5923b077aea1"
+      },
+      "hex": "#777E71",
+      "id": "panchroma-matte-pla-muted-green",
+      "name": "Muted Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37e60722-918a-4cef-885a-0258c4113ae0"
+          },
+          "gtin": {
+            "refill": "6938936719755",
+            "spool": "6938936713104"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002010",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9db1c6ab-6aec-4d67-8b1f-087efc7e577e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "111e9617-4fad-44ea-9e97-2ab7234c8b69"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "d5f930d3-89cd-4fc3-827e-a68087884490"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "59c628b3-80ee-49a9-bbf7-3867698664f5"
+      },
+      "hex": "#A36D82",
+      "id": "panchroma-matte-pla-muted-mauve",
+      "name": "Muted Mauve",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e968490-7a20-4a02-be27-097ce6168209"
+          },
+          "gtin": {
+            "refill": "6938936719953",
+            "spool": "6938936718314"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002030",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ebab48fd-e084-4494-a04f-7793ed33103b"
+      },
+      "hex": "#92864F",
+      "id": "panchroma-matte-pla-muted-moss",
+      "name": "Muted Moss",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fa812eb-c2bb-4bc0-9006-c4733ed25377"
+          },
+          "gtin": {
+            "refill": "6938936719939",
+            "spool": "6938936718291"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002028",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6f9aba9-b81a-4d2d-ba43-7403f3022e4f"
+      },
+      "hex": "#7C5C78",
+      "id": "panchroma-matte-pla-muted-purple",
+      "name": "Muted Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ee5493e-bae3-45ec-87ca-03a6ced590de"
+          },
+          "gtin": {
+            "refill": "6938936719762",
+            "spool": "6938936713128"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002011",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "631e06a5-ab4f-4d74-931e-1fb54f26e2e4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a5165cd2-c77f-456a-a755-05669d7908f7"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "87f3a66f-7c32-497f-884f-5a092b2e332a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c6a4b731-ca0d-4806-9726-168e755b4e8f"
+      },
+      "hex": "#D84B2E",
+      "id": "panchroma-matte-pla-muted-red",
+      "name": "Muted Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c067dce4-a835-4540-b5b1-9b5920627967"
+          },
+          "gtin": {
+            "refill": "6938936719779",
+            "spool": "6938936713135"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002012",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "791c449e-eda4-40ec-8067-e722f45bb071"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "2bb6e3d5-b633-4193-a297-9e04d2393dc6"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "11bc3ba0-f4f9-423e-af52-8624e26f9f1f"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 1.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8df14b3-9153-4dec-88b0-23691b0c41cf"
+      },
+      "hex": "#5D989E",
+      "id": "panchroma-matte-pla-muted-teal",
+      "name": "Muted Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91854524-e2a4-4734-90d0-35292d189549"
+          },
+          "gtin": {
+            "refill": "6938936719946",
+            "spool": "6938936718307"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002029",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78bbefce-5080-45d8-bd01-e9e087bd3f41"
+      },
+      "hex": "#C06443",
+      "id": "panchroma-matte-pla-muted-terracotta",
+      "name": "Muted Terracotta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b88094e4-b43e-4908-b72c-333c3e6109ab"
+          },
+          "gtin": {
+            "refill": "6938936719960",
+            "spool": "6938936718321"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002031",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "688a71f2-b22e-40ad-a70a-f1f8954eb8ce"
+      },
+      "hex": "#BBADA4",
+      "id": "panchroma-matte-pla-muted-white",
+      "name": "Muted White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9d9a214-6e1e-447e-bdcc-9423568350d3"
+          },
+          "gtin": {
+            "refill": "6938936719786",
+            "spool": "6938936713098"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002013",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "471a9340-56ae-4512-ab12-651a15a4bc83"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "89ddc0ab-0e47-445d-a84d-a0d84e4dcd00"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "698be19f-74da-4f62-8276-8b0ff03e100c"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ee1db94-37a9-4f7b-8146-05121a81a5e8"
+      },
+      "finish": "matte",
+      "hex": "#F5CF6F",
+      "id": "panchroma-matte-pla-pastel-banana",
+      "name": "Pastel Banana",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbfd8d26-e392-4fbc-aa95-959b8b913bc4"
+          },
+          "gtin": {
+            "refill": "6938936719793",
+            "spool": "6938936708650"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002014",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c6f8d2e1-674c-4e07-83ed-198d0f3f2b56"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "fafe8141-cbf7-473d-959a-31364d40d6f8"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b1ef51a8-d49b-47f5-b8db-5a96eace3fb3"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 3.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6e29b74-9220-406f-99fd-54a88ee62b72"
+      },
+      "hex": "#E4D0B0",
+      "id": "panchroma-matte-pla-pastel-beige",
+      "name": "Pastel Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3a47f42-b164-47b9-82e8-468a16f59322"
+          },
+          "gtin": {
+            "refill": "6938936719984",
+            "spool": "6938936718345"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002033",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b75e3d6-5e81-4564-a59b-3234a630ae14"
+      },
+      "finish": "matte",
+      "hex": "#DABCC8",
+      "id": "panchroma-matte-pla-pastel-candy",
+      "name": "Pastel Candy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42cb5ff7-172c-46b1-9f8b-df51a8b84815"
+          },
+          "gtin": {
+            "refill": "6938936719809",
+            "spool": "6938936708674"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002015",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9b954d60-3b14-4510-a3d5-3b9b9ff95aab"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "ae8b9304-4c96-40d7-ba70-3e2a7ed04f00"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "5be5bf19-f021-423f-b23a-8f86ff3430b6"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 2.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4ec75573-1dc1-433f-9dc7-37f7eb681094"
+      },
+      "hex": "#F09A7E",
+      "id": "panchroma-matte-pla-pastel-coral",
+      "name": "Pastel Coral",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce0056cb-76bc-4381-a567-eaf0fb8862df"
+          },
+          "gtin": {
+            "refill": "6938936719977",
+            "spool": "6938936718338"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002032",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa37345d-3fee-412a-9eb0-c9853cfdfcd9"
+      },
+      "finish": "matte",
+      "hex": "#95C5D3",
+      "id": "panchroma-matte-pla-pastel-ice",
+      "name": "Pastel Ice",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afeaba7d-bf5d-48ab-a8ef-734357cf0f05"
+          },
+          "gtin": {
+            "refill": "6938936719816",
+            "spool": "6938936709107"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002016",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "35c27394-9c87-455d-969e-01554b88b6a5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "0ce71153-9253-4210-9312-da450382ef59"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f7792e31-aeac-4f8d-ab9c-1c8e2d89b379"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 1.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c87a444f-4720-44cc-87e7-75d27eabb5df"
+      },
+      "finish": "matte",
+      "hex": "#BEC9A5",
+      "id": "panchroma-matte-pla-pastel-mint",
+      "name": "Pastel Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8a178c5-ed11-4911-9713-a62632ec570e"
+          },
+          "gtin": {
+            "refill": "6938936719823",
+            "spool": "6938936708698"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002017",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a8b38dac-3bfc-4079-b622-076df8a45b19"
+          },
+          "gtin": {
+            "spool": "6938936708704"
+          },
+          "net_weight_g": 1000,
+          "sku": "PM70870",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e407d17e-2eb4-4941-aac2-aa31b65092d6"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "871094d0-62ee-46b0-9638-5f126e9cb885"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 2.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6841125-beee-4a71-a356-9a6dbac972b3"
+      },
+      "finish": "matte",
+      "hex": "#F2B67A",
+      "id": "panchroma-matte-pla-pastel-peach",
+      "name": "Pastel Peach",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0beb183-9b7e-448b-b3aa-8795f3940638"
+          },
+          "gtin": {
+            "refill": "6938936719830",
+            "spool": "6938936708636"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002018",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "a8290082-a323-408c-a5a7-51d1fae56eed"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f1913476-c8e0-4262-8884-186a7ad93916"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f67bec83-03d9-43e2-93cf-37a8d46e5aad"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 3.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81fa0796-ee62-4d4f-8e5a-77c5401d009b"
+      },
+      "finish": "matte",
+      "hex": "#C29572",
+      "id": "panchroma-matte-pla-pastel-peanut",
+      "name": "Pastel Peanut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f2cd29f-dff5-47f0-8130-467121fa9281"
+          },
+          "gtin": {
+            "refill": "6938936717799",
+            "spool": "6938936709091"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04076",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b3bf1411-f78b-4699-a6a2-2bc8055a6d26"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9e106272-ac5f-4990-8e64-c1e804360906"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "05e1f7f7-5026-4762-a96c-fec399ee28d7"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9aaf7641-4298-40b0-bc98-d66df6831123"
+      },
+      "finish": "matte",
+      "hex": "#BFB2E6",
+      "id": "panchroma-matte-pla-pastel-periwinkle",
+      "name": "Pastel Periwinkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d6b7d32-4fca-4d9a-a718-6e086821afef"
+          },
+          "gtin": {
+            "refill": "6938936719854",
+            "spool": "6938936714095"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002020",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b6d1a1b5-57c3-4ce6-8f9b-80e62dfd686e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "102cfc67-85a9-4765-9d4a-b536c65db685"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e52638c6-81ce-4d87-a345-e650612ce121"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 1.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3db3bbed-cff3-433a-b18e-c288e981577b"
+      },
+      "finish": "matte",
+      "hex": "#E93A3F",
+      "id": "panchroma-matte-pla-pastel-watermelon",
+      "name": "Pastel Watermelon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e29e846e-5285-45ad-bb30-a10ae6f8b0ee"
+          },
+          "gtin": {
+            "refill": "6938936719847",
+            "spool": "6938936790433"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002019",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "c733d3cb-d8d7-4722-b4c3-fd7cbe92f8ae"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "cd591764-7de4-40c5-ac75-12210c407edf"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "48320279-8239-4ea4-a7e3-f9385dcb085d"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 2.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41b73d0a-651a-4221-b494-03847f7c5e86"
+      },
+      "hex": "#5472D0",
+      "id": "panchroma-matte-pla-raspberry-blue",
+      "name": "Raspberry Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d92bc2d0-f143-45d0-a1ef-9dd568886ffa"
+          },
+          "gtin": {
+            "refill": "6938936719908",
+            "spool": "6938936718260"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002025",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d83d1c38-c777-4cde-a24e-356d4eea1551"
+      },
+      "finish": "matte",
+      "hex": "#CF6076",
+      "id": "panchroma-matte-pla-rose",
+      "name": "Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63599431-a078-4cf0-a8ef-562b3a892015"
+          },
+          "gtin": {
+            "spool": "6938936709053"
+          },
+          "net_weight_g": 1000,
+          "sku": "PM70905",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7ee39fc6-3186-41a2-adf0-c335e6f5b1ca"
+          },
+          "gtin": {
+            "spool": "6938936709060"
+          },
+          "net_weight_g": 1000,
+          "sku": "PM70906",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69ea171e-89e6-45f8-8a49-481cd2f58b5f"
+      },
+      "finish": "matte",
+      "hex": "#E0A8BB",
+      "id": "panchroma-matte-pla-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00ea0717-1363-4b5f-87cf-d39d67aea31d"
+          },
+          "gtin": {
+            "refill": "6938936717843",
+            "spool": "6938936709084"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04081",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d306de28-ccb8-4720-aa08-58eaa6ace13b"
+          },
+          "gtin": {
+            "spool": "6938936709145"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8697ddad-b090-4fc1-bd5e-58a79a748ada"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "3e2f8eac-4462-434d-9261-bc3bf1d1c863"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 2.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32c553f7-6815-4c36-a4a8-3a976e4635d5"
+      },
+      "finish": "matte",
+      "hex": "#005AA2",
+      "id": "panchroma-matte-pla-sapphire-blue",
+      "name": "Sapphire Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f88b9f07-4c68-4376-9483-4b274e8ae4f4"
+          },
+          "gtin": {
+            "refill": "6938936717751",
+            "spool": "6938936708285"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04072",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4b4b5c80-4065-4ec3-9ba7-e3ff1c81571e"
+          },
+          "gtin": {
+            "spool": "6938936708292"
+          },
+          "net_weight_g": 1000,
+          "sku": "PM70829",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "adfd74a7-10d8-4eed-9c78-aea0242a61b6"
+          },
+          "gtin": {
+            "spool": "6938936702085"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "1aa5e560-1ce1-4183-a9a2-600c85372608"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ea1d586-5f50-4d0c-9b6e-0b8d796b8984"
+      },
+      "finish": "matte",
+      "hex": "#F0BE02",
+      "id": "panchroma-matte-pla-savannah-yellow",
+      "name": "Savannah Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43fe6c10-ecab-406a-be89-fb710f9c8e7d"
+          },
+          "gtin": {
+            "refill": "6938936717782",
+            "spool": "6938936708506"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04075",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bdf55323-ebeb-4a05-b805-5859a70a90fb"
+          },
+          "gtin": {
+            "spool": "6938936708513"
+          },
+          "net_weight_g": 1000,
+          "sku": "PM70851",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9311b273-9a09-4659-826a-1b4e62210b8a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9864f04e-c9f3-4085-9e62-05720fc1f0f3"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 3.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8289558-78eb-4696-8d2e-c118d2b98bd0"
+      },
+      "hex": "#7DD4BE",
+      "id": "panchroma-matte-pla-seafoam-green",
+      "name": "Seafoam Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9366bd61-3119-4656-be0b-b0134fa14f33"
+          },
+          "gtin": {
+            "refill": "6938936719892",
+            "spool": "6938936718253"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002024",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3126e56c-d6be-45ac-ad09-13b8d1ca7c7d"
+      },
+      "finish": "matte",
+      "hex": "#1AC5FC",
+      "id": "panchroma-matte-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f3e7e24-6c6a-4eb0-a0a2-55228ef4c264"
+          },
+          "gtin": {
+            "refill": "6938936719663",
+            "spool": "6938936714538"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002001",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9b79a9aa-dbfc-4102-897b-20d585025cb7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "cbaf24a9-46ed-415f-8ec8-dca58399b2b4"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e26993d4-4beb-4694-9e72-4fc9943e7d72"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 1.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a523562-ad7a-4c5e-adc1-3479ae024f92"
+      },
+      "finish": "matte",
+      "hex": "#F78E0E",
+      "id": "panchroma-matte-pla-sunrise-orange",
+      "name": "Sunrise Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c221130c-205a-4a90-9134-bf7e68bc3c9a"
+          },
+          "gtin": {
+            "refill": "6938936717836",
+            "spool": "6938936708483"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04080",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "9fa676c4-eb5a-4491-9cb9-b26761defe96"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "4bc89e38-77b0-4572-9089-7a4e665782b3"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "5e64c341-0a7e-4856-ae15-53430c5a277b"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 2.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6fe26804-02af-43b5-9a33-35b78ea6da3b"
+      },
+      "hex": "#F9DA07",
+      "id": "panchroma-matte-pla-sunshine-yellow",
+      "name": "Sunshine Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d00b7ac-768f-4acb-b999-0e2eff1d4294"
+          },
+          "gtin": {
+            "refill": "6938936719861",
+            "spool": "6938936718222"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002021",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b12e70d-3d19-4da1-adb3-8e05a5d3c953"
+      },
+      "hex": "#753E4C",
+      "id": "panchroma-matte-pla-wine-burgundy",
+      "name": "Wine Burgundy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13ca7ad6-e2f4-4368-bb08-8a9ff436e7db"
+          },
+          "gtin": {
+            "refill": "6938936719915",
+            "spool": "6938936718277"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC1002026",
+          "spool_type": "refill",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "526eb6d0-8e8e-426d-b0a6-f76a46bd33bc"
+      },
+      "finish": "matte",
+      "hex": "#AD7441",
+      "id": "panchroma-matte-pla-wood-brown",
+      "name": "Wood Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dac0578d-c218-4a6c-8911-453026461724"
+          },
+          "gtin": {
+            "refill": "6938936717805",
+            "spool": "6938936709763"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA04077",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "f0c04a1c-aa7c-4dfc-923b-2b58664cc6ab"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        },
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "23debbee-9259-4973-88de-b0f98feb315a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "0b7483b1-4e1b-478b-9f91-eedf1d38e4ca"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    }
+  ]
+}

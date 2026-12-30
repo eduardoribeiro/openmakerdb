@@ -1,0 +1,53 @@
+{
+  "brand_id": "yxpolyer",
+  "external_ids": {
+    "ofd_path": "yxpolyer/ABS/abs_flame_retardant",
+    "ofd_uuid": "b70ec58d-74ee-4fd2-8e14-9cf7c5ca5917"
+  },
+  "id": "yxpolyer-abs-flame-retardant",
+  "material_class": "ABS",
+  "name": "ABS Flame-Retardant",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b70ec58d-74ee-4fd2-8e14-9cf7c5ca5917",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/yxpolyer/ABS/abs_flame_retardant"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "21655335-e201-4f5b-afa8-3cfd0a0f3a19"
+      },
+      "hex": "#202020",
+      "id": "yxpolyer-abs-flame-retardant-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b317a9f-4c83-4ed1-8f0e-81f5e1b54cf9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

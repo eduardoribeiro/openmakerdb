@@ -1,0 +1,76 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/PLA/uv_color_changing_pla",
+    "ofd_uuid": "0dbebec0-3e76-4503-82fc-bc22ce0b1bd3"
+  },
+  "id": "hatchbox-uv-color-changing-pla",
+  "material_class": "PLA",
+  "name": "UV Color Changing PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0dbebec0-3e76-4503-82fc-bc22ce0b1bd3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/PLA/uv_color_changing_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 180
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d332a183-4a5e-4fbc-b633-cabe636bff29"
+      },
+      "id": "hatchbox-uv-color-changing-pla-blue",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#617FCC"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc49cd64-e62e-4703-9639-7ce52b549e5c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "adcf2350-579a-44c3-bb11-07a4b9cee181"
+      },
+      "id": "hatchbox-uv-color-changing-pla-purple",
+      "multi_color_hexes": [
+        "#CC52CF",
+        "#FFFFFF"
+      ],
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39087593-9b79-424e-b8c9-229514ba386e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

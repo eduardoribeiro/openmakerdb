@@ -1,0 +1,81 @@
+{
+  "brand_id": "jayo",
+  "external_ids": {
+    "ofd_path": "jayo/PLA/pla+",
+    "ofd_uuid": "e8bde71f-65a5-47fb-84f9-d69323350d80"
+  },
+  "id": "jayo-pla-plus",
+  "material_class": "PLA",
+  "name": "PLA+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e8bde71f-65a5-47fb-84f9-d69323350d80",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/jayo/PLA/pla+"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 126,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3f73460a-6319-4227-8ac2-662f57d61210"
+      },
+      "hex": "#000000",
+      "id": "jayo-pla-plus-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fea3202b-8c59-4634-bd56-7d4b7e773e2c"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d250dabb-df32-497a-909e-a0d44b33a121"
+      },
+      "hex": "#FFFFFF",
+      "id": "jayo-pla-plus-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e3efb57-4612-4938-b0ad-07d84fc68e23"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 126
+        }
+      ]
+    }
+  ]
+}

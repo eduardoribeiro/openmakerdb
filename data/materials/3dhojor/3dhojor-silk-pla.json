@@ -1,0 +1,656 @@
+{
+  "brand_id": "3dhojor",
+  "external_ids": {
+    "ofd_path": "3dhojor/PLA/silk",
+    "ofd_uuid": "b25456bf-bc1f-461f-85d4-441b1b4db5f2",
+    "spoolmandb_id": "3dhojor/silk/pla"
+  },
+  "id": "3dhojor-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b25456bf-bc1f-461f-85d4-441b1b4db5f2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dhojor/PLA/silk"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3dhojor/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3dhojor.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 160,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 168.7,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/black-gold"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-black-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#080808",
+        "#FDAE49"
+      ],
+      "name": "Black Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/black-green"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-black-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#080808",
+        "#00DFA3"
+      ],
+      "name": "Black Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/black-purple"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-black-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#080808",
+        "#953ECD"
+      ],
+      "name": "Black Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/black-red"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-black-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FB323A",
+        "#292927"
+      ],
+      "name": "Black Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/black-red-gold"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-black-red-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#313234",
+        "#EA4857",
+        "#FECC5D"
+      ],
+      "name": "Black Red Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/blue"
+      },
+      "finish": "glossy",
+      "hex": "#035FF1",
+      "id": "3dhojor-silk-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "796e580b-9ffe-4ba4-9df5-bc73b65d1b0f",
+        "spoolmandb_id": "3dhojor/silk/pla/blue-green"
+      },
+      "finish": "silk",
+      "hex": "#379CA6",
+      "id": "3dhojor-silk-pla-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0038BF",
+        "#116D48"
+      ],
+      "name": "Blue Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58fccc0b-3ecf-49d7-9f7e-3731ff1d5dcd"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/blue-green-orange"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-blue-green-orange",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#1A52E7",
+        "#54FD88",
+        "#FF8B64"
+      ],
+      "name": "Blue Green Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/blue-purple"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-blue-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#2B6EF1",
+        "#9C37D3"
+      ],
+      "name": "Blue Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/blue-purple-red"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-blue-purple-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#2976D6",
+        "#983AD8",
+        "#DA5292"
+      ],
+      "name": "Blue Purple Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/blue-silver"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-blue-silver",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0C51C6",
+        "#E3EAF4"
+      ],
+      "name": "Blue Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/bronze"
+      },
+      "finish": "glossy",
+      "hex": "#5C532F",
+      "id": "3dhojor-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/copper"
+      },
+      "finish": "glossy",
+      "hex": "#DC7D50",
+      "id": "3dhojor-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/gold"
+      },
+      "finish": "glossy",
+      "hex": "#FEBE27",
+      "id": "3dhojor-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/gold-silver"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-gold-silver",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FECC5D",
+        "#E3EAF4"
+      ],
+      "name": "Gold Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/gold-silver-copper"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-gold-silver-copper",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FECC5D",
+        "#E3EAF4",
+        "#BD5C4C"
+      ],
+      "name": "Gold Silver Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/green"
+      },
+      "finish": "glossy",
+      "hex": "#1BE11A",
+      "id": "3dhojor-silk-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/pink"
+      },
+      "finish": "glossy",
+      "hex": "#F0B5C3",
+      "id": "3dhojor-silk-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/purple"
+      },
+      "finish": "glossy",
+      "hex": "#854194",
+      "id": "3dhojor-silk-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/purple-gold"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-purple-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#9C37D3",
+        "#FCD35D"
+      ],
+      "name": "Purple Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/purple-green"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-purple-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#CB329C",
+        "#00905C"
+      ],
+      "name": "Purple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/red"
+      },
+      "finish": "glossy",
+      "hex": "#CB4F4C",
+      "id": "3dhojor-silk-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/red-blue"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-red-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E135A1",
+        "#49B8EF"
+      ],
+      "name": "Red Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/red-gold"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-red-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FE2B34",
+        "#FFC255"
+      ],
+      "name": "Red Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/red-gold-purple"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-red-gold-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FC5078",
+        "#FEC957",
+        "#833DAD"
+      ],
+      "name": "Red Gold Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/red-green"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-red-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F33267",
+        "#40CF4F"
+      ],
+      "name": "Red Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/red-green-blue"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-red-green-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#DB43A5",
+        "#138456",
+        "#2572D0"
+      ],
+      "name": "Red Green Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/red-yellow-blue"
+      },
+      "finish": "glossy",
+      "id": "3dhojor-silk-pla-red-yellow-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FC5078",
+        "#FCF366",
+        "#2B7DD1"
+      ],
+      "name": "Red Yellow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5828329c-5564-4aef-8d37-a34ed4173b50"
+      },
+      "finish": "silk",
+      "id": "3dhojor-silk-pla-silk-black-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#FF0000"
+      ],
+      "name": "Silk Black Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c17e4e09-0faa-40b9-8a63-388369932e21"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/silver"
+      },
+      "finish": "glossy",
+      "hex": "#C0C0C1",
+      "id": "3dhojor-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/silk/pla/white"
+      },
+      "finish": "glossy",
+      "hex": "#FDFDFD",
+      "id": "3dhojor-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    }
+  ]
+}

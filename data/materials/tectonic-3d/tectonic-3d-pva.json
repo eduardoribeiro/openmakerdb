@@ -1,0 +1,62 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PVA/pva",
+    "ofd_uuid": "92d1145c-1501-4020-a1c4-faa816b0858c",
+    "spoolmandb_id": "tectonic-3d/pva/pva"
+  },
+  "id": "tectonic-3d-pva",
+  "material_class": "PVA",
+  "name": "PVA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "92d1145c-1501-4020-a1c4-faa816b0858c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PVA/pva"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/pva/pva",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 180
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2a4401e5-c857-4276-8963-eac4354d93a9",
+        "spoolmandb_id": "tectonic-3d/pva/pva/proteos-nat-water-soluble-support"
+      },
+      "hex": "#DFDFD3",
+      "id": "tectonic-3d-pva-proteos-nat-water-soluble-support",
+      "name": "PROTEOS Nat - Water Soluble Support",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5624b50-9f77-4176-b72b-3c8061e9bb48"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

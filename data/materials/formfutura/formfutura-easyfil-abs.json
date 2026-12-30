@@ -1,0 +1,585 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ABS/easyfil_abs",
+    "ofd_uuid": "f11fbb53-c23f-4f94-81cb-682a839eb604"
+  },
+  "id": "formfutura-easyfil-abs",
+  "material_class": "ABS",
+  "name": "EasyFil ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f11fbb53-c23f-4f94-81cb-682a839eb604",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ABS/easyfil_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 100
+    },
+    "density_g_cm3": 1.03,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6e553e6c-2596-4b03-bd12-731dafc07931"
+      },
+      "hex": "#000000",
+      "id": "formfutura-easyfil-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "af4e3b04-da20-4189-ab4e-6876aa6e4e3b"
+          },
+          "gtin": {
+            "spool": "8720574294637"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285BLCK-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed071f7a-b95b-4133-97af-f5a9845d1ff3"
+          },
+          "gtin": {
+            "spool": "8718924471340"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175BLCK-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "20d788a9-0e11-404f-8bdb-4e33c46f0608"
+          },
+          "gtin": {
+            "spool": "8718924470114"
+          },
+          "net_weight_g": 2300,
+          "sku": "EABS-285BLCK-02300"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1486877-b5f0-4360-9733-a899567b40a6"
+      },
+      "hex": "#A18D5A",
+      "id": "formfutura-easyfil-abs-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d0841dbf-ef46-449f-813d-adf951537c21"
+          },
+          "gtin": {
+            "spool": "8720574294644"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285BRNZ-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92d98a41-d4bc-48bc-9ee7-4e8603fbf16b"
+          },
+          "gtin": {
+            "spool": "8718924471609"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175BRNZ-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2cad25e5-6903-42b6-99c7-01f3a11e438a"
+          },
+          "gtin": {
+            "spool": "8718924471616"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-285BRNZ-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c37664a-3ac2-4858-81c9-bf1686ce5b66"
+      },
+      "hex": "#694D3F",
+      "id": "formfutura-easyfil-abs-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c583b06-9c99-4416-82a2-9f922d83c9bc"
+          },
+          "gtin": {
+            "spool": "8720574294620"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-175BRWN-00250"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bf702406-4799-4373-b698-9c6bcfd126e8"
+          },
+          "gtin": {
+            "spool": "8720574294668"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285BRWN-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc06b39d-8989-456a-a265-8637c0222460"
+          },
+          "gtin": {
+            "spool": "8718924471548"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175BRWN-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "838d9f14-77bc-4960-b6a3-03e6c3bff01a"
+      },
+      "hex": "#0353BA",
+      "id": "formfutura-easyfil-abs-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "94528998-ee17-4730-bb53-d145f66de046"
+          },
+          "gtin": {
+            "spool": "8720574294651"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285DBLU-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16ae29d4-f446-416c-80e1-b3b92a0167d7"
+          },
+          "gtin": {
+            "spool": "8718924471463"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175DBLU-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "23468a8c-cdcc-4e89-ae83-7ebe81363227"
+          },
+          "gtin": {
+            "spool": "8718924471470"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-285DBLU-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71bdf4f3-da77-4e7b-884d-a2953c974b6a"
+      },
+      "hex": "#008059",
+      "id": "formfutura-easyfil-abs-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c8b9547-622c-447e-be38-1d7e8c62ffc5"
+          },
+          "gtin": {
+            "spool": "8720574294583"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-175DGRN-00250"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e98bd7a7-2260-41be-a0c4-d4bcd96877a8"
+          },
+          "gtin": {
+            "spool": "8720574294675"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285DGRN-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3283086-b892-406d-86b0-f921db00ef7f"
+          },
+          "gtin": {
+            "spool": "8718924471500"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175DGRN-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "482170a3-6a8e-4bdb-b289-e1b61b6c3448"
+          },
+          "gtin": {
+            "spool": "8718924471517"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-285DGRN-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34802beb-023d-4a9b-ab0d-e502f92b0d6c"
+      },
+      "hex": "#8C9099",
+      "id": "formfutura-easyfil-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "50a7e374-8a01-48f4-8518-fc6d07a1a322"
+          },
+          "gtin": {
+            "spool": "8720574294682"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285GREY-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c47fd256-6bb6-4a52-bdf4-08dd8a497bd6"
+          },
+          "gtin": {
+            "spool": "8718924472583"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175GREY-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac16372b-48de-4c56-a482-1cee7410df3d"
+      },
+      "hex": "#39B9DB",
+      "id": "formfutura-easyfil-abs-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b2ebaf0a-96f7-474e-a088-bebe989bd52d"
+          },
+          "gtin": {
+            "spool": "8720574294590"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285LBLU-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c77947be-0ba3-4685-b4ee-babf5f34f135"
+          },
+          "gtin": {
+            "spool": "8718924471784"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175LBLU-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f86fbef-08d3-4046-99b3-ad2e0e019d9e"
+      },
+      "hex": "#9AED51",
+      "id": "formfutura-easyfil-abs-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f2846f46-abff-4be9-bc64-a8da50931369"
+          },
+          "gtin": {
+            "spool": "8720574294439"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285LGRN-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ddaaf8d-b7e6-4e3f-b63a-732873ee2431"
+          },
+          "gtin": {
+            "spool": "8718924471487"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175LGRN-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d60be11-e845-4e53-b203-cd8598c50b65"
+      },
+      "hex": "#C80181",
+      "id": "formfutura-easyfil-abs-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "571d5473-8048-4ba8-b870-5f6b49f25974"
+          },
+          "gtin": {
+            "spool": "8720574294453"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285MGNT-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aef6730a-6243-4581-97f7-670672ef55c4"
+          },
+          "gtin": {
+            "spool": "8718924471623"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175MGNT-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "495f44cb-908d-4706-a6a9-2c72fd26c9dc"
+      },
+      "hex": "#FF9C66",
+      "id": "formfutura-easyfil-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fa06c83b-333c-40cd-8418-a68033d833cf"
+          },
+          "gtin": {
+            "spool": "8720574294477"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285ORAN-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "856affdb-c312-49a0-a3ae-ac45ea9b8cfb"
+          },
+          "gtin": {
+            "spool": "8718924472576"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175ORAN-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "26175c2e-7167-4761-b081-9abe7e956783"
+      },
+      "hex": "#E31A1F",
+      "id": "formfutura-easyfil-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "530ce461-6ca7-46bd-aff8-fe0003470d70"
+          },
+          "gtin": {
+            "spool": "8720574294576"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285REDC-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7543946c-6d48-4323-96eb-98a1382fd834"
+          },
+          "gtin": {
+            "spool": "8718924471449"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175REDC-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1341d0ae-8cc9-41a3-ad12-ac3bcef8af29"
+      },
+      "hex": "#ABACB0",
+      "id": "formfutura-easyfil-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3d114faa-146c-43d4-8fb5-e9ebb15d6463"
+          },
+          "gtin": {
+            "spool": "8720574294514"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285SLVR-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f72925b7-bcab-4acf-a7ec-4bbf22f7f128"
+          },
+          "gtin": {
+            "spool": "8718924471586"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175SLVR-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d422b099-1192-4e05-88a9-db489db826fa"
+          },
+          "gtin": {
+            "spool": "8718924471593"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-285SLVR-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65b0dcce-a41c-425f-8b8b-35c419aabd47"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-easyfil-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2bff48e2-1dfc-4345-9cc7-2c35d13fea5a"
+          },
+          "gtin": {
+            "spool": "8720574294507"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285WHTE-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "876923c2-b342-4d14-a985-f2a659a88236"
+          },
+          "gtin": {
+            "spool": "8718924471364"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175WHTE-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e398fc36-6c53-4314-a16d-954c555686b4"
+      },
+      "hex": "#FBE200",
+      "id": "formfutura-easyfil-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "abc4cc44-a18e-49bf-9d9b-2d45e3ee4968"
+          },
+          "gtin": {
+            "spool": "8720574294606"
+          },
+          "net_weight_g": 250,
+          "sku": "EABS-285YLLW-00250"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "730fe592-deff-4bf7-8c7f-398bbb33d3ce"
+          },
+          "gtin": {
+            "spool": "8718924471524"
+          },
+          "net_weight_g": 750,
+          "sku": "EABS-175YLLW-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    }
+  ]
+}

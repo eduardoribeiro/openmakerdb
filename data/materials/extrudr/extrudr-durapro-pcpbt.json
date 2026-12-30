@@ -1,0 +1,80 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "spoolmandb_id": "extrudr/durapro/pcpbt"
+  },
+  "id": "extrudr-durapro-pcpbt",
+  "material_class": "PCPBT",
+  "name": "DuraPro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "extrudr/durapro/pcpbt",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/extrudr.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/durapro/pcpbt/black"
+      },
+      "hex": "#1E1E1E",
+      "id": "extrudr-durapro-pcpbt-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/durapro/pcpbt/white"
+      },
+      "hex": "#F4F4F4",
+      "id": "extrudr-durapro-pcpbt-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    }
+  ]
+}

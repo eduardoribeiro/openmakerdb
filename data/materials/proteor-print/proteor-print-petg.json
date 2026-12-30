@@ -1,0 +1,64 @@
+{
+  "brand_id": "proteor-print",
+  "external_ids": {
+    "ofd_path": "proteor_print/PETG/petg",
+    "ofd_uuid": "179dba7e-77ef-4d8a-8123-7bbd9982c7ba"
+  },
+  "id": "proteor-print-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "179dba7e-77ef-4d8a-8123-7bbd9982c7ba",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/proteor_print/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 95,
+      "min": 75
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.1,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 810,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "971f1fdb-6820-469d-9cd6-63e0bf8e981e"
+      },
+      "hex": "#FFFFFF",
+      "id": "proteor-print-petg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5144f02d-4a3e-46f0-bd56-20befdd4e618"
+          },
+          "net_weight_g": 5310,
+          "tare_weight_g": 810
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

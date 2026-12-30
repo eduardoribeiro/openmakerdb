@@ -1,0 +1,175 @@
+{
+  "brand_id": "3dfox",
+  "external_ids": {
+    "ofd_path": "3dfox/PLA/pla_refill",
+    "ofd_uuid": "7c72d95a-aeaa-4731-aeb8-6dca007b0cc7"
+  },
+  "id": "3dfox-pla-refill",
+  "material_class": "PLA",
+  "name": "PLA REFILL",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7c72d95a-aeaa-4731-aeb8-6dca007b0cc7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dfox/PLA/pla_refill"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 40
+    },
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b2cc4cf0-39fb-42f1-be2f-88ab80c182e9"
+      },
+      "hex": "#060909",
+      "id": "3dfox-pla-refill-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9dd9664a-9513-499f-af5a-58db617625b8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37983e27-bb17-4e5f-a48f-0ca4ccbee7a5"
+          },
+          "net_weight_g": 3000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46bf7275-4620-404f-a760-8c1125d04856"
+      },
+      "hex": "#0087BD",
+      "id": "3dfox-pla-refill-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "324ed3ad-4d6b-4b8e-a9f3-8d94ef29f284"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8daee93-aad3-4e4a-b70e-a55a682f32a4"
+      },
+      "hex": "#757D7F",
+      "id": "3dfox-pla-refill-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29511379-1b52-48c0-bd70-f4f5bb07c783"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca920365-9286-49a9-9c2c-e6bf44c84490"
+      },
+      "hex": "#008A2F",
+      "id": "3dfox-pla-refill-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "099a27d5-ff88-4362-8a04-529c8d4babe6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c521c45-b281-41be-8b9d-280c1377375d"
+      },
+      "hex": "#AD0510",
+      "id": "3dfox-pla-refill-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fa61ee4-18ff-4ced-b237-cbf0faaecf5a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aca3ef13-45ae-44c5-9c98-f3f2d3f3525a"
+      },
+      "hex": "#F3F5F0",
+      "id": "3dfox-pla-refill-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "540f8dff-e5c8-4870-8015-f982f58cc48e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9469cb90-10f3-438b-b6ad-cf2600a1e6ea"
+          },
+          "net_weight_g": 3000,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

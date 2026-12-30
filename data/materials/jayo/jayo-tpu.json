@@ -1,0 +1,114 @@
+{
+  "brand_id": "jayo",
+  "external_ids": {
+    "ofd_path": "jayo/TPU/red",
+    "ofd_uuid": "bf3b86cb-838c-49a1-a722-f1851524b9e2"
+  },
+  "id": "jayo-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bf3b86cb-838c-49a1-a722-f1851524b9e2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/jayo/TPU/red"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 231,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3c8bcf2f-72e6-4101-861d-6aed4c35c6c3"
+      },
+      "hex": "#000000",
+      "id": "jayo-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09b89ce6-f543-4c8d-af1f-b2549de1317a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "abda5efb-dc7e-46a7-9af2-41044db8f45a"
+      },
+      "hex": "#0400FF",
+      "id": "jayo-tpu-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d30b5266-1299-4679-a193-d64441866053"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4af12ffe-84a7-41f1-9588-e471358060b2"
+      },
+      "hex": "#A3A3A3",
+      "id": "jayo-tpu-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d00a68ae-d464-4f83-b860-e41d9307ec9d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "18593b7e-8a5e-4c22-b2d1-d5ee96a27666"
+      },
+      "hex": "#FF0000",
+      "id": "jayo-tpu-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0af3a1dc-7de7-4901-add8-0bc153d2c18c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

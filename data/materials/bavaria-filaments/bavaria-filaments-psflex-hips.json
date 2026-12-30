@@ -1,0 +1,122 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/HIPS/psflex",
+    "ofd_uuid": "a7447367-5461-4744-a6fd-502bad9c3ec7"
+  },
+  "id": "bavaria-filaments-psflex-hips",
+  "material_class": "HIPS",
+  "name": "PSflex",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a7447367-5461-4744-a6fd-502bad9c3ec7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/HIPS/psflex"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 85,
+      "min": 60
+    },
+    "density_g_cm3": 1.02,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2b334d09-438f-4b06-ad35-cb322f7837d3"
+      },
+      "hex": "#3B875E",
+      "id": "bavaria-filaments-psflex-hips-grun",
+      "name": "Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c6614cb-e684-4beb-98e9-0c77cecd8561"
+          },
+          "net_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1dfe8618-3aa4-4e42-bba8-963be1b277a0"
+      },
+      "hex": "#E1E8EF",
+      "id": "bavaria-filaments-psflex-hips-hellgrau",
+      "name": "Hellgrau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5829323f-6d23-4f08-9d33-50d740cd1557"
+          },
+          "net_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3c344a09-6808-4e49-ac23-1a69f90cae64"
+      },
+      "hex": "#838381",
+      "id": "bavaria-filaments-psflex-hips-mittelgrau",
+      "name": "Mittelgrau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b0d88f3-06f7-4b14-9b5c-aec02b7aafaa"
+          },
+          "net_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f7549c2-990a-403b-a774-0b19dd8243f7"
+      },
+      "hex": "#BF3736",
+      "id": "bavaria-filaments-psflex-hips-rot",
+      "name": "Rot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f22d251d-b909-4677-a8c2-75c2f2e0315e"
+          },
+          "net_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d2e6d04-41a3-4bc2-b91a-581454855864"
+      },
+      "hex": "#E4E7E5",
+      "id": "bavaria-filaments-psflex-hips-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "76d7a86b-65ec-4440-98cd-b87220077615"
+          },
+          "net_weight_g": 250
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

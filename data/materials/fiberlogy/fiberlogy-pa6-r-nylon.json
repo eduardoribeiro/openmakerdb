@@ -1,0 +1,56 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PA6/r_nylon",
+    "ofd_uuid": "9f29afcd-8550-4d92-9ded-5ff89c3b32fe"
+  },
+  "id": "fiberlogy-pa6-r-nylon",
+  "material_class": "PA6",
+  "name": "PA6 R NYLON",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9f29afcd-8550-4d92-9ded-5ff89c3b32fe",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PA6/r_nylon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 100
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 255
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "25e8ed54-3703-4ae2-a069-efdf0419593c"
+      },
+      "hex": "#0E100D",
+      "id": "fiberlogy-pa6-r-nylon-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b9200ee-1405-4793-bfa5-225eecd65074"
+          },
+          "gtin": {
+            "spool": "5902560997408"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

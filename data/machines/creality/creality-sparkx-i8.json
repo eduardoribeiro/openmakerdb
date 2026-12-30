@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "id": "creality-sparkx-i8",
+  "name": "SPARKX i8",
+  "brand_id": "creality",
+  "tech_type": "fdm",
+  "kinematics": "bed-slinger",
+  "enclosure": "none",
+  "heated_chamber": {
+    "active": false
+  },
+  "build_volume_mm": {
+    "x": 260,
+    "y": 260,
+    "z": 255
+  },
+  "limits": {
+    "max_nozzle_temp_c": 300,
+    "max_bed_temp_c": 100,
+    "max_speed_mm_s": 500,
+    "nozzle_diameters_mm": [
+      0.4
+    ],
+    "max_accel_mm_s2": 10000
+  },
+  "multi_material": {
+    "units": [
+      {
+        "type": "quarteks",
+        "name": "QuarTeks 4-channel (built-in)",
+        "slots": 4
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "source": "maintainer",
+      "license": "CC0-1.0",
+      "last_synced": "2026-12-30"
+    }
+  ]
+}

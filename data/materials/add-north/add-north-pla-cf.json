@@ -1,0 +1,77 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/pla_cf",
+    "ofd_uuid": "0f3d18d6-5adb-493a-938b-8f7c2cd3cbfa"
+  },
+  "id": "add-north-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0f3d18d6-5adb-493a-938b-8f7c2cd3cbfa",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/pla_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 0
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 238,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9447686b-ddc4-4d1b-ba63-af86580fa8f3"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "add-north-pla-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "545bc038-6d05-4a68-8367-2cd864ab2416"
+          },
+          "gtin": {
+            "spool": "7340182901041"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANPF11BLA",
+          "tare_weight_g": 238
+        },
+        {
+          "diameter_mm": 2.85,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "27c7374e-5a46-4956-8899-8d8425f037c7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "iemai",
+  "external_ids": {
+    "ofd_path": "iemai/PP/pp",
+    "ofd_uuid": "201be387-cd6c-4237-b966-1f0b67851eb4"
+  },
+  "id": "iemai-pp",
+  "material_class": "PP",
+  "name": "PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "201be387-cd6c-4237-b966-1f0b67851eb4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iemai/PP/pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 50
+    },
+    "density_g_cm3": 0.9,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f3c8073e-22c5-457f-b3f2-17bf87d3b3da"
+      },
+      "hex": "#F5E6C8",
+      "id": "iemai-pp-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee35870a-fa4f-44d6-9685-7f119ad283a4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

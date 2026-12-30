@@ -1,0 +1,788 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PLA/silk_pla",
+    "ofd_uuid": "678c876b-4227-403a-bb5f-30090e974175"
+  },
+  "id": "flashforge-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "678c876b-4227-403a-bb5f-30090e974175",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "380b2250-ce7f-403a-a850-3cfbef2343d1"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "flashforge-silk-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a7bc9d7-413c-4139-abd7-f252e582f3e0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ec254f2-a936-48f0-8271-4240892b3f31"
+      },
+      "finish": "silk",
+      "hex": "#2C3294",
+      "id": "flashforge-silk-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4ced768-3a46-4561-81c7-0477b9b901d4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce4758e8-efb0-4833-a3f3-c98b6ed7751c"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-blue-and-green-2-in-1",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#206233",
+        "#003287"
+      ],
+      "name": "Blue and Green 2 in 1",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78d365f6-84f6-4396-aad8-fcaabae273d8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0953b34c-78ad-4ce0-a9b3-f1ed9748df90"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-blue-and-green-3-in-1",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#67C993",
+        "#D33D3D",
+        "#0078BF"
+      ],
+      "name": "Blue and Green 3 in 1",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89f6a560-f945-44b6-a969-7d2d30d8330b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1f95296-45ba-440d-b783-96b1b3eeaace"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-blue-and-rose-2-in-1",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#003287",
+        "#C63DBA"
+      ],
+      "name": "Blue and Rose 2 in 1",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af90f7b8-77ac-48ff-ac49-ef85f260bf7c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2f74373-635f-4509-a441-74976bb03dc7"
+      },
+      "finish": "silk",
+      "hex": "#FFCB47",
+      "id": "flashforge-silk-pla-bright-gold",
+      "name": "Bright Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37f2ab20-ab0c-4bcc-a6ad-b21f4c30d763"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd34e03b-ed73-468b-a5a4-9966448f1aab"
+      },
+      "finish": "silk",
+      "hex": "#C2B56A",
+      "id": "flashforge-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a16d9770-0c36-434b-a46d-a8ef0757ab37"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f6ccbbe-5455-415f-8758-d07c0c3261b3"
+      },
+      "finish": "silk",
+      "hex": "#877674",
+      "id": "flashforge-silk-pla-coffee",
+      "name": "Coffee",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0602f85-9042-4c87-a33b-e23782166d3a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8240062-1e6f-40bf-9d11-4f7faec768a3"
+      },
+      "finish": "silk",
+      "hex": "#C9774B",
+      "id": "flashforge-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ea2855c-d69f-4a06-aae2-57b425e5ccc3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "595ea0c3-2212-4ab1-98ef-f95832d9eaeb"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-dreamy-trio",
+      "multi_color_hexes": [
+        "#C38C7B",
+        "#84D18B",
+        "#5FBCDD",
+        "#A67DFF"
+      ],
+      "name": "Dreamy Trio",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "150f6e6d-6456-423e-8b76-1a8caf477f0d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d4cd86c-72e0-40ea-a9dd-44ec180e55a1"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-dual-color-blue-rose",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C80181",
+        "#0E21AE"
+      ],
+      "name": "Dual Color Blue Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "008d25de-9b10-4e80-92a3-9b139df52036"
+          },
+          "gtin": {
+            "spool": "6937120318453"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0055a2ac-0cf4-4d75-9970-76429746f8e1"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-dual-color-bright-blue-and-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0378D0",
+        "#1D7C6A"
+      ],
+      "name": "Dual Color Bright Blue & Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da1bb19d-9f9f-4ed1-a42c-76cc2c165423"
+          },
+          "gtin": {
+            "spool": "6937120329770"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7433015d-8dae-4a6f-8dde-ba2201cb2a77"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-dual-color-gold-and-rose",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#BB264D",
+        "#CE8D00"
+      ],
+      "name": "Dual Color Gold & Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f779257-074b-4c09-9455-ca57366e06f5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f95a0a20-697b-447d-b3e0-48f4e91848be"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-dual-color-pink-and-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EA9E3F",
+        "#FF72B6"
+      ],
+      "name": "Dual Color Pink & Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57a7b112-9611-48ae-ad17-87d8c396445f"
+          },
+          "gtin": {
+            "spool": "6937120329428"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94249300-edd9-4f63-8d77-5bfd8d66dda9"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-dual-color-yellow-and-green-2-in-1",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#41A840",
+        "#FBE200"
+      ],
+      "name": "Dual Color Yellow and Green 2 in 1",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6310fb16-1093-4188-81da-1201efabf37f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eec02f0f-1b94-44ff-94a6-72bcd9f82b47"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-gold-and-rose-2-in-1",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#C75072"
+      ],
+      "name": "Gold and Rose 2 in 1",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd1cf886-5528-4c7a-8ef0-6efe22696b0e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5cd974d-07af-4d01-8959-6d5f3b6643d3"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-gold-to-red-gradient",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#DF3303",
+        "#E3B145"
+      ],
+      "name": "Gold to Red Gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19ebf6b2-4ed1-403e-8ceb-1acdd6590359"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aaa6714d-3464-4c63-82b5-e511acf32507"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-gradient-dreamy-trio",
+      "multi_color_hexes": [
+        "#98FBCB",
+        "#9D7185",
+        "#D8BA64"
+      ],
+      "name": "Gradient Dreamy Trio",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06c0be41-5013-4dbf-96f8-bbf433337baa"
+          },
+          "gtin": {
+            "spool": "6937120329381"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "554bffd8-f66f-4d6e-902b-9351a5c06427"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-gradient-gold-to-red",
+      "multi_color_hexes": [
+        "#CE8D00",
+        "#E20010"
+      ],
+      "name": "Gradient Gold to Red",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3fa8a13-a404-4513-b23c-1f795aef09c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90c75100-9906-45a5-a90b-acd307b8b278"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-gradient-metal-rainbow",
+      "multi_color_hexes": [
+        "#ABACB0",
+        "#FFCB47",
+        "#C88582"
+      ],
+      "name": "Gradient Metal Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f5ca803-b78d-4054-87e8-67fc141ba1c8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1b0d3f5-7407-40dd-9803-f94b00928206"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-gradient-rainbow-candy",
+      "multi_color_hexes": [
+        "#00A594",
+        "#EA9E3F",
+        "#E23288",
+        "#4D6383"
+      ],
+      "name": "Gradient Rainbow Candy",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a84e307-6cbc-4d28-93ac-df7d3afa531a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c43925d-b432-4a3c-875f-6246c65302d6"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-gradient-silver-to-blue",
+      "multi_color_hexes": [
+        "#ABACB0",
+        "#0078BF"
+      ],
+      "name": "Gradient Silver to Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "beaec0fd-776e-496b-b723-4f8868e94cc5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "887872ec-e541-40bc-98ce-e6cabe1c2d70"
+      },
+      "finish": "silk",
+      "hex": "#67C993",
+      "id": "flashforge-silk-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3369cbb4-e675-476e-b2f5-690cb6431df7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d650053-4427-4bac-9120-696cebf3e496"
+      },
+      "finish": "silk",
+      "hex": "#4C4E56",
+      "id": "flashforge-silk-pla-metal-grey",
+      "name": "Metal Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f2dc673-0993-4bd9-b6fd-c16d91d12ffe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea31c732-df4e-454d-9563-64abe7181b72"
+      },
+      "finish": "silk",
+      "hex": "#6000B0",
+      "id": "flashforge-silk-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4857035-0773-485d-b845-2edb3459e0b0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30950050-411e-49e6-b141-065dbcd1a436"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-rainbow",
+      "multi_color_hexes": [
+        "#A67DFF",
+        "#D33D3D",
+        "#9CBF60",
+        "#99B2DE"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0976104-243f-4a4f-b3c0-c81ce832dfa5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a414c7a-4a5d-4f90-b679-67df3654c4d8"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-rainbow-waltz",
+      "multi_color_hexes": [
+        "#4E486A",
+        "#D33D3D"
+      ],
+      "name": "Rainbow Waltz",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0796a81d-d400-48a0-b3f1-a4fa022c0d17"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a2918a77-5257-4b9a-931d-63cb577c9952"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-ranbow-candy",
+      "multi_color_hexes": [
+        "#FF72B6",
+        "#EA9E3F",
+        "#00A594",
+        "#7D8EAA",
+        "#F47D59"
+      ],
+      "name": "Ranbow Candy",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7733ec9d-c3b0-4cfe-8400-a53c8f722c27"
+          },
+          "gtin": {
+            "spool": "6937120329398"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cfceb70-9a34-4d9a-8422-4e3cc6f5994c"
+      },
+      "finish": "silk",
+      "hex": "#B22222",
+      "id": "flashforge-silk-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57707bf7-b6e1-4f00-b4d0-806a02c0a94f"
+          },
+          "gtin": {
+            "spool": "6937120317425"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0a4c93e-28b3-4449-83fe-ff00643d3abb"
+      },
+      "finish": "silk",
+      "hex": "#ABACB0",
+      "id": "flashforge-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38649529-f145-4f4a-91bb-25b914f89707"
+          },
+          "gtin": {
+            "spool": "6937120329268"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa265ddd-ba73-4b30-992a-bbab45dcc79b"
+      },
+      "finish": "silk",
+      "hex": "#FEC8A4",
+      "id": "flashforge-silk-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16e3bb33-89f4-4eb5-9ce8-6313060ad9b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f74d73d4-f3e8-4f94-887a-2ae863976b5d"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C63DBA",
+        "#0078BF",
+        "#41A840"
+      ],
+      "name": "Tri-Color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a45c5d52-3d57-4fad-8c15-96679efc7134"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28bc142d-216e-4739-b4a5-617b6d890b14"
+      },
+      "finish": "silk",
+      "id": "flashforge-silk-pla-tri-color-red-and-yellow-and-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#CF4042",
+        "#EBFF57",
+        "#0353BA"
+      ],
+      "name": "Tri-Color Red & Yellow & Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e13c7af-a089-428d-82c5-a967028754ca"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d48302f-95c4-4d12-9358-6b7550c24826"
+      },
+      "finish": "silk",
+      "hex": "#5C50E0",
+      "id": "flashforge-silk-pla-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c903137a-700c-4cda-b64b-06ad3a229f49"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "359ea813-d12c-4977-8783-be8888e3d65a"
+      },
+      "finish": "silk",
+      "hex": "#FFFFFF",
+      "id": "flashforge-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e93f3eef-fab1-48df-8870-77df5fb26f5e"
+          },
+          "gtin": {
+            "spool": "6937120329329"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

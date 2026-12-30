@@ -1,0 +1,101 @@
+{
+  "brand_id": "teqstone",
+  "external_ids": {
+    "ofd_path": "teqstone/PLA/marble_pla",
+    "ofd_uuid": "0402c93f-17f3-4f9f-a6a2-bf3a2bbf70b3",
+    "spoolmandb_id": "teqstone/marble/pla"
+  },
+  "id": "teqstone-marble-pla",
+  "material_class": "PLA",
+  "name": "Marble PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0402c93f-17f3-4f9f-a6a2-bf3a2bbf70b3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/teqstone/PLA/marble_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "teqstone/marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/teqstone.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a243e209-6cec-4e57-a013-6283d2706d6b",
+        "spoolmandb_id": "teqstone/marble/pla/blue"
+      },
+      "hex": "#6495ED",
+      "id": "teqstone-marble-pla-blue",
+      "name": "Blue",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb3f4743-eba7-4b6e-8aa4-84c2f713563b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9c1fd3d-29d2-487c-99fc-14c164b5fe55",
+        "spoolmandb_id": "teqstone/marble/pla/brown"
+      },
+      "hex": "#D2B48C",
+      "id": "teqstone-marble-pla-brown",
+      "name": "Brown",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6409cfda-a614-42e7-89fa-3d89c5d66b02"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b28277c2-0034-47af-9744-fa0e71bf9c7e",
+        "spoolmandb_id": "teqstone/marble/pla/grey"
+      },
+      "hex": "#B0B0B0",
+      "id": "teqstone-marble-pla-grey",
+      "name": "Grey",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84bcdb6c-7f3f-4779-b47c-a9d8afa4126a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

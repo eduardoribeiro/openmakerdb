@@ -1,0 +1,241 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/ASA/asa",
+    "ofd_uuid": "4a373fd4-c786-428e-a923-9f71a9195509",
+    "spoolmandb_id": "novtau/asa/asa"
+  },
+  "id": "novtau-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4a373fd4-c786-428e-a923-9f71a9195509",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 95,
+      "min": 75
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 7,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9dd8743e-8c4b-4c36-b885-3cedc29694c5",
+        "spoolmandb_id": "novtau/asa/asa/army-green"
+      },
+      "hex": "#6A7047",
+      "id": "novtau-asa-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ec991ef-145b-40e5-9bd4-7b074ddfdf0d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d7f9fd88-cc58-410c-874b-f2743c56cd84",
+        "spoolmandb_id": "novtau/asa/asa/black"
+      },
+      "hex": "#2F2F2F",
+      "id": "novtau-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7b71630-9e19-457a-86da-ea673996bd1a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f425568d-143c-4dab-b526-c24957da44e6",
+        "spoolmandb_id": "novtau/asa/asa/blue"
+      },
+      "hex": "#379AE1",
+      "id": "novtau-asa-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "baa93837-79e2-41c5-8e52-b3bbe52c2f67"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8b7f200-2437-4eff-a351-44c93969c4ec",
+        "spoolmandb_id": "novtau/asa/asa/dark-purple"
+      },
+      "hex": "#502C71",
+      "id": "novtau-asa-dark-purple",
+      "name": "Dark Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c211a94c-1177-495e-9cae-db940ffc371a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07b3528d-70a9-475b-a004-ed53045348b4",
+        "spoolmandb_id": "novtau/asa/asa/gray"
+      },
+      "hex": "#9E9E9D",
+      "id": "novtau-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e0cfc2a-41b2-4160-8d53-0f1d0fd813e1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "60828538-daca-4931-a47f-187b7e1e3944",
+        "spoolmandb_id": "novtau/asa/asa/green"
+      },
+      "hex": "#21D31E",
+      "id": "novtau-asa-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "936313c7-6a4b-45f7-8ade-ad48c1176d40"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2dd00265-b5d3-4ee1-9d91-bcfe245e2cbd",
+        "spoolmandb_id": "novtau/asa/asa/orange"
+      },
+      "hex": "#FA5C18",
+      "id": "novtau-asa-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11ae5221-93a4-483d-8baf-5a730399d242"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6cbe9bc5-951b-4dda-8784-5a0292b28857",
+        "spoolmandb_id": "novtau/asa/asa/red"
+      },
+      "hex": "#F15865",
+      "id": "novtau-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ca0383b-c514-4ee4-876c-51a3e7921523"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e96319bf-2845-4025-9868-4431144ae067",
+        "spoolmandb_id": "novtau/asa/asa/white"
+      },
+      "hex": "#E2E0DD",
+      "id": "novtau-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dbdfe7c-d06f-4859-b57a-5a197d12a91b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

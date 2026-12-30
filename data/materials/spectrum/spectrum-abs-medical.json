@@ -1,0 +1,57 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/ABS/abs_medical",
+    "ofd_uuid": "4afd4952-d5ab-44c2-a879-3412a659be55"
+  },
+  "id": "spectrum-abs-medical",
+  "material_class": "ABS",
+  "name": "ABS Medical",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4afd4952-d5ab-44c2-a879-3412a659be55",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/ABS/abs_medical"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 100
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "817683f2-13b7-4171-9078-1d235e6b9128"
+      },
+      "hex": "#EAE3D1",
+      "id": "spectrum-abs-medical-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41390927-7fb6-47e4-8d3f-a7662ede9127"
+          },
+          "gtin": {
+            "spool": "5903175650924"
+          },
+          "net_weight_g": 1000,
+          "sku": "80414"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "kingroon",
+  "external_ids": {
+    "ofd_path": "kingroon/PLA/cf_pla",
+    "ofd_uuid": "ceb304d5-bc9b-4293-90e2-9aaec7cd4b7e"
+  },
+  "id": "kingroon-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ceb304d5-bc9b-4293-90e2-9aaec7cd4b7e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kingroon/PLA/cf_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7331430f-005c-44dd-b462-3fc54643d771"
+      },
+      "hex": "#292824",
+      "id": "kingroon-pla-cf-basic",
+      "name": "Basic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75671cc3-e840-4f34-a7c7-98e296dcd054"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/pla_wood",
+    "ofd_uuid": "78b15730-9e74-4925-a8bf-76de98aa0d81"
+  },
+  "id": "add-north-pla-wood",
+  "material_class": "PLA",
+  "name": "PLA Wood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "78b15730-9e74-4925-a8bf-76de98aa0d81",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/pla_wood"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 175,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "036d5527-1f4f-424c-a5b8-ceaaf8a7738a"
+      },
+      "hex": "#CDB083",
+      "id": "add-north-pla-wood-light-oak",
+      "name": "Light Oak",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37ebc8ca-be6e-403a-8c10-c1327fabe437"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89dc525c-d88d-4147-ad86-b96eefc5547a"
+          },
+          "gtin": {
+            "spool": "7340182903885"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANPLW11LIO",
+          "tare_weight_g": 238
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb5208d2-8397-4ad8-96c5-626c3b5be3dd"
+      },
+      "hex": "#F8DFA1",
+      "id": "add-north-pla-wood-nordic-birch",
+      "name": "Nordic Birch",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed25a02e-196b-44cd-8e42-a08f7f2ef316"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 175
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a814d455-fe5b-43df-b987-f03e847b41bb"
+          },
+          "gtin": {
+            "spool": "7340182904042"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANPLW11NOB",
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

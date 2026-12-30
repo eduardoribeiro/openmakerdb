@@ -1,0 +1,134 @@
+{
+  "brand_id": "patron-eg",
+  "external_ids": {
+    "ofd_path": "patron_eg/PLA/marble_pla",
+    "ofd_uuid": "84726d32-2158-4cb0-9438-e115f7ee23be",
+    "spoolmandb_id": "patron-eg/marble/pla"
+  },
+  "id": "patron-eg-marble-pla",
+  "material_class": "PLA",
+  "name": "Marble PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "84726d32-2158-4cb0-9438-e115f7ee23be",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/patron_eg/PLA/marble_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "patron-eg/marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/patroneg.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "762d0ea5-6121-4361-a308-52ef946467f3",
+        "spoolmandb_id": "patron-eg/marble/pla/baby-blue-marble"
+      },
+      "hex": "#7DDBFF",
+      "id": "patron-eg-marble-pla-baby-blue-marble",
+      "name": "Baby Blue Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06222dcf-b44e-4168-a8e3-25b585b7136c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29ebf69d-7cbb-4d14-8488-6f8cc81041aa",
+        "spoolmandb_id": "patron-eg/marble/pla/mocha-marble"
+      },
+      "hex": "#F1D3AD",
+      "id": "patron-eg-marble-pla-mocha-marble",
+      "name": "Mocha Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee2d5ade-bb7d-4a43-a344-a615b8ef2dcd"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ee3cdddb-f824-45e0-9faf-037c40ecd8e5",
+        "spoolmandb_id": "patron-eg/marble/pla/turquoise-marble"
+      },
+      "hex": "#73E9F4",
+      "id": "patron-eg-marble-pla-turquoise-marble",
+      "name": "Turquoise Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7905bee3-fac9-4fba-b6ac-81fc1a2597ee"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "57558545-0b9d-4919-bb1e-b9f9af307757",
+        "spoolmandb_id": "patron-eg/marble/pla/white-marble"
+      },
+      "hex": "#FFFFFF",
+      "id": "patron-eg-marble-pla-white-marble",
+      "name": "White Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0208ac2-ef1e-4021-8ba6-ed0e25db9a13"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

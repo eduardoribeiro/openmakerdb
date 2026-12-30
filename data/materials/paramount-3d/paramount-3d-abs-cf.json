@@ -1,0 +1,53 @@
+{
+  "brand_id": "paramount-3d",
+  "external_ids": {
+    "ofd_path": "paramount_3d/ABS/abs_cf",
+    "ofd_uuid": "cc008c8a-64ba-4c01-821f-d89be0868488"
+  },
+  "id": "paramount-3d-abs-cf",
+  "material_class": "ABS",
+  "name": "ABS CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cc008c8a-64ba-4c01-821f-d89be0868488",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/paramount_3d/ABS/abs_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dbe64e2c-e58b-455b-82a5-e2b97d105807"
+      },
+      "hex": "#394658",
+      "id": "paramount-3d-abs-cf-black",
+      "name": "(Black)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "960afb90-43e9-4705-b5f6-6858d52e7708"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PETG/matte_petg",
+    "ofd_uuid": "c4f5f6b9-fb6a-432c-b176-a6e82a0b5b0e"
+  },
+  "id": "add-north-matte-petg",
+  "material_class": "PETG",
+  "name": "Matte PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c4f5f6b9-fb6a-432c-b176-a6e82a0b5b0e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PETG/matte_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dd872134-d31a-4cfc-9aaf-d73792372074"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "add-north-matte-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c51af524-0891-48f7-85ad-50b29a309f26"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8740b1e-a8b3-44a0-8ba0-06707214e535"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "add-north-matte-petg-r",
+      "name": "r",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "188ad6f5-edb4-4a94-b072-0bdd4e101e98"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98cfb1ac-ca77-4f38-aafb-1644cd084931"
+      },
+      "finish": "matte",
+      "hex": "#6A6C6E",
+      "id": "add-north-matte-petg-r-grey",
+      "name": "r Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f1ca17a-50f1-47ee-b152-5b6c472983cd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e471f000-b25e-4c9c-b313-edf5ed1d5b01"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "add-north-matte-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "721b9c69-b707-405b-b907-c72a2e426897"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

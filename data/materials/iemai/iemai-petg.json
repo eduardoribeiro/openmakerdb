@@ -1,0 +1,88 @@
+{
+  "brand_id": "iemai",
+  "external_ids": {
+    "ofd_path": "iemai/PETG/petg",
+    "ofd_uuid": "c56dbdb5-449b-47a5-996e-44ebd9efaa69"
+  },
+  "id": "iemai-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c56dbdb5-449b-47a5-996e-44ebd9efaa69",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iemai/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f7eae606-c006-462d-a3a5-c9b49390bd8b"
+      },
+      "hex": "#000000",
+      "id": "iemai-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7726ce18-813c-4b72-b7a6-530c10c118b2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10198548-348e-40e8-9b90-ff8c67e9db99"
+      },
+      "hex": "#F0F0F0",
+      "id": "iemai-petg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9037be46-e8b7-488c-b15f-6c2c120aa0ff"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09664cf0-ec7f-483e-9bd3-02c5b33a575c"
+      },
+      "hex": "#FFFFFF",
+      "id": "iemai-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "708f42f2-bd50-49b6-a972-4e5ec1d80175"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

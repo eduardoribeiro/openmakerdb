@@ -1,0 +1,160 @@
+{
+  "brand_id": "l3d",
+  "external_ids": {
+    "ofd_path": "l3d/PETG/petg",
+    "ofd_uuid": "e04df465-a003-41c4-89bb-3142d94c8d78",
+    "spoolmandb_id": "l3d/petg/petg"
+  },
+  "id": "l3d-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e04df465-a003-41c4-89bb-3142d94c8d78",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/l3d/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "l3d/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/l3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 210,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "36149faa-22cd-444c-a275-d505252b76fd",
+        "spoolmandb_id": "l3d/petg/petg/grey"
+      },
+      "hex": "#A3A3A3",
+      "id": "l3d-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3380a189-7998-4e02-8475-0d1c4d81a30e"
+          },
+          "gtin": {
+            "spool": "5744006030535"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-GREY-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "097b8fb0-a9c9-46ee-8939-787c2b6ba976",
+        "spoolmandb_id": "l3d/petg/petg/matt-black"
+      },
+      "hex": "#000000",
+      "id": "l3d-petg-matt-black",
+      "name": "Matt Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3b4fc9c-66ef-4184-ac40-7978ba231c30"
+          },
+          "gtin": {
+            "spool": "5744006030528"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-BLACK-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4498c13-24e7-482f-9b74-6fca1e751746",
+        "spoolmandb_id": "l3d/petg/petg/matt-white"
+      },
+      "hex": "#FFFFFF",
+      "id": "l3d-petg-matt-white",
+      "name": "Matt White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "468deac4-a5c3-469d-a155-28db0eede51f"
+          },
+          "gtin": {
+            "spool": "5744006030511"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-WHITE-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5766f39-c619-4228-9ab1-8c7073b61bd4",
+        "spoolmandb_id": "l3d/petg/petg/orange"
+      },
+      "hex": "#FF810A",
+      "id": "l3d-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa387878-ef83-4161-bb0d-3072e8a55358"
+          },
+          "gtin": {
+            "spool": "5744006030603"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-ORANGE-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7af8193f-3ad8-4111-aec4-b8cd7dcb11ed",
+        "spoolmandb_id": "l3d/petg/petg/yellow"
+      },
+      "hex": "#FFEE00",
+      "id": "l3d-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "897051cb-5392-484a-babd-b1adcf390a69"
+          },
+          "gtin": {
+            "spool": "5744006030542"
+          },
+          "net_weight_g": 1000,
+          "sku": "PETG-YELLOW-01",
+          "tare_weight_g": 210
+        }
+      ]
+    }
+  ]
+}

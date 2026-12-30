@@ -1,0 +1,99 @@
+{
+  "brand_id": "aurapol",
+  "external_ids": {
+    "ofd_path": "aurapol/PLA/wood_pla",
+    "ofd_uuid": "09779956-997d-43a1-b65d-71b171f54857"
+  },
+  "id": "aurapol-wood-pla",
+  "material_class": "PLA",
+  "name": "Wood PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "09779956-997d-43a1-b65d-71b171f54857",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/aurapol/PLA/wood_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a9a6393d-57da-4122-a8f9-355d0264ec8e"
+      },
+      "hex": "#918358",
+      "id": "aurapol-wood-pla-bamboo",
+      "name": "BAMBOO",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc3824db-372e-4053-b47a-78c49c505a0e"
+          },
+          "gtin": {
+            "spool": "739988435749"
+          },
+          "net_weight_g": 850,
+          "sku": "PLA435749"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "494f43cd-7571-4d20-93ec-73546372b58e"
+      },
+      "hex": "#705939",
+      "id": "aurapol-wood-pla-cork",
+      "name": "CORK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eea07abd-3b9a-4662-ac49-139af3b042e7"
+          },
+          "gtin": {
+            "spool": "739988435756"
+          },
+          "net_weight_g": 850,
+          "sku": "PLA435756"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25812f73-8d44-4f45-989a-a91d552e89ba"
+      },
+      "hex": "#BAA679",
+      "id": "aurapol-wood-pla-pine",
+      "name": "PINE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f9513554-f21a-444e-878b-f7d7741ccce2"
+          },
+          "gtin": {
+            "spool": "739988435763"
+          },
+          "net_weight_g": 850,
+          "sku": "PLA435763"
+        }
+      ]
+    }
+  ]
+}

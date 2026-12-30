@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PPE/ppe",
+    "ofd_uuid": "b0e0190a-0fcf-4dd2-b728-825f662d5f8f"
+  },
+  "id": "3dxtech-ppe",
+  "material_class": "PPE",
+  "name": "PPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b0e0190a-0fcf-4dd2-b728-825f662d5f8f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PPE/ppe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 320,
+      "min": 290
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e51e98d7-ef78-4d43-a573-3ef34a1f6ee3"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-ppe-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b96158c1-aacd-43d3-9231-17a3b43436ad"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

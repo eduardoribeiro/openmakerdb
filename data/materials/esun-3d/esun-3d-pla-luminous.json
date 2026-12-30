@@ -1,0 +1,132 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla_luminous",
+    "ofd_uuid": "bef2a959-e94b-4497-ab5a-03c9f35d177a"
+  },
+  "id": "esun-3d-pla-luminous",
+  "material_class": "PLA",
+  "name": "PLA-Luminous",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bef2a959-e94b-4497-ab5a-03c9f35d177a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla_luminous"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a9c46085-f787-4958-9e05-09b0a8e264bc"
+      },
+      "glow": true,
+      "id": "esun-3d-pla-luminous-estars-luminous-shiny-galaxy-black",
+      "multi_color_hexes": [
+        "#000000",
+        "#206233"
+      ],
+      "name": "eStars Luminous Shiny Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f60fd09-9a23-45cc-8a4f-0aa5bc1f8465"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06b91037-1b82-4ef9-a682-f3d0d04357d4"
+      },
+      "hex": "#007BD5",
+      "id": "esun-3d-pla-luminous-luminous-blue",
+      "name": "Luminous Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdd78d32-c3fc-4e3e-a6fb-0e3ccb810a35"
+          },
+          "gtin": {
+            "spool": "6922572204447"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-LM175CL-O1P1",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "087a2e19-8e8a-4c39-8326-9a5a1ceb1760"
+      },
+      "hex": "#01DC8A",
+      "id": "esun-3d-pla-luminous-luminous-green",
+      "name": "Luminous Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "818983d4-fb2a-416d-9157-67d6c023de29"
+          },
+          "gtin": {
+            "spool": "6922572204454"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-LM175CL-G1P1",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76d906a0-435b-4f39-9835-e763edadf47c"
+      },
+      "glow": true,
+      "id": "esun-3d-pla-luminous-luminous-rainbow",
+      "multi_color_hexes": [
+        "#F297DA",
+        "#62E480",
+        "#A67DFF",
+        "#FFFFFF",
+        "#1ADAFB"
+      ],
+      "name": "Luminous Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eccc5441-6f97-48ee-8e6a-558471c6bdfa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

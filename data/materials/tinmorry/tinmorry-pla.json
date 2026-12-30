@@ -1,0 +1,505 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/PLA/pla",
+    "ofd_uuid": "7c97c0bb-bb2f-49e8-9e37-191215ee9930",
+    "spoolmandb_id": "tinmorry/pla/pla"
+  },
+  "id": "tinmorry-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7c97c0bb-bb2f-49e8-9e37-191215ee9930",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 160,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/brickred"
+      },
+      "hex": "#9F563E",
+      "id": "tinmorry-pla-brickred",
+      "name": "BrickRed",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/carbon-blue"
+      },
+      "hex": "#375680",
+      "id": "tinmorry-pla-carbon-blue",
+      "name": "Carbon Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/coolgrey"
+      },
+      "hex": "#5A696C",
+      "id": "tinmorry-pla-coolgrey",
+      "name": "CoolGrey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/earth-yellow"
+      },
+      "hex": "#73755E",
+      "id": "tinmorry-pla-earth-yellow",
+      "name": "Earth Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/greygreen"
+      },
+      "hex": "#656D60",
+      "id": "tinmorry-pla-greygreen",
+      "name": "GreyGreen",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/lightbrown"
+      },
+      "hex": "#8C7547",
+      "id": "tinmorry-pla-lightbrown",
+      "name": "LightBrown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c91d6881-aa7c-4444-9ef1-4ca069e09c61",
+        "spoolmandb_id": "tinmorry/pla/pla/metallic-brown"
+      },
+      "hex": "#816300",
+      "id": "tinmorry-pla-metallic-brown",
+      "name": "Metallic Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f11bd212-c298-40e5-b7c8-efdba7f799da"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8007fcb-ecf3-4ffe-a234-463c6ee0001c",
+        "spoolmandb_id": "tinmorry/pla/pla/metallic-rose-gold"
+      },
+      "hex": "#976344",
+      "id": "tinmorry-pla-metallic-rose-gold",
+      "name": "Metallic Rose Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a32db554-4fe6-49bb-89ed-6b2653e243e7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1eace907-c3e0-4dc8-a257-9a776cd10fb7",
+        "spoolmandb_id": "tinmorry/pla/pla/metallic-silver"
+      },
+      "hex": "#949597",
+      "id": "tinmorry-pla-metallic-silver",
+      "name": "Metallic Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c24adbf-365d-4984-b655-c5454d84b839"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6927877b-36b1-43da-b81d-377cb4fcd135",
+        "spoolmandb_id": "tinmorry/pla/pla/metallic-space-grey"
+      },
+      "hex": "#5C5B59",
+      "id": "tinmorry-pla-metallic-space-grey",
+      "name": "Metallic Space Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "626cad7d-946f-44a3-a4c6-954156ba6163"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/purple-grey"
+      },
+      "hex": "#4C5051",
+      "id": "tinmorry-pla-purple-grey",
+      "name": "Purple Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d60e685d-50b0-406f-b2cc-9c1a12a15354",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-apple-green"
+      },
+      "hex": "#BBDB4B",
+      "id": "tinmorry-pla-rapid-apple-green",
+      "name": "Rapid Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2ba0f3b-7170-408e-9608-0594c8ab4835"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9999f3ba-8827-40c2-b2f2-66f00b58f0b9",
+        "spoolmandb_id": "tinmorry/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "tinmorry-pla-rapid-black",
+      "name": "Rapid Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0e94695-a0ed-496e-83b1-bf583475df9c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "31cda6aa-eaba-484a-ad1c-6eaffa0d6f90",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-cold-white"
+      },
+      "hex": "#EAECF5",
+      "id": "tinmorry-pla-rapid-cold-white",
+      "name": "Rapid Cold white",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae5e1db3-0f70-4b39-9870-755bf1e01248"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3824e2d2-737d-44b6-81bb-a70695141ba9"
+      },
+      "hex": "#949A9E",
+      "id": "tinmorry-pla-rapid-grey",
+      "name": "Rapid Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fac992e-71a8-4696-bc3d-f8c3168e5fe5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05f8c32e-bbfa-4ead-9af5-33b2c394a310",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-magenta"
+      },
+      "hex": "#E23288",
+      "id": "tinmorry-pla-rapid-magenta",
+      "name": "Rapid Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5b4da68-6670-4b03-afa0-2f48f43b1d8a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc597d18-b925-41c1-b427-fe813e942b14",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-orange"
+      },
+      "hex": "#FA8423",
+      "id": "tinmorry-pla-rapid-orange",
+      "name": "Rapid Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b63b6a46-7653-43ca-8e35-116434ff2ec6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f64b99cd-d909-4d58-88ce-cee8c888acd3",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-pure-green"
+      },
+      "hex": "#509F45",
+      "id": "tinmorry-pla-rapid-pure-green",
+      "name": "Rapid Pure Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d74c8913-762d-4844-af37-93d6fc53eba7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "207367df-34f8-4e28-8a19-b8a8b2c5f815",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-red"
+      },
+      "hex": "#E72F1D",
+      "id": "tinmorry-pla-rapid-red",
+      "name": "Rapid Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df5aca45-4624-401e-92c2-86db4460aae7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dffccad3-f1d2-499b-b4ee-4e6928013709",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-regular-silver"
+      },
+      "hex": "#A8B0BD",
+      "id": "tinmorry-pla-rapid-regular-silver",
+      "name": "Rapid Regular Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e91c11c8-2731-4bff-97d8-150ce912e9ec"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b61997f4-efc3-4569-ac75-7bb66f4c191f",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-royal-blue"
+      },
+      "hex": "#2941BD",
+      "id": "tinmorry-pla-rapid-royal-blue",
+      "name": "Rapid Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47e22031-6481-4739-8d3c-4ed8589084da"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cbb4149e-99f5-4a48-99aa-e315afe89e38",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-sky-blue"
+      },
+      "hex": "#40B6E4",
+      "id": "tinmorry-pla-rapid-sky-blue",
+      "name": "Rapid Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f27470d7-6719-4e7d-b2df-f0d1975dcb13"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6cfb3a43-c790-4092-ac00-3d22a717924d",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-transparent"
+      },
+      "hex": "#DFDFD3",
+      "id": "tinmorry-pla-rapid-transparent",
+      "name": "Rapid Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f927de5-29f0-4c83-86b8-339fa1b726d4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "603877af-3662-4e03-ab8c-e5e276fcc3b7",
+        "spoolmandb_id": "tinmorry/pla/pla/rapid-yellow"
+      },
+      "hex": "#F2DE00",
+      "id": "tinmorry-pla-rapid-yellow",
+      "name": "Rapid Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33d93138-c776-428f-873f-739387fe57be"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tinmorry/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tinmorry-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 160
+        }
+      ]
+    }
+  ]
+}

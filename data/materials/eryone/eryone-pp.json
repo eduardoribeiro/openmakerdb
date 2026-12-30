@@ -1,0 +1,70 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PP/pp",
+    "ofd_uuid": "907b03a3-0bd1-4492-a52d-a8365071cd1c"
+  },
+  "id": "eryone-pp",
+  "material_class": "PP",
+  "name": "PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "907b03a3-0bd1-4492-a52d-a8365071cd1c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PP/pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 0.95,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "80bb469a-9928-4048-be89-206e8d2ca25e"
+      },
+      "hex": "#131313",
+      "id": "eryone-pp-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd5c173f-3296-4ee2-936a-47a920ac7cef"
+          },
+          "net_weight_g": 900
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09af7ca1-58d7-41ca-b5d3-8094ae4c0fff"
+      },
+      "hex": "#E9E3DE",
+      "id": "eryone-pp-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aac76a3e-ecbc-409d-9293-d0cb7d060e50"
+          },
+          "net_weight_g": 900
+        }
+      ]
+    }
+  ]
+}

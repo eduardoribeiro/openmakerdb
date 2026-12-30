@@ -1,0 +1,250 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PCTG/athenax_pctg",
+    "ofd_uuid": "c46f1cc3-b29e-4aac-b473-8e9b93f1a858"
+  },
+  "id": "formfutura-athenax-pctg",
+  "material_class": "PCTG",
+  "name": "AthenaX",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c46f1cc3-b29e-4aac-b473-8e9b93f1a858",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PCTG/athenax_pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 85
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 24,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 40,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "29011663-23aa-432d-8918-da09b7e9aa8d"
+      },
+      "hex": "#E4E7E5",
+      "id": "formfutura-athenax-pctg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fed303c3-35aa-4790-8413-c520fe18ea68"
+          },
+          "gtin": {
+            "refill": "8720629067728",
+            "spool": "8720629067704"
+          },
+          "net_weight_g": 1000,
+          "sku": "ATAX-175CLEA-C1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "acfc4160-5618-4eee-8408-d7667ca337ca"
+          },
+          "gtin": {
+            "refill": "8720629067735"
+          },
+          "net_weight_g": 2000,
+          "sku": "ATAX-175CLEA-C2000",
+          "spool_type": "refill",
+          "tare_weight_g": 40
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc9c5e5e-9f13-4a6a-b41a-a9ac335bf559"
+          },
+          "gtin": {
+            "spool": "8720629067711"
+          },
+          "net_weight_g": 2300,
+          "sku": "ATAX-175CLEA-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "baecc5fb-f9b9-4af1-8eae-a4a07e0671da"
+          },
+          "gtin": {
+            "spool": "8720629068480"
+          },
+          "net_weight_g": 8000,
+          "sku": "ATAX-175CLEA-08000",
+          "tare_weight_g": 1040
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "529c08e0-a662-47da-b3ac-6e692e0dcc07"
+      },
+      "hex": "#000000",
+      "id": "formfutura-athenax-pctg-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fa2103e-65ef-41a0-afe9-8d0206ee008d"
+          },
+          "gtin": {
+            "refill": "8720629067780",
+            "spool": "8720629067742"
+          },
+          "net_weight_g": 1000,
+          "sku": "ATAX-175TBLK-C1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81dccc60-2719-4fb6-ad2f-c46b59aa178c"
+          },
+          "gtin": {
+            "refill": "8720629067797"
+          },
+          "net_weight_g": 2000,
+          "sku": "ATAX-175TBLK-C2000",
+          "spool_type": "refill",
+          "tare_weight_g": 40
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa409ea4-aa2f-4117-bdf7-e71f8b1f516e"
+          },
+          "gtin": {
+            "spool": "8720629067759"
+          },
+          "net_weight_g": 2300,
+          "sku": "ATAX-175TBLK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83e5df95-8ecc-462e-9c17-be7bb435ad3b"
+          },
+          "gtin": {
+            "spool": "8720629067766"
+          },
+          "net_weight_g": 4500,
+          "sku": "ATAX-175TBLK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb7a2def-19a0-4d60-b5cf-992b636bd548"
+          },
+          "gtin": {
+            "spool": "8720629067773"
+          },
+          "net_weight_g": 8000,
+          "sku": "ATAX-175TBLK-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8a0cfc4-8d11-4df6-bd26-0d958fe1ccf1"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-athenax-pctg-traffic-white",
+      "name": "Traffic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfaf0945-dcf8-44bd-88db-7911dde3a0a9"
+          },
+          "gtin": {
+            "refill": "8720629067827",
+            "spool": "8720629067803"
+          },
+          "net_weight_g": 1000,
+          "sku": "ATAX-175TWHT-C1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85fc80f0-a5ab-4e85-8c32-b9c1545ca645"
+          },
+          "gtin": {
+            "refill": "8720629067834"
+          },
+          "net_weight_g": 2000,
+          "sku": "ATAX-175TWHT-C2000",
+          "spool_type": "refill",
+          "tare_weight_g": 40
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f89f9ad3-384f-42bc-b909-6c4321c6ebfa"
+          },
+          "gtin": {
+            "spool": "8720629067810"
+          },
+          "net_weight_g": 2300,
+          "sku": "ATAX-175TWHT-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

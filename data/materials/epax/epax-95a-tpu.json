@@ -1,0 +1,103 @@
+{
+  "brand_id": "epax",
+  "external_ids": {
+    "ofd_path": "epax/TPU/95a_tpu",
+    "ofd_uuid": "35451309-315c-4d51-a8ce-12e39ed319f0"
+  },
+  "id": "epax-95a-tpu",
+  "material_class": "TPU",
+  "name": "95A TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "35451309-315c-4d51-a8ce-12e39ed319f0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/epax/TPU/95a_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 170
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b966377b-1c3f-49d6-82e2-9b1b964abd64"
+      },
+      "hex": "#000000",
+      "id": "epax-95a-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd1d056f-4814-44d8-9ce5-3073fe7bb315"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e8949e0-3f9a-48f6-9703-7b628d06af7a"
+      },
+      "id": "epax-95a-tpu-candy-rainbow",
+      "multi_color_hexes": [
+        "#7659B5",
+        "#00BFB3",
+        "#FF00A2",
+        "#62E480",
+        "#FFB031"
+      ],
+      "name": "Candy Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "257815c2-12e6-4974-8448-4af9236481dc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb4ba5b8-2c10-4ffa-90d4-ee8ef6bc8e16"
+      },
+      "id": "epax-95a-tpu-glass-candy-rainbow",
+      "multi_color_hexes": [
+        "#62E480",
+        "#FF00A2",
+        "#FFB031",
+        "#7659B5",
+        "#00BFB3"
+      ],
+      "name": "Glass Candy Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d4f586c-2e39-443e-b620-d739ce43481e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

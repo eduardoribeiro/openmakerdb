@@ -1,0 +1,56 @@
+{
+  "brand_id": "jessie",
+  "external_ids": {
+    "ofd_path": "jessie/PLA/premium_pla_glitter",
+    "ofd_uuid": "fe465146-f6ce-4917-a866-3f8888a87722"
+  },
+  "id": "jessie-premium-pla-glitter",
+  "material_class": "PLA",
+  "name": "Premium PLA Glitter",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fe465146-f6ce-4917-a866-3f8888a87722",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/jessie/PLA/premium_pla_glitter"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 182,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4e39c436-3648-419b-a335-3936314989ba"
+      },
+      "hex": "#8F7228",
+      "id": "jessie-premium-pla-glitter-golden-winner",
+      "name": "Golden Winner",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "027db3eb-6fb4-4c72-b5f4-347fae5746de"
+          },
+          "net_weight_g": 1000,
+          "sku": "PS-JPLA-GW-175",
+          "tare_weight_g": 182
+        }
+      ]
+    }
+  ]
+}

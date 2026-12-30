@@ -1,0 +1,54 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/TPI/vulcan_pi_tpi",
+    "ofd_uuid": "ebcf2619-3c8a-444e-a659-9ff1b49db158",
+    "spoolmandb_id": "tectonic-3d/vulcan-pi/tpi"
+  },
+  "id": "tectonic-3d-vulcan-pi-tpi",
+  "material_class": "TPI",
+  "name": "Vulcan Pi TPI",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ebcf2619-3c8a-444e-a659-9ff1b49db158",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/TPI/vulcan_pi_tpi"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/vulcan-pi/tpi",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3e81a978-5fa7-4f9c-9850-350e4c7e9591",
+        "spoolmandb_id": "tectonic-3d/vulcan-pi/tpi/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "tectonic-3d-vulcan-pi-tpi-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "480d0df8-bbbc-44d3-ba7f-9960e66c517d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

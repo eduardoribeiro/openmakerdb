@@ -1,0 +1,118 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PETG/premium_petg_flame_retardant",
+    "ofd_uuid": "caa252c5-2c3b-45f1-9b90-13bfd88dc783"
+  },
+  "id": "formfutura-premium-petg-flame-retardant",
+  "material_class": "PETG",
+  "name": "Premium PETG Flame Retardant",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "caa252c5-2c3b-45f1-9b90-13bfd88dc783",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PETG/premium_petg_flame_retardant"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 225
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9fc60523-a147-493f-9f47-d2d80cc4c73c"
+      },
+      "hex": "#000000",
+      "id": "formfutura-premium-petg-flame-retardant-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ef81600-4f67-48a5-ac85-7066bac88a1f"
+          },
+          "gtin": {
+            "refill": "8720629068299"
+          },
+          "net_weight_g": 500,
+          "sku": "PGFR-175TBLK-B0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23bac242-9a86-472e-b071-b4851dd751fa"
+          },
+          "gtin": {
+            "refill": "8720629068282"
+          },
+          "net_weight_g": 1000,
+          "sku": "PGFR-175TBLK-B1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46b675aa-e5e1-4520-9868-1e087d4146b9"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-premium-petg-flame-retardant-traffic-white",
+      "name": "Traffic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1065dd82-7ff9-4bef-8e1b-4ab978ce82b8"
+          },
+          "gtin": {
+            "refill": "8720629068312"
+          },
+          "net_weight_g": 500,
+          "sku": "PGFR-175TWHT-B0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d688b8e9-716b-45d4-94f9-d889445f0b17"
+          },
+          "gtin": {
+            "refill": "8720629068305"
+          },
+          "net_weight_g": 1000,
+          "sku": "PGFR-175TWHT-B1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        }
+      ]
+    }
+  ]
+}

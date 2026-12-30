@@ -1,0 +1,1186 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/PLA/silk_pla",
+    "ofd_uuid": "32a93073-b832-42b6-8d50-9b13b24d5a22",
+    "spoolmandb_id": "azurefilm/silk/pla"
+  },
+  "id": "azurefilm-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "32a93073-b832-42b6-8d50-9b13b24d5a22",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 195,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8134b746-8cff-4adc-9378-8d4dea6396a8"
+      },
+      "finish": "silk",
+      "hex": "#C5EECE",
+      "id": "azurefilm-silk-pla-akvamarin",
+      "name": "Akvamarin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c46ff34f-1d79-45de-8645-8bcb3d344c20"
+          },
+          "gtin": {
+            "spool": "3830063542417"
+          },
+          "net_weight_g": 1000,
+          "sku": "FL171-6027"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/aqua-marine"
+      },
+      "hex": "#6BAE7F",
+      "id": "azurefilm-silk-pla-aqua-marine",
+      "name": "AQUA MARINE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2024b218-df28-4474-82c0-4c2b04a368f0"
+      },
+      "finish": "silk",
+      "hex": "#323336",
+      "id": "azurefilm-silk-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60c6b4de-7d04-44cf-b115-fe5eecafcc44"
+          },
+          "gtin": {
+            "refill": "3830063548822",
+            "spool": "3830063548808"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-9005",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d02f55e7-0848-4b20-a185-5fb4ce25eaee"
+      },
+      "finish": "silk",
+      "hex": "#AE3231",
+      "id": "azurefilm-silk-pla-bordeaux",
+      "name": "Bordeaux",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "328107bf-2996-4a6b-a5c6-20ee44aa0894"
+          },
+          "gtin": {
+            "refill": "3830063548020",
+            "spool": "3830063548891"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-3005",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "180f4e75-2db7-46f7-8240-67aebef8ec48"
+      },
+      "finish": "silk",
+      "hex": "#CC7141",
+      "id": "azurefilm-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da63eb92-8852-4e1b-9cc3-f03e32791426"
+          },
+          "gtin": {
+            "refill": "3830063547962",
+            "spool": "3830063548792"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-3001",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0278215-00b4-443f-9d98-dcc78bb09308"
+      },
+      "finish": "silk",
+      "hex": "#C99430",
+      "id": "azurefilm-silk-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da828a68-9654-41c7-88e7-72c426242d8d"
+          },
+          "gtin": {
+            "refill": "3830063548013"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-1011",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "01b3f56d-72da-4832-8420-ab42eabfeba3"
+      },
+      "finish": "silk",
+      "hex": "#D84738",
+      "id": "azurefilm-silk-pla-cherry-gloss",
+      "name": "Cherry Gloss",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf56f39b-917b-4604-96ed-e67884f43581"
+          },
+          "gtin": {
+            "refill": "3830063548006"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-3020",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc3c1c6e-803c-4f0a-870d-dbf023f8dcdb",
+        "spoolmandb_id": "azurefilm/silk/pla/dark-copper"
+      },
+      "finish": "silk",
+      "hex": "#90535A",
+      "id": "azurefilm-silk-pla-dark-copper",
+      "name": "Dark copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6c046c9-4e26-4dda-9afc-c17e4da16845"
+          },
+          "gtin": {
+            "refill": "3830063543667",
+            "spool": "3830063542356"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-8004",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "290d0a28-f12f-42cc-a49b-6314db2512ca"
+      },
+      "finish": "silk",
+      "hex": "#6ADA7F",
+      "id": "azurefilm-silk-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa62c7d4-189f-4b9b-8b45-9a54ddaa405e"
+          },
+          "gtin": {
+            "refill": "3830063547993"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-6005",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-crimson-steel"
+      },
+      "hex": "#B5676F",
+      "id": "azurefilm-silk-pla-dual-color-crimson-steel",
+      "name": "Dual Color Crimson Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-emerald-surf"
+      },
+      "hex": "#4790C8",
+      "id": "azurefilm-silk-pla-dual-color-emerald-surf",
+      "name": "Dual Color Emerald Surf",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-golden-shadow"
+      },
+      "hex": "#E8C877",
+      "id": "azurefilm-silk-pla-dual-color-golden-shadow",
+      "name": "Dual Color Golden Shadow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-midnight-chrome"
+      },
+      "hex": "#969696",
+      "id": "azurefilm-silk-pla-dual-color-midnight-chrome",
+      "name": "Dual Color Midnight Chrome",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-obsidian-moss"
+      },
+      "hex": "#817461",
+      "id": "azurefilm-silk-pla-dual-color-obsidian-moss",
+      "name": "Dual Color Obsidian Moss",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-rose-fortune"
+      },
+      "hex": "#EBAF74",
+      "id": "azurefilm-silk-pla-dual-color-rose-fortune",
+      "name": "Dual Color Rose Fortune",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-velvet-bloom"
+      },
+      "hex": "#926ED3",
+      "id": "azurefilm-silk-pla-dual-color-velvet-bloom",
+      "name": "Dual Color Velvet Bloom",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/dual-color-yin-yang"
+      },
+      "hex": "#434345",
+      "id": "azurefilm-silk-pla-dual-color-yin-yang",
+      "name": "Dual Color Yin Yang",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f4e369b-675e-4cd8-8526-701394e48e5a",
+        "spoolmandb_id": "azurefilm/silk/pla/flame-orange"
+      },
+      "finish": "silk",
+      "hex": "#F3C053",
+      "id": "azurefilm-silk-pla-flame-orange",
+      "name": "Flame orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5195ecce-b224-4d32-9b6c-301546f482a6"
+          },
+          "gtin": {
+            "refill": "3830063547887",
+            "spool": "3830063542684"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-2010",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9efb2787-da1a-4af5-b374-46dbb0c38395"
+      },
+      "finish": "silk",
+      "hex": "#FBE422",
+      "id": "azurefilm-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4c8134c-3462-43ad-a949-c6161f4accf0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/gold-18k"
+      },
+      "hex": "#CCBC55",
+      "id": "azurefilm-silk-pla-gold-18k",
+      "name": "GOLD 18K",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4c3abbd-babe-4cf0-b3df-ef333ae730fc",
+        "spoolmandb_id": "azurefilm/silk/pla/gold-24k"
+      },
+      "finish": "silk",
+      "hex": "#EBA728",
+      "id": "azurefilm-silk-pla-gold-24k",
+      "name": "Gold 24K",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8b0ed9d-5376-42bd-92b3-df389d1af948"
+          },
+          "gtin": {
+            "refill": "3830063548983"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-1037",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f83c772-12f9-4238-a3b5-0a4cce755c55",
+        "spoolmandb_id": "azurefilm/silk/pla/graphite-grey"
+      },
+      "finish": "silk",
+      "hex": "#7C736F",
+      "id": "azurefilm-silk-pla-graphite-grey",
+      "name": "Graphite Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc1e1ac9-2524-4c18-a546-5988845d0848"
+          },
+          "gtin": {
+            "refill": "3830063546255",
+            "spool": "3830063543162"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-7024",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/hawaiian"
+      },
+      "hex": "#53B6B8",
+      "id": "azurefilm-silk-pla-hawaiian",
+      "name": "HAWAIIAN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3b26386-766d-40e3-bc03-2882e04947ea"
+      },
+      "finish": "silk",
+      "hex": "#89DEDB",
+      "id": "azurefilm-silk-pla-hawaiian-blue",
+      "name": "Hawaiian Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dad31b7-2807-4231-bcf9-ff1d97e4bd86"
+          },
+          "gtin": {
+            "spool": "3830063544190"
+          },
+          "net_weight_g": 1000,
+          "sku": "FL171-5021"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4e2d66c7-b4a3-473b-b309-46f62ffd0252",
+        "spoolmandb_id": "azurefilm/silk/pla/jungle-gold"
+      },
+      "finish": "silk",
+      "hex": "#B4C500",
+      "id": "azurefilm-silk-pla-jungle-gold",
+      "name": "Jungle gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "322d8400-08ff-49e1-b48e-2ed26ab2fcae"
+          },
+          "gtin": {
+            "spool": "3830063542325"
+          },
+          "net_weight_g": 1000,
+          "sku": "FL171-1027",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d262a31-9d9a-42f2-a88b-94cfc0a01e2c",
+        "spoolmandb_id": "azurefilm/silk/pla/lila"
+      },
+      "finish": "silk",
+      "hex": "#665ED0",
+      "id": "azurefilm-silk-pla-lila",
+      "name": "Lila",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6f39999-ce79-4eb7-83b1-cebd10280679"
+          },
+          "gtin": {
+            "refill": "3830063547832",
+            "spool": "3830063542318"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-4005",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9526cf1f-8352-4fd1-bad7-c9f15deb23df",
+        "spoolmandb_id": "azurefilm/silk/pla/lime"
+      },
+      "finish": "silk",
+      "hex": "#CEF157",
+      "id": "azurefilm-silk-pla-lime",
+      "name": "Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e3c15a4-beb6-46a2-8932-22a6fd6670d2"
+          },
+          "gtin": {
+            "spool": "3830063542257"
+          },
+          "net_weight_g": 1000,
+          "sku": "FL171-2000",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6e17a32-2b02-4b4b-b21f-cb62ec99b8eb"
+      },
+      "finish": "silk",
+      "hex": "#C9463B",
+      "id": "azurefilm-silk-pla-love-fire",
+      "name": "Love Fire",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8ec5abb-c93b-41b2-8faf-91cf4a7f8238"
+          },
+          "gtin": {
+            "refill": "3830063548969",
+            "spool": "3830063548976"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-4004",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/ocean-bllue"
+      },
+      "hex": "#2A5FBF",
+      "id": "azurefilm-silk-pla-ocean-bllue",
+      "name": "OCEAN BLLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "977fc94d-bdd5-49f3-8a4a-992b7c0e19f9"
+      },
+      "finish": "silk",
+      "hex": "#5B95E6",
+      "id": "azurefilm-silk-pla-ocean-blue",
+      "name": "Ocean blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a31fa0d4-4706-41b2-99bd-bb9f5e8f4dab"
+          },
+          "gtin": {
+            "refill": "3830063547900",
+            "spool": "3830063542691"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-5020",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b778a8ec-6bfa-4d6b-a991-317f46bcd82b",
+        "spoolmandb_id": "azurefilm/silk/pla/olive-gold"
+      },
+      "finish": "silk",
+      "hex": "#FFF480",
+      "id": "azurefilm-silk-pla-olive-gold",
+      "name": "Olive gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e27c125-1c0c-483d-99f9-336f1cefad08"
+          },
+          "gtin": {
+            "refill": "3830063547894",
+            "spool": "3830063542677"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-6003",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eda1113b-679c-47f7-8bec-e93336332e6d"
+      },
+      "finish": "silk",
+      "hex": "#9D884D",
+      "id": "azurefilm-silk-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f083551-744b-4802-9671-06c6596f531c"
+          },
+          "gtin": {
+            "refill": "3830063547986"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-6021",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "830c1db9-a529-4e82-9bf6-e22d11500efc",
+        "spoolmandb_id": "azurefilm/silk/pla/pink"
+      },
+      "finish": "silk",
+      "hex": "#F088E5",
+      "id": "azurefilm-silk-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6548422-e151-453c-8f88-882e3764836e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/pistachio"
+      },
+      "hex": "#8FB45A",
+      "id": "azurefilm-silk-pla-pistachio",
+      "name": "PISTACHIO",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62c03319-447d-4e5a-96ab-bfbfb99c5f6c"
+      },
+      "finish": "silk",
+      "hex": "#73BA0B",
+      "id": "azurefilm-silk-pla-pistachio-green",
+      "name": "Pistachio Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6409861-cf9b-4438-8789-79d8657fc36a"
+          },
+          "gtin": {
+            "refill": "3830063547948",
+            "spool": "3830063542172"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-6020",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/rainbow-amber"
+      },
+      "hex": "#7A5239",
+      "id": "azurefilm-silk-pla-rainbow-amber",
+      "name": "Rainbow AMBER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/rainbow-aurora"
+      },
+      "hex": "#8C7DB8",
+      "id": "azurefilm-silk-pla-rainbow-aurora",
+      "name": "Rainbow AURORA",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/rainbow-candy"
+      },
+      "hex": "#7E3F77",
+      "id": "azurefilm-silk-pla-rainbow-candy",
+      "name": "Rainbow CANDY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/rainbow-harmony"
+      },
+      "hex": "#AF8A5E",
+      "id": "azurefilm-silk-pla-rainbow-harmony",
+      "name": "Rainbow HARMONY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/rainbow-lavander"
+      },
+      "hex": "#AA9AA5",
+      "id": "azurefilm-silk-pla-rainbow-lavander",
+      "name": "Rainbow LAVANDER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "767e653f-abee-4aae-8d72-b44149c7f5f3",
+        "spoolmandb_id": "azurefilm/silk/pla/rainbow-tropicana"
+      },
+      "finish": "silk",
+      "hex": "#D0A6A9",
+      "id": "azurefilm-silk-pla-rainbow-tropicana",
+      "name": "Rainbow Tropicana",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f40cb90-04b3-4779-af55-0203c81ef5a8"
+          },
+          "gtin": {
+            "refill": "3830063546620",
+            "spool": "3830063544640"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-2463",
+          "spool_type": "refill",
+          "tare_weight_g": 195
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "35256654-7a74-4469-a9ed-d7907d0d344c",
+        "spoolmandb_id": "azurefilm/silk/pla/rose"
+      },
+      "finish": "silk",
+      "hex": "#D72830",
+      "id": "azurefilm-silk-pla-rose",
+      "name": "Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72935181-12d9-4b5f-bcf0-9ba151095a16"
+          },
+          "gtin": {
+            "refill": "3830063547849",
+            "spool": "3830063542301"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-3017",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30636e89-bd82-4660-a9de-4b9ffb51234c"
+      },
+      "finish": "silk",
+      "hex": "#4058C4",
+      "id": "azurefilm-silk-pla-royal-sapphire",
+      "name": "Royal Sapphire",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77b00430-1952-4768-b0b5-fcfb90ac388c"
+          },
+          "gtin": {
+            "refill": "3830063548945",
+            "spool": "3830063548907"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-5003",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9cc14b01-3ee2-41de-9b6f-ed50d46c0cba",
+        "spoolmandb_id": "azurefilm/silk/pla/sand"
+      },
+      "finish": "silk",
+      "hex": "#D0A85E",
+      "id": "azurefilm-silk-pla-sand",
+      "name": "Sand",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0338b5f-1f23-4e91-867d-3b428b42bcd5"
+          },
+          "gtin": {
+            "refill": "3830063547856",
+            "spool": "3830063542288"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-1015",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14240d1e-767f-4b74-9ec8-8e03b8442b2c",
+        "spoolmandb_id": "azurefilm/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#D6D6D6",
+      "id": "azurefilm-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "341b1940-97f7-4665-91e8-f392afdf6495"
+          },
+          "gtin": {
+            "refill": "3830063547863",
+            "spool": "3830063542295"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-9007",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2564c62-e7e6-4c0b-8efe-75403269a7fa",
+        "spoolmandb_id": "azurefilm/silk/pla/sky-blue"
+      },
+      "finish": "silk",
+      "hex": "#5ACDEC",
+      "id": "azurefilm-silk-pla-sky-blue",
+      "name": "Sky blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f785524-beff-4d0e-8143-ad1a93416521"
+          },
+          "gtin": {
+            "refill": "3830063547955",
+            "spool": "3830063542400"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-5015",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/tri-color-mermaid-dream"
+      },
+      "hex": "#814594",
+      "id": "azurefilm-silk-pla-tri-color-mermaid-dream",
+      "name": "Tri Color Mermaid Dream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/tri-color-peacock-bloom"
+      },
+      "hex": "#67BFA7",
+      "id": "azurefilm-silk-pla-tri-color-peacock-bloom",
+      "name": "Tri Color Peacock Bloom",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/tri-color-royal-fizz"
+      },
+      "hex": "#D3558B",
+      "id": "azurefilm-silk-pla-tri-color-royal-fizz",
+      "name": "Tri Color Royal Fizz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/tri-color-sunrise-pop"
+      },
+      "hex": "#E3C96B",
+      "id": "azurefilm-silk-pla-tri-color-sunrise-pop",
+      "name": "Tri Color Sunrise Pop",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/tri-color-sunset-blaze"
+      },
+      "hex": "#C26BB2",
+      "id": "azurefilm-silk-pla-tri-color-sunset-blaze",
+      "name": "Tri Color Sunset Blaze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7573442f-92ab-4440-8acf-53b5df18ba39"
+      },
+      "finish": "silk",
+      "hex": "#3ACFCD",
+      "id": "azurefilm-silk-pla-tropical-teal",
+      "name": "Tropical Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "10dbd4af-1946-4863-bd18-a4d933ba1d0a"
+          },
+          "gtin": {
+            "refill": "3830063548952",
+            "spool": "3830063548914"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-5017",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/silk/pla/turquoise"
+      },
+      "hex": "#79CABE",
+      "id": "azurefilm-silk-pla-turquoise",
+      "name": "TURQUOISE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6550b74d-bc46-4a45-8ed3-236fbba0c3d4"
+      },
+      "finish": "silk",
+      "hex": "#D3FDF2",
+      "id": "azurefilm-silk-pla-turquoise-blue",
+      "name": "Turquoise blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a0135d7-ed7e-49f4-a1fb-66c90adbdd89"
+          },
+          "gtin": {
+            "refill": "3830063547924",
+            "spool": "3830063542752"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-5018",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "68f1583b-327f-4e5a-8094-6c13311bf1a8",
+        "spoolmandb_id": "azurefilm/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#E4E8E7",
+      "id": "azurefilm-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94133522-4e78-4f79-8c60-bf093beb83db"
+          },
+          "gtin": {
+            "spool": "3830063545791"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-9010",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65b592ca-12c7-4332-b2de-c0769c41fe7a"
+      },
+      "finish": "silk",
+      "hex": "#F6E229",
+      "id": "azurefilm-silk-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19e47280-bd94-4f4c-b59b-3ba87a80b659"
+          },
+          "gtin": {
+            "refill": "3830063547931",
+            "spool": "3830063542158"
+          },
+          "net_weight_g": 1000,
+          "sku": "FLR171-1021",
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

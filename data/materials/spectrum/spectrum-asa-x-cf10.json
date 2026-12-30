@@ -1,0 +1,81 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/ASA/asa_x_cf10",
+    "ofd_uuid": "6e24765e-7c26-4729-8338-72e258e10e60"
+  },
+  "id": "spectrum-asa-x-cf10",
+  "material_class": "ASA",
+  "name": "ASA-X CF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6e24765e-7c26-4729-8338-72e258e10e60",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/ASA/asa_x_cf10"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b6c20b3c-a0cd-4aa1-8963-f02e0c2d1e8e"
+      },
+      "hex": "#212429",
+      "id": "spectrum-asa-x-cf10-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7237fc8-4e25-4b04-9337-bd4aa38dbed9"
+          },
+          "gtin": {
+            "spool": "5903175655189"
+          },
+          "net_weight_g": 500,
+          "sku": "80726"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6d54fb7-f752-4ea4-b901-82eaa8b6d47c"
+          },
+          "gtin": {
+            "refill": "5905991404040",
+            "spool": "5903175654960"
+          },
+          "net_weight_g": 1000,
+          "sku": "81337",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64dd39aa-ee95-4b4f-98da-e5c9d04a019d"
+          },
+          "gtin": {
+            "spool": "5903175659019"
+          },
+          "net_weight_g": 2000,
+          "sku": "80839"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/TPU/tpu_95a",
+    "ofd_uuid": "fe1d0b5e-12b9-4b08-beda-556cd661d5e0"
+  },
+  "id": "inslogic-tpu-95a",
+  "material_class": "TPU",
+  "name": "TPU 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fe1d0b5e-12b9-4b08-beda-556cd661d5e0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/TPU/tpu_95a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d661fd23-ca3a-4276-9c74-1f0afba5d1e2"
+      },
+      "hex": "#000000",
+      "id": "inslogic-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69919d0d-173e-4b24-87d0-1803b4ed40ef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c6567a5a-81cd-4fcd-8d19-5a6f102bbd53"
+      },
+      "hex": "#FFFFFF",
+      "id": "inslogic-tpu-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56bbad65-5f57-4ce5-aba2-aeef860976bf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

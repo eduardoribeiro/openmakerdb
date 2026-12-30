@@ -1,0 +1,64 @@
+{
+  "brand_id": "landu",
+  "external_ids": {
+    "ofd_path": "landu/PLA/pla_silk",
+    "ofd_uuid": "940ce10e-6c6e-4789-a413-567b209a895c"
+  },
+  "id": "landu-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "940ce10e-6c6e-4789-a413-567b209a895c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/landu/PLA/pla_silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "874238c8-83cb-426e-993e-0970ebeb428c"
+      },
+      "finish": "silk",
+      "id": "landu-pla-silk-red-plus-blue",
+      "multi_color_hexes": [
+        "#FF0000",
+        "#0080FF"
+      ],
+      "name": "Red + Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b40cdc3-5879-47d2-be67-337d75dd0ccd"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

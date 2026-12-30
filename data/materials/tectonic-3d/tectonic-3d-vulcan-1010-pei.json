@@ -1,0 +1,62 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PEI/vulcan_1010_pei",
+    "ofd_uuid": "4c01eed4-5bd5-41c5-ac8b-89ced9da29ef",
+    "spoolmandb_id": "tectonic-3d/vulcan-1010/pei"
+  },
+  "id": "tectonic-3d-vulcan-1010-pei",
+  "material_class": "PEI",
+  "name": "Vulcan 1010 PEI",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4c01eed4-5bd5-41c5-ac8b-89ced9da29ef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PEI/vulcan_1010_pei"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/vulcan-1010/pei",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 380,
+      "min": 340
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "096dde5d-d22c-4500-8045-c56e0e2dfb88",
+        "spoolmandb_id": "tectonic-3d/vulcan-1010/pei/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "tectonic-3d-vulcan-1010-pei-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "064fe4e0-804d-4f5a-9077-2f07c393f006"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

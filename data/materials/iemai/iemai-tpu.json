@@ -1,0 +1,70 @@
+{
+  "brand_id": "iemai",
+  "external_ids": {
+    "ofd_path": "iemai/TPU/tpu",
+    "ofd_uuid": "8023e1ac-ee40-42ce-a40d-5b1f65e09fb6"
+  },
+  "id": "iemai-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8023e1ac-ee40-42ce-a40d-5b1f65e09fb6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iemai/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2712bc3b-2855-4810-8898-079dced9ff54"
+      },
+      "hex": "#000000",
+      "id": "iemai-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7a508ed-b68e-4418-a5fc-3ba41646ab49"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8769f371-a629-4b84-bf40-92199c364448"
+      },
+      "hex": "#FFFFFF",
+      "id": "iemai-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e956dfd3-def7-4cb4-8c0e-9c9309075445"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PLA/crystal_pla",
+    "ofd_uuid": "cbe59883-0320-4a97-a508-b82e3c88798f"
+  },
+  "id": "smart-materials-3d-crystal-pla",
+  "material_class": "PLA",
+  "name": "Crystal PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cbe59883-0320-4a97-a508-b82e3c88798f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PLA/crystal_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c8609abc-fcdf-4803-81ca-a79df1f9fffa"
+      },
+      "hex": "#0353BA",
+      "id": "smart-materials-3d-crystal-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b573b63-366a-417b-ab7d-3184bafe8975"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fba08665-b6fb-430f-af66-ade29a418d8e"
+      },
+      "hex": "#E72F1D",
+      "id": "smart-materials-3d-crystal-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c79655c6-f924-430c-a962-19e85a50577c"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e088634-fb31-4013-bccd-df43b08fea0b"
+      },
+      "hex": "#FFC946",
+      "id": "smart-materials-3d-crystal-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2284e90e-789f-4c41-b6c0-3ba42419fded"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

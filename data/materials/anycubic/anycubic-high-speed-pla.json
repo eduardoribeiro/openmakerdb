@@ -1,0 +1,258 @@
+{
+  "brand_id": "anycubic",
+  "external_ids": {
+    "ofd_path": "anycubic/PLA/high_speed_pla",
+    "ofd_uuid": "a5e020ef-66b8-4748-8d77-5e4ef7c8a694",
+    "spoolmandb_id": "anycubic/high-speed/pla"
+  },
+  "id": "anycubic-high-speed-pla",
+  "material_class": "PLA",
+  "name": "High-Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a5e020ef-66b8-4748-8d77-5e4ef7c8a694",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/anycubic/PLA/high_speed_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "anycubic/high-speed/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/anycubic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 125,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 125,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a1ce57e6-f8b3-4b6c-8a57-1e64765810c0",
+        "spoolmandb_id": "anycubic/high-speed/pla/black"
+      },
+      "hex": "#212721",
+      "id": "anycubic-high-speed-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4802025e-539e-4272-8bfa-b7db85f2497e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4bc56f8-f385-44d6-aff5-fda2c8120b46",
+        "spoolmandb_id": "anycubic/high-speed/pla/blue"
+      },
+      "hex": "#3E55AB",
+      "id": "anycubic-high-speed-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdc4eb70-a7db-4753-9ab3-d223d6133930"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b141e7ff-17cd-42a5-a029-c0708cd03086",
+        "spoolmandb_id": "anycubic/high-speed/pla/green"
+      },
+      "hex": "#3DB24E",
+      "id": "anycubic-high-speed-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f79a53ab-615a-4a0e-a7bc-e840820d9096"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10ad6d6e-d771-4837-acd4-aea1eae14609",
+        "spoolmandb_id": "anycubic/high-speed/pla/grey"
+      },
+      "hex": "#75787B",
+      "id": "anycubic-high-speed-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a32eb74b-87aa-4f4e-b40f-7cfdf221242d"
+          },
+          "gtin": {
+            "refill": "6974662352064"
+          },
+          "net_weight_g": 1000,
+          "sku": "AHPLGY-10-US-1127",
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e542e114-266b-421b-a361-32fbc4ca4efb",
+        "spoolmandb_id": "anycubic/high-speed/pla/orange"
+      },
+      "hex": "#FF7338",
+      "id": "anycubic-high-speed-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb4427be-6d95-4872-9e07-dcd657fc7489"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69b01fd8-4782-4fc4-a614-022c619e0e6f"
+      },
+      "hex": "#F88192",
+      "id": "anycubic-high-speed-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30b52f4d-341d-47f3-a24a-86e4d65a13e5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4497a93-5160-4093-8f49-add8aa3bc7bb"
+      },
+      "hex": "#695FA2",
+      "id": "anycubic-high-speed-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee8fc1ba-634e-4950-9f6a-a8d816761225"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "128c0c64-a8f4-4b68-bf5c-300d2c05af31",
+        "spoolmandb_id": "anycubic/high-speed/pla/red"
+      },
+      "hex": "#E10600",
+      "id": "anycubic-high-speed-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f1981e0-815a-44ee-b7fe-19d12033b9d6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "053821a7-efb6-4f5b-8b6a-4f6406ac5c69",
+        "spoolmandb_id": "anycubic/high-speed/pla/white"
+      },
+      "hex": "#F1F0ED",
+      "id": "anycubic-high-speed-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc71ceff-5fbb-4e69-86e0-0865338324ac"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "57984113-2e7a-4b6f-9332-771d6375fc53"
+      },
+      "hex": "#FDDB27",
+      "id": "anycubic-high-speed-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90882c0f-f31f-4493-bfb6-11cbcb999f1e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill",
+          "tare_weight_g": 125
+        }
+      ]
+    }
+  ]
+}

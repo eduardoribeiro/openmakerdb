@@ -1,0 +1,67 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/PLA/cr_wood",
+    "ofd_uuid": "f3d8bbaa-1e30-4df3-881d-4741a66e7bb3"
+  },
+  "id": "creality-pla-cr-wood",
+  "material_class": "PLA",
+  "name": "PLA CR-Wood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f3d8bbaa-1e30-4df3-881d-4741a66e7bb3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/PLA/cr_wood"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ea95b870-795a-4dfe-b1b8-0f47b2167117"
+      },
+      "hex": "#C1A48E",
+      "id": "creality-pla-cr-wood-wood",
+      "name": "Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b03d2dc4-e2ee-42b8-9ca4-fed50d689d9b"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17b2d6cb-6a52-48dd-ae30-a9e0f8e184bb"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f89bbeda-c474-4d0f-9daf-569c5dbcb0fd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

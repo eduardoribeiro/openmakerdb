@@ -1,0 +1,89 @@
+{
+  "brand_id": "das-filament",
+  "external_ids": {
+    "ofd_path": "das_filament/TPU/v2_flexibel",
+    "ofd_uuid": "9d10bad7-8cd8-44a1-bac1-b7ceef01b32e"
+  },
+  "id": "das-filament-tpu-v2-flexibel",
+  "material_class": "TPU",
+  "name": "TPU V2 Flexibel",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9d10bad7-8cd8-44a1-bac1-b7ceef01b32e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/das_filament/TPU/v2_flexibel"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.08,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 205
+    },
+    "shore_hardness": "94A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3a44cfc1-6ea5-46da-a67d-0b129b12c78e"
+      },
+      "hex": "#DFDFD3",
+      "id": "das-filament-tpu-v2-flexibel-natur",
+      "name": "Natur",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25972ce8-74c2-4507-8349-c6742a2c4d16"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1799b95-9dcb-4f7d-9a14-4b5f5b42b9b4"
+      },
+      "hex": "#000000",
+      "id": "das-filament-tpu-v2-flexibel-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba212c67-2aac-43c7-b7c5-3367cd9d0b20"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5edaf93-5df7-4f32-8da3-6a4b44308128"
+      },
+      "hex": "#FFFFFF",
+      "id": "das-filament-tpu-v2-flexibel-wei",
+      "name": "Weiß",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72eba5fb-c525-4c7a-bbe1-9870f2c5a9cd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

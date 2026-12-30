@@ -1,0 +1,56 @@
+{
+  "brand_id": "arianeplast",
+  "external_ids": {
+    "ofd_path": "arianeplast/PLA/cf_pla",
+    "ofd_uuid": "bcaca9b2-9074-4c04-84dd-367dde8ce5c0"
+  },
+  "id": "arianeplast-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bcaca9b2-9074-4c04-84dd-367dde8ce5c0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/arianeplast/PLA/cf_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "efa852de-3cc8-4309-bb4b-d326cf0e31e0"
+      },
+      "hex": "#45444A",
+      "id": "arianeplast-pla-cf-carbon",
+      "name": "Carbon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbbca966-11e1-4f6c-a797-0ba800cb3b82"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

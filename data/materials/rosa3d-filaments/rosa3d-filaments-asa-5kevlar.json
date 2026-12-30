@@ -1,0 +1,96 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/ASA/5kevlar",
+    "ofd_uuid": "84834005-7039-49bf-9165-3719e19e7313"
+  },
+  "id": "rosa3d-filaments-asa-5kevlar",
+  "material_class": "ASA",
+  "name": "ASA 5Kevlar",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "84834005-7039-49bf-9165-3719e19e7313",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/ASA/5kevlar"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 70
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b3693f59-4e63-446c-b19e-0a3f41f65df4"
+      },
+      "hex": "#000000",
+      "id": "rosa3d-filaments-asa-5kevlar-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a289cf7-a36f-40c6-b60d-65971ad51c9a"
+          },
+          "gtin": {
+            "spool": "5907753136671"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c34a3aa0-24bd-45a3-b78f-4c0748bd754f"
+          },
+          "gtin": {
+            "spool": "5907753136657"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "72d76cda-92d2-49e4-9d40-068bdea5e31c"
+      },
+      "hex": "#F9F3E5",
+      "id": "rosa3d-filaments-asa-5kevlar-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3271f9c-71ae-4c53-b6d5-4f0cda8339ad"
+          },
+          "gtin": {
+            "spool": "5907753136688"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "236bc5da-99e9-45da-afc8-166b9525ed33"
+          },
+          "gtin": {
+            "spool": "5907753136664"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

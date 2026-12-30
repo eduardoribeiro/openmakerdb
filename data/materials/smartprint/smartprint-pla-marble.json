@@ -1,0 +1,103 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/PLA/pla_marble",
+    "ofd_uuid": "b6a0d4b0-2bf5-4693-a0f5-27b578de04d7"
+  },
+  "id": "smartprint-pla-marble",
+  "material_class": "PLA",
+  "name": "PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b6a0d4b0-2bf5-4693-a0f5-27b578de04d7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/PLA/pla_marble"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "133adfd2-0390-4e37-8842-d1b64c051c92"
+      },
+      "hex": "#B55239",
+      "id": "smartprint-pla-marble-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efe85e81-3791-4acd-80b8-981043705af9"
+          },
+          "gtin": {
+            "spool": "5903707923168"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P182-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9507414-8c88-4723-9e0b-f9c2712f51e3"
+      },
+      "hex": "#B0B0B0",
+      "id": "smartprint-pla-marble-concrete",
+      "name": "Concrete",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0472727-9721-46cf-9d4d-008309b60a8b"
+          },
+          "gtin": {
+            "spool": "5903707923151"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P181-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1fed1414-76bd-4d01-96d2-193c1c0fcfab"
+      },
+      "hex": "#D6D6D6",
+      "id": "smartprint-pla-marble-marble",
+      "name": "Marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71119104-98d7-4be1-8eea-f468d46db719"
+          },
+          "gtin": {
+            "spool": "5903707918973"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P73-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

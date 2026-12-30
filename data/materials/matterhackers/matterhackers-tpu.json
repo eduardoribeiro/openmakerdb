@@ -1,0 +1,177 @@
+{
+  "brand_id": "matterhackers",
+  "external_ids": {
+    "ofd_path": "matterhackers/TPU/tpu",
+    "ofd_uuid": "8a555892-bfc1-4a2e-9d2b-b5b39e7442ac"
+  },
+  "id": "matterhackers-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8a555892-bfc1-4a2e-9d2b-b5b39e7442ac",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/matterhackers/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 90
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b200bc28-bb8c-4089-b33e-03ac71e680bc"
+      },
+      "hex": "#000000",
+      "id": "matterhackers-tpu-black-series-thermoplastic-polyurethane",
+      "name": "Black Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c1d0cc79-7aaa-4171-91a9-46832ca26806"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41b303a6-2b07-4f5a-a87c-0e5c5c10122c"
+      },
+      "hex": "#2E56F1",
+      "id": "matterhackers-tpu-blue-series-thermoplastic-polyurethane",
+      "name": "Blue Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fe0ffa1-4f51-42d9-87b0-3f3da586e36c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2da80e9-2508-4a3e-a87d-4dfa65bdaf8f"
+      },
+      "hex": "#B6B9BD",
+      "id": "matterhackers-tpu-gray-series-thermoplastic-polyurethane",
+      "name": "Gray Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9c2c31a-d051-43cd-bf1a-e898ca139c4b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "04f28ea7-66a9-4b8f-90d8-31a15a628106"
+      },
+      "hex": "#62E480",
+      "id": "matterhackers-tpu-green-series-thermoplastic-polyurethane",
+      "name": "Green Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a65786f8-5b4f-4b7f-ac03-c20ae2b66042"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4f7e39d-867e-4052-b69b-9dbfea484551"
+      },
+      "hex": "#B8BAB8",
+      "id": "matterhackers-tpu-grey-series-thermoplastic-polyurethane",
+      "name": "Grey Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68119aff-d3e6-4dad-a892-a0031bbd392e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76b0f5ef-1eb8-4033-b7d2-e7b412e371eb"
+      },
+      "hex": "#F2EFE9",
+      "id": "matterhackers-tpu-natural-translucent-series-thermoplastic-polyurethane",
+      "name": "Natural Translucent Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b31eb08-de5f-474b-95d2-c42168302db3"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e5119a8-3885-4eae-9e54-464c455e5238"
+      },
+      "hex": "#FF2C29",
+      "id": "matterhackers-tpu-red-series-thermoplastic-polyurethane",
+      "name": "Red Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23b9cdae-80e4-4793-a82a-96c06ea8dcd8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4fc983b-4670-45c9-849b-594a22dafff0"
+      },
+      "hex": "#FFFFFF",
+      "id": "matterhackers-tpu-white-series-thermoplastic-polyurethane",
+      "name": "White Series (Thermoplastic Polyurethane)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e13a4397-c5a2-4cb8-bdc1-0b61f215e39b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_pearl",
+    "ofd_uuid": "f935f367-0593-4320-a6df-cda4c16e9481",
+    "spoolmandb_id": "novtau/pearl/pla"
+  },
+  "id": "novtau-pla-pearl",
+  "material_class": "PLA",
+  "name": "PLA Pearl",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f935f367-0593-4320-a6df-cda4c16e9481",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_pearl"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/pearl/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "34a9e4e1-e321-40f1-9a7d-538b9aaa9c8f",
+        "spoolmandb_id": "novtau/pearl/pla/blue"
+      },
+      "hex": "#78CFE4",
+      "id": "novtau-pla-pearl-pearl-blue",
+      "name": "Pearl Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de903c27-b034-4036-a549-9840be9a9aa3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55326a1f-abcf-43a0-8078-3329c4d3df68",
+        "spoolmandb_id": "novtau/pearl/pla/green"
+      },
+      "hex": "#93CAB7",
+      "id": "novtau-pla-pearl-pearl-green",
+      "name": "Pearl Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "abf0142b-75f9-4259-ad8a-c23d5d5090dd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab846129-9f7d-41c3-956d-325e63d68d9d",
+        "spoolmandb_id": "novtau/pearl/pla/pink"
+      },
+      "hex": "#E38EAA",
+      "id": "novtau-pla-pearl-pearl-pink",
+      "name": "Pearl Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ed67361-0130-4341-a44b-cb99f1f79e86"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b7dded3-58e3-41d3-a290-98a87e9cfb9c",
+        "spoolmandb_id": "novtau/pearl/pla/purple"
+      },
+      "hex": "#885CBF",
+      "id": "novtau-pla-pearl-pearl-purple",
+      "name": "Pearl Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a875a4dd-c5fc-43ef-a747-91e1942c29cf"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de2fb220-e02b-4c0a-a6cc-4b409c39eaba",
+        "spoolmandb_id": "novtau/pearl/pla/yellow"
+      },
+      "hex": "#EECC38",
+      "id": "novtau-pla-pearl-pearl-yellow",
+      "name": "Pearl Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea0bb6a9-680e-4af4-a4b8-4c8708e67cd7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

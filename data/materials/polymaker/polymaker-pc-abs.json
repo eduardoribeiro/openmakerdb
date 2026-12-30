@@ -1,0 +1,108 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PC/pc_abs",
+    "ofd_uuid": "dbdb2f99-aff5-4334-b710-1ee4f6342fdf"
+  },
+  "id": "polymaker-pc-abs",
+  "material_class": "PC",
+  "name": "PC-ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dbdb2f99-aff5-4334-b710-1ee4f6342fdf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PC/pc_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2d1b43ef-dade-40a9-90b7-16229c1b262f"
+      },
+      "hex": "#181617",
+      "id": "polymaker-pc-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "688f6116-8c16-4813-b4eb-c909f371bdb6"
+          },
+          "gtin": {
+            "spool": "6938936710899"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC04001",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5cf7cd25-ed22-4cd9-9927-de74173412b2"
+          },
+          "gtin": {
+            "spool": "6938936702573"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC04003",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "882a7b73-e780-4442-9b24-e6835c01967b"
+      },
+      "hex": "#EADAC2",
+      "id": "polymaker-pc-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f327f32-4942-445e-b16b-39fc190a0941"
+          },
+          "gtin": {
+            "spool": "6938936710905"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC04002",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "84d4aa42-d126-4503-a2c4-4448821a5e8b"
+          },
+          "gtin": {
+            "spool": "6938936702559"
+          },
+          "net_weight_g": 1000,
+          "sku": "PC04004",
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "brand_id": "ziro-3d",
+  "external_ids": {
+    "ofd_path": "ziro_3d/PLA/tricolor_silk",
+    "ofd_uuid": "afc13019-4951-41ba-9f18-e559bed26b75"
+  },
+  "id": "ziro-3d-tricolor-silk-pla",
+  "material_class": "PLA",
+  "name": "Tricolor Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "afc13019-4951-41ba-9f18-e559bed26b75",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ziro_3d/PLA/tricolor_silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f544a4f9-2b52-45a2-a616-da29eecf7a34"
+      },
+      "finish": "silk",
+      "id": "ziro-3d-tricolor-silk-pla-steampunk",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#FF0000",
+        "#FFD700"
+      ],
+      "name": "Steampunk",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f358a3ab-df7a-417d-a98a-183847d9e73b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "brand_id": "filamentree",
+  "external_ids": {
+    "ofd_path": "filamentree/PLA/pla",
+    "ofd_uuid": "48442f75-8ab5-4c94-96a5-0a13aee1ddba"
+  },
+  "id": "filamentree-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "48442f75-8ab5-4c94-96a5-0a13aee1ddba",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentree/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9e500f92-4cf1-4c33-bd07-dc0209aa309e"
+      },
+      "hex": "#24292A",
+      "id": "filamentree-pla-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cf51e87-7d87-4126-a328-f4e7a8a481c9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90f1ff70-eeaa-45c3-be4e-4318ae37d79b"
+      },
+      "hex": "#CF915E",
+      "id": "filamentree-pla-pastel-orange",
+      "name": "Pastel Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b2413d7-664c-4055-9080-21ec562fc98b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "803e47ab-b8cf-4340-94a3-2bfd5930b30d"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentree-pla-pure-white",
+      "name": "Pure White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74f53012-3635-4152-9968-402a17714c9f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "380455ac-3aad-4579-b551-6b262f6ff6b2"
+      },
+      "hex": "#BDC8C8",
+      "id": "filamentree-pla-window-grey",
+      "name": "Window Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3d7e867-b900-4680-a5a4-a4cb6be93e1e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

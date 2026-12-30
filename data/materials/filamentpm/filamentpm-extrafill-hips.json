@@ -1,0 +1,104 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/HIPS/extrafill_hips",
+    "ofd_uuid": "24470e6c-1e6e-458e-9ee5-423b2b69b533"
+  },
+  "id": "filamentpm-extrafill-hips",
+  "material_class": "HIPS",
+  "name": "Extrafill HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "24470e6c-1e6e-458e-9ee5-423b2b69b533",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/HIPS/extrafill_hips"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a1580570-d1f4-4a36-9bed-2f746b6a2241"
+      },
+      "hex": "#C5C5BF",
+      "id": "filamentpm-extrafill-hips-metallic-grey",
+      "name": "\"Metallic Grey\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8052d20-dac2-4251-b151-67ccc7b55029"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b79374d4-9ce2-4279-a900-d985541b6d3d"
+      },
+      "hex": "#F00C00",
+      "id": "filamentpm-extrafill-hips-signal-red",
+      "name": "\"Signal Red\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b66f58a-dd9a-43de-b0b9-7c692111aca8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9fcffdff-0fbf-4c8f-9fd3-343ab8c7a636"
+      },
+      "hex": "#0099E6",
+      "id": "filamentpm-extrafill-hips-sky-blue",
+      "name": "\"Sky Blue\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e5e20d4-3c3c-40d4-9f3e-55661e446a09"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c52642bd-8bbe-47e2-ace1-639763ac65ef"
+      },
+      "hex": "#000000",
+      "id": "filamentpm-extrafill-hips-traffic-black",
+      "name": "\"Traffic Black\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64be9da2-1f83-42dc-bc77-1b4340f2d016"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

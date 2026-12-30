@@ -1,0 +1,149 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/metal",
+    "ofd_uuid": "baa26184-1aa9-4c6e-ad4c-f9394dd80168"
+  },
+  "id": "bambu-lab-pla-metal",
+  "material_class": "PLA",
+  "name": "PLA Metal",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "baa26184-1aa9-4c6e-ad4c-f9394dd80168",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/metal"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "36ca9a43-e491-464c-bb71-cb09594d0d0d"
+      },
+      "hex": "#39699E",
+      "id": "bambu-lab-pla-metal-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22166f4c-80d4-49d5-9c21-4f1c716d29c5"
+          },
+          "gtin": {
+            "spool": "6975337030317"
+          },
+          "net_weight_g": 1000,
+          "sku": "13600"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4cb8ae2e-ae66-4ec6-b8a6-e6bde5180590"
+      },
+      "hex": "#AA6443",
+      "id": "bambu-lab-pla-metal-copper-brown",
+      "name": "Copper Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2cc5ca6-f078-43ba-a07d-6c363306c1af"
+          },
+          "gtin": {
+            "spool": "6975337032106"
+          },
+          "net_weight_g": 1000,
+          "sku": "13800"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1eb15ad-484d-400c-aaaf-d9d4f7e5e802"
+      },
+      "hex": "#B39B84",
+      "id": "bambu-lab-pla-metal-iridium-gold",
+      "name": "Iridium Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "640b3f9a-f211-443f-9a2e-65477b83cbbf"
+          },
+          "gtin": {
+            "spool": "6975337030294"
+          },
+          "net_weight_g": 1000,
+          "sku": "13400"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "73a5370f-7e63-45f9-a5a3-3fdced778d4e"
+      },
+      "hex": "#43403D",
+      "id": "bambu-lab-pla-metal-iron-gray",
+      "name": "Iron Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8c7d04c-a303-4a97-acc8-3380fdc86418"
+          },
+          "gtin": {
+            "spool": "6975337032090"
+          },
+          "net_weight_g": 1000,
+          "sku": "13100"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "591b4e87-d906-4914-8470-7de6b3510cf9"
+      },
+      "hex": "#1D7C6A",
+      "id": "bambu-lab-pla-metal-oxide-green",
+      "name": "Oxide Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1710c31-c270-44d0-8a91-102cdcd11933"
+          },
+          "gtin": {
+            "spool": "6975337030324"
+          },
+          "net_weight_g": 1000,
+          "sku": "13500"
+        }
+      ]
+    }
+  ]
+}

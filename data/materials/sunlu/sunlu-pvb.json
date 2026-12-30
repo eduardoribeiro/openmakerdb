@@ -1,0 +1,669 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PVB/pvb",
+    "ofd_uuid": "5efeb520-d80f-4f46-a271-44f8c3401367"
+  },
+  "id": "sunlu-pvb",
+  "material_class": "PVB",
+  "name": "PVB",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5efeb520-d80f-4f46-a271-44f8c3401367",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PVB/pvb"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2c767d26-f2f9-4505-9deb-9200c5a06bb6"
+      },
+      "hex": "#000000",
+      "id": "sunlu-pvb-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "05258da2-427c-4fd0-8b31-68fb2c57b23c"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "51f6cf57-66a1-407c-a458-56677765ded1"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e593e93-0518-451e-afa5-a1282abb16eb"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ad77b625-d90a-4433-a341-b42cf393b4fa"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18eecc58-0b3d-4270-a48d-a86a61559245"
+          },
+          "gtin": {
+            "spool": "6933582317829"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "50d70147-92e1-4c45-b8f7-8e51998b4022"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "119b36b5-9cd8-42fc-b1b8-aa8e3f498a4c"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "468126a4-3ea9-4052-9512-8eb256c57a6d"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "413dfd7e-60fb-4a7a-b821-eac04f947908"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "96d4be43-d3b8-4d48-9ac7-a1a9ef5e007e"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ebeeec9f-7a0d-4b6d-a8c5-45cd75ffc42c"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ba00098-6ab5-4017-ab9e-6724ef226abf"
+      },
+      "hex": "#F7FBFC",
+      "id": "sunlu-pvb-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2cf2f253-c288-483b-873f-e5dd2720c419"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f11cc75d-9521-4fd0-a347-63675a38d5fe"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "992c1434-942c-457f-808d-7f8286bc3283"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "918b59b0-c7cf-4b25-9740-e52acadf7e5f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3a8fb7c-46e5-4979-9ee2-dd191b57656b"
+          },
+          "gtin": {
+            "spool": "6933582317843"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0e6774d5-2402-49e9-b21c-705900bdfb07"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "76386da0-1be3-4bfe-8725-07d889a00d6f"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f4c8d73b-4205-45d3-956d-c82b2e5e4241"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7fab05fc-b10e-4fde-9a05-593a773ff7d2"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "16011252-2d1c-4bde-884c-71d87fa1a422"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5637b7e6-e73c-43bf-9c7f-eb3624822992"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29c04abb-ffd6-4bf0-affe-5d9d9eca5f15"
+      },
+      "hex": "#000000",
+      "id": "sunlu-pvb-transparent-black",
+      "name": "Transparent Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce7fb76d-fbe5-4431-b86e-cfff04084d9c"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e11f6969-a0a6-4942-9efb-47ae222b3e67"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "769921c4-e4ff-4287-a49e-67241e25eb88"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "306d91fc-3b4f-41be-bed8-623da61b24c5"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6c626a1-8ac9-437c-b4ad-e01f2e0e1c8c"
+          },
+          "gtin": {
+            "spool": "6933582317881"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8d73d781-3186-4145-95ff-794c92a9b1de"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ac4ab47-134a-46b0-a9b5-957a47de9291"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f54c2585-f05a-4417-9908-ae731b97f5e7"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a78dc60-88a7-4608-9a8e-a13bd151f05d"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "842d8e8c-04f4-4af3-bbff-926a89733efc"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2b710e67-6f29-4539-949f-eb9302d9540f"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79307812-a23d-481b-ab6f-795776bc7038"
+      },
+      "hex": "#2149D9",
+      "id": "sunlu-pvb-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52817b31-0f4d-4c97-8024-3a35345f7755"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "29adb3a6-ab68-46c0-af78-a9c426116b01"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec1dc665-c3b9-4f68-ab20-56dd6720248f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "df0118f2-7a67-44a3-87d3-32de63f00680"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95199def-f328-44f4-a70b-53a25e953f40"
+          },
+          "gtin": {
+            "spool": "6933582317867"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1b81212b-0280-4b8f-8f7f-9d56b8e425b7"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2ab2f5c-3aac-405e-abe1-9553538470a9"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "88417b22-5f68-4e7b-a3c6-84aed7fbb5dd"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd62fd8f-6f1a-488f-8dcd-145ef5df2ead"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c927053a-a34e-4126-9a17-24da6227b1fc"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b5fdb084-72b9-40a2-8d82-528ccf714dda"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6562f48d-c305-443f-aa2e-7439b91e4d2b"
+      },
+      "hex": "#2DC43D",
+      "id": "sunlu-pvb-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3951a674-d9dc-4491-b68b-b4e24eed0dd5"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2d330d5d-c985-47c3-83ce-3c7f53152580"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7ac1e3b-7703-4c84-b4df-7c8f8206fe78"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f36364c5-2811-472f-91fc-8ce34c1b1cd3"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63a2ea1e-ec3b-435c-9d4b-89c53630f50a"
+          },
+          "gtin": {
+            "spool": "6933582317874"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c1b498c6-501a-4311-8c10-660bd6cd5291"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "507600b2-6261-49c8-841a-565609b43d42"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4f489bd8-b81c-4f90-8217-cab281e0daa5"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7f27b09-6434-430a-9213-b8d17dfdd06f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5295bf50-797d-4ad6-9c73-5ef6b0b8e817"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "58a3e3a1-27e0-4ebe-9c79-b5898f7d50a1"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90f8fc4f-3d54-49dd-be2b-31754d154468"
+      },
+      "hex": "#CD001A",
+      "id": "sunlu-pvb-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c858d413-9935-446c-be9c-6a4e808d794c"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "62d1dc54-7130-4dc4-94f9-1f46a71cfc43"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "181341a6-41d5-42b7-b641-d4f9e24176c5"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0db5d378-3a8d-4680-bdd5-0f50112a6a84"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df3765bc-8b5b-45c4-9490-b09676b4acb0"
+          },
+          "gtin": {
+            "spool": "6933582317850"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5932f9a2-f1a8-4794-818f-43772232cca2"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9f2d109-1fc9-43b2-84d6-9496a6ca46ea"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4bfa5e09-77be-4358-917a-210e12d9b589"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "687a1732-988c-4425-9c6f-318552f979d2"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "60dbdc01-9df3-42d1-8709-5a55918e01c3"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d1c1f190-2fdf-4e9a-b5f1-7793e2dcaf29"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ae3fc49-7afb-43dc-b91a-a5688936230f"
+      },
+      "hex": "#FFFFFF",
+      "id": "sunlu-pvb-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13c6c756-b289-4db4-9d6e-12c78a6ae985"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "40bd1059-4f48-4971-bf21-7a56a4f92022"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21726d42-8f84-493f-aba4-5d3593bf29ce"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "87fce389-c4a3-4622-a8ae-3940234e6cad"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9685037e-4bd1-42f7-8ab5-739f62e6bf17"
+          },
+          "gtin": {
+            "spool": "6933582317836"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "03365d23-f713-4306-9436-5d7f38e6e2a3"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9a7ca1d-880d-4abb-8005-a800180ed0ea"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e45e3a62-5bbb-4d18-a4fb-fe18891402de"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a656bf2-ddc0-4bcb-bb01-083141f6e1b7"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7d6e8708-cf61-4434-b1c0-9653de2a5215"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "134cdd3f-5bd3-47c4-a9fa-e02973a7dc43"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

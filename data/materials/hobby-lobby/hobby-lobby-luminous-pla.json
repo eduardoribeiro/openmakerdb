@@ -1,0 +1,62 @@
+{
+  "brand_id": "hobby-lobby",
+  "external_ids": {
+    "ofd_path": "hobby_lobby/PLA/luminous_pla",
+    "ofd_uuid": "bd332eb9-e244-44a5-bbe4-f885fe060e30"
+  },
+  "id": "hobby-lobby-luminous-pla",
+  "material_class": "PLA",
+  "name": "Luminous PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bd332eb9-e244-44a5-bbe4-f885fe060e30",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hobby_lobby/PLA/luminous_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 172,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "117400a0-bc93-45b4-aff9-66c754e7d00a"
+      },
+      "glow": true,
+      "hex": "#00F700",
+      "id": "hobby-lobby-luminous-pla-luminous-green",
+      "name": "Luminous Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "980949ff-8cb4-4841-bcaf-13065cfa6051"
+          },
+          "net_weight_g": 1000,
+          "sku": "2645372",
+          "tare_weight_g": 172
+        }
+      ]
+    }
+  ]
+}

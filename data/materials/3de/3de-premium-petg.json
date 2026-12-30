@@ -1,0 +1,84 @@
+{
+  "brand_id": "3de",
+  "external_ids": {
+    "ofd_path": "3deksperten/PETG/solid_white",
+    "ofd_uuid": "33aed9f8-e342-46c7-a842-24a95be8cea5"
+  },
+  "id": "3de-premium-petg",
+  "material_class": "PETG",
+  "name": "Premium",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "33aed9f8-e342-46c7-a842-24a95be8cea5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3deksperten/PETG/solid_white"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e1d09d61-004c-42ef-b714-93b5637f7493"
+      },
+      "hex": "#1B5FAA",
+      "id": "3de-premium-petg-solid-blue",
+      "name": "Solid Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2926c8c9-991d-4c42-a592-28d9deb478ba"
+          },
+          "gtin": {
+            "spool": "7426934810493"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 165
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86466931-0e2f-4f19-9804-3f37281c88b9"
+      },
+      "hex": "#F2F0EB",
+      "id": "3de-premium-petg-solid-white",
+      "name": "Solid White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15973bb3-6c21-40c7-90bb-8dc692cc545f"
+          },
+          "gtin": {
+            "spool": "5711336017840"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 165
+        }
+      ]
+    }
+  ]
+}

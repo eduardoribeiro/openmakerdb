@@ -1,0 +1,136 @@
+{
+  "brand_id": "primaselect",
+  "external_ids": {
+    "ofd_path": "primaselect/PLA/tough_pla",
+    "ofd_uuid": "6174de0b-5487-48e6-aa7f-a0c7652d407c"
+  },
+  "id": "primaselect-tough-pla",
+  "material_class": "PLA",
+  "name": "Tough PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6174de0b-5487-48e6-aa7f-a0c7652d407c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primaselect/PLA/tough_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "19685911-b8f5-49c4-a7ba-d7561c4a9de2"
+      },
+      "hex": "#000000",
+      "id": "primaselect-tough-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e02833ea-02d8-4c15-8aba-3dfd796f8d12"
+          },
+          "gtin": {
+            "spool": "7340002118086"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4aa11655-e810-4b94-8a1e-fa331a751917"
+      },
+      "hex": "#2196F3",
+      "id": "primaselect-tough-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28dd7299-7fbc-4eab-8b54-99023f4d266e"
+          },
+          "gtin": {
+            "spool": "7340002118123"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f5204246-ff38-42d7-8fe7-a7ab39d95112"
+      },
+      "hex": "#545454",
+      "id": "primaselect-tough-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2341cb26-5cc8-459f-bf61-e14e1550b918"
+          },
+          "gtin": {
+            "spool": "7340002118109"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d0f7df2-6db6-4154-b3af-22862aaeb0df"
+      },
+      "hex": "#D50000",
+      "id": "primaselect-tough-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4600f08-e5d1-4576-b49d-0d7813311961"
+          },
+          "gtin": {
+            "spool": "7340002118116"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a3e925a-cecc-4aca-9e0d-7107cb8c5905"
+      },
+      "hex": "#FFFFFF",
+      "id": "primaselect-tough-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0aacd4f-ca5b-41a1-8a0d-5483a2e08127"
+          },
+          "gtin": {
+            "spool": "7340002118093"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

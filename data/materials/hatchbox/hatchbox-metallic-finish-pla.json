@@ -1,0 +1,104 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/PLA/metallic_finish_pla",
+    "ofd_uuid": "915d3b30-e60e-464d-a465-f7a32903c12d"
+  },
+  "id": "hatchbox-metallic-finish-pla",
+  "material_class": "PLA",
+  "name": "Metallic Finish PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "915d3b30-e60e-464d-a465-f7a32903c12d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/PLA/metallic_finish_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3ce40a74-0f16-40ba-a21e-49598e697cf0"
+      },
+      "hex": "#F0DDC2",
+      "id": "hatchbox-metallic-finish-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52ef90d5-e914-452d-8b7e-c36fd091a022"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32cdd0d4-95a0-4c96-90b3-72bd194e0ea9"
+      },
+      "hex": "#000000",
+      "id": "hatchbox-metallic-finish-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e74f43d-d457-40ec-be23-b5f882819389"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba7bd91d-4180-42e8-b49d-89e34b2f651a"
+      },
+      "hex": "#C88582",
+      "id": "hatchbox-metallic-finish-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71622de5-59e8-479f-a54a-dd2e6f00a754"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0433a0d7-f9d4-4c88-9f89-599f26fce331"
+      },
+      "hex": "#F6C500",
+      "id": "hatchbox-metallic-finish-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf126701-3183-4949-9bb4-126d39c2963a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

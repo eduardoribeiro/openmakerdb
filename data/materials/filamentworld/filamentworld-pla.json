@@ -1,0 +1,615 @@
+{
+  "brand_id": "filamentworld",
+  "external_ids": {
+    "ofd_path": "filamentworld/PLA/pla",
+    "ofd_uuid": "6faaf60c-c531-479a-b520-9dbf4883f411"
+  },
+  "id": "filamentworld-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6faaf60c-c531-479a-b520-9dbf4883f411",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentworld/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "60c36e30-e1f5-4898-abbd-6347b098431c"
+      },
+      "hex": "#5A696C",
+      "id": "filamentworld-pla-anthracite-gray",
+      "name": "anthracite gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8d27277-7ca3-4bd4-bc23-9cb4961448f3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5ec112b-4c04-4fd0-b500-1e00b605a228"
+      },
+      "hex": "#0353BA",
+      "id": "filamentworld-pla-basic-dark-blue",
+      "name": "Basic Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4e3bee2-43b8-47ac-a2b8-666ab4eacf94"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00270a6a-95ce-4b0a-bd24-c83b93265850"
+      },
+      "hex": "#04A584",
+      "id": "filamentworld-pla-basic-dark-green",
+      "name": "Basic- Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf4d2d41-8f25-4afd-9a60-bf9d0e79e085"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ddfff08c-f844-49e5-ab32-6a73c1a95a09"
+      },
+      "hex": "#A78403",
+      "id": "filamentworld-pla-basic-gold",
+      "name": "Basic Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5dcd5e12-d4c4-41d7-bda0-0f64807eed01"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a3867a7-4004-420f-bd71-025b3e67d688"
+      },
+      "hex": "#FA8423",
+      "id": "filamentworld-pla-basic-orange",
+      "name": "Basic Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d46dfd5-9b6c-4358-a082-b6ede3d62dcf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e7104a8-9af8-4d96-9805-551ce4e4059c"
+      },
+      "hex": "#FCAFC0",
+      "id": "filamentworld-pla-basic-pink",
+      "name": "Basic Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea76bf89-83a0-49ae-a4e0-c31dc686a632"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91a7d9ff-eaae-4584-a66c-66b353c39743"
+      },
+      "hex": "#AABCCF",
+      "id": "filamentworld-pla-basic-silver",
+      "name": "Basic Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c331c43-b4fd-48b5-9593-2a58b38760f0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3bb8dedf-fbe9-4470-869a-c392712ee926"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentworld-pla-basic-wintershine-white",
+      "name": "Basic Wintershine White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0df9458e-cb4f-4d55-92e9-2c8a1d758413"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cf54c576-a289-485a-99f1-f53acc9ef0aa"
+      },
+      "hex": "#F2EFE9",
+      "id": "filamentworld-pla-basic-wondrous-white",
+      "name": "Basic Wondrous White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3ae5653-546c-4f4b-8683-c76e3a91bdd6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e1100dd-61db-4863-b1ec-1964d284f04a"
+      },
+      "hex": "#000000",
+      "id": "filamentworld-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8af9dcf8-e603-48ba-b4ba-5e167426ccfc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce3b47ad-680c-4ad4-9cbe-32a1cca85a08"
+      },
+      "hex": "#6E4325",
+      "id": "filamentworld-pla-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e8edace-3898-4a21-9cf2-82c806c2bb82"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88ad6ae5-c253-4970-86ab-3e7159d6e75f"
+      },
+      "hex": "#EC0000",
+      "id": "filamentworld-pla-fire-red",
+      "name": "Fire Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52b953f3-c3b5-465c-a80c-b2d91d948542"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "12d10073-2b2a-4110-a77e-31a60712b149"
+      },
+      "hex": "#C3B626",
+      "id": "filamentworld-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a4f7632-fcde-465f-9ac5-8b61f9516094"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "566cf9ec-52a0-47c3-a1dc-7a8017ab5708"
+      },
+      "hex": "#06924D",
+      "id": "filamentworld-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4bea9db-3d44-48f0-86c0-ad6bc53170fe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "704ceba4-5fa8-4949-933c-a4bd0893248c"
+      },
+      "hex": "#C4BCB3",
+      "id": "filamentworld-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad88b60b-4df7-417b-a725-8080d0347b13"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8661152-d8b4-4a7d-840f-c1d024876466"
+      },
+      "hex": "#F5F5F5",
+      "id": "filamentworld-pla-light-gray",
+      "name": "​​Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e793b51-9ec2-4f24-b631-878c996033bb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96cadab7-150c-4852-b468-5166deeac3b9"
+      },
+      "hex": "#B13566",
+      "id": "filamentworld-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e589cb6f-ad39-4a2a-a726-1fe5ab9dcca7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc30037c-7eb6-4c83-a6e7-c2924f2dc1a2"
+      },
+      "hex": "#0066D9",
+      "id": "filamentworld-pla-navy-blue-navy",
+      "name": "Navy Blue / Navy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8fca9b6-4f30-4811-bde1-8631b70d96b2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef440737-e06a-4b99-bdb5-a0081b03e128"
+      },
+      "hex": "#62E480",
+      "id": "filamentworld-pla-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6f7d5cd-6a46-4b59-82d3-5b6bfa83051d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbbe6f92-2cac-41f1-a73f-290ecffb89c1"
+      },
+      "hex": "#F55928",
+      "id": "filamentworld-pla-neon-orange",
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9933189d-1098-466b-8e2e-29c62a6a8bec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71a79f35-fd46-438e-b9ad-98868c76fdbd"
+      },
+      "hex": "#E2FF4D",
+      "id": "filamentworld-pla-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6493855c-cb7d-4009-9104-7d1d9a2b5ad1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10cbbefb-6a6d-45ab-b0ee-3a14049ba848"
+      },
+      "hex": "#FF5F2E",
+      "id": "filamentworld-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52ced852-3a77-47e1-833d-7aa9b32037ba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "206b1db3-00d2-4683-9306-2ae46fd279a1"
+      },
+      "hex": "#000000",
+      "id": "filamentworld-pla-plus-black",
+      "name": "PLUS Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4522820b-d2af-416d-845f-e6964f43f49f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "318ae6e8-0b93-4015-8a35-ce87db89c8d2"
+      },
+      "hex": "#0378D0",
+      "id": "filamentworld-pla-plus-blue",
+      "name": "PLUS Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52f94986-2f38-47e8-b596-9c9df7bce66a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80fa1d5d-9fe2-4bab-a475-f5828a7be476"
+      },
+      "hex": "#BDC8C8",
+      "id": "filamentworld-pla-plus-gray",
+      "name": "PLUS Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d84dc773-6233-4f07-a64c-c3a38ee3197d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ed3d95a-837a-4e6f-819e-dc430a0bf038"
+      },
+      "hex": "#70FA00",
+      "id": "filamentworld-pla-plus-green",
+      "name": "PLUS Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ed65b3a-042e-41e6-ad23-a1e694f0f510"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7db5ac4e-c64f-406b-ac1b-7d518a5ec111"
+      },
+      "hex": "#F2ECE9",
+      "id": "filamentworld-pla-plus-natural",
+      "name": "PLUS Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "887deb95-adb5-4914-9929-b150d3c178a0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ac71b16-ab04-40ae-9413-573120ccc30b"
+      },
+      "hex": "#EC0000",
+      "id": "filamentworld-pla-plus-red",
+      "name": "PLUS Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23a09b59-bff6-403f-abf0-c59df8aedbbd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "205cb7bd-033a-41ae-a117-1d4e3d7cd3c8"
+      },
+      "hex": "#F5F5F5",
+      "id": "filamentworld-pla-plus-white",
+      "name": "PLUS White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95f71fba-edf4-472c-b8e0-3d4cdd2fe8e1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ae29ab6-e639-4f8a-86f7-6f1cbb46bfd7"
+      },
+      "hex": "#9C9D9D",
+      "id": "filamentworld-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80f61af0-65e5-4307-9372-939087a3a82c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3dee8d3c-7453-4e6d-bb59-4b8939084a18"
+      },
+      "hex": "#0078BF",
+      "id": "filamentworld-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5794999b-b637-45cb-8d41-c9b9af9fd6c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4633daab-9288-4e1d-b8c0-2c905d7eb967"
+      },
+      "hex": "#F5F5F5",
+      "id": "filamentworld-pla-snow-white",
+      "name": "Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa6b23bf-c395-4921-b2d7-6b542338203f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52be79f8-12f8-4753-9bcd-c8e2cffdc9d8"
+      },
+      "hex": "#F8CC00",
+      "id": "filamentworld-pla-sun-yellow",
+      "name": "Sun Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab772e68-a682-4f5c-afa4-c757685c7b3a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a699433-74f6-4286-8ab2-e31956effe17"
+      },
+      "hex": "#F2ECE9",
+      "id": "filamentworld-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88e57ed4-518f-431f-be0e-5356f20d7df6"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

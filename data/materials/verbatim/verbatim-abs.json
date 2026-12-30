@@ -1,0 +1,170 @@
+{
+  "brand_id": "verbatim",
+  "external_ids": {
+    "ofd_path": "verbatim/ABS/abs",
+    "ofd_uuid": "11da41e4-acce-4dc0-b6b7-bccbbe098bc0",
+    "spoolmandb_id": "verbatim/abs/abs"
+  },
+  "id": "verbatim-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "11da41e4-acce-4dc0-b6b7-bccbbe098bc0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/verbatim/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "verbatim/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/verbatim.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 90
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "25b61eb5-35a6-45ad-b2e2-771833f943f7",
+        "spoolmandb_id": "verbatim/abs/abs/aluminium-grey"
+      },
+      "hex": "#9F9F9F",
+      "id": "verbatim-abs-aluminium-grey",
+      "name": "Aluminium Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d8230ab-f548-42eb-bf1e-393d172bb088"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16669ff3-7c05-4882-9291-c9607686212f",
+        "spoolmandb_id": "verbatim/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "verbatim-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f2c8094-14b2-4d35-bf90-711304530c6b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7366ccf-01f4-466a-88a1-4c88f78497ad",
+        "spoolmandb_id": "verbatim/abs/abs/blue"
+      },
+      "hex": "#2C3294",
+      "id": "verbatim-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "830b83e7-4772-466a-90aa-5f32f549586e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fc54d076-a53c-416c-8a84-a53032b66ed7",
+        "spoolmandb_id": "verbatim/abs/abs/green"
+      },
+      "hex": "#739549",
+      "id": "verbatim-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ac114fa-405c-48d4-a29e-b81050a7cf4d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0b08ea9-11c4-404b-8a58-2b15e9d5bb25",
+        "spoolmandb_id": "verbatim/abs/abs/natural-milky"
+      },
+      "hex": "#DFDFD3",
+      "id": "verbatim-abs-natural-milky",
+      "name": "Natural/Milky",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fdf34fe-077a-4f45-b316-fdc339fc9721"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86f6f4a4-f797-433f-91f0-22fe527e78cb",
+        "spoolmandb_id": "verbatim/abs/abs/red"
+      },
+      "hex": "#E60000",
+      "id": "verbatim-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f2d99fb-5902-4cfa-818f-50f2850bfe74"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab317a1c-a258-4393-ad19-f97a31fdcaa4",
+        "spoolmandb_id": "verbatim/abs/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "verbatim-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5a4c3a4-d4a8-425b-b4ba-cfc974dd57b0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

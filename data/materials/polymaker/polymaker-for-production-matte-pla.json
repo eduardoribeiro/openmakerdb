@@ -1,0 +1,80 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PLA/for_production_matte_pla",
+    "ofd_uuid": "e22b88e1-2001-488b-acdb-fe79f517815d"
+  },
+  "id": "polymaker-for-production-matte-pla",
+  "material_class": "PLA",
+  "name": "For Production Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e22b88e1-2001-488b-acdb-fe79f517815d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PLA/for_production_matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0fece01e-ddfa-40aa-ac67-49d4db041c56"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "polymaker-for-production-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c88486e2-21f2-4d27-a6ed-495a142fc420"
+          },
+          "gtin": {
+            "spool": "6938936700043"
+          },
+          "net_weight_g": 2500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4065dad3-c991-472f-b61d-45e0b1abe995"
+      },
+      "finish": "matte",
+      "hex": "#F5F5F4",
+      "id": "polymaker-for-production-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c49aeb5-8b0c-4362-af55-101172b00595"
+          },
+          "gtin": {
+            "spool": "6938936713739"
+          },
+          "net_weight_g": 2500,
+          "sku": "PA04034"
+        }
+      ],
+      "transmission_distance_mm": 4.1
+    }
+  ]
+}

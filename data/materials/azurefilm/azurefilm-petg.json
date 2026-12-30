@@ -1,0 +1,1435 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/PETG/petg",
+    "ofd_uuid": "4065184d-73dc-4d6f-9064-33f78df5ebdd",
+    "spoolmandb_id": "azurefilm/petg/petg"
+  },
+  "id": "azurefilm-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4065184d-73dc-4d6f-9064-33f78df5ebdd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 80
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a585b58e-180b-4c75-b8ff-afb7c268c971"
+      },
+      "hex": "#55593E",
+      "id": "azurefilm-petg-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9a9b3eb-1504-4ca5-a804-0e57c0570aa1"
+          },
+          "gtin": {
+            "refill": "3830063549034",
+            "spool": "3830063548044"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-6003",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c57f777-597c-4ea0-b74a-013598abc6a0"
+      },
+      "hex": "#8DDFED",
+      "id": "azurefilm-petg-baby-blue-pastel",
+      "name": "Baby Blue Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a4be70a-6863-4180-b433-7c832d7aa449"
+          },
+          "gtin": {
+            "refill": "3830063547306",
+            "spool": "3830063544978"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-5012",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "67417c62-5f92-4867-9722-0df5a567fb46"
+      },
+      "hex": "#DDD692",
+      "id": "azurefilm-petg-banana-yellow-pastel",
+      "name": "Banana Yellow Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "506933ef-af57-4d6a-a9ab-4b6a7372f780"
+          },
+          "gtin": {
+            "refill": "3830063547283",
+            "spool": "3830063544954"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-1016",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "631b7e7e-22ce-4871-8374-35ed74ff49f4"
+      },
+      "hex": "#000000",
+      "id": "azurefilm-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2388f999-cf53-44f0-aa6a-687b42ed2354"
+          },
+          "gtin": {
+            "refill": "3830063544398",
+            "spool": "3830063540925"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-9005",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55ebfb6f-cd0f-40ce-add6-d7eaa00bbd24"
+          },
+          "net_weight_g": 2100
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d7c8846-f972-49a4-9c69-2970f6dfc451"
+      },
+      "hex": "#03A9F4",
+      "id": "azurefilm-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4aaa488b-eea8-463e-9ffc-3a96ac4c5b67"
+          },
+          "gtin": {
+            "refill": "3830063544374",
+            "spool": "3830063541977"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-5015",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c70e4a2-6912-4f1c-aa24-42b48bbcc82f"
+      },
+      "hex": "#14FF28",
+      "id": "azurefilm-petg-bright-green",
+      "name": "Bright green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9e06963-0d6c-4a51-88e8-3c0f3a84a863"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88d9039a-8470-4484-b4a3-f723641657c8"
+      },
+      "hex": "#ED3F98",
+      "id": "azurefilm-petg-fuchsia-pink",
+      "name": "Fuchsia Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b468861-ce60-4e10-98f2-adbde871ed07"
+          },
+          "gtin": {
+            "refill": "3830063547320",
+            "spool": "3830063545074"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-4007",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e2da53d-efb1-4de9-b4a7-a087e8e4fc7a"
+      },
+      "hex": "#71726D",
+      "id": "azurefilm-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "227ec9d0-ff96-43f2-ab97-271c71fa6f8b"
+          },
+          "gtin": {
+            "refill": "3830063544381",
+            "spool": "3830063541991"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-7001",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2be224af-3d7d-4535-9dcd-54611dff1106"
+      },
+      "hex": "#DBA6A6",
+      "id": "azurefilm-petg-ice-cream-pink-pastel",
+      "name": "Ice Cream Pink Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2da32a82-8e77-41bd-8b12-6a5a1f8e4379"
+          },
+          "gtin": {
+            "refill": "3830063547290",
+            "spool": "3830063544961"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-3015",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6ca26f8f-8bd5-4325-ad4e-0162195885e1"
+      },
+      "hex": "#BA9BC6",
+      "id": "azurefilm-petg-lavender-pastel",
+      "name": "Lavender Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db608bb0-a216-4a1a-863e-aeba73f8ac1c"
+          },
+          "gtin": {
+            "refill": "3830063549096",
+            "spool": "3830063549249"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6319412-2915-4aad-8beb-0336bd3d7d8a"
+      },
+      "hex": "#CDCDCD",
+      "id": "azurefilm-petg-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "baaccc47-a6de-4ba4-9d2f-7e44ef12cfe5"
+          },
+          "gtin": {
+            "spool": "3830063542653"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG171-7035"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f3ce590-012c-4306-a4ff-3075856c87e4"
+      },
+      "hex": "#665ED0",
+      "id": "azurefilm-petg-lila",
+      "name": "Lila",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7865d241-1467-4ba3-bd27-73b6ec872214"
+          },
+          "gtin": {
+            "refill": "3830063547252",
+            "spool": "3830063542110"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-4005",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb599c00-fe8c-48b6-9b24-60b91236f619"
+      },
+      "hex": "#E80C22",
+      "id": "azurefilm-petg-lipstick-red",
+      "name": "Lipstick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32d04298-1d39-4c1d-b38c-97ad1f3df238"
+          },
+          "gtin": {
+            "refill": "3830063544367",
+            "spool": "3830063545432"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-3002",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "402b17a7-a7cd-4f9c-954b-5339f6df12c9"
+      },
+      "hex": "#C1C2B8",
+      "id": "azurefilm-petg-medium-grey",
+      "name": "Medium Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3a424db-4156-42a4-889f-e5d472f00e79"
+          },
+          "gtin": {
+            "refill": "3830063540642",
+            "spool": "3830063548570"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "33886c89-5ade-4458-944e-abc85a0b3cde"
+      },
+      "hex": "#BD0F2C",
+      "id": "azurefilm-petg-metallic-red",
+      "name": "Metallic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6af3d6f-791b-4d73-8985-4f440f521a20"
+          },
+          "gtin": {
+            "refill": "3830063549164",
+            "spool": "3830063549683"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "764bfb68-e2a5-4494-9378-198af5e35df0"
+      },
+      "hex": "#D1F8EE",
+      "id": "azurefilm-petg-mint-green-pastel",
+      "name": "Mint Green Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21a481af-9587-478d-b377-ca4e6f37fde2"
+          },
+          "gtin": {
+            "refill": "3830063547313",
+            "spool": "3830063544985"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-6019P",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f5e7bc5-84c0-48f2-bbfd-9d52b2e9375a"
+      },
+      "hex": "#D6D6D6",
+      "id": "azurefilm-petg-moon-light",
+      "name": "Moon Light",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66bd02c5-c803-4da2-9de4-7d2c7d5cf5ad"
+          },
+          "gtin": {
+            "refill": "3830063547276",
+            "spool": "3830063544299"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-9011",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6360fbdd-52fe-46e1-a8d4-283c00edefc7"
+      },
+      "hex": "#ACFF2D",
+      "id": "azurefilm-petg-neon-lime",
+      "name": "Neon lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "597708e6-a2c3-41d0-b7d0-b631c91edfb5"
+          },
+          "gtin": {
+            "refill": "3830063547269",
+            "spool": "3830063542615"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-2000",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "945aa044-dd85-4c91-afb8-6fd0233bf6e1"
+      },
+      "hex": "#FFED29",
+      "id": "azurefilm-petg-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65333062-de85-4588-834b-46e6a9b2b0c3"
+          },
+          "gtin": {
+            "refill": "3830063549218",
+            "spool": "3830063549737"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/onyx-black"
+      },
+      "hex": "#2F2F2D",
+      "id": "azurefilm-petg-onyx-black",
+      "name": "Onyx Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85a04518-7b0f-4308-a3b6-8f90f51e7200"
+      },
+      "hex": "#F58B3F",
+      "id": "azurefilm-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a2959a5-24da-42d9-ae32-b713d6ca9da4"
+          },
+          "gtin": {
+            "refill": "3830063546927",
+            "spool": "3830063541359"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-2008",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-black"
+      },
+      "hex": "#313131",
+      "id": "azurefilm-petg-original-black",
+      "name": "Original BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-blue"
+      },
+      "hex": "#3576A8",
+      "id": "azurefilm-petg-original-blue",
+      "name": "Original BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-dark-blue"
+      },
+      "hex": "#2C4C7A",
+      "id": "azurefilm-petg-original-dark-blue",
+      "name": "Original DARK BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-fuchsia-pink"
+      },
+      "hex": "#D35B8E",
+      "id": "azurefilm-petg-original-fuchsia-pink",
+      "name": "Original FUCHSIA PINK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-grass-green"
+      },
+      "hex": "#5AA76C",
+      "id": "azurefilm-petg-original-grass-green",
+      "name": "Original GRASS GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-grey"
+      },
+      "hex": "#757470",
+      "id": "azurefilm-petg-original-grey",
+      "name": "Original GREY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-light-green"
+      },
+      "hex": "#5BB156",
+      "id": "azurefilm-petg-original-light-green",
+      "name": "Original LIGHT GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-lila"
+      },
+      "hex": "#7B5DA3",
+      "id": "azurefilm-petg-original-lila",
+      "name": "Original LILA",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-lipstick-red"
+      },
+      "hex": "#AF4A4C",
+      "id": "azurefilm-petg-original-lipstick-red",
+      "name": "Original LIPSTICK RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-orange"
+      },
+      "hex": "#D67D48",
+      "id": "azurefilm-petg-original-orange",
+      "name": "Original ORANGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-raspberry-red"
+      },
+      "hex": "#AC3D46",
+      "id": "azurefilm-petg-original-raspberry-red",
+      "name": "Original RASPBERRY RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-silver"
+      },
+      "hex": "#989898",
+      "id": "azurefilm-petg-original-silver",
+      "name": "Original SILVER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-tiger-orange"
+      },
+      "hex": "#DA4B44",
+      "id": "azurefilm-petg-original-tiger-orange",
+      "name": "Original TIGER ORANGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-turquoise"
+      },
+      "hex": "#50B095",
+      "id": "azurefilm-petg-original-turquoise",
+      "name": "Original TURQUOISE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-white"
+      },
+      "hex": "#E1E1E1",
+      "id": "azurefilm-petg-original-white",
+      "name": "Original WHITE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/original-yellow"
+      },
+      "hex": "#DEC851",
+      "id": "azurefilm-petg-original-yellow",
+      "name": "Original YELLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/pastel-blue"
+      },
+      "hex": "#5FC6D7",
+      "id": "azurefilm-petg-pastel-blue",
+      "name": "Pastel BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/pastel-mint-green"
+      },
+      "hex": "#B0DFCD",
+      "id": "azurefilm-petg-pastel-mint-green",
+      "name": "Pastel MINT GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/pastel-pink"
+      },
+      "hex": "#D098B1",
+      "id": "azurefilm-petg-pastel-pink",
+      "name": "Pastel PINK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/pastel-yellow"
+      },
+      "hex": "#E2E2A6",
+      "id": "azurefilm-petg-pastel-yellow",
+      "name": "Pastel YELLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f6b62f9-2a58-415d-923e-d0252f921c19"
+      },
+      "hex": "#CF877B",
+      "id": "azurefilm-petg-peach-pastel",
+      "name": "Peach Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06de86c8-419a-441f-9258-01830ad0242e"
+          },
+          "gtin": {
+            "refill": "3830063549119",
+            "spool": "3830063549645"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a3da82b-0eb8-43f4-80ac-cb5a0afe669c"
+      },
+      "hex": "#234E18",
+      "id": "azurefilm-petg-pine-green",
+      "name": "Pine Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85d76115-29f0-41fa-8946-6c854e735a7d"
+          },
+          "gtin": {
+            "refill": "3830063549089",
+            "spool": "3830063549058"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d008a74-03d5-45d3-9653-91911c9f5a7b"
+      },
+      "hex": "#A9CECD",
+      "id": "azurefilm-petg-powder-blue",
+      "name": "Powder Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40d9da52-1858-4067-9794-b5d351704cf7"
+          },
+          "gtin": {
+            "refill": "3830063549102",
+            "spool": "3830063549324"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "36958d9a-4344-4f2a-855f-6ef679949c4c"
+      },
+      "hex": "#6D5CAB",
+      "id": "azurefilm-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4e89129-53fe-4ba2-9f27-108a11cea45b"
+          },
+          "gtin": {
+            "refill": "3830063549072",
+            "spool": "3830063548815"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc738580-7fb6-4b3b-804a-601e2c18491e"
+      },
+      "hex": "#BF2533",
+      "id": "azurefilm-petg-raspberry",
+      "name": "Raspberry",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bca8c56-ace8-4faf-8d3d-e455093ca9b4"
+          },
+          "gtin": {
+            "refill": "3830063547214",
+            "spool": "3830063542103"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-3027",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25084a2b-0288-4ceb-8f12-591e364422c4"
+      },
+      "hex": "#D50000",
+      "id": "azurefilm-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f48c56c3-29ae-4578-b13b-9fb0f5ff9926"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49efd091-1f4b-42f1-95ff-c40c8b427eb5"
+      },
+      "hex": "#1541D1",
+      "id": "azurefilm-petg-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efe2a86d-7462-4506-a48c-64c57669b756"
+          },
+          "gtin": {
+            "refill": "3830063549065",
+            "spool": "3830063548785"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e50a65ce-416b-4d6b-8cfd-d52de8824416"
+      },
+      "hex": "#8B8787",
+      "id": "azurefilm-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e65ac718-b0c6-471e-b6d5-44766f0615c9"
+          },
+          "gtin": {
+            "refill": "3830063546965",
+            "spool": "3830063543988"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-9007",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f10a044-19a6-46c1-b6a8-91f7e7ee375b",
+        "spoolmandb_id": "azurefilm/petg/petg/skin-cappuccino"
+      },
+      "hex": "#924F3D",
+      "id": "azurefilm-petg-skin-cappuccino",
+      "name": "Skin Cappuccino",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80897ebc-e883-4adf-a89b-317e575d9153"
+          },
+          "gtin": {
+            "refill": "3830063547382",
+            "spool": "3830063545067"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-8016",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9175622-6d7f-4147-977f-257b98593afa",
+        "spoolmandb_id": "azurefilm/petg/petg/skin-espresso"
+      },
+      "hex": "#432820",
+      "id": "azurefilm-petg-skin-espresso",
+      "name": "Skin Espresso",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd4e120a-6bfd-4df9-a453-71dd179a7440"
+          },
+          "gtin": {
+            "refill": "3830063547375",
+            "spool": "3830063545647"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-8017",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15627226-c80f-4ebc-8812-d595d2471832",
+        "spoolmandb_id": "azurefilm/petg/petg/skin-latte"
+      },
+      "hex": "#E5B28A",
+      "id": "azurefilm-petg-skin-latte",
+      "name": "Skin Latte",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9df18d71-0b80-48e9-847a-5d7c630ca40b"
+          },
+          "gtin": {
+            "refill": "3830063547368",
+            "spool": "3830063542080"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-1000",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b637859-cd93-4304-ae2e-072d3b54aac0",
+        "spoolmandb_id": "azurefilm/petg/petg/skin-macchiato"
+      },
+      "hex": "#70512E",
+      "id": "azurefilm-petg-skin-macchiato",
+      "name": "Skin Macchiato",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d668444c-513c-4052-9436-67b9d88a4cd1"
+          },
+          "gtin": {
+            "refill": "3830063549003",
+            "spool": "3830063545654"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-1024",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d016af3-4dc1-47c8-96d7-f8ae64b11e63"
+      },
+      "hex": "#9E836F",
+      "id": "azurefilm-petg-soft-beige",
+      "name": "Soft Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb4093c7-05e9-48ee-a82c-9a93134e6a2f"
+          },
+          "gtin": {
+            "refill": "3830063549201",
+            "spool": "3830063549720"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "313d1452-78db-4e01-ac96-e8647cf68632"
+      },
+      "hex": "#EA010F",
+      "id": "azurefilm-petg-tiger-orange",
+      "name": "Tiger Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d03951f6-8bd5-4e35-848d-df190da5a811"
+          },
+          "gtin": {
+            "refill": "3830063544350",
+            "spool": "3830063544176"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-2009",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6651997b-7270-4b33-b54d-1e67d5c20af2"
+      },
+      "hex": "#11809C",
+      "id": "azurefilm-petg-translucent-blue",
+      "name": "Translucent blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4b90e2c-7d89-4503-92ca-7c6b0153cfb5"
+          },
+          "gtin": {
+            "refill": "3830063547160",
+            "spool": "3830063540963"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-5015T",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b051ed3d-0bad-4567-80aa-33336ced0b32"
+      },
+      "hex": "#2B699C",
+      "id": "azurefilm-petg-translucent-dark-blue",
+      "name": "Translucent dark blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5db69a6e-33b2-42e0-8b44-465b48019d16"
+          },
+          "gtin": {
+            "refill": "3830063546934",
+            "spool": "3830063541311"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-5015D",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2b37b2a6-ea54-40c1-8d3c-c5637b577f1a"
+      },
+      "hex": "#18DA46",
+      "id": "azurefilm-petg-translucent-green",
+      "name": "Translucent green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a02480a2-5c2d-4b1b-b320-3775e704e023"
+          },
+          "gtin": {
+            "refill": "3830063547184",
+            "spool": "3830063540970"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-6018T",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b273361b-2852-4687-b60b-ecfa4057ba69"
+      },
+      "hex": "#8D76C6",
+      "id": "azurefilm-petg-translucent-purple",
+      "name": "Translucent purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c3173ab-94b7-455f-8e5f-6c5226f308f1"
+          },
+          "gtin": {
+            "refill": "3830063547207",
+            "spool": "3830063542851"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-4005T",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f557e9d-e873-47c9-a4d4-f848e3fd2fa3"
+      },
+      "hex": "#D5E731",
+      "id": "azurefilm-petg-translucent-yellow",
+      "name": "Translucent yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4f54249-968a-4a9d-bf97-e0d4753af8fa"
+          },
+          "gtin": {
+            "refill": "3830063547191",
+            "spool": "3830063540949"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-1021T",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0a6460e-03ea-4379-bf62-9867f324e147",
+        "spoolmandb_id": "azurefilm/petg/petg/transparent"
+      },
+      "hex": "#EDEDED",
+      "id": "azurefilm-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c06b74f4-7a00-42fe-be42-a838d283f0c0"
+          },
+          "gtin": {
+            "refill": "3830063547139",
+            "spool": "3830063540345"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-0000",
+          "spool_type": "refill",
+          "tare_weight_g": 164
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/transparent-blue"
+      },
+      "hex": "#456B83",
+      "id": "azurefilm-petg-transparent-blue",
+      "name": "Transparent BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/transparent-green"
+      },
+      "hex": "#447C50",
+      "id": "azurefilm-petg-transparent-green",
+      "name": "Transparent GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/transparent-purple"
+      },
+      "hex": "#8162A5",
+      "id": "azurefilm-petg-transparent-purple",
+      "name": "Transparent PURPLE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/transparent-red"
+      },
+      "hex": "#DB4D49",
+      "id": "azurefilm-petg-transparent-red",
+      "name": "Transparent RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/petg/petg/transparent-yellow"
+      },
+      "hex": "#ACB954",
+      "id": "azurefilm-petg-transparent-yellow",
+      "name": "Transparent YELLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77aad0d1-1174-401f-9151-bbaa2d5a8132"
+      },
+      "hex": "#86DCE1",
+      "id": "azurefilm-petg-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d318407-3461-4e79-bc16-f02ed6c200d1"
+          },
+          "gtin": {
+            "refill": "3830063547238",
+            "spool": "3830063542097"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-5018",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "99b244da-2f54-487c-a7b0-24d20aaf0135"
+      },
+      "hex": "#FFFFFF",
+      "id": "azurefilm-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b71f157-0cb4-4b67-a921-0421c72b38d0"
+          },
+          "gtin": {
+            "refill": "3830063544404",
+            "spool": "3830063540932"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-9010",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd79a286-7bbd-4dc7-8f5c-5120f2e67e60"
+          },
+          "net_weight_g": 2100
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e66c897-4294-4710-bac4-e9fcd8138959"
+      },
+      "hex": "#F6E229",
+      "id": "azurefilm-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0db171de-f9b0-412c-838b-960fc28bf7a2"
+          },
+          "gtin": {
+            "refill": "3830063546910",
+            "spool": "3830063541557"
+          },
+          "net_weight_g": 1000,
+          "sku": "FGR171-1021",
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

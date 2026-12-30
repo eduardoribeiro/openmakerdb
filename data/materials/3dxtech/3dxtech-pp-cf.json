@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PP/cf_pp",
+    "ofd_uuid": "afc49a99-9db4-4f68-8cea-63a1f17eb55b"
+  },
+  "id": "3dxtech-pp-cf",
+  "material_class": "PP",
+  "name": "PP CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "afc49a99-9db4-4f68-8cea-63a1f17eb55b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PP/cf_pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 45
+    },
+    "density_g_cm3": 0.9,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b89dead5-5bc7-46e2-a825-239cfb049616"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pp-cf-carbonx-plus-cf-black",
+      "name": "CarbonX™ +CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe82dbbd-8047-4193-8434-1c81588adf9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "brand_id": "biqu",
+  "external_ids": {
+    "ofd_path": "biqu/PLA/pla_go_blue",
+    "ofd_uuid": "ac072764-4aff-4e04-bc4d-44aef95e3506",
+    "spoolmandb_id": "biqu/go/pla"
+  },
+  "id": "biqu-pla-go",
+  "material_class": "PLA",
+  "name": "PLA GO",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ac072764-4aff-4e04-bc4d-44aef95e3506",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/biqu/PLA/pla_go_blue"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "biqu/go/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/biqu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "06cd2b1d-4f82-4bcb-8aed-34c97359a12d",
+        "spoolmandb_id": "biqu/go/pla/black"
+      },
+      "hex": "#000000",
+      "id": "biqu-pla-go-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52b7d3f5-c876-4e3a-8fae-f2a69c352eaa"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d516a279-f0ae-4406-9325-a70ea4fe8daa",
+        "spoolmandb_id": "biqu/go/pla/blue"
+      },
+      "hex": "#061DCB",
+      "id": "biqu-pla-go-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdd17f98-e528-4305-a9ad-8307a639a914"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbfa4678-7d49-4a82-9ebb-fab1cad6620a",
+        "spoolmandb_id": "biqu/go/pla/gray"
+      },
+      "hex": "#6B6B6B",
+      "id": "biqu-pla-go-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fec05aaa-11ed-4439-a1cc-8bc5e22542d0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f3396b2d-233e-4007-816f-bb38c4f2f9bf",
+        "spoolmandb_id": "biqu/go/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "biqu-pla-go-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d97d29d-de63-4c34-a586-02d09b5b3a9e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "brand_id": "3d-printing-canada",
+  "external_ids": {
+    "ofd_path": "3d_printing_canada/PLA/budget_pla",
+    "ofd_uuid": "39bf8790-c2f9-4c1f-9b85-cea6a8a78332",
+    "spoolmandb_id": "3d-printing-canada/budget/pla"
+  },
+  "id": "3d-printing-canada-budget-pla",
+  "material_class": "PLA",
+  "name": "Budget PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "39bf8790-c2f9-4c1f-9b85-cea6a8a78332",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3d_printing_canada/PLA/budget_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3d-printing-canada/budget/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3dprintingcanada.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 149,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b5d368a2-b3eb-44f6-b53e-b8abd80ed654",
+        "spoolmandb_id": "3d-printing-canada/budget/pla/latte"
+      },
+      "hex": "#E1C69E",
+      "id": "3d-printing-canada-budget-pla-latte",
+      "name": "Latte",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3093d2d3-40cf-4da1-90a0-9d6f43b645bc"
+          },
+          "gtin": {
+            "spool": "8770620000309"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 149
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6ce66d42-534b-45b7-880d-df5fe012c308",
+        "spoolmandb_id": "3d-printing-canada/budget/pla/light-blue"
+      },
+      "hex": "#66CCFF",
+      "id": "3d-printing-canada-budget-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b47149ff-eb65-4879-bd17-458beef825d5"
+          },
+          "gtin": {
+            "spool": "8770620000224"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 149
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "deaedf8e-53af-4c7b-86ce-d595294004a3",
+        "spoolmandb_id": "3d-printing-canada/budget/pla/olive-green"
+      },
+      "hex": "#336633",
+      "id": "3d-printing-canada-budget-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f57e19df-8fc4-46ca-910d-3f649d62b2b6"
+          },
+          "gtin": {
+            "spool": "8770620000262"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 149
+        }
+      ]
+    }
+  ]
+}

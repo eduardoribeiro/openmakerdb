@@ -1,0 +1,156 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/ABS/hyper_abs",
+    "ofd_uuid": "86b355e8-6b62-4d0a-ba24-5ea20c4693fb",
+    "spoolmandb_id": "creality/hyper/abs"
+  },
+  "id": "creality-hyper-abs",
+  "material_class": "ABS",
+  "name": "Hyper ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "86b355e8-6b62-4d0a-ba24-5ea20c4693fb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/ABS/hyper_abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "creality/hyper/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/creality.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "spool_types": [
+      {
+        "tare_weight_g": 120,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bafd3d72-0bed-4a8c-82cd-a6ab7c07af3a",
+        "spoolmandb_id": "creality/hyper/abs/black"
+      },
+      "hex": "#080E11",
+      "id": "creality-hyper-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce396811-2851-4b35-9f83-e307391df01f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06fd3238-629e-4b68-ba66-57c87a98343c"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67cb218d-73cc-4ff3-84b1-9fd190b8e915"
+          },
+          "gtin": {
+            "spool": "6971636403579"
+          },
+          "net_weight_g": 1000,
+          "sku": "3301020042",
+          "spool_type": "cardboard",
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5f8923a-7d68-4a86-b518-de5b83e54c06",
+        "spoolmandb_id": "creality/hyper/abs/grey"
+      },
+      "hex": "#AFB6BF",
+      "id": "creality-hyper-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09709feb-02d4-4fa1-b984-16efa403eda3"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd760488-1343-4ac0-8aff-965fc527def6"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd1accce-f246-45cf-8ec1-4f052869013f"
+          },
+          "gtin": {
+            "spool": "6971636403647"
+          },
+          "net_weight_g": 1000,
+          "sku": "3301020041",
+          "spool_type": "cardboard",
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "caeb0568-195b-493f-ae9d-53402203de8f",
+        "spoolmandb_id": "creality/hyper/abs/white"
+      },
+      "hex": "#FDFEFA",
+      "id": "creality-hyper-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5c3275a-dd1e-4c01-8510-6d4ee5dfe49b"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66ea3978-4ef2-42ad-97b9-86f3eba7338c"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7fa24de-a26d-4a10-86d3-710db3c0e941"
+          },
+          "gtin": {
+            "spool": "6971636403609"
+          },
+          "net_weight_g": 1000,
+          "sku": "3301020040",
+          "spool_type": "cardboard",
+          "tare_weight_g": 120
+        }
+      ]
+    }
+  ]
+}

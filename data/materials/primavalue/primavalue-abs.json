@@ -1,0 +1,156 @@
+{
+  "brand_id": "primavalue",
+  "external_ids": {
+    "ofd_path": "primavalue/ABS/abs",
+    "ofd_uuid": "c71a7c3a-45a2-4430-bc07-2e63fa406405"
+  },
+  "id": "primavalue-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c71a7c3a-45a2-4430-bc07-2e63fa406405",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primavalue/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "966b717d-7b56-4e3d-9e59-ef57fd610396"
+      },
+      "hex": "#000000",
+      "id": "primavalue-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5556091f-57c7-479a-813e-0422b0422884"
+          },
+          "gtin": {
+            "spool": "0634654249135"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6c1818e-e926-4238-946b-5db1e6f57a8d"
+      },
+      "hex": "#3F51B5",
+      "id": "primavalue-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc2b9eda-8225-4b72-a93e-ff8a65483580"
+          },
+          "gtin": {
+            "spool": "0634654249289"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65557630-c0c4-47ba-a3cb-0400e1475027"
+      },
+      "hex": "#454545",
+      "id": "primavalue-abs-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69966cac-eac5-4ba0-a198-d7281f282233"
+          },
+          "gtin": {
+            "spool": "0634654249364"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05a4351a-fd05-4fe5-aceb-4fa6b192f22d"
+      },
+      "hex": "#4CAF50",
+      "id": "primavalue-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed17296f-a6e3-4a50-be30-1400365943fd"
+          },
+          "gtin": {
+            "spool": "0634654249371"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8745e38b-3619-464f-a7ce-3093628054b9"
+      },
+      "hex": "#D50000",
+      "id": "primavalue-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3121e10-d0b1-464f-b0e8-c74e62539f87"
+          },
+          "gtin": {
+            "spool": "0634654249296"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97ef6337-7055-4982-b34d-5bee322b3984"
+      },
+      "hex": "#FFFFFF",
+      "id": "primavalue-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce12f0bb-e475-41ab-85e4-de2b67b8460d"
+          },
+          "gtin": {
+            "spool": "0634654249142"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

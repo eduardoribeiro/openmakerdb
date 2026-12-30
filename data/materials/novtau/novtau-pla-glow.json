@@ -1,0 +1,663 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_glow",
+    "ofd_uuid": "f91573fb-4b13-4838-af69-e06c61c5ebcc",
+    "spoolmandb_id": "novtau/glow/pla"
+  },
+  "id": "novtau-pla-glow",
+  "material_class": "PLA",
+  "name": "PLA Glow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f91573fb-4b13-4838-af69-e06c61c5ebcc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_glow"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/glow/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7d155eb6-16f2-45a3-a3f3-f2c7ca535c90",
+        "spoolmandb_id": "novtau/glow/pla/firefly-blue"
+      },
+      "glow": true,
+      "hex": "#18BDC7",
+      "id": "novtau-pla-glow-firefly-blue",
+      "name": "Firefly Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8a6c863-c091-47b4-b148-899993ed0e7f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9a6e708-84c6-431c-abfb-89362a59c8af",
+        "spoolmandb_id": "novtau/glow/pla/firefly-green"
+      },
+      "glow": true,
+      "hex": "#4DD048",
+      "id": "novtau-pla-glow-firefly-green",
+      "name": "Firefly Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "171c3dc8-fa89-4535-af5a-8fa119fd5790"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d2abf59-46d4-4cda-b37c-e0589b5a9a16",
+        "spoolmandb_id": "novtau/glow/pla/blue"
+      },
+      "glow": true,
+      "hex": "#71C5E7",
+      "id": "novtau-pla-glow-glow-blue",
+      "name": "Glow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae90f159-7195-4649-a1b3-c598899f4a09"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66b1d472-d513-499a-8fae-46617b5d3531",
+        "spoolmandb_id": "novtau/glow/pla/deep-blue"
+      },
+      "glow": true,
+      "hex": "#17A3ED",
+      "id": "novtau-pla-glow-glow-deep-blue",
+      "name": "Glow Deep Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc9ee2b8-7800-4391-a3fa-c384eb0901c8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "628d14aa-f6a3-4c17-a294-fab237865bc4",
+        "spoolmandb_id": "novtau/glow/pla/green"
+      },
+      "glow": true,
+      "hex": "#54D387",
+      "id": "novtau-pla-glow-glow-green",
+      "name": "Glow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bd6022f-f249-4542-955c-0c0f64efec97"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec6b6248-e587-413c-950d-1e75e0eab55e",
+        "spoolmandb_id": "novtau/glow/pla/light-green"
+      },
+      "glow": true,
+      "hex": "#A6EC2A",
+      "id": "novtau-pla-glow-glow-light-green",
+      "name": "Glow Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2923c4c1-2b75-41b9-8970-556c35f0fb75"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e2f9d14-92e3-4142-bfc6-7e65df6f7dd0",
+        "spoolmandb_id": "novtau/glow/pla/natural"
+      },
+      "glow": true,
+      "hex": "#CDD1BE",
+      "id": "novtau-pla-glow-glow-natural",
+      "name": "Glow Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3747690d-9972-4942-b097-627fce180dc0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1625e9da-e190-4c5a-ae70-707aad4c0b9e",
+        "spoolmandb_id": "novtau/glow/pla/orange"
+      },
+      "glow": true,
+      "hex": "#EAAA6F",
+      "id": "novtau-pla-glow-glow-orange",
+      "name": "Glow Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f80f6026-a109-4762-a83b-2930a983a56a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "a58e780b-ec52-422d-bcf0-490af1300c59"
+      },
+      "glow": true,
+      "hex": "#F08FA0",
+      "id": "novtau-pla-glow-glow-pink",
+      "name": "Glow Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0737b99-3ebe-4392-957b-1bd1aca4a040"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2b63d018-6584-44d8-ad84-409690ed51d2",
+        "spoolmandb_id": "novtau/glow/pla/purple"
+      },
+      "glow": true,
+      "hex": "#9878DC",
+      "id": "novtau-pla-glow-glow-purple",
+      "name": "Glow Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a07e1bf2-a631-4aa6-b023-a259ba868bb8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b0daaab-2f22-4045-8af9-fe0af0739a17"
+      },
+      "glow": true,
+      "id": "novtau-pla-glow-glow-rainbow-crystal",
+      "multi_color_hexes": [
+        "#3EC5D5",
+        "#EB7B6A",
+        "#9461B1",
+        "#A4D783"
+      ],
+      "name": "Glow Rainbow Crystal",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe171303-f08d-4fc5-bfe4-2995de17bbf6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c53ab1e7-7cb5-4359-8d5c-92eca01cfd6c"
+      },
+      "glow": true,
+      "id": "novtau-pla-glow-glow-rainbow-earth",
+      "multi_color_hexes": [
+        "#6E7D4B",
+        "#9B8352",
+        "#D4C69E"
+      ],
+      "name": "Glow Rainbow Earth",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9711d666-7156-42c2-9c80-045c8aa1af30"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b793deb3-fd41-4c3e-82d4-004773eb1b67"
+      },
+      "glow": true,
+      "id": "novtau-pla-glow-glow-rainbow-no-2",
+      "multi_color_hexes": [
+        "#67AAD6",
+        "#FBA1DD",
+        "#965CBB",
+        "#6776C9"
+      ],
+      "name": "Glow Rainbow No.2",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f18a75f9-2d54-41a4-a047-d3711fcf95a5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c030f86-b328-47bb-a584-f32d4e5275fa"
+      },
+      "glow": true,
+      "id": "novtau-pla-glow-glow-rainbow-no-5",
+      "multi_color_hexes": [
+        "#D07091",
+        "#7AD9C8",
+        "#655CA1"
+      ],
+      "name": "Glow Rainbow No.5",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c61e023-e39b-48b1-9c11-2640b516c257"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32994084-e602-4925-a9c7-c0a3cd7713e6"
+      },
+      "glow": true,
+      "id": "novtau-pla-glow-glow-rainbow-no-6",
+      "multi_color_hexes": [
+        "#26A5BB",
+        "#ED7E74",
+        "#93DD63",
+        "#45B771"
+      ],
+      "name": "Glow Rainbow No.6",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc1541d6-86b3-4988-bc8c-8ba1abb8ac29"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "800a1c2b-fdf0-427e-bd38-ba0f5f0abe5b"
+      },
+      "glow": true,
+      "id": "novtau-pla-glow-glow-rainbow-spectrum",
+      "multi_color_hexes": [
+        "#178DD2",
+        "#F8C666",
+        "#40A44C",
+        "#20D4C2"
+      ],
+      "name": "Glow Rainbow Spectrum",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9a4696c-6ebf-477e-8024-9d27982724f5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da52b825-cc64-488c-953e-fa0622691f7d",
+        "spoolmandb_id": "novtau/glow/pla/sky-blue"
+      },
+      "glow": true,
+      "hex": "#01BAFD",
+      "id": "novtau-pla-glow-glow-sky-blue",
+      "name": "Glow Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca202348-8e0b-48f9-bd45-bcd4e394cfc9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6132947-9a9e-40d0-bd68-62391f7dce7d",
+        "spoolmandb_id": "novtau/glow/pla/violet"
+      },
+      "glow": true,
+      "hex": "#815CE8",
+      "id": "novtau-pla-glow-glow-violet",
+      "name": "Glow Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54d282ca-19e4-4bc8-8869-8e24e588c451"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5ece567-0bcc-47f6-a562-04046aff3d52",
+        "spoolmandb_id": "novtau/glow/pla/yellow"
+      },
+      "glow": true,
+      "hex": "#E3F160",
+      "id": "novtau-pla-glow-glow-yellow",
+      "name": "Glow Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0191d46-f87a-44c5-9a31-bd8c51d638cd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/glow/pla/rainbow-crystal"
+      },
+      "glow": true,
+      "hex": "#C4B89A",
+      "id": "novtau-pla-glow-rainbow-crystal",
+      "name": "Rainbow Crystal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/glow/pla/rainbow-earth"
+      },
+      "glow": true,
+      "hex": "#8C9060",
+      "id": "novtau-pla-glow-rainbow-earth",
+      "name": "Rainbow Earth",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/glow/pla/rainbow-no-2"
+      },
+      "glow": true,
+      "hex": "#B3BEDA",
+      "id": "novtau-pla-glow-rainbow-no-2",
+      "name": "Rainbow No.2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/glow/pla/rainbow-no-5"
+      },
+      "glow": true,
+      "hex": "#A2B6CA",
+      "id": "novtau-pla-glow-rainbow-no-5",
+      "name": "Rainbow No.5",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/glow/pla/rainbow-no-6"
+      },
+      "glow": true,
+      "hex": "#97A78B",
+      "id": "novtau-pla-glow-rainbow-no-6",
+      "name": "Rainbow No.6",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/glow/pla/rainbow-spectrum"
+      },
+      "glow": true,
+      "hex": "#84B3A8",
+      "id": "novtau-pla-glow-rainbow-spectrum",
+      "name": "Rainbow Spectrum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1abd020b-6b08-4a24-913d-a3d944f727a4",
+        "spoolmandb_id": "novtau/glow/pla/white-blue"
+      },
+      "glow": true,
+      "hex": "#0988E5",
+      "id": "novtau-pla-glow-white-glow-blue",
+      "name": "White Glow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd9d966d-8b83-42ca-8660-75ed33d816b6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "92a32b4e-4d8b-4d86-a88b-ac7cde3289e8"
+      },
+      "glow": true,
+      "id": "novtau-pla-glow-white-glow-rainbow",
+      "multi_color_hexes": [
+        "#EDE8D5",
+        "#20ABBF",
+        "#F0AA80",
+        "#A14DD3"
+      ],
+      "name": "White Glow Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a15f2818-3788-4756-8435-f5b16c9b2ebb"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8bbc0ec9-0c1d-46d7-9031-0c5b575d9c61",
+        "spoolmandb_id": "novtau/glow/pla/white-red"
+      },
+      "glow": true,
+      "hex": "#DF3C45",
+      "id": "novtau-pla-glow-white-glow-red",
+      "name": "White Glow Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b9c6971-fc0e-45dd-80b0-fc7c5aaa126d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "novtau/glow/pla/white-rainbow"
+      },
+      "glow": true,
+      "hex": "#C2BBA0",
+      "id": "novtau-pla-glow-white-rainbow",
+      "name": "White Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

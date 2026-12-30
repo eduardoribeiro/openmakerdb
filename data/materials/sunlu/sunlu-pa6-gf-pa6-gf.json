@@ -1,0 +1,75 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "spoolmandb_id": "sunlu/pa6-gf/pa6-gf"
+  },
+  "id": "sunlu-pa6-gf-pa6-gf",
+  "material_class": "PA6-GF",
+  "name": "PA6-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/pa6-gf/pa6-gf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.269,
+    "diameter_mm": 1.75,
+    "flags": [
+      "glass-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 270
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/pa6-gf/pa6-gf/black"
+      },
+      "hex": "#000000",
+      "id": "sunlu-pa6-gf-pa6-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/pa6-gf/pa6-gf/grey"
+      },
+      "hex": "#6E7174",
+      "id": "sunlu-pa6-gf-pa6-gf-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

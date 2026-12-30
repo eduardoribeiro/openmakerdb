@@ -1,0 +1,93 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PLA/gradient_panchroma_pla",
+    "ofd_uuid": "1004d5cf-338c-4bf3-8b66-38c5895c7424"
+  },
+  "id": "polymaker-gradient-panchroma-pla",
+  "material_class": "PLA",
+  "name": "Gradient Panchroma PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1004d5cf-338c-4bf3-8b66-38c5895c7424",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PLA/gradient_panchroma_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f3e63f45-60fc-434f-96d0-0b0275574705"
+      },
+      "id": "polymaker-gradient-panchroma-pla-satin-rainbow",
+      "multi_color_hexes": [
+        "#F5CF6F",
+        "#F5B797",
+        "#CE92CE",
+        "#9EF9FF"
+      ],
+      "name": "Satin Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59562ff9-8836-4b84-83ee-feb327bea8e4"
+          },
+          "gtin": {
+            "spool": "6938936714569"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7585dfd4-538f-423b-96e4-689ff5fb020b"
+      },
+      "id": "polymaker-gradient-panchroma-pla-translucent-rainbow",
+      "multi_color_hexes": [
+        "#0095FF",
+        "#F00C00",
+        "#F3C102",
+        "#60AB61",
+        "#F67405"
+      ],
+      "name": "Translucent Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe489d13-5416-4e28-ad88-e0718941f8f1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

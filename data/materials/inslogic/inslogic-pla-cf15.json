@@ -1,0 +1,53 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PLA/pla_cf15",
+    "ofd_uuid": "e5533151-f2ce-4d21-9434-43bd3689e029"
+  },
+  "id": "inslogic-pla-cf15",
+  "material_class": "PLA",
+  "name": "PLA CF15",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e5533151-f2ce-4d21-9434-43bd3689e029",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PLA/pla_cf15"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 45
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "925a30b2-5adb-4098-a44d-0d372572f639"
+      },
+      "hex": "#1A1A1A",
+      "id": "inslogic-pla-cf15-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f5b6d94-599d-4edf-a220-6f86a558b9ad"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

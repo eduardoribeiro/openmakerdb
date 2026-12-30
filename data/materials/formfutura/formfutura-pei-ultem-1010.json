@@ -1,0 +1,82 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PEI/ultem_pei",
+    "ofd_uuid": "2690a56c-2021-4ecd-8c5f-d87c92005714"
+  },
+  "id": "formfutura-pei-ultem-1010",
+  "material_class": "PEI",
+  "name": "PEI ULTEM 1010",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2690a56c-2021-4ecd-8c5f-d87c92005714",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PEI/ultem_pei"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 400,
+      "min": 360
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "49cd6063-c3cb-450a-92e5-2d7a2e6bbc95"
+      },
+      "hex": "#EADAC2",
+      "id": "formfutura-pei-ultem-1010-9085-natural",
+      "name": "9085 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "995f61fe-f69d-4e45-bbbc-0a0652ccee43"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "703f1eb8-23c9-4166-82b1-07eb598b575e"
+      },
+      "hex": "#EA9E3F",
+      "id": "formfutura-pei-ultem-1010-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e453aee-72f4-43ee-a541-102978a570ee"
+          },
+          "gtin": {
+            "spool": "8719956556470"
+          },
+          "net_weight_g": 500,
+          "sku": "PEI1-175NTRL-00500",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

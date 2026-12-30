@@ -1,0 +1,936 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PLA/easy_pla",
+    "ofd_uuid": "a3c3406a-5d2d-4f73-a807-59bd2c2757a2"
+  },
+  "id": "fiberlogy-easy-pla",
+  "material_class": "PLA",
+  "name": "Easy PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a3c3406a-5d2d-4f73-a807-59bd2c2757a2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PLA/easy_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 320,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2b40a8f1-ace1-4719-ae27-4c4eb12e5204"
+      },
+      "hex": "#1A564B",
+      "id": "fiberlogy-easy-pla-alien-green",
+      "name": "Alien Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7548d301-d449-4113-ad69-961a1b85bb87"
+          },
+          "gtin": {
+            "spool": "5902560997149"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6ced13dc-b27e-44d9-8f65-cd44167a4990"
+      },
+      "hex": "#004149",
+      "id": "fiberlogy-easy-pla-aurora",
+      "name": "Aurora",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19282404-1e6d-4150-b0f5-3a4413716369"
+          },
+          "gtin": {
+            "spool": "5902560994780"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "985ff761-b06f-4044-ae34-9848a2f6548a"
+      },
+      "hex": "#E0C6AD",
+      "id": "fiberlogy-easy-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae19952f-2214-4efa-b239-9408746a06a1"
+          },
+          "gtin": {
+            "spool": "5902560994650"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1c08dc7-1105-4b01-b042-880f27814f2d"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-easy-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a62206f-e050-4111-9224-630cb967ac65"
+          },
+          "gtin": {
+            "spool": "5902560994582"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be2558a7-b00d-45dd-9917-0afd24e6c3e1"
+      },
+      "hex": "#0092BC",
+      "id": "fiberlogy-easy-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfa5e68c-c7b3-4adf-a146-0cf6145db6f5"
+          },
+          "gtin": {
+            "spool": "5902560994612"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86e7b06a-1aa5-4122-a060-12827e1b304b"
+      },
+      "hex": "#BF4427",
+      "id": "fiberlogy-easy-pla-brick",
+      "name": "Brick",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f3eea35-7857-4f7d-86f6-be239dba1312"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a48692d-4cf0-41a7-b367-6278058efae1"
+      },
+      "hex": "#915905",
+      "id": "fiberlogy-easy-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51291395-2166-42bb-8a13-0cb7aed12dca"
+          },
+          "gtin": {
+            "spool": "5902560994537"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d61ff3b-3218-4bdf-8de8-150142ad5b56"
+      },
+      "hex": "#971B2F",
+      "id": "fiberlogy-easy-pla-burgundy",
+      "name": "Burgundy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3359806d-8cb2-4bb3-bd8e-dbcf1074f063"
+          },
+          "gtin": {
+            "spool": "5902560994674"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c902097-d43d-46b0-9572-44601aa0c9f0"
+      },
+      "hex": "#ED1536",
+      "id": "fiberlogy-easy-pla-candy",
+      "name": "Candy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b08d021-6543-494e-8f05-a5b86ee46ab1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50ea9cb1-8314-4e72-aa4b-cbd87546f2f8"
+      },
+      "hex": "#53565A",
+      "id": "fiberlogy-easy-pla-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b24c897-2f7c-4487-9c82-364597ae5da0"
+          },
+          "gtin": {
+            "spool": "5902560994605"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fcd2e479-ae57-40d9-8c55-40f6560d627e"
+      },
+      "hex": "#BBBCBC",
+      "id": "fiberlogy-easy-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c350b1b7-6e64-4f01-9b95-7bf11bec95f3"
+          },
+          "gtin": {
+            "spool": "5902560994599"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86b4405d-bbb4-4462-a2d6-8f394019c7db"
+      },
+      "hex": "#6CBC3A",
+      "id": "fiberlogy-easy-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50dd8211-6dd1-4b30-ad51-0eb2555785c0"
+          },
+          "gtin": {
+            "spool": "5902560994520"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3511e22-fe2c-41b4-a3be-cca76eab062b"
+      },
+      "hex": "#C5C5BF",
+      "id": "fiberlogy-easy-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a59f97d9-0449-4fa5-b85b-0015285e8cb1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "855faf06-e0ac-47c7-9a7a-d5c9886372dd"
+      },
+      "hex": "#969AA3",
+      "id": "fiberlogy-easy-pla-inox",
+      "name": "Inox",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26b31f69-1053-4775-887c-8f23a7b84e50"
+          },
+          "gtin": {
+            "spool": "5902560994711"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a7740ea-df7b-474c-b4f7-b70be84e8a11"
+      },
+      "hex": "#B6B9BD",
+      "id": "fiberlogy-easy-pla-inox-steel",
+      "name": "Inox Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b66e99d2-8108-4f23-8f0f-eeb64b61693a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b5db0197-fc02-4b45-8c3c-272fd5c7936b"
+      },
+      "hex": "#0B6A2F",
+      "id": "fiberlogy-easy-pla-irish-green",
+      "name": "Irish Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa66ae6f-b913-4504-9a96-2cbde60ea436"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "213d1d2a-2de5-424e-b1db-d635b3a88d3b"
+      },
+      "hex": "#A7D500",
+      "id": "fiberlogy-easy-pla-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b415786e-5194-4321-a098-8df86b5ead52"
+          },
+          "gtin": {
+            "spool": "5902560994667"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e09b7f73-0744-423c-adb7-85d6d1123ab0"
+      },
+      "hex": "#212C78",
+      "id": "fiberlogy-easy-pla-midnight-sky",
+      "name": "Midnight Sky",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "651d3f89-951d-48cf-99f8-64627048b5dc"
+          },
+          "gtin": {
+            "spool": "5902560997156"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "92d1da40-895a-471e-a426-19617f2ebcc8"
+      },
+      "hex": "#10069F",
+      "id": "fiberlogy-easy-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f38c003c-7a34-488e-acad-7bad8cf2225c"
+          },
+          "gtin": {
+            "spool": "5902560994629"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b48ef42-0b6e-4fba-a267-26c004f75d8c"
+      },
+      "hex": "#7CEF83",
+      "id": "fiberlogy-easy-pla-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e924dfb3-4b18-433e-9547-b6a9d72083d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ee73fb06-9af5-4420-acb9-846986aa1329"
+      },
+      "hex": "#F67405",
+      "id": "fiberlogy-easy-pla-neon-orange",
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3976bab-644d-4d07-b660-3c6977f209fb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7e5a8a9-5bc2-4ff6-b477-32a14087ef6e"
+      },
+      "hex": "#EBFF57",
+      "id": "fiberlogy-easy-pla-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c36ed4b-d1df-4d9a-a6ca-6dfaf4e20950"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1e2dfce-e8c1-42a0-8171-5a68345bb770"
+      },
+      "hex": "#BC983F",
+      "id": "fiberlogy-easy-pla-old-gold",
+      "name": "Old Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c39f7ed-5a1c-433c-a68c-40deaf567c15"
+          },
+          "gtin": {
+            "spool": "5902560994728"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9db6737d-6fe7-4db9-9c79-980fd1193c2c"
+      },
+      "hex": "#262626",
+      "id": "fiberlogy-easy-pla-onyx",
+      "name": "Onyx",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a86a167-bb1e-491e-b5b3-07110bc9fb9e"
+          },
+          "gtin": {
+            "spool": "5902560994766"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b40bf77-5f47-490e-8d0f-24c660d19784"
+      },
+      "hex": "#6E5E2F",
+      "id": "fiberlogy-easy-pla-onyx-gold",
+      "name": "Onyx Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d36a2cb-b5aa-4b1a-8a68-4a30c5c7cf89"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34d827d6-8762-46e1-90ce-6cdddc7dbc1a"
+      },
+      "hex": "#FF6900",
+      "id": "fiberlogy-easy-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6d3854a-1caa-4778-a3a5-3e52de359222"
+          },
+          "gtin": {
+            "spool": "5902560994636"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7073ef57-028e-4c2e-a898-9a6d126d837e"
+      },
+      "hex": "#BED9EB",
+      "id": "fiberlogy-easy-pla-pastel-blue",
+      "name": "Pastel Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad9b0376-0d36-4057-b1b2-dcaa1df75557"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7966f106-ddd9-416d-b6b2-fbaeb7e15867"
+      },
+      "hex": "#D6ABFF",
+      "id": "fiberlogy-easy-pla-pastel-lilac",
+      "name": "Pastel Lilac",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d71689c-8e99-4395-a8f0-0e66673cca16"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3a9d229-67c4-4735-a233-424f7b31ed40"
+      },
+      "hex": "#ADEBB3",
+      "id": "fiberlogy-easy-pla-pastel-mint",
+      "name": "Pastel Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fec29925-0d21-4b5b-9a43-7888fe146995"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2f0e999-d7a9-46c1-a97d-94fdf7e47449"
+      },
+      "hex": "#FFCCCD",
+      "id": "fiberlogy-easy-pla-pastel-pink",
+      "name": "Pastel Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64945c53-8579-4ce2-95a6-eaa327fbc5c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "272f64ff-b293-4f29-b41c-bc3dd586947f"
+      },
+      "hex": "#FCE575",
+      "id": "fiberlogy-easy-pla-pastel-yellow",
+      "name": "Pastel Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e753b73b-0a7f-4558-9284-fd3392fcf98a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f80e8f52-c82d-4197-b1df-76edeb94632c"
+      },
+      "hex": "#E80BA2",
+      "id": "fiberlogy-easy-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01a1a10c-9e8b-41eb-aecb-423cfdc71a98"
+          },
+          "gtin": {
+            "spool": "5902560994506"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "376ae002-7f02-4d7c-af48-91d40fbf0cae"
+      },
+      "hex": "#6F1AAF",
+      "id": "fiberlogy-easy-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74d82315-a446-4f95-80dc-3a198a1c50bc"
+          },
+          "gtin": {
+            "spool": "5902560994513"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f834c49a-e3c2-4c30-9944-94bcc3e7b7df"
+      },
+      "hex": "#FF0000",
+      "id": "fiberlogy-easy-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5130dba2-aa97-4299-b3c5-4c232b53a516"
+          },
+          "gtin": {
+            "spool": "5902560994568"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5859ac1-abdf-4712-a46a-830c1e0792de"
+      },
+      "hex": "#F83F28",
+      "id": "fiberlogy-easy-pla-red-orange",
+      "name": "Red Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5e99102-2e97-4edd-915b-e5ea49952a58"
+          },
+          "gtin": {
+            "spool": "5902560997170"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02a00f8a-e7c1-410b-bd08-391b4fb992aa"
+      },
+      "hex": "#950B27",
+      "id": "fiberlogy-easy-pla-ruby-red",
+      "name": "Ruby Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c88b38e6-c1fa-4a74-8f18-6d0e5a3021dc"
+          },
+          "gtin": {
+            "spool": "5902560997132"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5756fc6a-d70e-4e4d-9f7c-26731e46aae8"
+      },
+      "hex": "#E2C077",
+      "id": "fiberlogy-easy-pla-sandstone",
+      "name": "Sandstone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d446e492-8543-4448-a662-a9df62549fdf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a47ecf51-4f91-4874-9e31-d264f669f32a"
+      },
+      "hex": "#E5C7BB",
+      "id": "fiberlogy-easy-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efed9956-e33d-45f4-97ad-44046268ee3e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "570e3b46-6c83-44f1-be18-03d5678a675f"
+      },
+      "hex": "#E6BA83",
+      "id": "fiberlogy-easy-pla-skin-2",
+      "name": "Skin 2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b94bbd2d-a0c6-4811-b801-f0585e487514"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "239a3f7f-be07-404d-861a-c738fbbd8ede"
+      },
+      "hex": "#B58971",
+      "id": "fiberlogy-easy-pla-skin-3",
+      "name": "Skin 3",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0207d163-020c-44e7-bbbc-8aa992aeceb4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c4ae439-cd7b-471e-ae4f-da222420979a"
+      },
+      "hex": "#2C4F66",
+      "id": "fiberlogy-easy-pla-spectra-blue",
+      "name": "Spectra Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25e0ab97-a70d-4fef-9589-3efee1b68bf5"
+          },
+          "gtin": {
+            "spool": "5902560997163"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4cb2738f-9793-4ea4-83e4-56272d2b8927"
+      },
+      "hex": "#016AAF",
+      "id": "fiberlogy-easy-pla-true-blue",
+      "name": "True Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "536fd32c-a502-439e-80e7-273399a729c9"
+          },
+          "gtin": {
+            "spool": "5902560997187"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "029a6f89-7ff6-4f89-85e1-caa3ef097e79"
+      },
+      "hex": "#E5C100",
+      "id": "fiberlogy-easy-pla-true-gold",
+      "name": "True Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fb032b6-ae9f-4fd9-9b5a-073bc09bc137"
+          },
+          "gtin": {
+            "spool": "5902560994797"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "587a40ab-eb12-4bf5-a9e9-dae9decf1760"
+      },
+      "hex": "#282828",
+      "id": "fiberlogy-easy-pla-vertigo",
+      "name": "Vertigo",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21a8be9f-d44a-418f-bd7f-ff4fd70bcfac"
+          },
+          "gtin": {
+            "spool": "5902560994759"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0795b29-4eae-45af-9ea2-7c1ec3adb89e"
+      },
+      "hex": "#FFFFFF",
+      "id": "fiberlogy-easy-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e92c7b4f-f30a-444d-a90f-785a026b036a"
+          },
+          "gtin": {
+            "spool": "5902560994575"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79152836-fa16-4c33-a996-b2c5edf9be83"
+      },
+      "hex": "#FFD700",
+      "id": "fiberlogy-easy-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "757e7b8b-0bfd-48a1-b651-cfce17d59821"
+          },
+          "gtin": {
+            "spool": "5902560994643"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    }
+  ]
+}

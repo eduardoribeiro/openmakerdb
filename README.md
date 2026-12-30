@@ -1,31 +1,53 @@
 # openmakerdb
 
-Brand-neutral, Git-hosted community database of maker **materials**, **machines** and environment-aware **profiles**. JSON Schema (Draft 2020-12) validated; compiled to static JSON for apps such as Stockroom.
+Brand-neutral, Git-hosted community database of maker **materials**, **machines** and environment-aware **profiles** (FDM and SLA/resin today; laser, plotter and CNC later). JSON Schema (Draft 2020-12) validated and compiled to static JSON for apps such as Stockroom. All catalogue data lives here; apps consume it and never feed it.
 
 ```
-schemas/   brand · machine · material · profile (+ common $defs)
-data/      brands/ machines/ materials/ profiles/   (file name = id)
-dist/v1/   index.json (SHA-256 checksums) · fdm.json · all.json   (generated, not committed)
+schemas/   brand · machine · material · profile (+ common $defs), schema_version 2
+data/      brands/ machines/<brand>/ materials/<brand>/ profiles/      (file name = id)
+sources/   upstream registry, pinned SHAs (*.lock.json), brand/class aliases
+scripts/   build-dist.ts · sync-ofd.ts · sync-spoolmandb.ts · lib/
+dist/v1/   index.json (SHA-256) · all.json · fdm.json · sla.json · NOTICE.md   (generated, not committed)
 ```
 
 ```sh
-npm install
-npm run validate   # schema + referential checks only
-npm run build      # validate, then write dist/v1/*
+npm ci
+npm test           # schema fixtures, normalisers, merge rules
+npm run build      # validate every record, then write dist/v1/*
+npm run sync:ofd -- --update        # re-pin upstream to its latest commit and merge
+npm run sync:spoolmandb -- --update
 ```
+
+## Data sources and licences
+
+Licensing is **per record**. Original contributions are CC0-1.0. Imported records keep their upstream licence in `provenance`, and the build writes `dist/v1/NOTICE.md` with the required notices.
+
+| Source | Licence | Used for |
+|---|---|---|
+| [Open Filament Database](https://github.com/SimplyPrint/open-filament-database) (SimplyPrint) | MIT | brands, materials, variants, sizes |
+| [SpoolmanDB](https://github.com/Donkie/SpoolmanDB) | MIT | enrichment: spool types and tare weights, finishes, extra variants |
+
+Data courtesy of the Open Filament Database and SpoolmanDB; see `LICENSES/` and `NOTICE.md`.
+
+### Sync rules
+
+- Upstreams are pinned by commit SHA (`sources/*.lock.json`); the weekly `sync-upstreams` workflow moves the pin and opens a **pull request**, never a push to `main`.
+- Records match by external id, then brand + class + normalised name. Near-misses are reported, not merged. Records from the same source with different upstream ids never merge.
+- Precedence for upstream-owned fields: OFD, then SpoolmanDB; a lower source only fills gaps. Fields listed in a record's `locked_fields` are never touched.
+- Syncs never modify `machines/` or `profiles/`, never delete, and are idempotent (a second run changes nothing).
 
 ## Profiles
 
-A profile links a `material_id` to **either** a specific `machine_id` **or** a `machine_match` capability filter (`tech_type`, `enclosure`, `heated_chamber`, `kinematics`, `min_build_volume_mm`), with optional `environment` conditions (ambient temperature, humidity, enclosure closed) and `settings`. Consumers should prefer machine-specific profiles over capability matches.
+A profile links a `material_id` to **either** a specific `machine_id` **or** a `machine_match` capability filter (`tech_type`, `enclosure`, `heated_chamber`, `kinematics`, `min_build_volume_mm`), with optional `variant_id`, `environment` (ambient temperature, relative humidity, enclosure state, FEP type), `settings` and a `trust` tier. SLA settings are strict canonical units: `layer_height_um` as integer microns, lift/retract speeds in mm/s.
 
 ## Contributing
 
-Add a JSON file under `data/<kind>/<id>.json`; `id` must equal the file name. Materials need a `provenance` block (`source`, `upstream_id`, `license`, `last_synced`). CI runs `npm run build` on every PR. Seed entries are marked `source: "seed"` and their numbers are unverified starting points.
-
-Data and schemas: CC0-1.0.
+Add a JSON file under `data/<kind>/...<id>.json`; `id` must equal the file name. Every record needs `provenance` and profiles need `trust`. CI runs typecheck, tests and `npm run build` on every PR. Machine specs must come from the manufacturer; do not copy from sites whose terms restrict reuse.
 
 ## Publishing
 
-CI publishes `dist/` to GitHub Pages on every push to `main`, so apps can fetch
-`https://<owner>.github.io/openmakerdb/v1/index.json`, read the SHA-256 listed there for `fdm.json`, and verify the download.
-(One-time setup: repository Settings → Pages → Source: GitHub Actions.)
+CI publishes `dist/` to GitHub Pages on every push to `main`: `https://<owner>.github.io/openmakerdb/v1/index.json` lists the SHA-256 of each bundle. (One-time setup: Settings → Pages → Source: GitHub Actions.)
+
+## Licence
+
+Original data and schemas: CC0-1.0 (see `LICENSE`). Imported records: their upstream licence, per `provenance`.

@@ -1,0 +1,76 @@
+{
+  "brand_id": "tecbears",
+  "external_ids": {
+    "spoolmandb_id": "tecbears/tpu-95a/tpu-95a"
+  },
+  "id": "tecbears-tpu-95a-tpu-95a",
+  "material_class": "TPU-95A",
+  "name": "TPU-95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tecbears/tpu-95a/tpu-95a",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tecbears.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "tecbears/tpu-95a/tpu-95a/black"
+      },
+      "hex": "#000000",
+      "id": "tecbears-tpu-95a-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tecbears/tpu-95a/tpu-95a/orange"
+      },
+      "hex": "#F67405",
+      "id": "tecbears-tpu-95a-tpu-95a-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "tecbears/tpu-95a/tpu-95a/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tecbears-tpu-95a-tpu-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

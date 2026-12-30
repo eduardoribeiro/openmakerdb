@@ -1,0 +1,53 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/ASA/asa_light_weight",
+    "ofd_uuid": "c8a158fb-6cd2-41d0-8485-58190f924066"
+  },
+  "id": "eryone-asa-light-weight",
+  "material_class": "ASA",
+  "name": "ASA Light-Weight",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c8a158fb-6cd2-41d0-8485-58190f924066",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/ASA/asa_light_weight"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 0.99,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9486ca1b-414a-42b3-8df1-9fc41310015b"
+      },
+      "hex": "#ECEBE0",
+      "id": "eryone-asa-light-weight-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47791d0a-60a0-4405-9bcc-e9800968cb37"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

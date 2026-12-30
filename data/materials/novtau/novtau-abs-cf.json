@@ -1,0 +1,64 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/ABS/abs_cf",
+    "ofd_uuid": "1134cf3d-2b2a-431b-84fe-cb5688ef5500"
+  },
+  "id": "novtau-abs-cf",
+  "material_class": "ABS",
+  "name": "ABS-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1134cf3d-2b2a-431b-84fe-cb5688ef5500",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/ABS/abs_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "003d37dc-813d-4992-b886-97c1cbf40c31"
+      },
+      "hex": "#393939",
+      "id": "novtau-abs-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c9b1adc-085f-48c0-a7c4-39115bc57730"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

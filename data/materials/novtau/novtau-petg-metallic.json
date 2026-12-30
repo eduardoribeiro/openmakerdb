@@ -1,0 +1,112 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PETG/petg_metal",
+    "ofd_uuid": "7388ca46-9e34-46bf-b628-9673c1786c43",
+    "spoolmandb_id": "novtau/metallic/petg"
+  },
+  "id": "novtau-petg-metallic",
+  "material_class": "PETG",
+  "name": "PETG Metallic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7388ca46-9e34-46bf-b628-9673c1786c43",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PETG/petg_metal"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/metallic/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "eff12a51-502e-4fa0-895a-e4d7932d3399",
+        "spoolmandb_id": "novtau/metallic/petg/coffee-gold"
+      },
+      "finish": "glossy",
+      "hex": "#7E5C41",
+      "id": "novtau-petg-metallic-coffee-gold",
+      "name": "Coffee Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d292ac5-7c37-4237-8a12-2ce27a6f4ec6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed2a2242-e341-49c8-a7ff-0baf7d8016ce",
+        "spoolmandb_id": "novtau/metallic/petg/gold"
+      },
+      "finish": "glossy",
+      "hex": "#A37636",
+      "id": "novtau-petg-metallic-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8072dce9-e42d-4318-aeff-ed2fef7b9457"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2553679-f5fb-4589-98da-0de37c6ce98d",
+        "spoolmandb_id": "novtau/metallic/petg/silver"
+      },
+      "finish": "glossy",
+      "hex": "#7D7F82",
+      "id": "novtau-petg-metallic-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d91b08d-9425-41a3-ace9-7b64f8833f56"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

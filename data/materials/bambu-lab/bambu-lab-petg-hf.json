@@ -1,0 +1,388 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PETG/hf",
+    "ofd_uuid": "a12dbbe2-8302-44c2-b7e8-cae6347d5cf3",
+    "spoolmandb_id": "bambu-lab/hf/petg"
+  },
+  "id": "bambu-lab-petg-hf",
+  "material_class": "PETG",
+  "name": "PETG HF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a12dbbe2-8302-44c2-b7e8-cae6347d5cf3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PETG/hf"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/hf/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "chamber_temp_c": {
+      "max": 50,
+      "min": 35
+    },
+    "density_g_cm3": 1.28,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "6c00c472-b8bb-478d-80e4-54772380bcef",
+        "spoolmandb_id": "bambu-lab/hf/petg/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-petg-hf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6a60d6a-9001-4ca7-bbdc-ce81bce9bc8c"
+          },
+          "gtin": {
+            "refill": "6975337038580",
+            "spool": "6975337038221"
+          },
+          "net_weight_g": 1000,
+          "sku": "33102",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f78fd3bf-db13-4756-8adc-df2665b03358",
+        "spoolmandb_id": "bambu-lab/hf/petg/blue"
+      },
+      "hex": "#002E96",
+      "id": "bambu-lab-petg-hf-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b78db1af-2c3d-4abb-b705-b822f3f92b46"
+          },
+          "gtin": {
+            "refill": "6975337038269",
+            "spool": "6975337038269"
+          },
+          "net_weight_g": 1000,
+          "sku": "33600",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "727b9279-82ec-4adf-ba07-6251c6f0397c",
+        "spoolmandb_id": "bambu-lab/hf/petg/cream"
+      },
+      "hex": "#F9DFB9",
+      "id": "bambu-lab-petg-hf-cream",
+      "name": "Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "2670629c-2523-4e82-a0c3-dc46c45d5ddc"
+          },
+          "net_weight_g": 1000,
+          "sku": "33401",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d21bbf2f-511a-4d9c-8a6f-ad6500888828",
+        "spoolmandb_id": "bambu-lab/hf/petg/dark-gray"
+      },
+      "hex": "#515151",
+      "id": "bambu-lab-petg-hf-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8382c54d-9719-459e-97ea-18cc9fd8ef7e"
+          },
+          "net_weight_g": 1000,
+          "sku": "33103",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9b52899-ad13-4b1a-b415-eb28aad0c512",
+        "spoolmandb_id": "bambu-lab/hf/petg/forest-green"
+      },
+      "hex": "#39541A",
+      "id": "bambu-lab-petg-hf-forest-green",
+      "name": "Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d56f312-a775-41ea-a4c7-142258d1b2ab"
+          },
+          "net_weight_g": 1000,
+          "sku": "33502",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37875e80-dc39-4c73-a765-a2501e67cd43",
+        "spoolmandb_id": "bambu-lab/hf/petg/gray"
+      },
+      "hex": "#ADB1B2",
+      "id": "bambu-lab-petg-hf-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8c4e3a7a-b481-4006-a14f-8ea28f825f7f"
+          },
+          "gtin": {
+            "refill": "6975337038214",
+            "spool": "6975337038214"
+          },
+          "net_weight_g": 1000,
+          "sku": "33101",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37ba9de1-dcc9-43e0-a18f-e59e2fc8b283",
+        "spoolmandb_id": "bambu-lab/hf/petg/green"
+      },
+      "hex": "#00AE42",
+      "id": "bambu-lab-petg-hf-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "b6ae8c6d-341a-45be-b39c-5d69d8e155ee"
+          },
+          "net_weight_g": 1000,
+          "sku": "33500",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9fe64d62-b0b7-4d93-bf2a-0a8ac030b52f",
+        "spoolmandb_id": "bambu-lab/hf/petg/lake-blue"
+      },
+      "hex": "#1F79E5",
+      "id": "bambu-lab-petg-hf-lake-blue",
+      "name": "Lake Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "38179b77-b8a9-49c5-bbb6-079ae9de9c5f"
+          },
+          "net_weight_g": 1000,
+          "sku": "33601",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cf265eab-def3-4243-9523-334e6018fdf2",
+        "spoolmandb_id": "bambu-lab/hf/petg/lime-green"
+      },
+      "hex": "#6EE53C",
+      "id": "bambu-lab-petg-hf-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "768c9925-e249-44ec-8360-60b7a8d2cd66"
+          },
+          "net_weight_g": 1000,
+          "sku": "33501",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "288aad64-f42e-4fa0-881b-20e533d148fe",
+        "spoolmandb_id": "bambu-lab/hf/petg/orange"
+      },
+      "hex": "#F75403",
+      "id": "bambu-lab-petg-hf-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "013a6309-0adf-4bd6-ac0a-c616b8ff5e18"
+          },
+          "net_weight_g": 1000,
+          "sku": "33300",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "adf19e67-40d4-44db-a131-982388f6b869",
+        "spoolmandb_id": "bambu-lab/hf/petg/peanut-brown"
+      },
+      "hex": "#875718",
+      "id": "bambu-lab-petg-hf-peanut-brown",
+      "name": "Peanut Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "762fcf1c-2793-4931-9313-8d113163ff5b"
+          },
+          "net_weight_g": 1000,
+          "sku": "33801",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab81b755-a45f-48bd-a8d7-316d90c6817b",
+        "spoolmandb_id": "bambu-lab/hf/petg/red"
+      },
+      "hex": "#EB3A3A",
+      "id": "bambu-lab-petg-hf-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "16fcfda4-4138-4cc5-8dda-36f86511c3ca"
+          },
+          "gtin": {
+            "refill": "6975337038245",
+            "spool": "6975337038245"
+          },
+          "net_weight_g": 1000,
+          "sku": "33200",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70eee7c1-9bef-4e08-9b28-2fc98820900e",
+        "spoolmandb_id": "bambu-lab/hf/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-petg-hf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "72b34800-c07b-4d09-9646-ba1d0492c854"
+          },
+          "gtin": {
+            "refill": "6975337038634",
+            "spool": "6975337038207"
+          },
+          "net_weight_g": 1000,
+          "sku": "33100",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4415d3bf-d34d-46a2-8bf5-ff5a75d5c906",
+        "spoolmandb_id": "bambu-lab/hf/petg/yellow"
+      },
+      "hex": "#FFD00B",
+      "id": "bambu-lab-petg-hf-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "d1d0b2fe-4d31-4048-8874-c694a63f84d6"
+          },
+          "gtin": {
+            "refill": "6975337038238"
+          },
+          "net_weight_g": 1000,
+          "sku": "33400",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

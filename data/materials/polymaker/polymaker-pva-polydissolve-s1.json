@@ -1,0 +1,74 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PVA/polydissolve_s1",
+    "ofd_uuid": "10523b3d-75a3-4ab4-9a05-0f2fa152a01c"
+  },
+  "id": "polymaker-pva-polydissolve-s1",
+  "material_class": "PVA",
+  "name": "PVA PolyDissolve S1",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "10523b3d-75a3-4ab4-9a05-0f2fa152a01c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PVA/polydissolve_s1"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.13,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4121214f-bea0-4fbd-951d-102685f6f4d3"
+      },
+      "hex": "#EADAC2",
+      "id": "polymaker-pva-polydissolve-s1-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a460ec18-3a7d-416a-aaed-ca72cb83c480"
+          },
+          "gtin": {
+            "spool": "6938936710868"
+          },
+          "net_weight_g": 750,
+          "sku": "PH01001",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4ce3ba46-a285-48d3-92aa-98151acf83bf"
+          },
+          "gtin": {
+            "spool": "6938936712084"
+          },
+          "net_weight_g": 750,
+          "sku": "PH01002",
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

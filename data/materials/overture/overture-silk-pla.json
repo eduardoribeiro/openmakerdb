@@ -1,0 +1,910 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/PLA/silk_pla",
+    "ofd_uuid": "b303de02-6698-4742-ba7c-f86c4f7084dd",
+    "spoolmandb_id": "overture/silk/pla"
+  },
+  "id": "overture-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b303de02-6698-4742-ba7c-f86c4f7084dd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "overture/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/overture.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 155,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "26fd97ea-0325-453f-a318-12a9270182f8",
+        "spoolmandb_id": "overture/silk/pla/blue"
+      },
+      "finish": "silk",
+      "hex": "#0066D9",
+      "id": "overture-silk-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70424b62-4e79-4057-a84a-3479f5f36de6"
+          },
+          "gtin": {
+            "spool": "810031291489"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5de34113-093c-4401-bc70-f81b17b091e9"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-caramel",
+      "multi_color_hexes": [
+        "#CD563B",
+        "#F6A25C",
+        "#F3CEA6"
+      ],
+      "name": "Caramel",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26e21f32-719e-4911-8aa5-e2b53434e79c"
+          },
+          "gtin": {
+            "spool": "840302820070"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bfd1794-3396-4935-b316-dd90a5e7797c",
+        "spoolmandb_id": "overture/silk/pla/christmas-red"
+      },
+      "finish": "silk",
+      "hex": "#D33D3D",
+      "id": "overture-silk-pla-christmas-red",
+      "name": "Christmas Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e33e564-4223-4464-b4e1-cd76cb99dce0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d762237e-6c7e-444e-a10b-bdfc42646fbb"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-chrome-gray",
+      "multi_color_hexes": [
+        "#6F727E",
+        "#C3CCD5"
+      ],
+      "name": "Chrome Gray",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90fb8424-3415-4c7f-8a95-b4fc7345e658"
+          },
+          "gtin": {
+            "spool": "840302820087"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "24cc8f63-5c20-4052-b321-b9f81dedd30a",
+        "spoolmandb_id": "overture/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#C06341",
+      "id": "overture-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f72ce51-6840-46ee-b100-ff50fd0094e0"
+          },
+          "gtin": {
+            "spool": "810031291458"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ce7428e-208c-4b70-abe1-c59eb1d51e0b"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-copper-shore",
+      "multi_color_hexes": [
+        "#AF784D",
+        "#0085CA"
+      ],
+      "name": "Copper Shore",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ce6c8cb-e031-4aa9-b4a1-dd430c458da0"
+          },
+          "gtin": {
+            "spool": "840302817209"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5ec4f02-7a61-4ba2-8558-08c01e0f010b"
+      },
+      "finish": "silk",
+      "hex": "#0095FF",
+      "id": "overture-silk-pla-dual-colors-blue-silver",
+      "multi_color_direction": "coaxial",
+      "name": "Dual Colors Blue-Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afb8422a-737b-441f-a6c7-d6c506dcd57e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f14ae9d-6503-4a12-86e5-44606f345b76"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-blue-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFFB00",
+        "#0099E6"
+      ],
+      "name": "Dual Colors Blue-Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "610ab131-5901-4c09-afeb-696554128e53"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4fa7dcf8-ae12-495e-86d8-963533c0c8f3"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-gold-silver",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#C9D0D4"
+      ],
+      "name": "Dual Colors Gold-Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c045d9bd-a098-44f5-aabc-1ff3533ac26a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20c139e7-8c7c-4ac4-87b3-cf96ba385927"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-green-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0CCF81",
+        "#39B9DB"
+      ],
+      "name": "Dual Colors Green-Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c46a28d-9a7e-4955-bd00-80ae2a977366"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1fec97d4-1d8f-4ee8-a17d-4d1986915e36"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-green-magenta",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#9AED51",
+        "#E23288"
+      ],
+      "name": "Dual Colors Green-Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a888358-24f1-41f0-bd05-8946023c0835"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3485714-81f1-4b7c-9469-a19789c01879"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-green-silver",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0CCF81",
+        "#9FA4A8"
+      ],
+      "name": "Dual Colors Green-Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df6eede2-31e8-4f21-87b1-6018f8ccd77b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9bf08a53-65bc-443a-8a19-4a5585147070"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-magenta-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#E23288"
+      ],
+      "name": "Dual Colors Magenta-Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25fa4e61-ebb9-456f-8948-a6a60361cb7f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4daf9ab7-36ac-47e7-b327-58b7c71e7271"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-purple-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#7659B5",
+        "#F6C500"
+      ],
+      "name": "Dual Colors Purple-Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3731f43a-bd11-43a9-92e7-d47f074a8bb6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0b5996a-39d9-41d1-a9d5-fdab331f452a"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-dual-colors-red-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#FF0505"
+      ],
+      "name": "Dual Colors Red-Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d574e18-94cd-4cd1-8c55-ba89b51134f8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d7173e41-2dcc-47dd-bec4-54cec9e4697e"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-evergreen-bronze",
+      "multi_color_hexes": [
+        "#26A648",
+        "#99A45F"
+      ],
+      "name": "Evergreen Bronze",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "280ed5d9-fa2a-4993-a326-bd56825f83c5"
+          },
+          "gtin": {
+            "spool": "840302819661"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d57167f-af27-4180-b19c-67eb31ce20be",
+        "spoolmandb_id": "overture/silk/pla/fresh-red"
+      },
+      "finish": "silk",
+      "hex": "#E72F1D",
+      "id": "overture-silk-pla-fresh-red",
+      "name": "Fresh Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9192367-3218-4799-8806-9ba671978aa2"
+          },
+          "gtin": {
+            "spool": "840302802267"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0b744f2-4b36-4ab1-84dc-3ed22a56a82f"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-glacier-flash",
+      "multi_color_hexes": [
+        "#0066D9",
+        "#39B9DB",
+        "#99F1FF"
+      ],
+      "name": "Glacier Flash",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70d72276-7dfe-4d70-8fa8-07365b2befe5"
+          },
+          "gtin": {
+            "spool": "840302816776"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4577bde-04cb-4c37-b2d1-9174a9839da8",
+        "spoolmandb_id": "overture/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#F9E352",
+      "id": "overture-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "300c186e-5d32-451a-8a7f-cbf77b47ca81"
+          },
+          "gtin": {
+            "spool": "810031292318"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "454222ee-cf0a-4d25-b460-8e14b2159d84"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-golden-ember",
+      "multi_color_hexes": [
+        "#DA445A",
+        "#DDB95D"
+      ],
+      "name": "Golden Ember",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e6cd56f-905f-442f-bcd8-34eb57eefaa5"
+          },
+          "gtin": {
+            "spool": "840302819654"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eeb3de23-9a39-454b-b3b4-134ae04a60e3",
+        "spoolmandb_id": "overture/silk/pla/gray"
+      },
+      "finish": "silk",
+      "hex": "#91A0B6",
+      "id": "overture-silk-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e0e782a-bdee-4286-83ab-270e304008bf"
+          },
+          "gtin": {
+            "spool": "810031291472"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15de2c12-6b68-4959-9303-2c20ecc98757",
+        "spoolmandb_id": "overture/silk/pla/green"
+      },
+      "finish": "silk",
+      "hex": "#018E63",
+      "id": "overture-silk-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e225341-7f4c-4899-a9e4-c6c4cbadd1c3"
+          },
+          "gtin": {
+            "spool": "810031291496"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2210f8a7-ff96-4935-932a-3f874642f4f9"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-lettuce-tomato",
+      "multi_color_hexes": [
+        "#DF3303",
+        "#00935C"
+      ],
+      "name": "Lettuce Tomato",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c81c499-de36-462e-a794-150727582c06"
+          },
+          "gtin": {
+            "spool": "840302817193"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14f301ba-ae63-415a-8e93-0b871801c01a"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-lime-surge",
+      "multi_color_hexes": [
+        "#D0FF61",
+        "#62E480"
+      ],
+      "name": "Lime Surge",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1ba3f24-d3e5-47d1-98d5-46eb6e19049e"
+          },
+          "gtin": {
+            "spool": "840302816745"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "023da49b-e1d5-4f72-8f7e-3c8f6b4bdfcd",
+        "spoolmandb_id": "overture/silk/pla/neon-green"
+      },
+      "finish": "silk",
+      "hex": "#69EE00",
+      "id": "overture-silk-pla-neon-green",
+      "name": "Neon green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c07bdd6-1221-424c-a144-6b6e663723ed"
+          },
+          "gtin": {
+            "spool": "810031291502"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06dc32a7-f155-4822-8a42-4008a3bdf19a"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-parakeet",
+      "multi_color_hexes": [
+        "#D0FF61",
+        "#F3CEA6",
+        "#6AC4CD",
+        "#00CC00"
+      ],
+      "name": "Parakeet",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43c7823e-70e2-4ceb-acd2-5c45b36effcc"
+          },
+          "gtin": {
+            "spool": "840302817223"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1533d4c7-8db8-4aea-8d7a-52023ce17107"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-periwinkle",
+      "multi_color_hexes": [
+        "#C7BCF8",
+        "#6C47B2",
+        "#A000CA"
+      ],
+      "name": "Periwinkle",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36d14b70-d7f8-4831-862a-a6bcafd0e6a0"
+          },
+          "gtin": {
+            "spool": "840302820100"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "addbc677-c0e4-4f75-928b-444f0f91a428"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-punch-pink",
+      "multi_color_hexes": [
+        "#FF5786",
+        "#F7A4BD"
+      ],
+      "name": "Punch Pink",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4be5141-05b8-4188-bdfc-710a3f52800d"
+          },
+          "gtin": {
+            "spool": "840302817216"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2cd0f0f-caa8-4f64-afb0-d0aaf124ec79",
+        "spoolmandb_id": "overture/silk/pla/purple"
+      },
+      "finish": "silk",
+      "hex": "#7769BC",
+      "id": "overture-silk-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c2f6011-f167-45d1-a17b-9ccae697498f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15354a2c-d459-4f09-a9ab-7e10f2b46d09"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-purple-chrome",
+      "multi_color_hexes": [
+        "#7701B2",
+        "#E23288",
+        "#6459EB"
+      ],
+      "name": "Purple Chrome",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "651c30ff-30e2-4e28-adee-1250cdb8bedc"
+          },
+          "gtin": {
+            "spool": "840302816738"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d7f1843c-80a4-4754-a3a4-fb296191e833",
+        "spoolmandb_id": "overture/silk/pla/red"
+      },
+      "finish": "silk",
+      "hex": "#FC496D",
+      "id": "overture-silk-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "080c44a5-1fdd-43eb-b407-3c4613874c85"
+          },
+          "gtin": {
+            "spool": "810031291465"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1c56f32-f930-43f1-85d1-6025ef3bf389",
+        "spoolmandb_id": "overture/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#AABCCF",
+      "id": "overture-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "539ba68d-d330-412b-95ef-fb1620f500a7"
+          },
+          "gtin": {
+            "spool": "810031295982"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f58b58a-477f-4a2b-8ec9-607abf1dcd2c"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-tiger-eye",
+      "multi_color_hexes": [
+        "#545252",
+        "#A78403",
+        "#C25C56"
+      ],
+      "name": "Tiger Eye",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d7935f2-46ed-4021-b213-eb8c3d7f9c84"
+          },
+          "gtin": {
+            "spool": "840302820094"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "059efb20-41ad-4732-b4c8-7f75df82892b"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-tropic",
+      "multi_color_hexes": [
+        "#26A648",
+        "#69EE00",
+        "#00B4BC"
+      ],
+      "name": "Tropic",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "854406bb-acc6-47b5-a560-c6e7032e2741"
+          },
+          "gtin": {
+            "spool": "840302816769"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "537854df-408c-483c-b278-2a8492b4d88c"
+      },
+      "finish": "silk",
+      "id": "overture-silk-pla-vaporwave",
+      "multi_color_hexes": [
+        "#D5447E",
+        "#95B6DE"
+      ],
+      "name": "Vaporwave",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f9bdbb4-974a-4938-ae77-b90eae12fe59"
+          },
+          "gtin": {
+            "spool": "840302816752"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bfa22fc1-02f6-4088-9b28-51a415bc284c",
+        "spoolmandb_id": "overture/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#DDD4CA",
+      "id": "overture-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a31459ab-bb85-42d1-b1b9-809465183ca2"
+          },
+          "gtin": {
+            "spool": "810031292301"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    }
+  ]
+}

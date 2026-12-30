@@ -1,0 +1,60 @@
+{
+  "brand_id": "amolen",
+  "external_ids": {
+    "ofd_path": "amolen/PLA/silk_gf_pla",
+    "ofd_uuid": "0e74b4fd-3565-4d47-bdf9-c5e2139df81d"
+  },
+  "id": "amolen-silk-gf-pla",
+  "material_class": "PLA",
+  "name": "Silk GF PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0e74b4fd-3565-4d47-bdf9-c5e2139df81d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/amolen/PLA/silk_gf_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.28,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "671f4723-66f9-4fd0-aadb-f70b7568f10d"
+      },
+      "finish": "silk",
+      "id": "amolen-silk-gf-pla-rainbow-kingfisher-blue-yellow-purple",
+      "multi_color_hexes": [
+        "#AD69B2",
+        "#95B6DE",
+        "#F5EC97",
+        "#D2AFB5"
+      ],
+      "name": "Rainbow Kingfisher Blue Yellow Purple",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "220fae04-1b22-400a-98a4-a8569dba4f1d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

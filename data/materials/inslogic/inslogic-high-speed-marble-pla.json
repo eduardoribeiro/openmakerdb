@@ -1,0 +1,94 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PLA/high_speed_marble_pla",
+    "ofd_uuid": "b9a93abf-70a0-4eb2-a6a5-9749b99e0014"
+  },
+  "id": "inslogic-high-speed-marble-pla",
+  "material_class": "PLA",
+  "name": "High Speed Marble PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b9a93abf-70a0-4eb2-a6a5-9749b99e0014",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PLA/high_speed_marble_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0645611a-8cb5-41f2-b792-f89263b3430f"
+      },
+      "hex": "#A0522D",
+      "id": "inslogic-high-speed-marble-pla-brick",
+      "name": "Brick",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "493bd37b-462d-4990-942e-09c76571b0bf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17f06df6-49da-4176-a476-f2786398cd07"
+      },
+      "hex": "#808080",
+      "id": "inslogic-high-speed-marble-pla-grey",
+      "name": "Grey",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b715b661-b1cb-4d0c-a708-95c9a3694470"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec9b254d-fd5f-49ec-bc39-26d6626eb89e"
+      },
+      "hex": "#FFFFFF",
+      "id": "inslogic-high-speed-marble-pla-white",
+      "name": "White",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01f8eaff-a8c1-4519-9f62-5bfbf67e8d39"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

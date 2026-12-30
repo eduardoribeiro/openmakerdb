@@ -1,0 +1,98 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/PC/pc_abs",
+    "ofd_uuid": "7448173a-f5e7-4d2a-870f-3a1fe1050358"
+  },
+  "id": "ambrosia-pc-abs",
+  "material_class": "PC",
+  "name": "PC-ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7448173a-f5e7-4d2a-870f-3a1fe1050358",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/PC/pc_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 100
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1f2759ac-e184-47b7-bee1-b81ae30d8ded"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-pc-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70d3a23a-96ff-4dac-bbab-c979e058f84c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "400dd0b7-7ffc-42e3-81e4-8aae60b6cd7c"
+      },
+      "hex": "#000002",
+      "id": "ambrosia-pc-abs-galactic-black",
+      "name": "Galactic Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ccad456-8727-49f6-bce6-4fd9e0cf8665"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb59b9df-be4a-48fe-8a79-30ddd3053f58"
+      },
+      "hex": "#79797B",
+      "id": "ambrosia-pc-abs-galactic-grey",
+      "name": "Galactic Grey",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "146d5c36-12d8-4337-b6c7-2c1b0bc33c7b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

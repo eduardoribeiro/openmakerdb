@@ -1,0 +1,54 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/PEI/pei",
+    "ofd_uuid": "db81a11d-b6ee-4516-9883-cbb4e6ecad2e"
+  },
+  "id": "filamentpm-pei",
+  "material_class": "PEI",
+  "name": "PEI",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "db81a11d-b6ee-4516-9883-cbb4e6ecad2e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/PEI/pei"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 150,
+      "min": 140
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 370,
+      "min": 350
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "378da91e-6528-43ea-9396-8719f664426a"
+      },
+      "hex": "#DC9C43",
+      "id": "filamentpm-pei-jet-1010-ultem-natur",
+      "name": "Jet 1010 Ultem - Natur",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5adb60b-320e-4f5f-88f3-51bdb20e175e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

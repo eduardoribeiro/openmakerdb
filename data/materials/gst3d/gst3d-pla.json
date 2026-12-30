@@ -1,0 +1,571 @@
+{
+  "brand_id": "gst3d",
+  "external_ids": {
+    "spoolmandb_id": "gst3d/pla/pla"
+  },
+  "id": "gst3d-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "gst3d/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/gst3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/apple-green"
+      },
+      "hex": "#74B649",
+      "id": "gst3d-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/aquamarine"
+      },
+      "hex": "#6E947D",
+      "id": "gst3d-pla-aquamarine",
+      "name": "Aquamarine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/army-green"
+      },
+      "hex": "#2D6F4C",
+      "id": "gst3d-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "gst3d-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/blue"
+      },
+      "hex": "#2A4498",
+      "id": "gst3d-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/bright-black"
+      },
+      "hex": "#000000",
+      "id": "gst3d-pla-bright-black",
+      "name": "Bright Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/bright-blue"
+      },
+      "hex": "#2F3F74",
+      "id": "gst3d-pla-bright-blue",
+      "name": "Bright Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/bright-gold"
+      },
+      "hex": "#B09457",
+      "id": "gst3d-pla-bright-gold",
+      "name": "Bright Gold",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/bright-green"
+      },
+      "hex": "#3F5D49",
+      "id": "gst3d-pla-bright-green",
+      "name": "Bright Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/bright-red"
+      },
+      "hex": "#9F2A08",
+      "id": "gst3d-pla-bright-red",
+      "name": "Bright Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/bright-silver"
+      },
+      "hex": "#7C7974",
+      "id": "gst3d-pla-bright-silver",
+      "name": "Bright Silver",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/brown"
+      },
+      "hex": "#893A16",
+      "id": "gst3d-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/crystal-clear"
+      },
+      "hex": "#EEEADD",
+      "id": "gst3d-pla-crystal-clear",
+      "name": "Crystal/Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/firefly-glow-in-the-dark"
+      },
+      "glow": true,
+      "hex": "#4B9C7B",
+      "id": "gst3d-pla-firefly-glow-in-the-dark",
+      "name": "Firefly (Glow in the dark)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/fluorescent-green"
+      },
+      "hex": "#4B9C7B",
+      "id": "gst3d-pla-fluorescent-green",
+      "name": "Fluorescent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/fluorescent-orange"
+      },
+      "hex": "#D95800",
+      "id": "gst3d-pla-fluorescent-orange",
+      "name": "Fluorescent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/fluorescent-yellow"
+      },
+      "hex": "#EAFD6E",
+      "id": "gst3d-pla-fluorescent-yellow",
+      "name": "Fluorescent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/fuchsia"
+      },
+      "hex": "#A74355",
+      "id": "gst3d-pla-fuchsia",
+      "name": "Fuchsia",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/gold"
+      },
+      "hex": "#9F8547",
+      "id": "gst3d-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/ice-blue"
+      },
+      "hex": "#4A7B99",
+      "id": "gst3d-pla-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/light-blue"
+      },
+      "hex": "#7998C4",
+      "id": "gst3d-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/light-pink"
+      },
+      "hex": "#CFA27A",
+      "id": "gst3d-pla-light-pink",
+      "name": "Light Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/marble"
+      },
+      "hex": "#C2C4C7",
+      "id": "gst3d-pla-marble",
+      "name": "Marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/mellow-yellow"
+      },
+      "hex": "#D4CF7E",
+      "id": "gst3d-pla-mellow-yellow",
+      "name": "Mellow Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/metallic-bronze"
+      },
+      "hex": "#A65B24",
+      "id": "gst3d-pla-metallic-bronze",
+      "name": "Metallic Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/mustard"
+      },
+      "hex": "#8B7929",
+      "id": "gst3d-pla-mustard",
+      "name": "Mustard",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/orange"
+      },
+      "hex": "#F24D00",
+      "id": "gst3d-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/pink-panther"
+      },
+      "hex": "#D294A7",
+      "id": "gst3d-pla-pink-panther",
+      "name": "Pink Panther",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/red"
+      },
+      "hex": "#AA0900",
+      "id": "gst3d-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/silver-grey"
+      },
+      "hex": "#797979",
+      "id": "gst3d-pla-silver-grey",
+      "name": "Silver/Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/violet"
+      },
+      "hex": "#5F468A",
+      "id": "gst3d-pla-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "gst3d-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/pla/pla/yellow"
+      },
+      "hex": "#FFD800",
+      "id": "gst3d-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

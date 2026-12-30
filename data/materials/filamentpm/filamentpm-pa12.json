@@ -1,0 +1,53 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/PA12/pa12",
+    "ofd_uuid": "6b3f071d-7c21-4dda-89ff-a100b4439af8"
+  },
+  "id": "filamentpm-pa12",
+  "material_class": "PA12",
+  "name": "PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6b3f071d-7c21-4dda-89ff-a100b4439af8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/PA12/pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "68599894-afbb-4d61-b84a-f6d225b5bdce"
+      },
+      "hex": "#F1E6B2",
+      "id": "filamentpm-pa12-nylon-af80-aramid",
+      "name": "Nylon AF80 Aramid",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2a04da6-790c-4183-9864-263b5a9d96e8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

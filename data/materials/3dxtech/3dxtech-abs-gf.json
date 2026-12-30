@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/ABS/gf_abs",
+    "ofd_uuid": "52bff49f-34b7-4495-95e5-f0de6158d09c"
+  },
+  "id": "3dxtech-abs-gf",
+  "material_class": "ABS",
+  "name": "ABS GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "52bff49f-34b7-4495-95e5-f0de6158d09c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/ABS/gf_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 95
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0f80f9b1-0623-4f38-996d-b05f03784522"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-abs-gf-fibrex-plus-gf-black",
+      "name": "FibreX +GF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d18bed8-2f35-4ce6-8c8f-e89de64dabd2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

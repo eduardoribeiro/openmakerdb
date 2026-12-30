@@ -1,0 +1,84 @@
+{
+  "brand_id": "numakers",
+  "external_ids": {
+    "ofd_path": "numakers/PLA/marble_pla",
+    "ofd_uuid": "f04c49e0-b40d-420c-9265-c36f6241d767",
+    "spoolmandb_id": "numakers/marble/pla"
+  },
+  "id": "numakers-pla-marble",
+  "material_class": "PLA",
+  "name": "PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f04c49e0-b40d-420c-9265-c36f6241d767",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/numakers/PLA/marble_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "numakers/marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/Numakers.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2943e102-59a3-47f6-9d14-352439a5de16"
+      },
+      "hex": "#ADB4B9",
+      "id": "numakers-pla-marble-marble",
+      "name": "Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41fddff3-0d41-48e5-b046-038a085eabac"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/marble/pla/white"
+      },
+      "hex": "#F8F8FF",
+      "id": "numakers-pla-marble-white",
+      "name": "white",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

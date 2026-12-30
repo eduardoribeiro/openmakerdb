@@ -1,0 +1,105 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "spoolmandb_id": "protopasta/cmatte/pla"
+  },
+  "id": "protopasta-cmatte-pla",
+  "material_class": "PLA",
+  "name": "cMatte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/cmatte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/cmatte/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#0F0F0F",
+      "id": "protopasta-cmatte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/cmatte/pla/gray"
+      },
+      "finish": "matte",
+      "hex": "#64676C",
+      "id": "protopasta-cmatte-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "protopasta/cmatte/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#F4F4F4",
+      "id": "protopasta-cmatte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

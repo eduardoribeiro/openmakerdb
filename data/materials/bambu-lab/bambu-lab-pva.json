@@ -1,0 +1,81 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PVA/pva",
+    "ofd_uuid": "78301251-ceb8-4c84-88fe-7a3d82a8e769",
+    "spoolmandb_id": "bambu-lab/pva/pva"
+  },
+  "id": "bambu-lab-pva",
+  "material_class": "PVA",
+  "name": "PVA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "78301251-ceb8-4c84-88fe-7a3d82a8e769",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PVA/pva"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/pva/pva",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f2228053-1a50-420d-8918-4ff964be5072",
+        "spoolmandb_id": "bambu-lab/pva/pva/clear"
+      },
+      "hex": "#F0F1A8",
+      "id": "bambu-lab-pva-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "305dcb1f-f5cc-4de8-9800-bd136dda350c"
+          },
+          "gtin": {
+            "spool": "6975337036708"
+          },
+          "net_weight_g": 500,
+          "sku": "66400",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

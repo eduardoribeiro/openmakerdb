@@ -1,0 +1,99 @@
+{
+  "brand_id": "print-with-smile",
+  "external_ids": {
+    "ofd_path": "print_with_smile/PETG/bicolor_metallic_petg",
+    "ofd_uuid": "244ec1a8-cb00-444e-95b5-27487d676a3c"
+  },
+  "id": "print-with-smile-bicolor-metallic-petg",
+  "material_class": "PETG",
+  "name": "Bicolor Metallic PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "244ec1a8-cb00-444e-95b5-27487d676a3c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/print_with_smile/PETG/bicolor_metallic_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3a6fbb07-638b-4684-9cd9-46f807e7b877"
+      },
+      "id": "print-with-smile-bicolor-metallic-petg-green-brown",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#705939",
+        "#739549"
+      ],
+      "name": "GREEN BROWN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "620023b0-d49e-4863-995f-6ef4e085f944"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6aa608d-55b9-437c-9851-c4264d9ba090"
+      },
+      "id": "print-with-smile-bicolor-metallic-petg-violet-silver",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#4E486A",
+        "#A8B0BD"
+      ],
+      "name": "VIOLET SILVER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d95411b-d77f-46e4-8d24-b22ae8949b02"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ecfede5-a5f1-4785-bbcf-57ff43e2d2c6"
+      },
+      "id": "print-with-smile-bicolor-metallic-petg-violet-sparkle",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#4E486A",
+        "#705939"
+      ],
+      "name": "VIOLET SPARKLE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77a212ff-d216-4526-896d-ce056bd21574"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

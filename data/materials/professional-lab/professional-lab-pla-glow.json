@@ -1,0 +1,102 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/PLA/pla_glow",
+    "ofd_uuid": "8d727735-db9d-4436-ad05-9edb8fd95eb6",
+    "spoolmandb_id": "professional-lab/glow/pla"
+  },
+  "id": "professional-lab-pla-glow",
+  "material_class": "PLA",
+  "name": "PLA Glow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8d727735-db9d-4436-ad05-9edb8fd95eb6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/PLA/pla_glow"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/glow/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0447c4b6-8592-4a67-b37a-9b641a6ff3c6",
+        "spoolmandb_id": "professional-lab/glow/pla/blue"
+      },
+      "hex": "#00FDFF",
+      "id": "professional-lab-pla-glow-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "121dd4c6-e13b-4a07-ba76-6fbe74b44b91"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e48943a3-df7e-4b6b-8002-c1f99a295393",
+        "spoolmandb_id": "professional-lab/glow/pla/green"
+      },
+      "hex": "#00F900",
+      "id": "professional-lab-pla-glow-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d29d15c5-d61e-4c0e-b813-920669765c07"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d107de5-0a2e-4639-b386-04190a173d9e",
+        "spoolmandb_id": "professional-lab/glow/pla/yellow"
+      },
+      "hex": "#FFFB00",
+      "id": "professional-lab-pla-glow-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69d38e00-6b6d-4539-b0c8-8e167334e840"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

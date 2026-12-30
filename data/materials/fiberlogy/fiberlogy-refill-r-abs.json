@@ -1,0 +1,57 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/ABS/refill_r_abs",
+    "ofd_uuid": "ff9ccf80-6c7c-4573-aed4-0d6afb7ee0b0"
+  },
+  "id": "fiberlogy-refill-r-abs",
+  "material_class": "ABS",
+  "name": "Refill R ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ff9ccf80-6c7c-4573-aed4-0d6afb7ee0b0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/ABS/refill_r_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "073ad540-bc77-4862-b429-2f974d1bcd38"
+      },
+      "hex": "#0E100D",
+      "id": "fiberlogy-refill-r-abs-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0727fa5f-2f36-4068-b92a-8e28aa60b156"
+          },
+          "gtin": {
+            "spool": "5902560998207"
+          },
+          "net_weight_g": 750,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

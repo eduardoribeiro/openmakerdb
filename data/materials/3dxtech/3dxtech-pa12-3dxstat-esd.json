@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PA12/3dxstat_esd",
+    "ofd_uuid": "3e5c9c8c-dcc1-4688-85fe-622700923550"
+  },
+  "id": "3dxtech-pa12-3dxstat-esd",
+  "material_class": "PA12",
+  "name": "PA12 3DXStat ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3e5c9c8c-dcc1-4688-85fe-622700923550",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PA12/3dxstat_esd"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dd4c1f34-06f8-41e5-a139-62b81afb1468"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pa12-3dxstat-esd-nylon-12-black",
+      "name": "Nylon 12 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0148c1b-3ede-4f08-a17a-17fddccb6dfa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

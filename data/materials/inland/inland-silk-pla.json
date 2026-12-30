@@ -1,0 +1,625 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/PLA/silk_pla",
+    "ofd_uuid": "1840675b-3489-4883-9b6a-ccf6cb17fd27",
+    "spoolmandb_id": "inland/silk/pla"
+  },
+  "id": "inland-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1840675b-3489-4883-9b6a-ccf6cb17fd27",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "inland/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/inland.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 150,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 220,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/army-green"
+      },
+      "hex": "#3F5758",
+      "id": "inland-silk-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/black"
+      },
+      "hex": "#000000",
+      "id": "inland-silk-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b8ccb34-560a-4c1b-b75d-6f9735161976"
+      },
+      "finish": "silk",
+      "hex": "#0378D0",
+      "id": "inland-silk-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d8f86e3-030a-40fa-b84d-f0a883077340"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/cool-pink"
+      },
+      "hex": "#E7BFFC",
+      "id": "inland-silk-pla-cool-pink",
+      "name": "Cool Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "709c9c9f-0b0e-42f1-9369-0d935fdaf9c8",
+        "spoolmandb_id": "inland/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#C9774B",
+      "id": "inland-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62c836a8-d2ee-4984-bfdb-a2be9392d479"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/cyan"
+      },
+      "hex": "#0084BD",
+      "id": "inland-silk-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d82ec5b-db7a-4686-9b95-b92571a7faa5"
+      },
+      "finish": "silk",
+      "hex": "#08ABFB",
+      "id": "inland-silk-pla-cyan-blue",
+      "name": "Cyan Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2792633-8124-492f-bde8-386552e10770"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/dark-yellow"
+      },
+      "hex": "#D4A625",
+      "id": "inland-silk-pla-dark-yellow",
+      "name": "Dark Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b8311e0-75ed-4fc1-8ed1-e8c6f33573e7"
+      },
+      "finish": "silk",
+      "hex": "#BE8E3C",
+      "id": "inland-silk-pla-dual-color-gold-to-purple",
+      "multi_color_direction": "coaxial",
+      "name": "Dual Color Gold to Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d69f084-7b9e-4ef1-9e2a-1ee1b99e76c9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 220
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a10965b1-1ed6-4f4a-8f77-ac6878da19e6"
+      },
+      "finish": "silk",
+      "id": "inland-silk-pla-dual-color-lime-green-to-magenta",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#DEDE00",
+        "#C80181"
+      ],
+      "name": "Dual Color Lime Green to Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "614e38c7-74c6-4b31-80ee-ee3d61ea90c7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/frosty-evergreen"
+      },
+      "hex": "#074B31",
+      "id": "inland-silk-pla-frosty-evergreen",
+      "name": "Frosty Evergreen",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb2c4302-3833-4604-a400-82dba38689fc",
+        "spoolmandb_id": "inland/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#E3B145",
+      "id": "inland-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb3c65ae-4065-4956-9752-22124a9054ed"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65784bb0-6e76-43dd-b8a5-1eb5a0801339"
+      },
+      "finish": "silk",
+      "hex": "#88899D",
+      "id": "inland-silk-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aad5f7ec-71ee-4ee5-926f-62cfc9d79565"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/green"
+      },
+      "hex": "#04D57C",
+      "id": "inland-silk-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/grey"
+      },
+      "hex": "#B6B3A8",
+      "id": "inland-silk-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/light-blue"
+      },
+      "hex": "#4781B8",
+      "id": "inland-silk-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/light-coral"
+      },
+      "hex": "#C16062",
+      "id": "inland-silk-pla-light-coral",
+      "name": "Light Coral",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/light-gray"
+      },
+      "hex": "#D3D3D3",
+      "id": "inland-silk-pla-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/magenta"
+      },
+      "hex": "#FF00FF",
+      "id": "inland-silk-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d0b5b64-70b5-4598-8ce9-693a1df2c1d7"
+      },
+      "finish": "silk",
+      "id": "inland-silk-pla-mystic-black-gold-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#E3B145",
+        "#2D9E59"
+      ],
+      "name": "Mystic Black-gold-green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8603568-f9cf-4200-a099-3d2e0a2290a4"
+          },
+          "gtin": {
+            "spool": "618996769100"
+          },
+          "net_weight_g": 1000,
+          "sku": "MCPLASILKMYSTIC"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c92ad77-72e1-4b8c-9546-85c967eb61ca"
+      },
+      "finish": "silk",
+      "id": "inland-silk-pla-mystic-copper-purple-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#1D7C6A",
+        "#6C47B2",
+        "#C9774B"
+      ],
+      "name": "Mystic Copper-purple-green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3905d00b-f188-4b51-89b8-c572eb8aa365"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db4fc7a6-8cbc-422a-8d39-c9ef75263e18"
+      },
+      "finish": "silk",
+      "id": "inland-silk-pla-mystic-gold-red-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D33D3D",
+        "#D0E68C",
+        "#E3B145"
+      ],
+      "name": "Mystic Gold Red Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66757224-fe89-4194-b93b-da3d8fb31123"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6a35e12-9879-4a9d-af4f-53ec96ab753e"
+      },
+      "finish": "silk",
+      "id": "inland-silk-pla-mystic-orange-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FF8133",
+        "#008059",
+        "#0378D0"
+      ],
+      "name": "Mystic Orange Blue Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04e65702-ff42-4826-a572-0f0adab5cef5"
+          },
+          "net_weight_g": 1000,
+          "sku": "MCPLASLKMYSTIC1"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/orange"
+      },
+      "hex": "#FF8000",
+      "id": "inland-silk-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/pewter"
+      },
+      "hex": "#787E82",
+      "id": "inland-silk-pla-pewter",
+      "name": "Pewter",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/pink"
+      },
+      "hex": "#FF8FCA",
+      "id": "inland-silk-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bfb0ff4-f985-4fbb-8b56-4861297b6db9",
+        "spoolmandb_id": "inland/silk/pla/purple"
+      },
+      "finish": "silk",
+      "hex": "#9D00B1",
+      "id": "inland-silk-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4040f469-151d-4cf7-a851-56e9c36933db"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "408dcf3e-d12b-4ff2-af36-03c70580bfee",
+        "spoolmandb_id": "inland/silk/pla/red"
+      },
+      "finish": "silk",
+      "hex": "#FF0059",
+      "id": "inland-silk-pla-silk-red",
+      "name": "Silk Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "881587b2-3dbf-4f19-bc9d-ed95a02c6749"
+          },
+          "gtin": {
+            "spool": "618996737215"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "635b5708-5f79-4f83-bf11-b56ef1b98da6",
+        "spoolmandb_id": "inland/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#C9D0D4",
+      "id": "inland-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d6fd146-37d4-4c7e-89ae-4eadbe361bad"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/violet"
+      },
+      "hex": "#82266E",
+      "id": "inland-silk-pla-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52a6c3b9-d7e9-4619-b3d2-03b72658cead",
+        "spoolmandb_id": "inland/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#FFFFFF",
+      "id": "inland-silk-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20307ed2-8337-4367-9a2e-5d67c017af86"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/silk/pla/yellow"
+      },
+      "hex": "#FFFC41",
+      "id": "inland-silk-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    }
+  ]
+}

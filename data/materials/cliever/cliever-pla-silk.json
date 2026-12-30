@@ -1,0 +1,87 @@
+{
+  "brand_id": "cliever",
+  "external_ids": {
+    "ofd_path": "cliever/PLA/pla_silk",
+    "ofd_uuid": "9ac6a4d4-b247-4a81-bf0a-cdf379d45328"
+  },
+  "id": "cliever-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9ac6a4d4-b247-4a81-bf0a-cdf379d45328",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cliever/PLA/pla_silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "34423415-a30d-4034-88b8-d915895bab4e"
+      },
+      "hex": "#70523E",
+      "id": "cliever-pla-silk-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e4604e6-6ab6-482f-9d42-b3e44f026839"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90e33bbb-d2cc-45f4-9acd-a8358c64416c"
+      },
+      "hex": "#C19A28",
+      "id": "cliever-pla-silk-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61b27a42-24be-48b8-a06f-ca26e53ef632"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "299047f6-92f0-4019-b129-a1cb3ae591de"
+      },
+      "hex": "#76787E",
+      "id": "cliever-pla-silk-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91102eac-8e8a-48c9-9c3c-35c844ca6664"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

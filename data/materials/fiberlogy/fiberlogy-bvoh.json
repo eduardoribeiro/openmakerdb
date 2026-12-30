@@ -1,0 +1,63 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/BVOH/bvoh",
+    "ofd_uuid": "74bfe10a-944d-412c-9abb-0ef9f23b39f8"
+  },
+  "id": "fiberlogy-bvoh",
+  "material_class": "BVOH",
+  "name": "BVOH",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "74bfe10a-944d-412c-9abb-0ef9f23b39f8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/BVOH/bvoh"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 320,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "214bf3fc-8818-4081-a438-a2cb90c3bc44"
+      },
+      "hex": "#FAF8DF",
+      "id": "fiberlogy-bvoh-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "226b6d0a-98f1-42ac-8d63-0228eff6debd"
+          },
+          "gtin": {
+            "spool": "5902560991802"
+          },
+          "net_weight_g": 500,
+          "tare_weight_g": 320
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/TPU/flexible_95a_gt_3_tpu",
+    "ofd_uuid": "c7e460ff-a27d-448a-ab7b-dbd4a482fe10"
+  },
+  "id": "sainsmart-flexible-95a-gt-3-tpu",
+  "material_class": "TPU",
+  "name": "Flexible 95A Gt 3 TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c7e460ff-a27d-448a-ab7b-dbd4a482fe10",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/TPU/flexible_95a_gt_3_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 0
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5fcd86fe-8060-4eec-866c-7d70376a5a6b"
+      },
+      "hex": "#E4E7E5",
+      "id": "sainsmart-flexible-95a-gt-3-tpu-transparent-anti-bacteria",
+      "name": "Transparent Anti Bacteria",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90e38f35-87d2-4679-a338-2d3f70c749d6"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "atomic-filament",
+  "external_ids": {
+    "ofd_path": "atomic_filament/ABS/cf_abs",
+    "ofd_uuid": "1a9962c4-8770-4852-8853-27d7d6eb66d0"
+  },
+  "id": "atomic-filament-abs-cf",
+  "material_class": "ABS",
+  "name": "ABS CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1a9962c4-8770-4852-8853-27d7d6eb66d0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/atomic_filament/ABS/cf_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 125,
+      "min": 105
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "97540b91-6e02-4ee4-9e1c-c4abfce071f8"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-abs-cf-ultra-black",
+      "name": "Ultra Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc94aff2-536b-45b5-82bb-7bd1f4d54ff0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

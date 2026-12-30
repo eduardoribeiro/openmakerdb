@@ -1,0 +1,218 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/PLA/silk",
+    "ofd_uuid": "8117e0e4-07f8-4538-b53c-a7c7dd5d1d91",
+    "spoolmandb_id": "ambrosia/silk/pla"
+  },
+  "id": "ambrosia-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8117e0e4-07f8-4538-b53c-a7c7dd5d1d91",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/PLA/silk"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 0
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/silk/pla/blue-plus-green"
+      },
+      "id": "ambrosia-pla-silk-blue-plus-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#045A84",
+        "#06666D"
+      ],
+      "name": "Blue+Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/silk/pla/blue-plus-purple"
+      },
+      "id": "ambrosia-pla-silk-blue-plus-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#164CB2",
+        "#50237E"
+      ],
+      "name": "Blue+Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f44b52df-9bb0-42d0-ac80-f75723ebf7cc",
+        "spoolmandb_id": "ambrosia/silk/pla/bright-gold"
+      },
+      "finish": "silk",
+      "hex": "#FAC33A",
+      "id": "ambrosia-pla-silk-bright-gold",
+      "name": "Bright Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91e59f5f-a16b-4b4c-a888-82c690a3aee2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/silk/pla/gold-plus-red"
+      },
+      "id": "ambrosia-pla-silk-gold-plus-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#DF3F22",
+        "#EF1B3B"
+      ],
+      "name": "Gold+Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1dc76f3a-f3f8-471e-bcb5-a2330899805b",
+        "spoolmandb_id": "ambrosia/silk/pla/metal-grey"
+      },
+      "finish": "silk",
+      "hex": "#5B585A",
+      "id": "ambrosia-pla-silk-metal-grey",
+      "name": "Metal Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1a539e3-53cf-4716-9a85-548d990a9321"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/silk/pla/rainbow-candy"
+      },
+      "id": "ambrosia-pla-silk-rainbow-candy",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#8F8AAC",
+        "#46A593",
+        "#E56F7F"
+      ],
+      "name": "Rainbow Candy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/silk/pla/rainbow-silk"
+      },
+      "id": "ambrosia-pla-silk-rainbow-silk",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#F26C65",
+        "#8C7C9C",
+        "#A0B574"
+      ],
+      "name": "Rainbow Silk",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/silk/pla/yellow-plus-green"
+      },
+      "id": "ambrosia-pla-silk-yellow-plus-green",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#7FBC29",
+        "#D7D325"
+      ],
+      "name": "Yellow+Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

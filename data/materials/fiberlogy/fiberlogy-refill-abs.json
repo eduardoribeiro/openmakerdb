@@ -1,0 +1,120 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/ABS/refill_abs",
+    "ofd_uuid": "520d142c-838d-4041-a079-42cce596bd6d"
+  },
+  "id": "fiberlogy-refill-abs",
+  "material_class": "ABS",
+  "name": "Refill ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "520d142c-838d-4041-a079-42cce596bd6d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/ABS/refill_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d1bd46cc-3e96-468f-be97-fda4f8528e16"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-refill-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb3e5814-d661-4887-a787-73d64390b8ee"
+          },
+          "gtin": {
+            "spool": "5902560997835"
+          },
+          "net_weight_g": 850,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bac8722c-29ee-4cbc-a8fb-1769a3bb2624"
+      },
+      "hex": "#53565A",
+      "id": "fiberlogy-refill-abs-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22b5a8f7-ca4c-4f50-858b-88b7d9c9a0c9"
+          },
+          "gtin": {
+            "spool": "5902560997828"
+          },
+          "net_weight_g": 850,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "84bb0cc3-e0ff-483e-821d-699435882277"
+      },
+      "hex": "#BBBCBC",
+      "id": "fiberlogy-refill-abs-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf72cb67-8d09-4457-92fa-0fcfe8977e45"
+          },
+          "gtin": {
+            "spool": "5902560997811"
+          },
+          "net_weight_g": 850,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64f2b424-5cc1-41db-a9ab-3633f0d6423f"
+      },
+      "hex": "#FFFFFF",
+      "id": "fiberlogy-refill-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f84346df-0e66-4e44-b67b-6da4e1f22b9f"
+          },
+          "gtin": {
+            "spool": "5902560997804"
+          },
+          "net_weight_g": 850,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

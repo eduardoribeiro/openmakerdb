@@ -1,0 +1,174 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/translucent_pla",
+    "ofd_uuid": "dbc6278e-2e6a-4d64-ad48-2ad7b89e5f98"
+  },
+  "id": "panchroma-translucent-pla",
+  "material_class": "PLA",
+  "name": "Translucent PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dbc6278e-2e6a-4d64-ad48-2ad7b89e5f98",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/translucent_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e26b6367-a079-4724-af34-e490f43e9675"
+      },
+      "hex": "#08ABFB",
+      "id": "panchroma-translucent-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3217d775-7f30-4c2b-aa8d-1b9c97b9b281"
+          },
+          "gtin": {
+            "spool": "6938936700173"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02001",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a52df637-7b9a-443e-b68b-98993c809ac0"
+      },
+      "hex": "#9199A4",
+      "id": "panchroma-translucent-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e4d73be-fe3e-4bfe-97e3-51fbe073c188"
+          },
+          "gtin": {
+            "spool": "6938936714385"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02004",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 11.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19530239-1748-42f4-938b-d2ac6d2da8e8"
+      },
+      "hex": "#D93B90",
+      "id": "panchroma-translucent-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab8f6260-2a3f-48c0-8fce-c79244843f07"
+          },
+          "gtin": {
+            "spool": "6938936700180"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02002",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 7.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a5fdcfa-0e62-4008-b877-ff8c0069ae5d"
+      },
+      "hex": "#E8E6D0",
+      "id": "panchroma-translucent-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9bc7df9-511d-4905-b4b2-df410f298179"
+          },
+          "gtin": {
+            "spool": "6938936715306"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02037",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 21
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66e7939d-9e0d-4ee3-b961-028ea270762b"
+      },
+      "hex": "#F9ED3D",
+      "id": "panchroma-translucent-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "771204e3-2683-4766-a8dc-255c2165a0b2"
+          },
+          "gtin": {
+            "spool": "6938936714392"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA02003",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "translucent": true,
+      "transmission_distance_mm": 14
+    }
+  ]
+}

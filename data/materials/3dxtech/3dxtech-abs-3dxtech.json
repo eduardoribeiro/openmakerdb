@@ -1,0 +1,663 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/ABS/3dxtech",
+    "ofd_uuid": "2d3720fb-b1ca-4110-b893-5075e7b1ef1a",
+    "spoolmandb_id": "3dxtech/abs/abs"
+  },
+  "id": "3dxtech-abs-3dxtech",
+  "material_class": "ABS",
+  "name": "ABS 3DXTech",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2d3720fb-b1ca-4110-b893-5075e7b1ef1a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/ABS/3dxtech"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3dxtech/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3dxtech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1000,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 340,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dxtech/abs/abs/alpine-green"
+      },
+      "hex": "#556B2F",
+      "id": "3dxtech-abs-3dxtech-alpine-green",
+      "name": "Alpine Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dxtech/abs/abs/army-green"
+      },
+      "hex": "#4B5320",
+      "id": "3dxtech-abs-3dxtech-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "720e55fe-a220-4635-9e8e-0888b2bd48f2",
+        "spoolmandb_id": "3dxtech/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-abs-3dxtech-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30e8686e-3700-4315-a8d8-a10c0f1d8f59"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81f790c8-59ac-4b24-8ae9-8b1d141cae6d",
+        "spoolmandb_id": "3dxtech/abs/abs/burgundy"
+      },
+      "hex": "#AA0101",
+      "id": "3dxtech-abs-3dxtech-burgundy",
+      "name": "Burgundy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7c0fff0-7ddb-498b-aad7-6a6826a67156"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9adecc9c-1b26-46a3-9a57-b1067246137a",
+        "spoolmandb_id": "3dxtech/abs/abs/dark-grey"
+      },
+      "hex": "#6A6C6E",
+      "id": "3dxtech-abs-3dxtech-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3655ff82-744a-4b8e-8391-861ea2524bb6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dxtech/abs/abs/glacier-grey"
+      },
+      "hex": "#D3D3D3",
+      "id": "3dxtech-abs-3dxtech-glacier-grey",
+      "name": "Glacier Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7d58243-30fa-462e-8dec-a6700edadc27",
+        "spoolmandb_id": "3dxtech/abs/abs/green"
+      },
+      "hex": "#41A840",
+      "id": "3dxtech-abs-3dxtech-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79ddc54e-6bee-4a3f-a91a-0dfd445a7361"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd89197c-b647-4778-b543-539a555a7a63"
+      },
+      "hex": "#C3CCD5",
+      "id": "3dxtech-abs-3dxtech-lightglacier-grey",
+      "name": "Lightglacier Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43279cde-bab5-439e-9f2d-b47de3773a7f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9dfda40-5965-4707-b038-85c00229f3bb",
+        "spoolmandb_id": "3dxtech/abs/abs/metallic-copper"
+      },
+      "hex": "#C06341",
+      "id": "3dxtech-abs-3dxtech-metallic-copper",
+      "name": "Metallic Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c16f1651-ae56-46ed-bd5f-ee0a478b2d2a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbb82d3d-4a55-4569-9c9f-fb1b6f7fe8ce",
+        "spoolmandb_id": "3dxtech/abs/abs/metallic-gold"
+      },
+      "hex": "#DDB95D",
+      "id": "3dxtech-abs-3dxtech-metallic-gold",
+      "name": "Metallic Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee87e7ab-fb35-44f4-96c4-4e1f37b0a1f2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b5c0fcbf-7a50-4e7d-a781-4f5d91e889a0",
+        "spoolmandb_id": "3dxtech/abs/abs/natural"
+      },
+      "hex": "#F2EFE9",
+      "id": "3dxtech-abs-3dxtech-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6dfd6f3-bec9-4cf5-b1ee-815f7ba06218"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43b81a97-d3a0-494e-b827-420f4e4df3f2",
+        "spoolmandb_id": "3dxtech/abs/abs/orange"
+      },
+      "hex": "#FF5F2E",
+      "id": "3dxtech-abs-3dxtech-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2fa753c-2051-4ce2-807e-687c50c2ddfa"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e98516b-03d8-417c-8d74-3b0c9984ec4a",
+        "spoolmandb_id": "3dxtech/abs/abs/red"
+      },
+      "hex": "#E20010",
+      "id": "3dxtech-abs-3dxtech-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2c31916-c0a4-4b22-989c-a381a2e98ad3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15f1b9fe-2800-4359-bfd9-7a5c01827926",
+        "spoolmandb_id": "3dxtech/abs/abs/reflex-blue"
+      },
+      "hex": "#2E56F1",
+      "id": "3dxtech-abs-3dxtech-reflex-blue",
+      "name": "Reflex Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07ddaa76-6c97-42b3-9cef-d65f59f0b146"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dxtech/abs/abs/ultra-blue"
+      },
+      "hex": "#4169E1",
+      "id": "3dxtech-abs-3dxtech-ultra-blue",
+      "name": "Ultra Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc7bfc5b-d8cf-4efc-9bb8-0178e9360fd6",
+        "spoolmandb_id": "3dxtech/abs/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "3dxtech-abs-3dxtech-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1dbf6b03-4706-4572-ade9-11afcf4ddf7b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "084c9666-86e1-4ba2-8e59-d1b6973f7db6",
+        "spoolmandb_id": "3dxtech/abs/abs/yellow"
+      },
+      "hex": "#FBE200",
+      "id": "3dxtech-abs-3dxtech-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ee4310e-a192-4520-a04f-b6e0755c9b48"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 340
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 4000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

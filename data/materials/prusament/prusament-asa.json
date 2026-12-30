@@ -1,0 +1,335 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/ASA/asa",
+    "ofd_uuid": "6166952f-2214-4863-ad60-0d4139e95158",
+    "spoolmandb_id": "prusament/asa/asa"
+  },
+  "id": "prusament-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6166952f-2214-4863-ad60-0d4139e95158",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 105
+    },
+    "chamber_temp_c": {
+      "min": 55
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 193,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "165e552b-0f59-43c3-89f8-2116fec9ab5c",
+        "spoolmandb_id": "prusament/asa/asa/jet-black"
+      },
+      "hex": "#292824",
+      "id": "prusament-asa-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f583ce16-2e54-4cac-95af-0dc99000e8bc"
+          },
+          "gtin": {
+            "spool": "8594173675216"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1ffaa31-0e28-494a-9914-ad19a669428f"
+          },
+          "gtin": {
+            "spool": "8594173675216"
+          },
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6fb1e2b-c721-4b70-989d-7e440814247c",
+        "spoolmandb_id": "prusament/asa/asa/lipstick-red"
+      },
+      "hex": "#D02F37",
+      "id": "prusament-asa-lipstick-red",
+      "name": "Lipstick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b12a005b-de60-4393-9812-530af6efb13a"
+          },
+          "gtin": {
+            "spool": "8594173675698"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56801e58-3447-484d-a0a9-9770194e6c03"
+          },
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6befb48e-a1e1-4182-88fc-a28cc4ca966a",
+        "spoolmandb_id": "prusament/asa/asa/natural"
+      },
+      "hex": "#D6D6CD",
+      "id": "prusament-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0394d562-b7fd-4840-be00-9be1ca26dd77"
+          },
+          "gtin": {
+            "spool": "8594173675247"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca6547f0-3b94-4e64-820e-0933bb301cd9"
+          },
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5030d5f-7795-4683-a85b-878f68e9e305",
+        "spoolmandb_id": "prusament/asa/asa/olive-green"
+      },
+      "hex": "#72794F",
+      "id": "prusament-asa-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "108bb304-2f98-4315-b123-7a87e282278e"
+          },
+          "net_weight_g": 850
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5bd7401-bcc5-4b35-bfb0-a53a8d32e72c",
+        "spoolmandb_id": "prusament/asa/asa/prusa-galaxy-black"
+      },
+      "hex": "#2F2F2F",
+      "id": "prusament-asa-prusa-galaxy-black",
+      "name": "Prusa Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2eab364b-331d-49bb-b8d9-ad6e5f24308d"
+          },
+          "gtin": {
+            "spool": "8594173675230"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1b78456-a72e-43bc-8a37-7da110e134dd"
+          },
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a200579a-a8d6-4a96-b9a4-823ba9356d54"
+      },
+      "hex": "#00FA9A",
+      "id": "prusament-asa-prusa-green",
+      "name": "Prusa Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4c66208-81f5-46c5-89f9-4c8a0a25f400"
+          },
+          "gtin": {
+            "spool": "8594173676251"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18ab7663-5479-443c-862d-bcb9242ecf5e"
+          },
+          "gtin": {
+            "spool": "8594173676251"
+          },
+          "net_weight_g": 850
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22d65a97-af8c-462c-af60-c2e211e71240",
+        "spoolmandb_id": "prusament/asa/asa/prusa-orange"
+      },
+      "hex": "#F55928",
+      "id": "prusament-asa-prusa-orange",
+      "name": "Prusa Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2f5c62c-2c32-42ce-acd5-e7907a1ea091"
+          },
+          "gtin": {
+            "spool": "8594173675223"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ddb7e185-87e5-4ce1-9d51-ed036f1299a4"
+          },
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c3192f9d-4346-4b67-bbc2-7ee8da2ba3d5",
+        "spoolmandb_id": "prusament/asa/asa/prusa-pro-green"
+      },
+      "hex": "#7BDDBD",
+      "id": "prusament-asa-prusa-pro-green",
+      "name": "Prusa Pro Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "177f8f62-c12e-47ce-8b56-104026fac779"
+          },
+          "net_weight_g": 850
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58ce0d76-1e7b-400b-bc06-0d6df0d0f5f4",
+        "spoolmandb_id": "prusament/asa/asa/sapphire-blue"
+      },
+      "hex": "#3B4468",
+      "id": "prusament-asa-sapphire-blue",
+      "name": "Sapphire Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "696077aa-8646-4f3c-8227-a83167fbaf42"
+          },
+          "gtin": {
+            "spool": "8594173675681"
+          },
+          "net_weight_g": 800
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ed408ce-0dfe-4d0d-b1f2-45f2a5212907"
+          },
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8fad425-ba7b-4226-a373-3602e86cf60f",
+        "spoolmandb_id": "prusament/asa/asa/signal-white"
+      },
+      "hex": "#E3DFD9",
+      "id": "prusament-asa-signal-white",
+      "name": "Signal White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb459476-9b3b-4f94-98a9-cba600e87fd9"
+          },
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 193
+        }
+      ]
+    }
+  ]
+}

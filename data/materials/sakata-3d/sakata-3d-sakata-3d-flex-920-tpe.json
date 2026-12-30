@@ -1,0 +1,89 @@
+{
+  "brand_id": "sakata-3d",
+  "external_ids": {
+    "ofd_path": "sakata_3d/TPE/sakata_3d_flex_920_blanco",
+    "ofd_uuid": "a6000016-6b66-4ede-bcb4-9ac7bc1a165d"
+  },
+  "id": "sakata-3d-sakata-3d-flex-920-tpe",
+  "material_class": "TPE",
+  "name": "Sakata 3D FleX-920",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a6000016-6b66-4ede-bcb4-9ac7bc1a165d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sakata_3d/TPE/sakata_3d_flex_920_blanco"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 220
+    },
+    "shore_hardness": "96A",
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9b076863-e7f1-40fd-8a63-9bb409cb2dae"
+      },
+      "hex": "#000000",
+      "id": "sakata-3d-sakata-3d-flex-920-tpe-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c338b06-3bba-4856-9c3a-636b40c86c4b"
+          },
+          "gtin": {
+            "spool": "8436618231550"
+          },
+          "net_weight_g": 1000,
+          "sku": "807011",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e750ce40-564c-4c45-bfa3-64f1bcc94a33"
+      },
+      "hex": "#FFFFFF",
+      "id": "sakata-3d-sakata-3d-flex-920-tpe-natural",
+      "name": "NATURAL",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09b0d8f5-62f0-4c8f-8d3e-5b6acaf2da6e"
+          },
+          "gtin": {
+            "spool": "8436618231536"
+          },
+          "net_weight_g": 1000,
+          "sku": "307011",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

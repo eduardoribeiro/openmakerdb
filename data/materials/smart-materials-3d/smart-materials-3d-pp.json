@@ -1,0 +1,104 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PP/pp",
+    "ofd_uuid": "68db16d0-78ae-4e10-b24b-2a54c879a574"
+  },
+  "id": "smart-materials-3d-pp",
+  "material_class": "PP",
+  "name": "PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "68db16d0-78ae-4e10-b24b-2a54c879a574",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PP/pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 0.9,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8c3a6a45-f056-4b53-aeaf-b9743e1dbcc4"
+      },
+      "hex": "#F0EBE5",
+      "id": "smart-materials-3d-pp-innovatefil",
+      "name": "INNOVATEFIL®",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f65a101-af8a-494e-b89a-19c71b553659"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5b66700-32ac-4e17-9a8a-70b41ddde56d"
+      },
+      "hex": "#F0EBE5",
+      "id": "smart-materials-3d-pp-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "322d1187-0d11-4715-b108-2f144021b2a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6fc3ef5c-1a05-48d1-aaab-7cfe76f7c741"
+      },
+      "hex": "#EADAC2",
+      "id": "smart-materials-3d-pp-suort",
+      "name": "Suort",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29bdf56a-bc96-47e1-bb61-c6e8afe9a128"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e0f7c8c-7206-4983-8e4f-46292931bb48"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-pp-true-black",
+      "name": "True Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "571d8bcf-bd4f-417c-a63b-2e418bc7e6c9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

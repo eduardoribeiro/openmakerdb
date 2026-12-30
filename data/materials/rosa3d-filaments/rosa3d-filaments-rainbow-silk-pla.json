@@ -1,0 +1,110 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/rainbow_silk_pla",
+    "ofd_uuid": "b907e1b7-e1c3-44fd-8b2c-a6844f2efb70"
+  },
+  "id": "rosa3d-filaments-rainbow-silk-pla",
+  "material_class": "PLA",
+  "name": "Rainbow Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b907e1b7-e1c3-44fd-8b2c-a6844f2efb70",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/rainbow_silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8d394eef-45e6-4650-9cf9-29141372ed2b"
+      },
+      "finish": "silk",
+      "id": "rosa3d-filaments-rainbow-silk-pla-fire",
+      "multi_color_hexes": [
+        "#EC0000",
+        "#F8CC00",
+        "#FA8423"
+      ],
+      "name": "Fire",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0ff587d-7f51-41c6-b510-c7439c40ff67"
+          },
+          "gtin": {
+            "spool": "5907753135506"
+          },
+          "net_weight_g": 350
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0bef6cd-6e8c-44a0-8a21-ab67b93dbb78"
+          },
+          "gtin": {
+            "spool": "5907753133793"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "765896a3-b42b-407c-8433-8ec1775c65dc"
+      },
+      "finish": "silk",
+      "id": "rosa3d-filaments-rainbow-silk-pla-tropical",
+      "multi_color_hexes": [
+        "#E8BD00",
+        "#0085CA",
+        "#6C47B2",
+        "#963877",
+        "#CE5D4C"
+      ],
+      "name": "Tropical",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f984022-9e82-46fb-b7bc-2f69d2c3f0e0"
+          },
+          "gtin": {
+            "spool": "5907753135513"
+          },
+          "net_weight_g": 350
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e58e4996-bfc3-4950-8d9e-fdc579061b8f"
+          },
+          "gtin": {
+            "spool": "5907753133786"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "brand_id": "kingroon",
+  "external_ids": {
+    "ofd_path": "kingroon/PLA/silk_pla",
+    "ofd_uuid": "e2cb2c04-096d-44dc-8fa7-042212819759"
+  },
+  "id": "kingroon-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e2cb2c04-096d-44dc-8fa7-042212819759",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kingroon/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bab37708-975a-4346-9eea-56f6265df1cc"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-blue-green-orange-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#1DAF5E",
+        "#FFB031",
+        "#0E21AE"
+      ],
+      "name": "Blue Green Orange tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "863f6e21-f8f7-496e-8d94-8a3737ee3f8e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eec73d0f-da2e-49cc-9c98-4f15b263add5"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-blue-yellow-green-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#4921C1",
+        "#E2FF4D",
+        "#008059"
+      ],
+      "name": "Blue Yellow Green tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f2f826a-b227-4523-bb46-efd9f5db5929"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c608239-a82e-47b1-9a5d-49a2a2380b49"
+      },
+      "finish": "silk",
+      "hex": "#F4AC23",
+      "id": "kingroon-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cac1175-ad3e-406a-8253-777bb680106a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9ce81ee-9083-4eec-96b4-7681f5e4ba3c"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-gold-green-black-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#11784F",
+        "#000000"
+      ],
+      "name": "Gold Green Black tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cb0f1c2-d9e5-4936-90c2-5a126dbb9695"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9800882-f6be-49a0-a39a-e930268649ee"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-gold-green-blue-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#4921C1",
+        "#F4AC23",
+        "#11784F"
+      ],
+      "name": "Gold Green Blue tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "10b5deef-4b8a-4f7a-9929-27298e43b2c9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f2080d4-4571-46c4-93b7-1ebd66bc8643"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-gold-green-rose-red-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#DDB95D",
+        "#3D9441",
+        "#BF7473"
+      ],
+      "name": "Gold Green Rose Red tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a47273d-56e0-4066-a5e9-6a494ef368f2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9f7a289-3a8d-44ef-ab67-27535ceddd0f"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-gold-purple-red-black-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#3F235D",
+        "#D21B31"
+      ],
+      "name": "Gold Purple Red Black tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00ea9ff7-1b00-418c-8267-da512029cdf3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28858aea-36c3-4fe9-9cf5-407aeeebcbe9"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-gold-purple-red-blue-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#6000B0",
+        "#D21B31",
+        "#0E21AE"
+      ],
+      "name": "Gold Purple Red Blue tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43d44515-3037-4eeb-ae77-d75f829ee390"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43211f40-ac28-4312-9a91-936381bc3c28"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-gold-silver-copper-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#AEB8C1",
+        "#863938"
+      ],
+      "name": "Gold Silver Copper tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "650b4b04-6803-4fbe-bbe8-5cbe3750a617"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f30d137b-fdf5-4795-930b-cc5ffca37c08"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-green-purple-copper-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#008059",
+        "#BE2ED6",
+        "#863938"
+      ],
+      "name": "Green Purple Copper tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88465855-c29c-44b1-8d57-e1df5843a81e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11924c4b-97f7-4ddb-a066-a232dfa520c3"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-multicolor-blue-green-purple-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#7F068C",
+        "#206233"
+      ],
+      "name": "Multicolor Blue Green Purple tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e35b8b86-c89a-44c0-a17b-b39c956d6c5f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09a5b1cb-815b-4dbc-a6da-50b291bacb3c"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-purple-red-blue-green-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#6000B0",
+        "#AC1A17",
+        "#04A584"
+      ],
+      "name": "Purple Red Blue Green tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c1e407c-c3d2-4f89-a895-0038b0b17ad7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0f1b097-e7d5-4ec3-b7d7-02ecb9b8c0d7"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-rainbow-candy",
+      "multi_color_hexes": [
+        "#62E480",
+        "#485CC7",
+        "#D93382",
+        "#E2FF4D"
+      ],
+      "name": "Rainbow Candy",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "733640c0-8d76-4611-9ed3-c2e5c9ae6565"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78fd3f55-12b8-46fa-a89b-45925365de50"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-rainbow-forest",
+      "multi_color_hexes": [
+        "#39B9DB",
+        "#6C47B2",
+        "#EEA061",
+        "#E2FF4D",
+        "#62E480"
+      ],
+      "name": "Rainbow Forest",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53b7b686-507b-4978-afdb-230063ec0486"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86e62e1d-9ddb-4b36-af05-518b936cec67"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-rainbow-macaroon",
+      "multi_color_hexes": [
+        "#00E3E2",
+        "#BB264D",
+        "#FA8423",
+        "#E2FF4D",
+        "#62E480"
+      ],
+      "name": "Rainbow Macaroon",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d01605b0-b430-493f-a7c7-d682994cf30e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e0bc2c2-f91b-419e-93fb-2765e8cb643a"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-rainbow-universe",
+      "multi_color_hexes": [
+        "#7F068C",
+        "#1E5A4F",
+        "#0E21AE"
+      ],
+      "name": "Rainbow Universe",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f50b33c-867b-405d-9306-fd9598ca6848"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd875c8e-56a7-49dc-a41c-f390c1525499"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-red-gold-blue-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#AC1A17",
+        "#F6C500",
+        "#4921C1"
+      ],
+      "name": "Red Gold Blue tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aafbfb9e-94ba-4b3b-a871-94d88005d64a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40a697a4-006b-4015-83ae-4593a56ab8a8"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-red-gold-purple-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#B7293E",
+        "#F6C500",
+        "#C63DBA"
+      ],
+      "name": "Red Gold Purple tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1688ea4-686a-4132-99ba-91b219484aaa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a8bb956-d925-4fa3-be97-ad942edd6f77"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-red-green-blue-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C4376D",
+        "#11784F",
+        "#0353BA"
+      ],
+      "name": "Red Green Blue tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57e196db-f4a8-4bfc-8267-0349a38200c7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "619a475e-8048-4dc2-82f3-f8cd70ff9919"
+      },
+      "finish": "silk",
+      "id": "kingroon-silk-pla-red-yellow-blue-tri-color",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#C7B91F",
+        "#861D2B"
+      ],
+      "name": "Red Yellow Blue tri-color",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90186317-bccc-4b35-aa67-49e6450e6f1d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71a5faae-8fc5-42d3-89ea-58ec190f8b6c"
+      },
+      "hex": "#5C284C",
+      "id": "kingroon-silk-pla-silk-black-blue",
+      "name": "Silk Black Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf6de659-db0d-44e3-bdce-64e2d5c8b997"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "608f8898-262e-4f64-a00a-22baf906582d"
+      },
+      "hex": "#ECF014",
+      "id": "kingroon-silk-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c0fccc5-4628-46e8-b31b-36dab730a34d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42d34fc8-a626-4d13-81b9-ff6e8579b8fb"
+      },
+      "finish": "silk",
+      "hex": "#9FAE2D",
+      "id": "kingroon-silk-pla-yellow-green",
+      "name": "Yellow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd1241d8-6987-4d57-804b-43c9aab0a59c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

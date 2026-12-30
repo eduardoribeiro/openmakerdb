@@ -1,0 +1,119 @@
+{
+  "brand_id": "anycubic",
+  "external_ids": {
+    "ofd_path": "anycubic/ABS/abs",
+    "ofd_uuid": "8bcccfc6-3726-401a-bc51-4a2eb522edf8",
+    "spoolmandb_id": "anycubic/abs/abs"
+  },
+  "id": "anycubic-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8bcccfc6-3726-401a-bc51-4a2eb522edf8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/anycubic/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "anycubic/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/anycubic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 127,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4787bafe-6c94-4842-9d4d-587c42d3298d",
+        "spoolmandb_id": "anycubic/abs/abs/black"
+      },
+      "hex": "#212721",
+      "id": "anycubic-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f9279af9-acd3-4e67-ae68-b68bd4a02c96"
+          },
+          "gtin": {
+            "spool": "6974662353375"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc27860f-8684-4569-b6e3-c63e257958a4",
+        "spoolmandb_id": "anycubic/abs/abs/grey"
+      },
+      "hex": "#A7A8AA",
+      "id": "anycubic-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a94d164d-b67b-442b-aa53-3e8819f00793"
+          },
+          "gtin": {
+            "spool": "6974662353399"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c84be97a-69b4-4398-9b38-474c2dec0da1",
+        "spoolmandb_id": "anycubic/abs/abs/white"
+      },
+      "hex": "#F1F0ED",
+      "id": "anycubic-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a345acc4-2f3f-4586-97fd-0e1970562669"
+          },
+          "gtin": {
+            "spool": "6974662353382"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    }
+  ]
+}

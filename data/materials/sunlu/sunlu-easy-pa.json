@@ -1,0 +1,72 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "spoolmandb_id": "sunlu/easy/pa"
+  },
+  "id": "sunlu-easy-pa",
+  "material_class": "PA",
+  "name": "Easy",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/easy/pa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 30
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/easy/pa/black"
+      },
+      "hex": "#000000",
+      "id": "sunlu-easy-pa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/easy/pa/natural"
+      },
+      "hex": "#F6F2E8",
+      "id": "sunlu-easy-pa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

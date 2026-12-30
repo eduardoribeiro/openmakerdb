@@ -1,0 +1,108 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/TPC/anasa_tpc",
+    "ofd_uuid": "5d7ba268-2f1f-45da-a133-e343cc5a44ec",
+    "spoolmandb_id": "tectonic-3d/anasa/tpc"
+  },
+  "id": "tectonic-3d-anasa-tpc",
+  "material_class": "TPC",
+  "name": "Anasa Tpc",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5d7ba268-2f1f-45da-a133-e343cc5a44ec",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/TPC/anasa_tpc"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/anasa/tpc",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3c3021ba-0043-484e-9b62-a42a82d4331e",
+        "spoolmandb_id": "tectonic-3d/anasa/tpc/95a-45d-black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-anasa-tpc-95a-45d-black",
+      "name": "95A (45D) Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "914e7c44-1c18-4b99-b83d-89274b54fd5d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c17abaa-7a10-4098-867e-d39bb4f03c45",
+        "spoolmandb_id": "tectonic-3d/anasa/tpc/95a-45d-natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "tectonic-3d-anasa-tpc-95a-45d-natural",
+      "name": "95A (45D) Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61c5239c-d59c-4d88-b564-7e6c2df5deb1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "895e4ca8-2aec-493f-a97c-4f32f4d867d8",
+        "spoolmandb_id": "tectonic-3d/anasa/tpc/l80a-34d-black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-anasa-tpc-l80a-34d-black",
+      "name": "L80A (34D) Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ec14c17-dd19-49f3-af48-b27d5140d88e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e263cf4-5194-48fd-8c19-e795918463b5",
+        "spoolmandb_id": "tectonic-3d/anasa/tpc/l80a-34d-natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "tectonic-3d-anasa-tpc-l80a-34d-natural",
+      "name": "L80A (34D) Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50121c23-1373-4f5f-a64b-3f1ef1551855"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

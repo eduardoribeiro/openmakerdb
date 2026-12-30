@@ -1,0 +1,130 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PLA/silk_rapido",
+    "ofd_uuid": "4b9be2a3-e2c3-4536-b022-0e8e3437896e",
+    "spoolmandb_id": "qidi-tech/silk-rapido/pla"
+  },
+  "id": "qidi-tech-pla-silk-rapido",
+  "material_class": "PLA",
+  "name": "PLA Silk Rapido",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4b9be2a3-e2c3-4536-b022-0e8e3437896e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PLA/silk_rapido"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/silk-rapido/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "23709646-1a5a-425c-be87-a535fb7d2515",
+        "spoolmandb_id": "qidi-tech/silk-rapido/pla/bronze"
+      },
+      "finish": "silk",
+      "hex": "#BEB09E",
+      "id": "qidi-tech-pla-silk-rapido-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "299a7201-dd88-4681-8c22-949764c87bb1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a016c136-b52a-478a-917f-040903238b84",
+        "spoolmandb_id": "qidi-tech/silk-rapido/pla/green"
+      },
+      "finish": "silk",
+      "hex": "#BDF2E0",
+      "id": "qidi-tech-pla-silk-rapido-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f3aedc8-f608-48c8-8903-f397805d9fd1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a18b193-5816-4e2f-8229-179a37eb0888",
+        "spoolmandb_id": "qidi-tech/silk-rapido/pla/rose-red"
+      },
+      "finish": "silk",
+      "hex": "#D6A2A1",
+      "id": "qidi-tech-pla-silk-rapido-rose-red",
+      "name": "Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "987b474c-3409-4610-84ab-f30368c9cf6f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46f3e05d-da88-4550-a1b6-0bcd587e949c",
+        "spoolmandb_id": "qidi-tech/silk-rapido/pla/skin"
+      },
+      "finish": "silk",
+      "hex": "#F2DCC2",
+      "id": "qidi-tech-pla-silk-rapido-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22cf9541-6725-46d6-8937-d19a05feeb96"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

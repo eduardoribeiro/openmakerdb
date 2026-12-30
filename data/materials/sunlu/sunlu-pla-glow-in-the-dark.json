@@ -1,0 +1,912 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/pla_glow_in_the_dark",
+    "ofd_uuid": "b05e5084-5387-42e3-99a8-aebb3d7f102f"
+  },
+  "id": "sunlu-pla-glow-in-the-dark",
+  "material_class": "PLA",
+  "name": "PLA Glow In The Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b05e5084-5387-42e3-99a8-aebb3d7f102f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/pla_glow_in_the_dark"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3d3bce98-2d2c-487f-9c67-d5b0e5830c3d"
+      },
+      "hex": "#0092CB",
+      "id": "sunlu-pla-glow-in-the-dark-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6cb064c-5b65-4e3a-a822-22b219c53a43"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "93b996f6-107a-4f5c-8f84-4841a954de2c"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c50cf8ea-96c9-4245-90d1-51416c52d394"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f2b62747-f944-4f9d-a9f8-40575ca08c89"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0aec81b5-b755-4e8c-9204-c36329da8c6b"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c2f5270f-e2b2-4eb8-8f24-0ddd7fa3e3d5"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75057c22-51d6-428f-9128-06232caed332"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a68bd404-c0d5-49cb-824d-18510cae46ec"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "198f5aa4-b383-4755-bb19-63e18f629fe0"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "56f06e0d-6fc3-45c2-9781-c2f9678e1b9f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a4c90229-41e1-400b-8ff3-032de0b04d91"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f228242-eb97-49ea-a59f-bc587c4ba14c"
+      },
+      "hex": "#00BB31",
+      "id": "sunlu-pla-glow-in-the-dark-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25a89efd-e4f4-4933-8daa-0704d8b73e73"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "55c2f056-8cff-4901-a022-b99abc7884c2"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3fd8a059-7235-48c0-ab9a-37d6b8d797f8"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bfe64d8f-44e0-4c37-8e0c-fbb9385e27ac"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f9da80d-dbfe-433b-a671-d47f081e6c3a"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ec8dd482-852d-4150-a3f6-425a3881009e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "705ff391-14b0-4407-a3c5-b25995201d29"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "69d60d8d-9963-4a4b-a378-5171aa286bdf"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd5f6b30-cd3b-4abf-ab83-195270e88e4b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5c443ed9-169e-4c1f-b904-c0bb692e8c15"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "629281d5-7606-44f5-a92e-336ee9c56923"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bddf6b58-a2d3-43f7-aa7a-1a4b22fb293e"
+      },
+      "hex": "#E4002B",
+      "id": "sunlu-pla-glow-in-the-dark-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a07dc4ef-b13e-430d-a094-d44204fbeab3"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5b664568-d1e2-488b-b9b9-7bd9f58da6dc"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93791fa8-4014-4b33-ad8d-5bf17c7a7c8d"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "581da986-710b-4383-9ada-9fbfee0081b8"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4b40da9-57c3-46a8-bf03-0024e46a474e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6a79caf0-0dfa-42bb-947c-21e70531cabd"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b520a43-300f-4fa7-9cf4-ec3ca5318919"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "22b6b19d-b50b-488c-9b50-9ab10426e3c9"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb006ffa-75d1-4a54-bd0a-d1592bd489e1"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "81214232-a8a7-4ebe-ba49-e808fc93cf21"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "46b77817-b4fc-4f90-ab3a-0cfecb4abd00"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c3ea1ca-ecbd-479f-82ec-34b4b941e1b9"
+      },
+      "hex": "#E4002B",
+      "id": "sunlu-pla-glow-in-the-dark-red-filament-glow-orange",
+      "name": "Red Filament (Glow Orange)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e6ad25f-be9a-4f86-8010-3a33ee932548"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e31121db-7e50-48f1-b056-59a2c7f1a894"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9668842-0792-49e8-a0a3-49586bc8e515"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a48d5fe6-1388-4319-8ca8-32218b84e97f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f3639ee-4119-4634-b53d-d21068aed45e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "90eed0e0-5b70-4cc2-bfe1-9c59db720c61"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc80034d-37d7-4704-b28b-ddf9b17596ab"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8dd464fc-3746-4eb0-8164-f6e3ed76ccec"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3e1f5e2-c494-4295-8138-2d747eb56e0b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8d0145c1-7029-49f2-a9f0-2d02f3daf63f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "70c939a2-dd60-437f-9fee-c831bcd0a4d9"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39993088-ce46-43c2-8dba-c1167cd61a0c"
+      },
+      "hex": "#0092CB",
+      "id": "sunlu-pla-glow-in-the-dark-white-filament-glow-blue",
+      "name": "White Filament (Glow Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6558d5ea-9aa9-4fa6-9a39-f1004e4e30c6"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "322857dc-cc2f-4d8e-8472-44a432c3bdeb"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfd93352-d034-4e65-9b4e-db0b3c96df66"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d0e0d06f-c7ee-4a42-b5ab-e23ba4ff3182"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd4173a3-48f7-4905-86eb-ba31de5ff360"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f8ad68cd-0421-4a3b-8d0d-8c0a0508f922"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "345aff92-5226-430a-853b-d113547cea5a"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1c8092e3-3c07-4272-975f-550085621b97"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7e9528b-f064-4e90-b74f-bd3fd4479400"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1771d6c9-f1cb-4d9e-98a4-6ed923cc46ec"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "204b0f86-5b8e-40f6-844c-9730bc81abfe"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "59ba9f91-0648-45d6-b01b-041878596d20"
+      },
+      "hex": "#00BB31",
+      "id": "sunlu-pla-glow-in-the-dark-white-filament-glow-green",
+      "name": "White Filament (Glow Green)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f2c83ba-4570-4be2-9649-2efb3bc437cb"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "56dfa4f5-b7d9-47f5-9330-72e551806000"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed9f6565-513c-4a1b-8c9d-acbb51aebd83"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1e64d23c-6751-4fb0-a700-8965eeffb5a1"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae79b7e3-085a-40ff-9c11-378eb461b948"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8343de7d-5406-4d4f-bb35-5857fca4c02b"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67f56bfc-1cf3-465c-b8cb-1da9c66123eb"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "09f05a17-0ca0-4426-aae8-f7f1ddd760bc"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fa23d94-69dc-4706-87c0-ce4ee7a83b56"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cbbc3d7b-388f-4a51-abbb-8b54c37c87a7"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0eb5de04-c21d-48e8-b13f-caca33d44097"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fde7c42c-fd05-42be-bc02-92d16ef37290"
+      },
+      "hex": "#E8EBD6",
+      "id": "sunlu-pla-glow-in-the-dark-white-white-to-blue",
+      "name": "White (White to Blue)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65cc7c0d-316b-4364-88b8-13875c09056a"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1940bcae-2330-4b82-8379-36648094d962"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "873d26f7-316a-474c-a626-621a2593da55"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e92a9b2b-1997-4f53-a2ae-70588ca4cafc"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a0dc7f5-37d4-4766-9730-185a1fde8e1b"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "051e6221-83bd-4a6c-8ce9-1c87ac2fb859"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0694f510-2990-4e0b-9e89-7f0fbd68490b"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4b422c2b-ffea-4470-b2cf-8cb935f13d43"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a940b9d-9e42-421b-9299-41cac5176f59"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7d68138b-0196-4191-8f31-0b82146b7574"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "31c18cb4-39fb-47cd-95de-5159ef46b5fb"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4799af33-4ca6-4b3c-a3ef-e57c2e606b43"
+      },
+      "hex": "#E8EBD6",
+      "id": "sunlu-pla-glow-in-the-dark-white-white-to-green",
+      "name": "White (White to Green)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f1513d4-6176-44fb-b08a-a479255a43a5"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3feaae94-8805-4608-889a-9a39e491c8aa"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c0edb77-d9ab-40f7-9775-0194913cda83"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "73344865-1d2b-4f82-9ec3-7b548e81996a"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e744d608-8aac-419b-bed9-5bac13b8808e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "196a0e44-e6a1-4bcf-b73c-3f53b596b6a6"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36856a64-f869-4ca2-8ee4-3ef9f66f2397"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1d782c2e-c321-480e-916c-db7b6b60c8eb"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "398bc2b4-8986-4a63-904e-b9e654f80b11"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7fb83c94-9a7d-4e98-94f5-fbcf5b0aca3c"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fb17a013-d7d0-41a5-b698-3edd9a403287"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe07cb0e-b43e-4d76-b695-378ac059dab6"
+      },
+      "hex": "#F9E001",
+      "id": "sunlu-pla-glow-in-the-dark-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c94cda8-6ec9-4918-86d6-4d9da1a73d34"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "46e2ecbf-0faa-4c51-8f8c-66c5f545ed5a"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c32526a9-7a1c-45e3-a654-6155bbb32032"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "15a840f5-c73e-4c53-a5c7-c651fee15076"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "460af9a8-2b14-4b04-9ccc-bf874244dbfb"
+          },
+          "gtin": {
+            "spool": "6933582309312"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "920c76df-8b2a-465c-9ae6-845d8d0e3b03"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e02b7d80-67a9-4c4c-a8df-4587f93b66a3"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6ad81ce1-5a7f-4518-b404-a0a37f317b01"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7349d8f2-44b4-439b-b89f-64b64b510e33"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6cb7be48-2eca-462f-b027-a2f0e5b78679"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "02c38670-8c61-412d-b38d-7774f51b8225"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a8c3971-3389-44e7-84f5-cfbdab30c221"
+      },
+      "hex": "#F9E001",
+      "id": "sunlu-pla-glow-in-the-dark-yellow-filament-glow-yellow",
+      "name": "Yellow Filament (Glow Yellow)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87c4a06d-f66f-405b-b91a-b98f110760b5"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "34df8b4e-168e-450e-9d92-66148bc62dba"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b19e6050-bcda-42cd-a57b-71f2e474e863"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ca6294ac-5368-40a5-ac9a-768805ddde39"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ad7c73a-8398-4eda-a82b-529513833a1b"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "03efbbb9-80a9-4107-b265-82a85bd57899"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21d83c66-710d-480c-955a-fca7ae9ba0d2"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "291d81b2-604a-45d7-be8f-1b26f748d17b"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06ba61ae-fd88-4449-8860-01080f046aa6"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f3de62d8-5f5b-44db-93f1-9dd86be18067"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9eef5618-cc70-49a3-be2a-8e93adb001ef"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

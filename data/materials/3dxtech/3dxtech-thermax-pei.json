@@ -1,0 +1,121 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PEI/thermax_pei",
+    "ofd_uuid": "8d91329d-0cb9-4768-a330-90299e59eb20"
+  },
+  "id": "3dxtech-thermax-pei",
+  "material_class": "PEI",
+  "name": "Thermax PEI",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8d91329d-0cb9-4768-a330-90299e59eb20",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PEI/thermax_pei"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 380,
+      "min": 340
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9f6fbabf-c2e5-4ddb-87a8-cfd66a2e92b9"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-thermax-pei-1010-black",
+      "name": "1010 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4dce9e3-fc8c-4f40-ab97-7551801dfa63"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bd09913-43f2-4609-a9d8-4c99a1eb131f"
+      },
+      "hex": "#CE8D00",
+      "id": "3dxtech-thermax-pei-1010-natural",
+      "name": "1010 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82b36c0c-fdc3-4e2f-8bb8-a61d88a1e285"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ee899a05-13c9-41e1-9e91-39de5260033d"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-thermax-pei-9085-black",
+      "name": "9085 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7335ced-1bfc-418b-a1ae-71164a27bbd4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f42ce0cc-6901-4ba3-af58-cc253d260f1e"
+      },
+      "hex": "#F1E6B2",
+      "id": "3dxtech-thermax-pei-9085-natural",
+      "name": "9085 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d62d8218-e546-4dfb-ae47-f1f665498d50"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0477236-e62f-46ab-b573-4748996dce42"
+      },
+      "hex": "#C01616",
+      "id": "3dxtech-thermax-pei-9085-red",
+      "name": "9085 Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1a21399-b403-4fe4-8bc8-03d29a65d27b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

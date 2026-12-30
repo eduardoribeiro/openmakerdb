@@ -1,0 +1,323 @@
+{
+  "brand_id": "marswork",
+  "external_ids": {
+    "ofd_path": "marswork/PLA/pla_basic",
+    "ofd_uuid": "b118cc1c-bd63-4ec7-ba6a-3a4b070113a7",
+    "spoolmandb_id": "marswork/basic/pla"
+  },
+  "id": "marswork-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b118cc1c-bd63-4ec7-ba6a-3a4b070113a7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/marswork/PLA/pla_basic"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "marswork/basic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/marswork.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3c062402-a852-412a-b415-c88ac2db77c0"
+      },
+      "hex": "#7B7C80",
+      "id": "marswork-pla-basic-ash-grey",
+      "name": "Ash Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8474914-3733-4f53-a776-28f1ec9d37fd"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afe260ec-2a28-40cc-8533-d7924b31a1ae"
+      },
+      "hex": "#000000",
+      "id": "marswork-pla-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f126d4b-785e-4d7c-9778-821f930fb43a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e428b35-c2fa-4ad8-9837-70a9b54ccdb3",
+        "spoolmandb_id": "marswork/basic/pla/blue"
+      },
+      "hex": "#012F7B",
+      "id": "marswork-pla-basic-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce76a01e-1a35-4463-bb19-c3f9c48f2506"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64055575-4b2e-45c4-b008-53e437def85b"
+      },
+      "hex": "#825244",
+      "id": "marswork-pla-basic-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a489476a-d5df-409b-867a-c7ca69c49d66"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ecc1bd22-e463-4796-aa41-c2df21dc60cc"
+      },
+      "hex": "#EED1A8",
+      "id": "marswork-pla-basic-cream",
+      "name": "Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f2fc353-cec7-4198-b625-7e806a525bc2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21ba0c73-2d79-43b4-acfb-8a9c95b6a2b7"
+      },
+      "hex": "#818181",
+      "id": "marswork-pla-basic-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14a616a1-5fbe-48e2-ab06-3e83c3c4fadf"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "48f511dc-76ec-4a88-8a4d-23a22205e97c"
+      },
+      "hex": "#7B7C80",
+      "id": "marswork-pla-basic-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18e86807-c160-4dd4-b503-327929017a4c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b70b7bf-42de-4de4-91a8-7d737828ca93"
+      },
+      "hex": "#32C759",
+      "id": "marswork-pla-basic-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84b8ae4a-51fb-45af-80eb-688db7a6aa02"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34e95bc6-a3d0-4af6-8861-2a2045ab9c7b",
+        "spoolmandb_id": "marswork/basic/pla/marine-blue"
+      },
+      "hex": "#346EB2",
+      "id": "marswork-pla-basic-marine-blue",
+      "name": "Marine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eba910d2-7756-4582-b4cd-69a7d5b865f1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58abddac-9b0a-4205-b110-0f565aba4d1f"
+      },
+      "hex": "#F99963",
+      "id": "marswork-pla-basic-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58236c03-6c5b-4180-a395-05f193b290c1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5db585d2-9660-41e0-bf70-24989da715b2"
+      },
+      "hex": "#C54B8C",
+      "id": "marswork-pla-basic-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c32f1d51-2cd1-4411-88af-d7d9900f9e54"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "311cffd7-5d22-47c3-b40c-2121eeb5d71c"
+      },
+      "hex": "#4D22B2",
+      "id": "marswork-pla-basic-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84312a6f-dcc8-4c88-a428-c118c6d30651"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b4180f92-8e64-4b1c-82db-1d68dcaf2407",
+        "spoolmandb_id": "marswork/basic/pla/red"
+      },
+      "hex": "#FF0000",
+      "id": "marswork-pla-basic-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6b0ff73-d024-4838-867c-b590c614d5e4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b46e4bc5-076f-4b32-b892-95f7d5c529bd"
+      },
+      "hex": "#FFFFFF",
+      "id": "marswork-pla-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16bf7cb0-bee2-4551-93d3-c756ca0fb8ed"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4a3671e-354a-476f-879a-b3de717b4185"
+      },
+      "hex": "#FFDD00",
+      "id": "marswork-pla-basic-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efd13a25-d2fc-4cc5-a638-8ec767e0a04c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

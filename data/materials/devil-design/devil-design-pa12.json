@@ -1,0 +1,67 @@
+{
+  "brand_id": "devil-design",
+  "external_ids": {
+    "ofd_path": "devil_design/PA12/pa12",
+    "ofd_uuid": "49d8b8c1-3a18-489d-a09e-18fe2f558141"
+  },
+  "id": "devil-design-pa12",
+  "material_class": "PA12",
+  "name": "PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "49d8b8c1-3a18-489d-a09e-18fe2f558141",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/devil_design/PA12/pa12"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 95
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3b942a1d-6687-46c5-8ac0-1cf2890663d0"
+      },
+      "hex": "#DEE2DA",
+      "id": "devil-design-pa12-prirodni",
+      "name": "PŘÍRODNÍ",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfdef3d2-cdf9-4c4e-bc67-ae36b798d7d1"
+          },
+          "gtin": {
+            "spool": "5902280031628"
+          },
+          "net_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61be9ea0-5671-4fbc-a55f-f0c86afd45a6"
+          },
+          "gtin": {
+            "spool": "5902280031857"
+          },
+          "net_weight_g": 800
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PCTG/pctg_cf10",
+    "ofd_uuid": "3c18b819-cefb-4fe7-9983-c1a3b8786c08"
+  },
+  "id": "spectrum-pctg-cf10",
+  "material_class": "PCTG",
+  "name": "PCTG CF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3c18b819-cefb-4fe7-9983-c1a3b8786c08",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PCTG/pctg_cf10"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.28,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "912c69f9-065f-4b0f-ba2a-bd582ba14e69"
+      },
+      "hex": "#101010",
+      "id": "spectrum-pctg-cf10-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "214e31b8-1811-4b59-9dc9-34474c267d76"
+          },
+          "gtin": {
+            "spool": "5903175655165"
+          },
+          "net_weight_g": 500,
+          "sku": "80727"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b67aedbf-38ac-4b20-9373-5ebc62d2b539"
+          },
+          "gtin": {
+            "spool": "5903175654977"
+          },
+          "net_weight_g": 1000,
+          "sku": "80717"
+        }
+      ]
+    }
+  ]
+}

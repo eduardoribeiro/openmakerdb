@@ -1,0 +1,183 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/ABS/rapido",
+    "ofd_uuid": "06883aa0-3054-4a67-a93a-501a02731e02",
+    "spoolmandb_id": "qidi-tech/rapido/abs"
+  },
+  "id": "qidi-tech-abs-rapido",
+  "material_class": "ABS",
+  "name": "ABS Rapido",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "06883aa0-3054-4a67-a93a-501a02731e02",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/ABS/rapido"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/rapido/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1fba7db7-7d76-4f82-ac60-192a74243658",
+        "spoolmandb_id": "qidi-tech/rapido/abs/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-abs-rapido-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0af163a-9f1c-4551-82bc-212f74670fdf"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40bfb46d-cdb6-44f8-a10b-89e43370ea99",
+        "spoolmandb_id": "qidi-tech/rapido/abs/blue"
+      },
+      "hex": "#00358E",
+      "id": "qidi-tech-abs-rapido-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6345683a-2aeb-410f-b4e7-e17fbfaba7f1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da81dfd5-eb58-4ecc-a2ad-0c0460874faa",
+        "spoolmandb_id": "qidi-tech/rapido/abs/gray"
+      },
+      "hex": "#A0A0A0",
+      "id": "qidi-tech-abs-rapido-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25cff5bb-524a-4b7f-a9fb-655e7e69e972"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "12f1a6ab-34ec-4fa6-97ec-a9ebc0c314b8",
+        "spoolmandb_id": "qidi-tech/rapido/abs/green"
+      },
+      "hex": "#098C3E",
+      "id": "qidi-tech-abs-rapido-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c543ebfb-7034-4d5f-8912-b85104bcc006"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "171b2979-742c-4177-924a-700c98fda7ab",
+        "spoolmandb_id": "qidi-tech/rapido/abs/red"
+      },
+      "hex": "#8E0422",
+      "id": "qidi-tech-abs-rapido-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d5e363f-d8ab-474c-9d46-cd532924b213"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "13748ed8-e7d5-48d1-b49a-f1479b3984e5",
+        "spoolmandb_id": "qidi-tech/rapido/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "qidi-tech-abs-rapido-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94017be6-b094-4031-9228-20d5e9476f8b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09b9f722-5fea-47bd-8a5e-85db8bf35669",
+        "spoolmandb_id": "qidi-tech/rapido/abs/yellow"
+      },
+      "hex": "#FCE300",
+      "id": "qidi-tech-abs-rapido-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4ffa813-bb45-4136-85d6-7db2c1477e81"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

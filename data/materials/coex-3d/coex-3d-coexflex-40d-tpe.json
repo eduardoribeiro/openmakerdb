@@ -1,0 +1,87 @@
+{
+  "brand_id": "coex-3d",
+  "external_ids": {
+    "ofd_path": "coex_3d/TPE/coexflex_40d_tpe",
+    "ofd_uuid": "9474df0b-1b4b-4742-b753-e9213d6fe057"
+  },
+  "id": "coex-3d-coexflex-40d-tpe",
+  "material_class": "TPE",
+  "name": "Coexflex 40D TPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9474df0b-1b4b-4742-b753-e9213d6fe057",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/coex_3d/TPE/coexflex_40d_tpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 85,
+      "min": 25
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5133f49a-eecc-4cde-984a-0daab41f2fb3"
+      },
+      "hex": "#000000",
+      "id": "coex-3d-coexflex-40d-tpe-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1895922d-777a-48e0-bc0e-2cd374ed7e94"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f5f5cfe3-e51f-4210-bd8e-84fda14411eb"
+      },
+      "hex": "#DFDFD3",
+      "id": "coex-3d-coexflex-40d-tpe-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3cbc78b-9cae-4bf3-82a5-5827070f62de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a81db8d-677a-462e-80ac-df4d7ab6359b"
+      },
+      "hex": "#FFFFFF",
+      "id": "coex-3d-coexflex-40d-tpe-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8896502f-7819-4ed0-870c-26def0f1a66a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

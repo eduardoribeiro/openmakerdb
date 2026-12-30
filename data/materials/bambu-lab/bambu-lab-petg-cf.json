@@ -1,0 +1,172 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PETG/petg_cf",
+    "ofd_uuid": "e138407c-8c30-446c-8e60-e264c82c784a"
+  },
+  "id": "bambu-lab-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e138407c-8c30-446c-8e60-e264c82c784a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PETG/petg_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "chamber_temp_c": {
+      "max": 50,
+      "min": 35
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "07ba78c2-07fc-447f-bdb0-b1e93b680875"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-petg-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2323f30-f08f-45ba-a250-660152e036aa"
+          },
+          "gtin": {
+            "refill": "6975337032243",
+            "spool": "6975337032243"
+          },
+          "net_weight_g": 1000,
+          "sku": "31100",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7d6e9c1-a698-4041-ab73-befdf5fb7e99"
+      },
+      "hex": "#9F332A",
+      "id": "bambu-lab-petg-cf-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b74e654f-f66e-4a74-af42-b4a00e963eb6"
+          },
+          "gtin": {
+            "spool": "6975337032489"
+          },
+          "net_weight_g": 1000,
+          "sku": "31200"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb47207c-d1d3-4687-b37a-732d01210f71"
+      },
+      "hex": "#324585",
+      "id": "bambu-lab-petg-cf-indigo-blue",
+      "name": "Indigo Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "061fdfe3-e5bb-4fae-8c17-e6ba9c3c780e"
+          },
+          "gtin": {
+            "spool": "6975337032502"
+          },
+          "net_weight_g": 1000,
+          "sku": "31600"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f06b6bc0-369b-4455-9196-95b6a08f3e45"
+      },
+      "hex": "#16B08E",
+      "id": "bambu-lab-petg-cf-malachite-green",
+      "name": "Malachite Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a996b63b-b325-4560-804d-c727c75a1cbc"
+          },
+          "gtin": {
+            "spool": "6975337032519"
+          },
+          "net_weight_g": 1000,
+          "sku": "31500"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1569355-9b0d-4149-84eb-c69a83cd1baf"
+      },
+      "hex": "#565656",
+      "id": "bambu-lab-petg-cf-titan-gray",
+      "name": "Titan Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d277581-4bdc-4f2d-83a5-35a1fb5875da"
+          },
+          "gtin": {
+            "spool": "6975337033707"
+          },
+          "net_weight_g": 1000,
+          "sku": "31101"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86f62e90-e82e-4180-a7bf-c10dd3acb0a8"
+      },
+      "hex": "#583061",
+      "id": "bambu-lab-petg-cf-violet-purple",
+      "name": "Violet Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efecc60b-4b35-4401-8247-fc4a5dd18854"
+          },
+          "gtin": {
+            "spool": "6975337032496"
+          },
+          "net_weight_g": 1000,
+          "sku": "31700"
+        }
+      ]
+    }
+  ]
+}

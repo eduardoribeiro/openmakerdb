@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/TPU/3dxstat_esd",
+    "ofd_uuid": "4dc2f699-ebe3-4b36-9257-e8ec5d037c80"
+  },
+  "id": "3dxtech-tpu-3dxstat-esd",
+  "material_class": "TPU",
+  "name": "TPU 3DXStat ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4dc2f699-ebe3-4b36-9257-e8ec5d037c80",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/TPU/3dxstat_esd"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f9f26b62-57ae-4511-9f3b-ca511148ec65"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-tpu-3dxstat-esd-flex-90a-black",
+      "name": "Flex 90A Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0cfd39f5-8aa2-4a3e-97f9-feded616db9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

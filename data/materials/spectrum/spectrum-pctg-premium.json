@@ -1,0 +1,542 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PCTG/pctg_premium",
+    "ofd_uuid": "2a5de861-11a6-4487-981d-3b1a262beda0"
+  },
+  "id": "spectrum-pctg-premium",
+  "material_class": "PCTG",
+  "name": "PCTG Premium",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2a5de861-11a6-4487-981d-3b1a262beda0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PCTG/pctg_premium"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "093d1704-9493-4050-8991-a47c38b0fa61"
+      },
+      "hex": "#E0DBD5",
+      "id": "spectrum-pctg-premium-arctic-white",
+      "name": "Arctic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f6b6d8d-0118-4c21-be69-4d78b05ea6bb"
+          },
+          "gtin": {
+            "spool": "5903175653970"
+          },
+          "net_weight_g": 1000,
+          "sku": "80660"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "758d2db9-ca62-4cb8-bb57-2a1e94c5c94e"
+          },
+          "gtin": {
+            "spool": "5903175654304"
+          },
+          "net_weight_g": 2000,
+          "sku": "80643"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "398abe16-51d3-46c0-be5f-e7f48dcc3a2c"
+          },
+          "gtin": {
+            "spool": "5903175654113"
+          },
+          "net_weight_g": 4500,
+          "sku": "80646"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bb84a83-8709-49c8-bc27-d18f872105b6"
+          },
+          "gtin": {
+            "spool": "5903175654656"
+          },
+          "net_weight_g": 8000,
+          "sku": "80687"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b123ed09-6373-4db7-83cf-170a5e072eba"
+      },
+      "hex": "#E4E2E3",
+      "id": "spectrum-pctg-premium-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf98f965-e4fd-49ca-98ef-7fea6ed812b9"
+          },
+          "gtin": {
+            "spool": "5903175655226"
+          },
+          "net_weight_g": 1000,
+          "sku": "80734"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "328400fe-48e2-4a16-ad09-edf6a5957117"
+      },
+      "hex": "#535C5B",
+      "id": "spectrum-pctg-premium-iron-grey",
+      "name": "Iron Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5de6dd72-8f3c-4d33-975b-c1fb3d5335b2"
+          },
+          "gtin": {
+            "spool": "5903175654045"
+          },
+          "net_weight_g": 1000,
+          "sku": "80659"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a4c1d7c-323e-4b3b-9363-6e3a6dd9c7cf"
+          },
+          "gtin": {
+            "spool": "5903175654311"
+          },
+          "net_weight_g": 2000,
+          "sku": "80644"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2713e7a3-042b-4a5d-be6b-309cf569d36c"
+          },
+          "gtin": {
+            "spool": "5903175654137"
+          },
+          "net_weight_g": 4500,
+          "sku": "80648"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "290ffb5c-b0c0-4602-8662-6679376854a3"
+          },
+          "gtin": {
+            "spool": "5903175654663"
+          },
+          "net_weight_g": 8000,
+          "sku": "80688"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ed37685-a295-45d5-82cd-823a85926d96"
+      },
+      "hex": "#87DA04",
+      "id": "spectrum-pctg-premium-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39da5032-ff98-40ba-9790-d9695ccbeaf7"
+          },
+          "gtin": {
+            "spool": "5903175654021"
+          },
+          "net_weight_g": 1000,
+          "sku": "80664"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc2449c7-a803-4c4f-afe8-a881e1654220"
+      },
+      "hex": "#384C67",
+      "id": "spectrum-pctg-premium-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "169373b2-171f-4b1a-8744-9251ad8af7a7"
+          },
+          "gtin": {
+            "spool": "5903175654007"
+          },
+          "net_weight_g": 1000,
+          "sku": "80666"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92beb231-9d71-418e-b7ea-cb5a1589f686"
+          },
+          "gtin": {
+            "spool": "5903175654748"
+          },
+          "net_weight_g": 2000,
+          "sku": "80695"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dea0ece6-2510-403b-8d05-8fe5396dc84b"
+          },
+          "gtin": {
+            "spool": "5903175654717"
+          },
+          "net_weight_g": 4500,
+          "sku": "80692"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c08b384-8abc-4b65-b225-37b1ffc46d0c"
+      },
+      "hex": "#FF7E06",
+      "id": "spectrum-pctg-premium-pure-orange",
+      "name": "Pure Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51b7f9a6-b170-4c6c-be9b-6dd8ff3bbebb"
+          },
+          "gtin": {
+            "spool": "5903175654014"
+          },
+          "net_weight_g": 1000,
+          "sku": "80662"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d37868b-b8f6-4e76-bbc6-4608711d5506"
+      },
+      "hex": "#69665F",
+      "id": "spectrum-pctg-premium-silver-steel",
+      "name": "Silver Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d0ef4b0e-8d64-4674-8e59-1bb21253c72d"
+          },
+          "gtin": {
+            "spool": "5903175654052"
+          },
+          "net_weight_g": 1000,
+          "sku": "80658"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53fca440-5e29-44ff-92d3-9137f64e4363"
+          },
+          "gtin": {
+            "spool": "5903175654762"
+          },
+          "net_weight_g": 2000,
+          "sku": "80696"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f757f69c-460a-48d5-b441-f0f9e4399a26"
+          },
+          "gtin": {
+            "spool": "5903175654731"
+          },
+          "net_weight_g": 4500,
+          "sku": "80693"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "807c03bd-001b-4ada-8657-81cb1087e17c"
+      },
+      "hex": "#007EC1",
+      "id": "spectrum-pctg-premium-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "714e8be9-afc7-4b35-aabd-f9c2df435d54"
+          },
+          "gtin": {
+            "spool": "5903175654038"
+          },
+          "net_weight_g": 1000,
+          "sku": "80663"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1629b1be-b5b3-43fe-90d4-9f6e1785a6c3"
+      },
+      "hex": "#F1D631",
+      "id": "spectrum-pctg-premium-sulfur-yellow",
+      "name": "Sulfur Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c18f9fb-1412-43ca-a83e-3a211eb1deb6"
+          },
+          "gtin": {
+            "spool": "5903175653994"
+          },
+          "net_weight_g": 1000,
+          "sku": "80661"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "95233a7c-e097-46b5-9455-72954378f16c"
+      },
+      "hex": "#242424",
+      "id": "spectrum-pctg-premium-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbe8ab50-c732-48b6-a43e-d77ccad47baf"
+          },
+          "gtin": {
+            "spool": "5903175653987"
+          },
+          "net_weight_g": 1000,
+          "sku": "80665"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d690b11-36d1-458a-ba93-d67fe354a70f"
+          },
+          "gtin": {
+            "spool": "5903175654328"
+          },
+          "net_weight_g": 2000,
+          "sku": "80642"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a43af98-f06b-4a09-b514-82ca16dfa4b8"
+          },
+          "gtin": {
+            "spool": "5903175654120"
+          },
+          "net_weight_g": 4500,
+          "sku": "80647"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dce0a452-0479-4e3d-804c-f88cbee621fb"
+          },
+          "gtin": {
+            "spool": "5903175654670"
+          },
+          "net_weight_g": 8000,
+          "sku": "80689"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a8fc161-451e-433b-b9c4-f08f5a16533c"
+      },
+      "hex": "#CE0317",
+      "id": "spectrum-pctg-premium-traffic-red",
+      "name": "Traffic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b12b9826-8f52-4841-834c-ed7b213586ec"
+          },
+          "gtin": {
+            "spool": "5903175654069"
+          },
+          "net_weight_g": 1000,
+          "sku": "80657"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92643185-3737-4e47-878e-de84e46ddc52"
+          },
+          "gtin": {
+            "spool": "5903175654755"
+          },
+          "net_weight_g": 2000,
+          "sku": "80694"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ede5f6eb-8f2f-4af7-a900-f9652d06cce8"
+          },
+          "gtin": {
+            "spool": "5903175654724"
+          },
+          "net_weight_g": 4500,
+          "sku": "80691"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49b815ae-1d62-4fa3-932c-a73922d0a968"
+      },
+      "hex": "#041654",
+      "id": "spectrum-pctg-premium-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d4bb12a-55f5-4eab-95dc-f8f3b7743636"
+          },
+          "gtin": {
+            "spool": "5903175655271"
+          },
+          "net_weight_g": 1000,
+          "sku": "80739"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d13355c5-4c16-4ae2-9004-ba0a12852f21"
+      },
+      "hex": "#5F8957",
+      "id": "spectrum-pctg-premium-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33a0ec3a-ef31-489d-80b0-da219090bb29"
+          },
+          "gtin": {
+            "spool": "5903175655233"
+          },
+          "net_weight_g": 1000,
+          "sku": "80735"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f21238a8-6b81-490b-8502-897058302556"
+      },
+      "hex": "#E67259",
+      "id": "spectrum-pctg-premium-transparent-orange",
+      "name": "Transparent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b01ab89a-add5-41fb-ae93-517047743072"
+          },
+          "gtin": {
+            "spool": "5903175655240"
+          },
+          "net_weight_g": 1000,
+          "sku": "80736"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f76e6ec-fb61-432e-8b83-c4a7d3c78d45"
+      },
+      "hex": "#610D1A",
+      "id": "spectrum-pctg-premium-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aaa2ecc1-672e-4641-8fb9-1d77d71abb5c"
+          },
+          "gtin": {
+            "spool": "5903175655264"
+          },
+          "net_weight_g": 1000,
+          "sku": "80738"
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07ff61c1-3e20-4e46-b027-90b5909b70bd"
+      },
+      "hex": "#FFC006",
+      "id": "spectrum-pctg-premium-transparent-yellow",
+      "name": "Transparent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d9cdbf4-878d-40f8-a2ca-649c9de8b115"
+          },
+          "gtin": {
+            "spool": "5903175655257"
+          },
+          "net_weight_g": 1000,
+          "sku": "80737"
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "brand_id": "polymide",
+  "external_ids": {
+    "ofd_path": "polymide/PA6/copa",
+    "ofd_uuid": "80ac9987-cfaf-4055-870d-1576ba8ebd84"
+  },
+  "id": "polymide-pa6-copa",
+  "material_class": "PA6",
+  "name": "PA6 CoPa",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "80ac9987-cfaf-4055-870d-1576ba8ebd84",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymide/PA6/copa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 25
+    },
+    "density_g_cm3": 1.12,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "726d70f1-7750-40a1-903d-5611adb91e5c"
+      },
+      "hex": "#101820",
+      "id": "polymide-pa6-copa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cbf17098-4eca-4a03-b17b-e73f2a12b0bb"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "435ff383-6e15-4b14-a17b-6b0de33015a1"
+      },
+      "hex": "#EADAC2",
+      "id": "polymide-pa6-copa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "073a60ff-30bb-48b2-8c43-5f6cd72627fe"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c9c89d87-158e-493a-9a51-5dd45756c671"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

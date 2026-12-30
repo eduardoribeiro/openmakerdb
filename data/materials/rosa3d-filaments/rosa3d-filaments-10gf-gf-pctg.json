@@ -1,0 +1,86 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PCTG/10gf_gf_pctg",
+    "ofd_uuid": "df6da25b-8691-4a3f-a492-e94c61f622fb"
+  },
+  "id": "rosa3d-filaments-10gf-gf-pctg",
+  "material_class": "PCTG",
+  "name": "10Gf GF PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "df6da25b-8691-4a3f-a492-e94c61f622fb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PCTG/10gf_gf_pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7ffe4cda-4a8f-41d5-b61c-f7b653e4f480"
+      },
+      "hex": "#292824",
+      "id": "rosa3d-filaments-10gf-gf-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc1112c2-860e-42e5-9dd0-127ade068d56"
+          },
+          "gtin": {
+            "spool": "5907753135223"
+          },
+          "net_weight_g": 300
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9cc9d1b-ee5e-46e1-a2e6-9fbd6057c2d8"
+          },
+          "gtin": {
+            "spool": "5907753135896"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74d69796-4f2d-475f-aa88-6eae1ada5d9a"
+      },
+      "hex": "#ECEFED",
+      "id": "rosa3d-filaments-10gf-gf-pctg-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad0232d1-ad47-44b4-a433-13d385a1d274"
+          },
+          "gtin": {
+            "spool": "5907753135902"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

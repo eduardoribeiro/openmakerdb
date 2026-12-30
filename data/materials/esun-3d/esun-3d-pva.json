@@ -1,0 +1,53 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PVA/pva",
+    "ofd_uuid": "5952fd4c-6961-40b2-b46f-360591e2a5ad"
+  },
+  "id": "esun-3d-pva",
+  "material_class": "PVA",
+  "name": "PVA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5952fd4c-6961-40b2-b46f-360591e2a5ad",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PVA/pva"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 180
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3466ad50-40fa-491d-a136-7df9aad335db"
+      },
+      "hex": "#EADAC2",
+      "id": "esun-3d-pva-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd07a579-15ed-4199-ad10-18f0a1a9dfe8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

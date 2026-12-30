@@ -1,0 +1,129 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/ASA/asa",
+    "ofd_uuid": "43c8b318-b437-436c-b37c-206ff49cdef9"
+  },
+  "id": "snapmaker-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "43c8b318-b437-436c-b37c-206ff49cdef9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 75
+    },
+    "chamber_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.13,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8eeff6a1-3c54-4584-adc5-d7e45e871af4"
+      },
+      "hex": "#161618",
+      "id": "snapmaker-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da7aba4c-e22a-4e5f-add8-42b57c98c0fe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7311ea6-ad5d-4200-92a9-63d81767d1cc"
+      },
+      "hex": "#53565A",
+      "id": "snapmaker-asa-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09bfcbde-110f-4d96-9b5b-b417e81b1c1e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7cac6460-f17a-480d-b71d-9d5d5750d4de"
+      },
+      "hex": "#AF231C",
+      "id": "snapmaker-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ddfb3cc4-5cb9-4cf7-9dec-1dd5842d58ba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe9ffd73-78aa-4476-85b4-c33fb8c7c8c2"
+      },
+      "hex": "#FFFFFF",
+      "id": "snapmaker-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8395ace-c2fc-45a3-b5f0-bb53a80c1e78"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad3fc9e4-cc06-4c6e-8921-164bd77ad0a2"
+      },
+      "hex": "#FFE800",
+      "id": "snapmaker-asa-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a68f4e4-00ae-4e97-829c-f0ceb42ad88a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/pla_metal",
+    "ofd_uuid": "82c237d2-d83a-438e-82f5-57ec08b344d6"
+  },
+  "id": "spectrum-pla-metal",
+  "material_class": "PLA",
+  "name": "PLA Metal",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "82c237d2-d83a-438e-82f5-57ec08b344d6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/pla_metal"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 0
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "880eecb2-b6a5-4c79-8109-477aa8f09f8f"
+      },
+      "hex": "#827A47",
+      "id": "spectrum-pla-metal-brass",
+      "name": "Brass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01ac1747-ec3d-42ba-b58d-a4dbb81835af"
+          },
+          "gtin": {
+            "spool": "5905991404897"
+          },
+          "net_weight_g": 750,
+          "sku": "81436"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "237d5162-595f-4c75-be97-9f779a6b4347"
+          },
+          "gtin": {
+            "spool": "5905991405054"
+          },
+          "net_weight_g": 1500,
+          "sku": "81439"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "749aa270-4c72-49f1-b9dd-094000beedcf"
+      },
+      "hex": "#695D4F",
+      "id": "spectrum-pla-metal-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6310bd2-7b84-4c03-989a-a2d565cbc5c0"
+          },
+          "gtin": {
+            "spool": "5905991405016"
+          },
+          "net_weight_g": 750,
+          "sku": "81437"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00bf4568-2022-49b0-8d6a-61f2176ac15d"
+          },
+          "gtin": {
+            "spool": "5905991405061"
+          },
+          "net_weight_g": 1500,
+          "sku": "81440"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afc64f13-2cd0-4b13-a27e-701c9f2283b2"
+      },
+      "hex": "#95593B",
+      "id": "spectrum-pla-metal-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2dc63e96-53fd-4e33-b692-9759904198b7"
+          },
+          "gtin": {
+            "spool": "5905991404781"
+          },
+          "net_weight_g": 750,
+          "sku": "81435"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db4b6857-0a26-427d-ba2f-03c2590f1b45"
+          },
+          "gtin": {
+            "spool": "5905991405047"
+          },
+          "net_weight_g": 1500,
+          "sku": "81438"
+        }
+      ]
+    }
+  ]
+}

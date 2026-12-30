@@ -1,0 +1,419 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/high_speed_matte_pla",
+    "ofd_uuid": "34c1d6ec-d36a-49d0-a308-58480e352231",
+    "spoolmandb_id": "sunlu/high-speed-matte/pla"
+  },
+  "id": "sunlu-high-speed-matte-pla",
+  "material_class": "PLA",
+  "name": "High Speed Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "34c1d6ec-d36a-49d0-a308-58480e352231",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/high_speed_matte_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/high-speed-matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.36,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 170,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 216,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 220,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cd25af88-f481-4263-a468-57fd8a19f63e",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#1F2123",
+      "id": "sunlu-high-speed-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2be00bcd-1063-43c7-9ca2-4e6649822503"
+          },
+          "gtin": {
+            "spool": "6933582315337"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-BLK",
+          "spool_type": "plastic",
+          "tare_weight_g": 216
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17bb0baf-1edf-43ee-b7a8-f1ceeb2c1fe7",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/cherry-red"
+      },
+      "finish": "matte",
+      "hex": "#FD404B",
+      "id": "sunlu-high-speed-matte-pla-cherry-red",
+      "name": "Cherry Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8c1ff96-424e-4219-9e6e-9858271f8c50"
+          },
+          "gtin": {
+            "spool": "6933582314156"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-CH.RD",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 1.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd19b28d-9751-450a-bee3-0ded8a4832ec",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/chocolate"
+      },
+      "finish": "matte",
+      "hex": "#906557",
+      "id": "sunlu-high-speed-matte-pla-chocolate",
+      "name": "Chocolate",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00dc54bd-2615-48b4-956a-b022ee20da44"
+          },
+          "gtin": {
+            "spool": "6933582317355"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-CHOC",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d65faae-8438-4f9d-914c-9456ce123096",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/grey"
+      },
+      "finish": "matte",
+      "hex": "#63666A",
+      "id": "sunlu-high-speed-matte-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7401385a-4973-40b7-985c-725ff245f546"
+          },
+          "gtin": {
+            "spool": "6949575276646"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-GREY",
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ],
+      "transmission_distance_mm": 2.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e172cb1-44fa-497d-8f94-f1a9bf3e1e07",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/lemon-yellow"
+      },
+      "finish": "matte",
+      "hex": "#F2F0A1",
+      "id": "sunlu-high-speed-matte-pla-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b268880-4164-4159-a3d1-eaa0f7ddea42"
+          },
+          "gtin": {
+            "spool": "6933582314101"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-LEM.YW",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7172dfd5-8a76-4716-8e9e-3fc8e4177c1f",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/mint-green"
+      },
+      "finish": "matte",
+      "hex": "#00C7B1",
+      "id": "sunlu-high-speed-matte-pla-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e03398a1-1cdb-4c2d-88b3-5d7f585fa5df"
+          },
+          "gtin": {
+            "spool": "6933582309015"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-M.GRN",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 2.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89b4198b-4ec9-452a-a70e-fcdac34870b5",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/olive-green"
+      },
+      "finish": "matte",
+      "hex": "#5A6D3D",
+      "id": "sunlu-high-speed-matte-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06c91578-f4a0-4aba-a9f5-66b9fd5962d3"
+          },
+          "gtin": {
+            "spool": "6933582317041"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-OL.GRN",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 2
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/pri-cyan"
+      },
+      "finish": "matte",
+      "hex": "#00A4E1",
+      "id": "sunlu-high-speed-matte-pla-pri-cyan",
+      "name": "Pri-Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/pri-magenta"
+      },
+      "finish": "matte",
+      "hex": "#D5419E",
+      "id": "sunlu-high-speed-matte-pla-pri-magenta",
+      "name": "Pri-Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/pri-white"
+      },
+      "finish": "matte",
+      "hex": "#F9FDFF",
+      "id": "sunlu-high-speed-matte-pla-pri-white",
+      "name": "Pri-White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/pri-yellow"
+      },
+      "finish": "matte",
+      "hex": "#F0EA02",
+      "id": "sunlu-high-speed-matte-pla-pri-yellow",
+      "name": "Pri-Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e74688a-ce24-4d85-b067-777ae630bfab",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/sakura-pink"
+      },
+      "finish": "matte",
+      "hex": "#FFE0E8",
+      "id": "sunlu-high-speed-matte-pla-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20eda822-8b89-4ce2-bf48-1873ea1322ee"
+          },
+          "gtin": {
+            "spool": "6933582314095"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-S.PINK",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 2.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d2ffc8b-7130-4a08-960b-f5b379a0bf83",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/sky-blue"
+      },
+      "finish": "matte",
+      "hex": "#AEEAFF",
+      "id": "sunlu-high-speed-matte-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6246bfb9-86d5-46fb-ba70-60bdaffca809"
+          },
+          "gtin": {
+            "spool": "6933582315399"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-S.BLU",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 3.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "535e5d13-bb1f-4190-835b-3f9f5c5dad61",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/sunny-orange"
+      },
+      "finish": "matte",
+      "hex": "#FF8C54",
+      "id": "sunlu-high-speed-matte-pla-sunny-orange",
+      "name": "Sunny Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3defc9e5-1916-4f0b-a6d2-322b356f2d9d"
+          },
+          "gtin": {
+            "spool": "6933582308612"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-S.ORG",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe841e91-4cb5-47f4-9faa-20d47b965075",
+        "spoolmandb_id": "sunlu/high-speed-matte/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFF9",
+      "id": "sunlu-high-speed-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1782aa2d-66ce-4584-9523-90d57e02c481"
+          },
+          "gtin": {
+            "spool": "6949575276585"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-HS-MATTE-1K-WHT",
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ],
+      "transmission_distance_mm": 3.3
+    }
+  ]
+}

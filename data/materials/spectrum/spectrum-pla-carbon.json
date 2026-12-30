@@ -1,0 +1,70 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/pla_carbon",
+    "ofd_uuid": "dd42a33f-5798-4334-9b94-2cdd314e90d6"
+  },
+  "id": "spectrum-pla-carbon",
+  "material_class": "PLA",
+  "name": "PLA Carbon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dd42a33f-5798-4334-9b94-2cdd314e90d6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/pla_carbon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 0
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "aa9d62f5-de9d-4d55-a861-681fb3df8907"
+      },
+      "hex": "#000000",
+      "id": "spectrum-pla-carbon-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a0a2cfa-e6b6-46a3-9c7c-66693717aac4"
+          },
+          "gtin": {
+            "spool": "5903175652386"
+          },
+          "net_weight_g": 500,
+          "sku": "80465"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae7aa221-5be9-474f-8310-df814e87a146"
+          },
+          "gtin": {
+            "refill": "5905991404149",
+            "spool": "5903175652393"
+          },
+          "net_weight_g": 1000,
+          "sku": "81347",
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "epax",
+  "external_ids": {
+    "ofd_path": "epax/ASA/asa",
+    "ofd_uuid": "ca966b65-8d7e-4e86-a95b-64586ca39aed"
+  },
+  "id": "epax-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ca966b65-8d7e-4e86-a95b-64586ca39aed",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/epax/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3fbf2a2c-d418-48c7-b050-031bb9887fe6"
+      },
+      "hex": "#000000",
+      "id": "epax-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25e3dcd1-4368-4b70-a383-20acc5280052"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/ABS/upgrade_abs",
+    "ofd_uuid": "3d98de98-372e-4454-a7d1-33855eaefac1"
+  },
+  "id": "geeetech-upgrade-abs",
+  "material_class": "ABS",
+  "name": "Upgrade ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3d98de98-372e-4454-a7d1-33855eaefac1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/ABS/upgrade_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "34218eb8-d964-4e16-a706-1c46f446641c"
+      },
+      "hex": "#000000",
+      "id": "geeetech-upgrade-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bdbab253-169e-4dd3-9281-9367a857928b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6ad7c584-1366-44af-8a0e-f07f9b4f4ccd"
+      },
+      "hex": "#2E56F1",
+      "id": "geeetech-upgrade-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf6dfb64-a611-446f-9484-3aef1611fddd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

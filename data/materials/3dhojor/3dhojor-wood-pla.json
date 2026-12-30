@@ -1,0 +1,58 @@
+{
+  "brand_id": "3dhojor",
+  "external_ids": {
+    "spoolmandb_id": "3dhojor/wood/pla"
+  },
+  "id": "3dhojor-wood-pla",
+  "material_class": "PLA",
+  "name": "Wood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3dhojor/wood/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3dhojor.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "flags": [
+      "wood-fill"
+    ],
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 168.7,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/wood/pla/natural"
+      },
+      "hex": "#F0DBA6",
+      "id": "3dhojor-wood-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    }
+  ]
+}

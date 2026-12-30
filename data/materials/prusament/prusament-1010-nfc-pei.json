@@ -1,0 +1,56 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/1010-nfc/pei"
+  },
+  "id": "prusament-1010-nfc-pei",
+  "material_class": "PEI",
+  "name": "1010 (NFC)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/1010-nfc/pei",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 140
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 420,
+      "min": 400
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 278,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/1010-nfc/pei/natural"
+      },
+      "hex": "#FFFFFF",
+      "id": "prusament-1010-nfc-pei-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    }
+  ]
+}

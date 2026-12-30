@@ -1,0 +1,396 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/ABS/abs",
+    "ofd_uuid": "ad4bca77-da39-4b75-a4c6-4562e46cfdb4",
+    "spoolmandb_id": "bambu-lab/abs/abs"
+  },
+  "id": "bambu-lab-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ad4bca77-da39-4b75-a4c6-4562e46cfdb4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "chamber_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c6c2b578-2b12-4cb4-a6b0-b6ecaa9b6b6c",
+        "spoolmandb_id": "bambu-lab/abs/abs/azure"
+      },
+      "hex": "#489FDF",
+      "id": "bambu-lab-abs-azure",
+      "name": "Azure",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53e3a597-87ef-43d1-8cae-8ccfa547e8de"
+          },
+          "net_weight_g": 1000,
+          "sku": "40601",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9f552c1-41dd-481d-b7fc-f4ef1b658f5e",
+        "spoolmandb_id": "bambu-lab/abs/abs/bambu-green"
+      },
+      "hex": "#00AE42",
+      "id": "bambu-lab-abs-bambu-green",
+      "name": "Bambu Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "130f2ebc-8cac-4ca2-9961-dba7ac1f7675"
+          },
+          "net_weight_g": 1000,
+          "sku": "40500",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83f3f7d5-ed37-4132-8be6-a36dfec57542",
+        "spoolmandb_id": "bambu-lab/abs/abs/beige"
+      },
+      "hex": "#DACF9D",
+      "id": "bambu-lab-abs-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "855a1f70-f99f-49c2-bbfc-9981a341ada1"
+          },
+          "net_weight_g": 1000,
+          "sku": "40401",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f600044-430a-4ead-9496-95ae8f029541",
+        "spoolmandb_id": "bambu-lab/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2187e743-9a54-47d0-8fa5-412e985f5f5f"
+          },
+          "gtin": {
+            "refill": "6975337030331",
+            "spool": "6975337032878"
+          },
+          "net_weight_g": 1000,
+          "sku": "40101",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "652ef318-022b-4627-a8d3-afe02c89ca52",
+        "spoolmandb_id": "bambu-lab/abs/abs/blue"
+      },
+      "hex": "#0A2CA5",
+      "id": "bambu-lab-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80caddde-8fb6-4b32-b8df-a5df223f89cb"
+          },
+          "gtin": {
+            "refill": "6975337030379"
+          },
+          "net_weight_g": 1000,
+          "sku": "40600",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5dab86c1-af4d-43d0-b94b-dcc990a78bd2",
+        "spoolmandb_id": "bambu-lab/abs/abs/lavender"
+      },
+      "hex": "#543C7A",
+      "id": "bambu-lab-abs-lavender",
+      "name": "Lavender",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c67347a9-4a20-45f5-899a-abb7f20f21b3"
+          },
+          "net_weight_g": 1000,
+          "sku": "40701",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/abs/abs/mint"
+      },
+      "hex": "#7AE1BF",
+      "id": "bambu-lab-abs-mint",
+      "name": "Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7683af46-7f9b-43d4-8683-62446cbe0cd6",
+        "spoolmandb_id": "bambu-lab/abs/abs/navy-blue"
+      },
+      "hex": "#0C2340",
+      "id": "bambu-lab-abs-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dfaaf87-fd43-4c7d-9039-bbbd3d3470ba"
+          },
+          "net_weight_g": 1000,
+          "sku": "40602",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be1af943-b7e0-4785-869d-d05ae0089384",
+        "spoolmandb_id": "bambu-lab/abs/abs/olive"
+      },
+      "hex": "#789D4A",
+      "id": "bambu-lab-abs-olive",
+      "name": "Olive",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46c0bd02-1741-4cff-af49-7d7053fb0cd1"
+          },
+          "net_weight_g": 1000,
+          "sku": "40502",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b724425b-c991-4e0b-8ce4-e68cd863a9ca",
+        "spoolmandb_id": "bambu-lab/abs/abs/orange"
+      },
+      "hex": "#FF6A13",
+      "id": "bambu-lab-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff213834-171a-4806-afbe-1d8bef405e7d"
+          },
+          "gtin": {
+            "spool": "6975337032168"
+          },
+          "net_weight_g": 1000,
+          "sku": "40300",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/abs/abs/purple"
+      },
+      "hex": "#AF1685",
+      "id": "bambu-lab-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e60e382-e9bb-46b7-b0bb-e2fa08401209",
+        "spoolmandb_id": "bambu-lab/abs/abs/red"
+      },
+      "hex": "#D32941",
+      "id": "bambu-lab-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51165b1b-79c7-47ec-b2b8-b02688fff296"
+          },
+          "gtin": {
+            "refill": "6975337030355",
+            "spool": "6975337032892"
+          },
+          "net_weight_g": 1000,
+          "sku": "40200",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "406b0540-9490-4fcf-8bff-1b0a9a8f2b56",
+        "spoolmandb_id": "bambu-lab/abs/abs/silver"
+      },
+      "hex": "#87909A",
+      "id": "bambu-lab-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c34886d0-666f-47f3-ad49-8edb7e9aa416"
+          },
+          "gtin": {
+            "refill": "6975337032151",
+            "spool": "6975337032151"
+          },
+          "net_weight_g": 1000,
+          "sku": "40102",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a573e93f-749f-42ee-a4ca-6e7bf540ee2f",
+        "spoolmandb_id": "bambu-lab/abs/abs/tangerine-yellow"
+      },
+      "hex": "#FFC72C",
+      "id": "bambu-lab-abs-tangerine-yellow",
+      "name": "Tangerine Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f255692-56dd-4249-92eb-ef44d8ffb789"
+          },
+          "net_weight_g": 1000,
+          "sku": "40402",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "92e5590b-a569-407b-9cc6-2b8555f94e94",
+        "spoolmandb_id": "bambu-lab/abs/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d5b80eb-41c1-4236-923a-70569c9e8cf1"
+          },
+          "gtin": {
+            "refill": "6975337030348",
+            "spool": "6975337032885"
+          },
+          "net_weight_g": 1000,
+          "sku": "40100",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/abs/abs/yellow"
+      },
+      "hex": "#FCE900",
+      "id": "bambu-lab-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

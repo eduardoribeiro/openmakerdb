@@ -1,0 +1,54 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PET/pet",
+    "ofd_uuid": "78474e10-12bc-4cce-a7a8-44d1b2eaba5e"
+  },
+  "id": "smart-materials-3d-pet",
+  "material_class": "PET",
+  "name": "PET",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "78474e10-12bc-4cce-a7a8-44d1b2eaba5e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PET/pet"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dc87922b-30a6-43fd-8801-017ddb54e9fa"
+      },
+      "hex": "#E4E7E5",
+      "id": "smart-materials-3d-pet-r",
+      "name": "R",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "530f38a5-67b6-4ecc-a34d-e2f1bef7a2cc"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

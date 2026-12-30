@@ -1,0 +1,570 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/x_pla",
+    "ofd_uuid": "abb22ac4-67a1-4aae-a242-984c812c1f42",
+    "spoolmandb_id": "add-north/x/pla"
+  },
+  "id": "add-north-x-pla",
+  "material_class": "PLA",
+  "name": "X-PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "abb22ac4-67a1-4aae-a242-984c812c1f42",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/x_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/x/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 180
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 780,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 780,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "13b4e205-5115-4bcd-829c-7a85c6a5aee7",
+        "spoolmandb_id": "add-north/x/pla/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-x-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67b26d98-51af-4fee-9df9-1dac22ca087d"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fac86d74-ddbd-46fa-8417-e5ebb4e0f3f9"
+          },
+          "gtin": {
+            "spool": "7340182904271"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14BLA"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ddee35e-6214-4fc2-80a2-a08e2cfbd10d"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "257f12e5-c2f7-4d5d-b94c-aa0121b2bf4a"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "78ba5fe3-07c7-46d2-9a21-e1dc421e87f1"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "815b34ab-c396-4da0-a8be-a24c83a9d7db",
+        "spoolmandb_id": "add-north/x/pla/cold-white"
+      },
+      "hex": "#E3E4ED",
+      "id": "add-north-x-pla-cold-white",
+      "name": "Cold White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "673b3c0d-11ad-49b9-beb3-5c2acbc8f30f"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "342fd9ed-d338-4273-b816-3a267f18a8d1"
+          },
+          "gtin": {
+            "spool": "7340182904288"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14COW"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "47a6cb06-0e52-4ba2-8acb-27a28febfd76",
+        "spoolmandb_id": "add-north/x/pla/light-grey"
+      },
+      "hex": "#D3D3D3",
+      "id": "add-north-x-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb01c7e6-015a-4cac-ad78-a14f85a518a7"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24ca70d1-9ef5-4ff0-85c6-c69bad97e9d2"
+          },
+          "gtin": {
+            "spool": "7340182904295"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14LGR"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37da8637-9bb2-4e3a-9570-a9652e32ff09"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0d2feec-db13-4985-872c-aeb793b254c9",
+        "spoolmandb_id": "add-north/x/pla/medium-blue"
+      },
+      "hex": "#0000CD",
+      "id": "add-north-x-pla-medium-blue",
+      "name": "Medium Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d7e369d-62a5-4e4f-84b1-828f89734114"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80b0780e-9af7-499c-8961-56f4bb399986"
+          },
+          "gtin": {
+            "spool": "7340182904301"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14MEB"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c216560-ea29-4739-a05b-21656b0e3f82",
+        "spoolmandb_id": "add-north/x/pla/power-tool-blue"
+      },
+      "hex": "#008F9E",
+      "id": "add-north-x-pla-power-tool-blue",
+      "name": "Power Tool Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51932aff-c2ed-4f35-8171-1bc4988ee1f8"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98d5e96e-1c9f-4932-8d33-153547075059"
+          },
+          "gtin": {
+            "spool": "7340182904318"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14PTB"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00d73819-14c4-45df-9b3b-7eea0e24f777",
+        "spoolmandb_id": "add-north/x/pla/power-tool-light-green"
+      },
+      "hex": "#88E788",
+      "id": "add-north-x-pla-power-tool-light-green",
+      "name": "Power Tool Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f7c92c2-cfd8-4316-ade1-fbf7d6872ae2"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78a24350-461c-41b0-91c4-8d4a2393d3b0"
+          },
+          "gtin": {
+            "spool": "7340182904325"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14PTG"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "315618cb-520a-4df4-8b8c-bb98850b86b8",
+        "spoolmandb_id": "add-north/x/pla/power-tool-lime-green"
+      },
+      "hex": "#89F336",
+      "id": "add-north-x-pla-power-tool-lime-green",
+      "name": "Power Tool Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4815af93-100b-4950-8308-c30bf6125a86"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ea5cfc4-526e-470d-b3e3-c372bda3b758"
+          },
+          "gtin": {
+            "spool": "7340182904332"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14PTL"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3fc1766b-ecea-4030-8ded-a7907374bc78",
+        "spoolmandb_id": "add-north/x/pla/power-tool-red"
+      },
+      "hex": "#FF0000",
+      "id": "add-north-x-pla-power-tool-red",
+      "name": "Power Tool Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db7f002e-52d2-4ba6-932e-46771fabb574"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45e7c7f2-0c27-463b-ba67-1d991a8460ea"
+          },
+          "gtin": {
+            "spool": "7340182904349"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14PTR"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79daddd2-edff-49aa-88f2-3b2717a25bc4",
+        "spoolmandb_id": "add-north/x/pla/power-tool-yellow"
+      },
+      "hex": "#FFDE21",
+      "id": "add-north-x-pla-power-tool-yellow",
+      "name": "Power Tool Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6a5550a-1139-4b75-8dfe-4112ee7884f8"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5056a561-abd5-4605-b831-908a9531aa6d"
+          },
+          "gtin": {
+            "spool": "7340182904356"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14PTY"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4e57d4a-2492-4e0d-832e-507b800c08a5",
+        "spoolmandb_id": "add-north/x/pla/red"
+      },
+      "hex": "#FF0000",
+      "id": "add-north-x-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48a5e166-554a-430a-a990-73ce0e995fed"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac88d697-fb48-4fed-8ae2-d39184dbc6df"
+          },
+          "gtin": {
+            "spool": "7340182904363"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14RED"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0796385-76e6-45e9-abe1-ce1a1f299947",
+        "spoolmandb_id": "add-north/x/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-x-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08c1a4f9-7265-41c9-9e3f-8894eb066e35"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0a3a83d-7a1f-4f70-aa3b-c74822cf1bd2"
+          },
+          "gtin": {
+            "spool": "7340182904370"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANXP14WHI"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7cdf4dd-38c8-4e0a-90ea-e9450e6e870f"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "017d942a-b40f-4997-9fbe-9efe93bb99e2"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 780
+        }
+      ]
+    }
+  ]
+}

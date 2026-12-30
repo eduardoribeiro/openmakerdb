@@ -1,0 +1,124 @@
+{
+  "brand_id": "rs-pro",
+  "external_ids": {
+    "ofd_path": "rs_pro/ABS/abs",
+    "ofd_uuid": "de22472b-4558-4f39-a262-9a7d4cb7b1d9"
+  },
+  "id": "rs-pro-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "de22472b-4558-4f39-a262-9a7d4cb7b1d9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rs_pro/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "chamber_temp_c": {
+      "max": 65,
+      "min": 45
+    },
+    "density_g_cm3": 1.03,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 90
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "25aa5fcf-4ba3-4b38-84b9-4d0c0d393958"
+      },
+      "hex": "#0F180A",
+      "id": "rs-pro-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed5a6651-336a-400c-9c29-339f42f5b79d"
+          },
+          "net_weight_g": 1000,
+          "sku": "304-19-861",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "464a6985-87f1-4859-ac6b-2fb3d6b3a6d0"
+      },
+      "hex": "#ADADAD",
+      "id": "rs-pro-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "161c5c34-1f63-4be1-a34e-49ba6bfe6bfe"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49e78a87-9f0e-4256-951d-34ceac43624b"
+      },
+      "hex": "#FF842C",
+      "id": "rs-pro-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9a6747b-29cc-482b-ab5b-d458e105a933"
+          },
+          "net_weight_g": 1000,
+          "sku": "8320333",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8511e5a5-9630-48cd-856f-f3ef2fd505b4"
+      },
+      "hex": "#D1D1D1",
+      "id": "rs-pro-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ebe6340-8c87-456e-b167-81093fd1052f"
+          },
+          "net_weight_g": 1000,
+          "sku": "832-0380",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

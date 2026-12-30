@@ -1,0 +1,74 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/ABS/fibreheart_abs_ht_hf",
+    "ofd_uuid": "99dc1a26-67a3-4e7e-9e6c-1820870056e9"
+  },
+  "id": "siraya-tech-fibreheart-abs-ht-hf",
+  "material_class": "ABS",
+  "name": "Fibreheart ABS HT HF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "99dc1a26-67a3-4e7e-9e6c-1820870056e9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/ABS/fibreheart_abs_ht_hf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c2c10deb-f3ff-4641-a200-3fa17c49a606"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-fibreheart-abs-ht-hf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5232e261-afdd-454b-82d9-d1466fe52a58"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d396c36-f3c2-40d0-9f6a-3cfb0aec893a"
+      },
+      "hex": "#FFFFFF",
+      "id": "siraya-tech-fibreheart-abs-ht-hf-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b311a3fa-876a-4b24-ba52-b592c6806805"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

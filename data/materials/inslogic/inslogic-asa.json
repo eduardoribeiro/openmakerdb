@@ -1,0 +1,109 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/ASA/asa",
+    "ofd_uuid": "d28afb3a-4dbc-4aa9-93da-8d2513499208",
+    "spoolmandb_id": "inslogic/asa/asa"
+  },
+  "id": "inslogic-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d28afb3a-4dbc-4aa9-93da-8d2513499208",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "inslogic/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/inslogic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 232,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9d9c4edd-df8f-4e49-ae8a-d1ed8dca00eb",
+        "spoolmandb_id": "inslogic/asa/asa/black"
+      },
+      "hex": "#101820",
+      "id": "inslogic-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a17fc3aa-6fe6-416a-9873-b77b5aa8e354"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c33238c-9674-47f4-bbfe-ce3c93a08687"
+      },
+      "hex": "#A7A8A9",
+      "id": "inslogic-asa-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34eff0ec-194c-430f-ae7a-7f1546b9a43c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db22d3ff-331f-4d12-87ce-e564356db3e0",
+        "spoolmandb_id": "inslogic/asa/asa/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "inslogic-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "071d7da4-7ec7-43af-b283-4a8f2343fefd"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    }
+  ]
+}

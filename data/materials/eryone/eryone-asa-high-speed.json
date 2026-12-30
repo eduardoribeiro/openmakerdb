@@ -1,0 +1,87 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/ASA/asa_high_speed",
+    "ofd_uuid": "fafa7d73-2d67-4c84-b9f7-6ea800ce07cc"
+  },
+  "id": "eryone-asa-high-speed",
+  "material_class": "ASA",
+  "name": "ASA High-Speed",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fafa7d73-2d67-4c84-b9f7-6ea800ce07cc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/ASA/asa_high_speed"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "929ba940-8822-4c34-ae90-9aee62e855e6"
+      },
+      "hex": "#202224",
+      "id": "eryone-asa-high-speed-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cb2110a-baa4-482c-bb67-cd31fa8538c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c7e5773-2b8c-42b6-8493-70f5527885ed"
+      },
+      "hex": "#FE9404",
+      "id": "eryone-asa-high-speed-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3e46676-af2c-408a-91df-2d9c6a9e8220"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e6398f1-8ef8-433a-93e5-2c625433d807"
+      },
+      "hex": "#E0E1D7",
+      "id": "eryone-asa-high-speed-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dde129cf-70d3-4dbc-aa00-45fab61b8b34"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

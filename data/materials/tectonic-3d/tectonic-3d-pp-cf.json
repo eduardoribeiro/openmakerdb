@@ -1,0 +1,53 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PP/cf_pp",
+    "ofd_uuid": "c615aaa6-11f2-49d6-b468-2aedb657dd95"
+  },
+  "id": "tectonic-3d-pp-cf",
+  "material_class": "PP",
+  "name": "PP CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c615aaa6-11f2-49d6-b468-2aedb657dd95",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PP/cf_pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "90cd387e-093e-4c71-9d5f-c0980482df6b"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-pp-cf-kratir-cf",
+      "name": "KRATIR CF",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "124855d7-cce2-4bbd-8374-ceb01c07d059"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "spoolmandb_id": "azurefilm/pc-plus-abs/pc-plus-abs"
+  },
+  "id": "azurefilm-pc-plus-abs-pc-plus-abs",
+  "material_class": "PC+ABS",
+  "name": "PC+ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "azurefilm/pc-plus-abs/pc-plus-abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/AzureFilm.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 164,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/pc-plus-abs/pc-plus-abs/black"
+      },
+      "hex": "#2D2C32",
+      "id": "azurefilm-pc-plus-abs-pc-plus-abs-black",
+      "name": "BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/pc-plus-abs/pc-plus-abs/natur"
+      },
+      "hex": "#FEFFFB",
+      "id": "azurefilm-pc-plus-abs-pc-plus-abs-natur",
+      "name": "NATUR",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "azurefilm/pc-plus-abs/pc-plus-abs/white"
+      },
+      "hex": "#E8E8E8",
+      "id": "azurefilm-pc-plus-abs-pc-plus-abs-white",
+      "name": "WHITE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 164
+        }
+      ]
+    }
+  ]
+}

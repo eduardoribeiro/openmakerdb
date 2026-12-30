@@ -1,0 +1,94 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PETG/recycled_petg",
+    "ofd_uuid": "654f711f-1e2d-4371-b334-010efdf5bb82",
+    "spoolmandb_id": "protopasta/recycled/petg"
+  },
+  "id": "protopasta-recycled-petg",
+  "material_class": "PETG",
+  "name": "Recycled PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "654f711f-1e2d-4371-b334-010efdf5bb82",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PETG/recycled_petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/recycled/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 235
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5d7c533a-7443-4293-8696-be87d5a8abf9",
+        "spoolmandb_id": "protopasta/recycled/petg/black"
+      },
+      "hex": "#010204",
+      "id": "protopasta-recycled-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "441eab1e-fcf4-4959-ab9e-86f1cba36dc6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c84658f-6fec-4f95-b30c-6d8d275fb74e",
+        "spoolmandb_id": "protopasta/recycled/petg/carbon-fiber-black"
+      },
+      "finish": "matte",
+      "hex": "#010204",
+      "id": "protopasta-recycled-petg-carbon-fiber-black",
+      "name": "Carbon Fiber Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d80e2e7e-c0a8-4d3e-acf5-dcf7d73c9b38"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/tpu-95a/tpu-95a"
+  },
+  "id": "prusament-tpu-95a-tpu-95a",
+  "material_class": "TPU-95A",
+  "name": "TPU-95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/tpu-95a/tpu-95a",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 55
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 220,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/tpu-95a/tpu-95a/natural"
+      },
+      "hex": "#F9F3E5",
+      "id": "prusament-tpu-95a-tpu-95a-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 220
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PET/cope",
+    "ofd_uuid": "9de02c77-5ed9-43f6-a49a-de4b36cbd85f"
+  },
+  "id": "panchroma-pet-cope",
+  "material_class": "PET",
+  "name": "PET CoPE",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9de02c77-5ed9-43f6-a49a-de4b36cbd85f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PET/cope"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7e499aa7-59cf-4565-b331-72d288f3df04"
+      },
+      "hex": "#5FBCDD",
+      "id": "panchroma-pet-cope-aqua-blue",
+      "name": "Aqua Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75304eda-c720-418f-afb8-4bf61ed34b8b"
+          },
+          "gtin": {
+            "spool": "6938936715191"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14013",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70183a6f-6495-41d0-bd12-a04c7b7b78cf"
+      },
+      "hex": "#DABAA5",
+      "id": "panchroma-pet-cope-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cad9e8c6-7680-4ce9-b78c-c4577fe0560f"
+          },
+          "gtin": {
+            "spool": "6938936715214"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14015",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3cd41f3b-667b-4903-aa4f-4c81caef3471"
+      },
+      "hex": "#080A0D",
+      "id": "panchroma-pet-cope-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b8ee671-8166-406b-a06c-f16ace5ae8d7"
+          },
+          "gtin": {
+            "spool": "6938936700067"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14001",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a4e79f4-c1c8-4df7-a3dc-9e7d969aae0e"
+      },
+      "hex": "#003776",
+      "id": "panchroma-pet-cope-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e3c594d-5f56-4d89-9288-5fbbfc7ed36e"
+          },
+          "gtin": {
+            "spool": "6938936700081"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14004",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "966bf76d-d048-4566-8874-0ff0552ed996"
+      },
+      "hex": "#55331A",
+      "id": "panchroma-pet-cope-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fceaaf72-9c2e-4773-a9b5-e674a8244655"
+          },
+          "gtin": {
+            "spool": "6938936700166"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14012",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7275cb21-7e41-4747-953c-9b080c6f8d4c"
+      },
+      "hex": "#D9DFE5",
+      "id": "panchroma-pet-cope-cold-white",
+      "name": "Cold White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff2d4dc6-f6fd-47c2-92b1-3ab5a3e60b44"
+          },
+          "gtin": {
+            "spool": "6938936715221"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14016",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6dfc0f2-4e71-4233-9bf4-149f45a0e7bc"
+      },
+      "hex": "#EED1A8",
+      "id": "panchroma-pet-cope-cream",
+      "name": "Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "537dab98-f544-490c-8013-ea05e1ba7486"
+          },
+          "gtin": {
+            "spool": "6938936715238"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14017",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bff2911b-9511-4350-8487-feff2bf4b1b0"
+      },
+      "hex": "#474648",
+      "id": "panchroma-pet-cope-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d1662d3-5bc2-43e0-861f-c5c50df49e82"
+          },
+          "gtin": {
+            "spool": "6938936715252"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14018",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6942266c-4532-46cb-a32b-33d09d3dae18"
+      },
+      "hex": "#06924D",
+      "id": "panchroma-pet-cope-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "962f70b6-7da5-4c23-983d-83a153b35dfa"
+          },
+          "gtin": {
+            "spool": "6938936700128"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14008",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af98dc3b-4c63-4597-8574-bd90b20a857d"
+      },
+      "hex": "#8C9099",
+      "id": "panchroma-pet-cope-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6aded2bb-f2bc-4899-b838-f144b53a9d4a"
+          },
+          "gtin": {
+            "spool": "6938936700074"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14003",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fea916f-6d0d-4e18-ac03-b739cab17fd9"
+      },
+      "hex": "#4E742D",
+      "id": "panchroma-pet-cope-jungle-green",
+      "name": "Jungle Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6e207f1-0711-48f1-908e-af87633776d1"
+          },
+          "gtin": {
+            "spool": "6938936715269"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14019",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a59c74a-538d-43c4-bb3a-86e7763b444d"
+      },
+      "hex": "#EED231",
+      "id": "panchroma-pet-cope-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ab518af-2c6f-47fc-b34c-191278f60e21"
+          },
+          "gtin": {
+            "spool": "6938936715276"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14020",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 4.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a0ae2c0-224c-4f05-89c7-e7814ff7fd89"
+      },
+      "hex": "#D7D602",
+      "id": "panchroma-pet-cope-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3e01147-2b4a-45fc-8ad3-59eb3848b584"
+          },
+          "gtin": {
+            "spool": "6938936715283"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14021",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9936e2a5-01df-47de-8ccd-6971239a6876"
+      },
+      "hex": "#F24574",
+      "id": "panchroma-pet-cope-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67f129ac-1222-4c3e-b123-2e3226c6671b"
+          },
+          "gtin": {
+            "spool": "6938936715290"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14022",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9bd83380-07b7-4270-bd4e-4cdd34e069f8"
+      },
+      "hex": "#575B54",
+      "id": "panchroma-pet-cope-olive-drab-green",
+      "name": "Olive Drab Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "390fa1a3-4461-4de7-b4aa-3ef454165991"
+          },
+          "gtin": {
+            "spool": "6938936715313"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14023",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c601e3ff-4d3d-43aa-8566-699d7ef8e6c2"
+      },
+      "hex": "#938903",
+      "id": "panchroma-pet-cope-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4ff8ca0-38a3-4397-bc2c-aaa39fd19664"
+          },
+          "gtin": {
+            "spool": "6938936715320"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14024",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "217bd1b6-59a3-4d61-8440-1c4ad330563f"
+      },
+      "hex": "#F67405",
+      "id": "panchroma-pet-cope-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5412a63f-f0e1-49e1-88b2-e4cfae67c375"
+          },
+          "gtin": {
+            "spool": "6938936700111"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14007",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 4.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76e979a7-6a82-46a6-85bd-559ce8b7dad7"
+      },
+      "hex": "#F1A1AF",
+      "id": "panchroma-pet-cope-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6c9bcef-2e1c-412d-9c4d-ff9743a1b195"
+          },
+          "gtin": {
+            "spool": "6938936715337"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14025",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ae50080-4b00-452e-891d-9c6a756b4695"
+      },
+      "hex": "#4CC0C7",
+      "id": "panchroma-pet-cope-polymaker-teal",
+      "name": "Polymaker Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe631d35-bc5a-4269-8ebc-ee5a63ed6d6a"
+          },
+          "gtin": {
+            "spool": "6938936700142"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14010",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ff7b89b4-6fe9-4739-a416-cd913075c3bd"
+      },
+      "hex": "#6C47B2",
+      "id": "panchroma-pet-cope-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71f72a0d-0a34-415c-9ae9-8465ac1adf3d"
+          },
+          "gtin": {
+            "spool": "6938936700135"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14009",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f01ab74a-ef7e-4f29-8052-d922aafe0c8d"
+      },
+      "hex": "#E72F1D",
+      "id": "panchroma-pet-cope-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "965ecfd1-6998-484f-a6aa-7c00fabac81f"
+          },
+          "gtin": {
+            "spool": "6938936700098"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14005",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6747391f-70a9-4e5c-8f95-cdb2b4f593da"
+      },
+      "hex": "#616469",
+      "id": "panchroma-pet-cope-steel-grey",
+      "name": "Steel Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d16f90e-78ec-497e-ba5c-5167e5ea0d8f"
+          },
+          "gtin": {
+            "spool": "6938936700159"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14011",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4b2cfb9-0d94-4a6c-8173-1fb2e8badcfd"
+      },
+      "hex": "#477BA2",
+      "id": "panchroma-pet-cope-stone-blue",
+      "name": "Stone Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1522f483-c347-4f79-a08e-f271dd9e1160"
+          },
+          "gtin": {
+            "spool": "6938936715344"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14026",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c258a80-d8cc-4915-81b3-3562f4d1098b"
+      },
+      "hex": "#A79E82",
+      "id": "panchroma-pet-cope-tan",
+      "name": "Tan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91ad85d4-1351-4b92-87de-226b7803f096"
+          },
+          "gtin": {
+            "spool": "6938936715351"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14027",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cacef048-68ad-43c7-90aa-9f19daac8e25"
+      },
+      "hex": "#E2DEDB",
+      "id": "panchroma-pet-cope-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a67cf81-ba6d-4aeb-ab24-8af2fb61f0dc"
+          },
+          "gtin": {
+            "spool": "6938936700050"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14002",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba24e2b7-81d1-4623-8bbf-0d3302adc321"
+      },
+      "hex": "#D60212",
+      "id": "panchroma-pet-cope-wine-red",
+      "name": "Wine Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "610b2780-dba4-4852-96a2-ccf19bd13e38"
+          },
+          "gtin": {
+            "spool": "6938936715368"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14028",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3421bf83-37a0-4c02-9de9-4bdf067ccb0b"
+      },
+      "hex": "#F3B400",
+      "id": "panchroma-pet-cope-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82537faa-d643-40e5-9971-6639b21390d9"
+          },
+          "gtin": {
+            "spool": "6938936700104"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA14006",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3.5
+    }
+  ]
+}

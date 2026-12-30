@@ -1,0 +1,310 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/PLA/matte_pla",
+    "ofd_uuid": "1f129543-5c12-433c-afbf-f25e02ff5d6f",
+    "spoolmandb_id": "tinmorry/matte/pla"
+  },
+  "id": "tinmorry-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1f129543-5c12-433c-afbf-f25e02ff5d6f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/PLA/matte_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b36f0d83-e80f-4b42-bfa3-bf7ca2764707",
+        "spoolmandb_id": "tinmorry/matte/pla/army-green"
+      },
+      "finish": "matte",
+      "hex": "#6E8451",
+      "id": "tinmorry-matte-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7dcabe25-05fe-4103-afa2-62d858194e6a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ff8114a-f6fe-48d6-aef4-e82c4a1add94",
+        "spoolmandb_id": "tinmorry/matte/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#1D1D1D",
+      "id": "tinmorry-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0675c693-729d-48d2-aa35-55c7c13f48f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2468c55-3287-4c3c-adaa-50279198c0c2",
+        "spoolmandb_id": "tinmorry/matte/pla/brown"
+      },
+      "finish": "matte",
+      "hex": "#935C34",
+      "id": "tinmorry-matte-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7757474e-248b-4665-bfcf-c6afd2582c14"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7247fa4b-ba8e-414b-97d6-d3a7b685557c",
+        "spoolmandb_id": "tinmorry/matte/pla/grey"
+      },
+      "finish": "matte",
+      "hex": "#9F9F9F",
+      "id": "tinmorry-matte-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3d92041-1f1f-4a93-99da-db12487006de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29c948cc-5284-4280-ba01-1be6a39a4c72",
+        "spoolmandb_id": "tinmorry/matte/pla/khaki"
+      },
+      "finish": "matte",
+      "hex": "#CEB378",
+      "id": "tinmorry-matte-pla-khaki",
+      "name": "Khaki",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60a71f4b-4b8e-4f21-aa19-5162837f0583"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b93278b1-9c8a-4c56-9fc6-29e73d5ad817",
+        "spoolmandb_id": "tinmorry/matte/pla/light-blue"
+      },
+      "finish": "matte",
+      "hex": "#C6F3FD",
+      "id": "tinmorry-matte-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc7b225d-94f6-4e09-942e-4d90523fdc6c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca671503-52d4-47db-b7c0-51ea46a17733",
+        "spoolmandb_id": "tinmorry/matte/pla/light-green"
+      },
+      "finish": "matte",
+      "hex": "#D0FF61",
+      "id": "tinmorry-matte-pla-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9edaca40-b44f-4b3b-a77c-f6697343e986"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a507151-8ab6-4751-9702-85a807becd2b",
+        "spoolmandb_id": "tinmorry/matte/pla/orange"
+      },
+      "finish": "matte",
+      "hex": "#FFB031",
+      "id": "tinmorry-matte-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "842aa532-c67c-4723-8b53-c9ccd9110182"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "051f00fa-14d8-4d46-bc76-e86b680b1669",
+        "spoolmandb_id": "tinmorry/matte/pla/pink"
+      },
+      "finish": "matte",
+      "hex": "#FCAFC0",
+      "id": "tinmorry-matte-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "05341732-f602-4461-878c-8f6f19eebaab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c71a9406-a643-40bd-bf77-5f6bec876596",
+        "spoolmandb_id": "tinmorry/matte/pla/purple"
+      },
+      "finish": "matte",
+      "hex": "#A5A1DF",
+      "id": "tinmorry-matte-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "378e21a6-64f5-4e77-8b22-cc2823e67e2d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9b37669e-b6f7-4d69-96a1-dbd8a89b3128",
+        "spoolmandb_id": "tinmorry/matte/pla/red"
+      },
+      "finish": "matte",
+      "hex": "#932721",
+      "id": "tinmorry-matte-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "752bfab2-c85b-4f1f-9282-b137a1b9e79f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77331710-29f6-4a7e-8d5c-6da7a470669f",
+        "spoolmandb_id": "tinmorry/matte/pla/skin"
+      },
+      "finish": "matte",
+      "hex": "#EAD7B8",
+      "id": "tinmorry-matte-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ec3a9fa-88e8-4d25-96bd-2f767136f655"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61eb476a-b021-4641-9b86-e2d869463ac3",
+        "spoolmandb_id": "tinmorry/matte/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "tinmorry-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8f65313-a446-4b15-ad47-ec647f86aec1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6193bf1-0645-49c0-88d6-867b7ce05bcd",
+        "spoolmandb_id": "tinmorry/matte/pla/yellow"
+      },
+      "finish": "matte",
+      "hex": "#EFD00B",
+      "id": "tinmorry-matte-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7663c63f-c316-48f1-af19-9f0f556bee76"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

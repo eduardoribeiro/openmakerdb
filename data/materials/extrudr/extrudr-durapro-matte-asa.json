@@ -1,0 +1,72 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/ASA/durapro_matte_asa",
+    "ofd_uuid": "a95c9057-15dd-4755-9c5b-86e24d9e054a"
+  },
+  "id": "extrudr-durapro-matte-asa",
+  "material_class": "ASA",
+  "name": "DuraPro Matte ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a95c9057-15dd-4755-9c5b-86e24d9e054a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/ASA/durapro_matte_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "65ffe8df-81c8-4501-8b4a-80df7eef82a1"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "extrudr-durapro-matte-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "988818c6-aff2-45e7-9ea0-1434e3e00950"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81610809-2e3e-43b8-9905-8af40a51f6b1"
+      },
+      "finish": "matte",
+      "hex": "#C5C5BF",
+      "id": "extrudr-durapro-matte-asa-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a672d7a-6181-46aa-a832-1072f6780765"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

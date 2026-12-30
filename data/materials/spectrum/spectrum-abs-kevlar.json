@@ -1,0 +1,57 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/ABS/abs_kevlar",
+    "ofd_uuid": "e78d3667-f4ec-4844-a9bc-69938e950b27"
+  },
+  "id": "spectrum-abs-kevlar",
+  "material_class": "ABS",
+  "name": "ABS Kevlar",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e78d3667-f4ec-4844-a9bc-69938e950b27",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/ABS/abs_kevlar"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 100
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6cfa4b97-84e1-4a37-a6b6-dbca76c048c0"
+      },
+      "hex": "#414850",
+      "id": "spectrum-abs-kevlar-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57cb7f2b-9f87-4b86-83a7-aeafa5bb9535"
+          },
+          "gtin": {
+            "spool": "5903175653451"
+          },
+          "net_weight_g": 750,
+          "sku": "80564"
+        }
+      ]
+    }
+  ]
+}

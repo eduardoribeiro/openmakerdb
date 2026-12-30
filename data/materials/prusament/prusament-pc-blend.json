@@ -1,0 +1,168 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PC/pc_blend",
+    "ofd_uuid": "92a21a8d-0991-4533-8281-32c623161d27",
+    "spoolmandb_id": "prusament/blend/pc"
+  },
+  "id": "prusament-pc-blend",
+  "material_class": "PC",
+  "name": "PC Blend",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "92a21a8d-0991-4533-8281-32c623161d27",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PC/pc_blend"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/blend/pc",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 285,
+      "min": 265
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 186,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0079a15d-2de9-425e-838e-fd643a51f689",
+        "spoolmandb_id": "prusament/blend/pc/jet-black"
+      },
+      "hex": "#24292A",
+      "id": "prusament-pc-blend-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b05e6b13-27d5-4325-b7bd-1c82fd78b6ef"
+          },
+          "net_weight_g": 970,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7321e814-ff64-4074-9f5f-19e90a50934b",
+        "spoolmandb_id": "prusament/blend/pc/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "prusament-pc-blend-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "320d560e-47b6-4603-b6e3-c91436b51774"
+          },
+          "net_weight_g": 970,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d7e4b8c6-4bd3-444f-b20a-a001eb42e87f",
+        "spoolmandb_id": "prusament/blend/pc/prusa-orange"
+      },
+      "hex": "#EA5E1A",
+      "id": "prusament-pc-blend-prusa-orange",
+      "name": "Prusa Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfe1d98f-a198-47d8-87e2-6ecf63ab754f"
+          },
+          "net_weight_g": 970,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20928ed6-7c7f-4011-bf5b-8577dddcee49",
+        "spoolmandb_id": "prusament/blend/pc/prusa-pro-green"
+      },
+      "hex": "#26BFA3",
+      "id": "prusament-pc-blend-prusa-pro-green",
+      "name": "Prusa Pro Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "156bac99-d5a9-4f32-b83a-e4c67c489977"
+          },
+          "net_weight_g": 970,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c634e4c-0412-4029-bfb6-fac50f1fc164",
+        "spoolmandb_id": "prusament/blend/pc/urban-grey"
+      },
+      "hex": "#999596",
+      "id": "prusament-pc-blend-urban-grey",
+      "name": "Urban Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7649c06-5281-4a04-882a-7b8e0d5ec3c6"
+          },
+          "net_weight_g": 970,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 186
+        }
+      ]
+    }
+  ]
+}

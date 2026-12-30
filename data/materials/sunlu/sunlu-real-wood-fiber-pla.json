@@ -1,0 +1,87 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/real_wood_fiber_pla",
+    "ofd_uuid": "a6f9b09c-591a-43f4-a2d0-394116aae1ed"
+  },
+  "id": "sunlu-real-wood-fiber-pla",
+  "material_class": "PLA",
+  "name": "Real Wood Fiber PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a6f9b09c-591a-43f4-a2d0-394116aae1ed",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/real_wood_fiber_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dcdf2559-398c-4c40-a28f-264b23e0fe10"
+      },
+      "hex": "#BF8C81",
+      "id": "sunlu-real-wood-fiber-pla-cherry",
+      "name": "Cherry",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c022c2f-7e3b-4ad2-9581-1a66a4989461"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e051de1-c798-42f2-81d9-989984346a2f"
+      },
+      "hex": "#ECCEA7",
+      "id": "sunlu-real-wood-fiber-pla-maple",
+      "name": "Maple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afe27540-249f-4e04-8034-2c8fda6c674f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62df1c59-1179-44e9-9f9b-b0248bc2bc9a"
+      },
+      "hex": "#5B4C49",
+      "id": "sunlu-real-wood-fiber-pla-walnut",
+      "name": "Walnut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f8a0d5d-b40d-4909-b884-58986fe29138"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

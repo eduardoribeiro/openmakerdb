@@ -1,0 +1,53 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/PETG/fibreheart_petg_cf_pro",
+    "ofd_uuid": "be83ddd4-e839-4daa-b276-c4f56735ed21"
+  },
+  "id": "siraya-tech-fibreheart-petg-cf-pro",
+  "material_class": "PETG",
+  "name": "Fibreheart PETG-CF Pro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "be83ddd4-e839-4daa-b276-c4f56735ed21",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/PETG/fibreheart_petg_cf_pro"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "998b1d0b-acae-4ffd-9d46-d91578d03517"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-fibreheart-petg-cf-pro-high-flow-black",
+      "name": "High Flow Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06efe29d-519d-4300-90fd-964a4067151d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

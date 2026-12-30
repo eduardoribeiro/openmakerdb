@@ -1,0 +1,91 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/refill_silk_pla",
+    "ofd_uuid": "c26a57a3-0386-4afd-b947-09d530b489ba"
+  },
+  "id": "rosa3d-filaments-refill-silk-pla",
+  "material_class": "PLA",
+  "name": "ReFill Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c26a57a3-0386-4afd-b947-09d530b489ba",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/refill_silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5ce4e8d6-2bde-4122-ad96-2a3e7cbee303"
+      },
+      "finish": "silk",
+      "id": "rosa3d-filaments-refill-silk-pla-rainbow",
+      "multi_color_hexes": [
+        "#8D65C7",
+        "#91C2CC",
+        "#62E480",
+        "#E4D77E"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4bfc883-ac9f-40ec-87ec-c84e75b897b9"
+          },
+          "gtin": {
+            "spool": "5907753133021"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd342494-c6ba-4009-a032-b133a8cd0053"
+      },
+      "finish": "silk",
+      "id": "rosa3d-filaments-refill-silk-pla-rainbow-ocean",
+      "multi_color_hexes": [
+        "#39B9DB",
+        "#80E0A7",
+        "#006272"
+      ],
+      "name": "Rainbow Ocean",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1356d240-26e1-4d15-832b-3a8f7147a2b6"
+          },
+          "gtin": {
+            "spool": "5907753135124"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

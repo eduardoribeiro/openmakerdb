@@ -1,0 +1,510 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/matte_pla",
+    "ofd_uuid": "431b486c-6e55-48e1-9a8b-6a98402a80b6",
+    "spoolmandb_id": "snapmaker/matte/pla"
+  },
+  "id": "snapmaker-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "431b486c-6e55-48e1-9a8b-6a98402a80b6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/matte_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8c18acf6-a9b1-4606-b0bb-3c3495fae249",
+        "spoolmandb_id": "snapmaker/matte/pla/ash-grey"
+      },
+      "finish": "matte",
+      "hex": "#485155",
+      "id": "snapmaker-matte-pla-ash-grey",
+      "name": "Ash Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eff0066a-bb46-4398-a0cf-e1f73b59ee4d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fdc4a42b-866d-487a-88b2-2221672fee65",
+        "spoolmandb_id": "snapmaker/matte/pla/butter-cream"
+      },
+      "finish": "matte",
+      "hex": "#FEE5A5",
+      "id": "snapmaker-matte-pla-butter-cream",
+      "name": "Butter Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "902556e1-b7d0-4250-98fb-bc9634072a1d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07305ba1-32ce-4a78-ab89-20222bad884d",
+        "spoolmandb_id": "snapmaker/matte/pla/carbon-black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "snapmaker-matte-pla-carbon-black",
+      "name": "Carbon Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bd6d1e4-d0e1-445b-b7b6-cf019a9955e8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "386ecbf9-4cca-4d22-85ee-96402b2a82b7",
+        "spoolmandb_id": "snapmaker/matte/pla/celestial-blue"
+      },
+      "finish": "matte",
+      "hex": "#8BD5EE",
+      "id": "snapmaker-matte-pla-celestial-blue",
+      "name": "Celestial Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c4b950d-5b63-4fdc-be7f-795641d92a62"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2870c792-a10d-403d-becd-abfe6d3368ee",
+        "spoolmandb_id": "snapmaker/matte/pla/engine-red"
+      },
+      "finish": "matte",
+      "hex": "#DE1619",
+      "id": "snapmaker-matte-pla-engine-red",
+      "name": "Engine Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b913f77-5e56-4548-98e7-565c90c102a9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cdab4a77-e369-43ba-9808-09c254e2a6e8",
+        "spoolmandb_id": "snapmaker/matte/pla/ivory-white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "snapmaker-matte-pla-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b931042-9c8f-43bc-bb6a-ba6669e44764"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4dda041a-6947-49b1-8899-23ae748be4b6",
+        "spoolmandb_id": "snapmaker/matte/pla/latte-brown"
+      },
+      "finish": "matte",
+      "hex": "#D3B7A7",
+      "id": "snapmaker-matte-pla-latte-brown",
+      "name": "Latte Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a80cdf6-e670-4cb7-9564-b3c5d3d6c06f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44c3ef83-630f-47f2-aae7-0317883fc8e9",
+        "spoolmandb_id": "snapmaker/matte/pla/lava-orange"
+      },
+      "finish": "matte",
+      "hex": "#F78E0E",
+      "id": "snapmaker-matte-pla-lava-orange",
+      "name": "Lava Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3cfe8278-d718-483d-9944-71b381e9ee05"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2314a1a7-25f8-4e67-859f-8934a6849f83",
+        "spoolmandb_id": "snapmaker/matte/pla/lavender-purple"
+      },
+      "finish": "matte",
+      "hex": "#AE96D4",
+      "id": "snapmaker-matte-pla-lavender-purple",
+      "name": "Lavender Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd8bd878-134b-414d-aaa7-9740a912a75c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87307f70-4389-4b25-a567-f5ccbb854066",
+        "spoolmandb_id": "snapmaker/matte/pla/lime-green"
+      },
+      "finish": "matte",
+      "hex": "#D4E458",
+      "id": "snapmaker-matte-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ef96add-c903-4593-9b3a-ed752d203fc5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a20a137-f3bf-4d72-9c2d-dc55776a68e7",
+        "spoolmandb_id": "snapmaker/matte/pla/marine-blue"
+      },
+      "finish": "matte",
+      "hex": "#0078BF",
+      "id": "snapmaker-matte-pla-marine-blue",
+      "name": "Marine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28e3c62d-0197-4978-808f-be90982cfe47"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a4f3bc21-07b0-4859-a727-1a6d2f1f8b5c",
+        "spoolmandb_id": "snapmaker/matte/pla/mocha-brown"
+      },
+      "finish": "matte",
+      "hex": "#775C50",
+      "id": "snapmaker-matte-pla-mocha-brown",
+      "name": "Mocha Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f8bc80e-1f21-4b75-b4af-0b66f7543c45"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6951db59-71e3-4c02-a1c4-f6fe463f7d9f",
+        "spoolmandb_id": "snapmaker/matte/pla/moss-mist"
+      },
+      "finish": "matte",
+      "hex": "#BEC9A5",
+      "id": "snapmaker-matte-pla-moss-mist",
+      "name": "Moss Mist",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f520a46e-18dd-43b8-8fbb-bb7fd603092f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4335924c-8789-4da0-996e-34bce06cee2f",
+        "spoolmandb_id": "snapmaker/matte/pla/olive-green"
+      },
+      "finish": "matte",
+      "hex": "#68724D",
+      "id": "snapmaker-matte-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b043ae48-eade-4252-88fd-95b8fa26b95e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c3fadc0-d49a-468e-80d1-00fc10a32804",
+        "spoolmandb_id": "snapmaker/matte/pla/periwinkle"
+      },
+      "finish": "matte",
+      "hex": "#ADB4E6",
+      "id": "snapmaker-matte-pla-periwinkle",
+      "name": "Periwinkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7c3fbd6-e722-4553-98c6-882d377e5e06"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb05ba16-5f6d-4a1d-9aef-255ddb0bb5c1",
+        "spoolmandb_id": "snapmaker/matte/pla/pine-green"
+      },
+      "finish": "matte",
+      "hex": "#519F61",
+      "id": "snapmaker-matte-pla-pine-green",
+      "name": "Pine Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6de7364-b876-4313-ace1-1944194df616"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da62134c-5ab2-416e-9cc0-a689c6be7a50",
+        "spoolmandb_id": "snapmaker/matte/pla/sakura-pink"
+      },
+      "finish": "matte",
+      "hex": "#F3D6E5",
+      "id": "snapmaker-matte-pla-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4425ce6-cbe7-4e17-aa71-d1fa0a4d8038"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5bcc22de-da22-4a91-858a-3da4e067648d",
+        "spoolmandb_id": "snapmaker/matte/pla/sky-blue"
+      },
+      "finish": "matte",
+      "hex": "#56B7E6",
+      "id": "snapmaker-matte-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98ec0ff0-237f-4869-ad83-f64eff151146"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "451c98cc-896c-41f3-afea-c0c5c1fa3510",
+        "spoolmandb_id": "snapmaker/matte/pla/steel-blue"
+      },
+      "finish": "matte",
+      "hex": "#2E4462",
+      "id": "snapmaker-matte-pla-steel-blue",
+      "name": "Steel Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f64840b-3410-48bd-8ca5-7cd631531bae"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27064f5c-e3c0-468f-8629-a6475d8d3c60",
+        "spoolmandb_id": "snapmaker/matte/pla/sunburst-yellow"
+      },
+      "finish": "matte",
+      "hex": "#F0BE02",
+      "id": "snapmaker-matte-pla-sunburst-yellow",
+      "name": "Sunburst Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd732d87-6d3b-4d13-afcc-4bd1539e1055"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bc09a69-8a73-44c0-82d2-eb0419b6addb",
+        "spoolmandb_id": "snapmaker/matte/pla/terracotta-red"
+      },
+      "finish": "matte",
+      "hex": "#D84B2E",
+      "id": "snapmaker-matte-pla-terracotta-red",
+      "name": "Terracotta Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d716d9ba-d68e-44a2-9dee-011ff2e2dca3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a22b2f4-f38d-4ab3-a78d-fe2f2aaecef1",
+        "spoolmandb_id": "snapmaker/matte/pla/violet-purple"
+      },
+      "finish": "matte",
+      "hex": "#6600CC",
+      "id": "snapmaker-matte-pla-violet-purple",
+      "name": "Violet Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d3101dc-e1a1-4556-a8b6-0ef639bc5a54"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c332f9c-6722-4942-bdbf-60b76af9d642",
+        "spoolmandb_id": "snapmaker/matte/pla/watermelon-red"
+      },
+      "finish": "matte",
+      "hex": "#FC6371",
+      "id": "snapmaker-matte-pla-watermelon-red",
+      "name": "Watermelon Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1090bdfb-ab32-4be6-a9c4-ea0d041dbf8d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PETG/primavalue_petg",
+    "ofd_uuid": "eac7aaa3-6895-4cef-aa0f-73dac5e2a6ba"
+  },
+  "id": "primacreator-primavalue-petg",
+  "material_class": "PETG",
+  "name": "Primavalue PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "eac7aaa3-6895-4cef-aa0f-73dac5e2a6ba",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PETG/primavalue_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c987fb96-42fa-4250-a01c-05b0fd2b7545"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primavalue-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97fb2ec6-f33c-458f-a636-a6f7af115fbc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d776b3a-906a-4c20-8cac-4a6498ccd754"
+      },
+      "hex": "#ECEFED",
+      "id": "primacreator-primavalue-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e75f28a4-0823-4ef3-9046-638484948dbe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e18df7d-ce3f-448f-a85d-36ff11893f2d"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-primavalue-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5dc79e5d-c155-42b8-998e-79e164773c1f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

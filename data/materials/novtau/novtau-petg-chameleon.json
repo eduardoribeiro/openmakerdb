@@ -1,0 +1,261 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PETG/petg_chameleon",
+    "ofd_uuid": "c6791974-9a7e-423b-994c-b09150d89e3a",
+    "spoolmandb_id": "novtau/chameleon/petg"
+  },
+  "id": "novtau-petg-chameleon",
+  "material_class": "PETG",
+  "name": "PETG Chameleon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c6791974-9a7e-423b-994c-b09150d89e3a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PETG/petg_chameleon"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/chameleon/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b2088df8-ffa7-491d-8fc2-aa4f97681e17",
+        "spoolmandb_id": "novtau/chameleon/petg/black-chameleon"
+      },
+      "hex": "#5A767C",
+      "id": "novtau-petg-chameleon-black-chameleon",
+      "name": "Black Chameleon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ee61032-5d56-4630-96f9-aec8b4b5b1a3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c03e43d1-fcd9-4d22-9f49-05ab40edb37e",
+        "spoolmandb_id": "novtau/chameleon/petg/fantasy-blue"
+      },
+      "hex": "#43758C",
+      "id": "novtau-petg-chameleon-fantasy-blue",
+      "name": "Fantasy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6c473fc-f481-4089-9b39-ab8e5ee8258e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96e6c0d3-6f15-4635-b09b-8699f06dcd70",
+        "spoolmandb_id": "novtau/chameleon/petg/fantasy-gold"
+      },
+      "hex": "#8D937B",
+      "id": "novtau-petg-chameleon-fantasy-gold",
+      "name": "Fantasy Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "278a50ed-3038-42c7-95a1-2d208846db4d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5845822e-8f67-4e7b-b9f5-1a62b1e28813",
+        "spoolmandb_id": "novtau/chameleon/petg/fantasy-green"
+      },
+      "hex": "#557B69",
+      "id": "novtau-petg-chameleon-fantasy-green",
+      "name": "Fantasy Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1de91a4c-6031-489c-9e26-76fb27612fbc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6980302a-0bcd-4e61-ae16-e4093a15b6da",
+        "spoolmandb_id": "novtau/chameleon/petg/fantasy-purple"
+      },
+      "hex": "#5E5871",
+      "id": "novtau-petg-chameleon-fantasy-purple",
+      "name": "Fantasy Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "521f6b86-9b09-4132-a0bc-110584fed6ff"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "875fbd95-91b3-46bc-8cd9-c37a14921c90",
+        "spoolmandb_id": "novtau/chameleon/petg/four-leaf-clover"
+      },
+      "hex": "#9EE39A",
+      "id": "novtau-petg-chameleon-four-leaf-clover",
+      "name": "Four-Leaf Clover",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4e61ff9-16c9-4a7f-93ff-50eb4a766dbc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f89ab190-48df-41cb-a226-9b7d6f31380d",
+        "spoolmandb_id": "novtau/chameleon/petg/klein-blue"
+      },
+      "hex": "#74C2DD",
+      "id": "novtau-petg-chameleon-klein-blue",
+      "name": "Klein Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3dca375-dc98-40af-b264-429f77d66e02"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df561e48-af4b-4b4e-8236-819631b722ed",
+        "spoolmandb_id": "novtau/chameleon/petg/polaris"
+      },
+      "hex": "#52CAB8",
+      "id": "novtau-petg-chameleon-polaris",
+      "name": "Polaris",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d52d4f1a-30b1-4e3b-9507-88287bb7423c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6de62977-3bff-4a0b-a538-8f6710c65e09",
+        "spoolmandb_id": "novtau/chameleon/petg/red-rose"
+      },
+      "hex": "#F69CA9",
+      "id": "novtau-petg-chameleon-red-rose",
+      "name": "Red Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8aef35d-bd51-4276-9762-bb1cba5b147f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3a19904-3413-4fc1-b3e9-dba9f12484ec",
+        "spoolmandb_id": "novtau/chameleon/petg/violet"
+      },
+      "hex": "#C5D4EF",
+      "id": "novtau-petg-chameleon-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26b63608-5094-428a-a867-debcae8bbecb"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

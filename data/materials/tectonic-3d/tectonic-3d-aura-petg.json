@@ -1,0 +1,98 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PETG/aura_petg",
+    "ofd_uuid": "d14035f2-1857-47f5-9fb0-5bb2a02d82be",
+    "spoolmandb_id": "tectonic-3d/aura/petg"
+  },
+  "id": "tectonic-3d-aura-petg",
+  "material_class": "PETG",
+  "name": "Aura PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d14035f2-1857-47f5-9fb0-5bb2a02d82be",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PETG/aura_petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/aura/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "be90a0b7-d48b-4461-8b91-8d38784976bb",
+        "spoolmandb_id": "tectonic-3d/aura/petg/black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-aura-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62a394c7-8ba3-4f68-a0fa-539629094131"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b7164b4-ec3d-4932-a257-6a89921476db",
+        "spoolmandb_id": "tectonic-3d/aura/petg/natural"
+      },
+      "hex": "#D9D8DE",
+      "id": "tectonic-3d-aura-petg-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40f63dda-d11d-4bb0-a80f-f7f6cf6ded1f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "545c1335-f329-4388-8d73-3dad64196bb3",
+        "spoolmandb_id": "tectonic-3d/aura/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tectonic-3d-aura-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee2fa6d5-4641-488c-8b30-84b23592c57f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

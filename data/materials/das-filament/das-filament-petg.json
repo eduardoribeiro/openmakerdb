@@ -1,0 +1,646 @@
+{
+  "brand_id": "das-filament",
+  "external_ids": {
+    "ofd_path": "das_filament/PETG/petg",
+    "ofd_uuid": "f4bd6dff-8958-4b7f-ae7f-28ec6aa0274f",
+    "spoolmandb_id": "das-filament/petg/petg"
+  },
+  "id": "das-filament-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f4bd6dff-8958-4b7f-ae7f-28ec6aa0274f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/das_filament/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "das-filament/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/dasfilament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 85,
+      "min": 80
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 214,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "84e51050-7d6a-4e6b-bfb8-f70dc863f9c8",
+        "spoolmandb_id": "das-filament/petg/petg/alu-silber"
+      },
+      "finish": "glossy",
+      "hex": "#C5C5BF",
+      "id": "das-filament-petg-alu-silber",
+      "name": "Alu-Silber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1ae9d9f-7744-4c11-9c99-1c023da5cae5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9288b7d-13b4-402f-8e98-7489d9abde41",
+        "spoolmandb_id": "das-filament/petg/petg/anthrazit-v2"
+      },
+      "finish": "glossy",
+      "hex": "#6A6C6E",
+      "id": "das-filament-petg-anthrazit-v2",
+      "name": "Anthrazit V2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eeca6585-f5bc-4fbe-a5d8-2beda1971792"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e629739-feb1-42a6-92ea-bc74c1c390f4",
+        "spoolmandb_id": "das-filament/petg/petg/beige"
+      },
+      "hex": "#E9D1C1",
+      "id": "das-filament-petg-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89c7d01e-bbe2-4045-a0c1-b40d2971042c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e03c114c-6a23-43b9-a222-35622c253dde",
+        "spoolmandb_id": "das-filament/petg/petg/blau"
+      },
+      "hex": "#0066D9",
+      "id": "das-filament-petg-blau",
+      "name": "Blau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa3b4a98-29f3-48b5-83cf-57637764d238"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5650230-454e-4ad1-858d-46ac33ff4fe9",
+        "spoolmandb_id": "das-filament/petg/petg/burnt-copper"
+      },
+      "finish": "glossy",
+      "hex": "#C66547",
+      "id": "das-filament-petg-burnt-copper",
+      "name": "Burnt Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91d6a98b-13c2-4cb9-8ec1-7c722676ab65"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0ebd975-cdd0-4d96-aa8d-42c6fefafb8f",
+        "spoolmandb_id": "das-filament/petg/petg/feuerrot"
+      },
+      "hex": "#FF2C29",
+      "id": "das-filament-petg-feuerrot",
+      "name": "Feuerrot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d66fa601-4342-405d-8c7d-abb062b02251"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "57539eca-1134-45ae-aa27-1b5932b0285b",
+        "spoolmandb_id": "das-filament/petg/petg/flammschutz-schwarz"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "das-filament-petg-flammschutz-schwarz",
+      "name": "Flammschutz Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87ca2e4f-2542-43f8-9c95-c365f479690a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "363240d9-238a-4a7e-b875-e7d6bfb7fc4c",
+        "spoolmandb_id": "das-filament/petg/petg/grasgrun"
+      },
+      "hex": "#06B100",
+      "id": "das-filament-petg-grasgrun",
+      "name": "Grasgrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afc9b6f9-edcc-493f-b4ac-7c42cc7df195"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3052ca17-e26b-455c-a7d2-771361d31a5a",
+        "spoolmandb_id": "das-filament/petg/petg/leuchtorange"
+      },
+      "hex": "#EA5E1A",
+      "id": "das-filament-petg-leuchtorange",
+      "name": "Leuchtorange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5bbbd1a-6ea8-46d0-9dcb-11ae9d6e82c0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37e8f14e-0dff-46f5-bed0-c10fd9b8db83",
+        "spoolmandb_id": "das-filament/petg/petg/lila"
+      },
+      "hex": "#D93382",
+      "id": "das-filament-petg-lila",
+      "name": "Lila",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5960e9e1-f946-4615-addb-b75253a9b4a2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8290ecdf-2b3e-401d-a0d2-eaed70de8db7",
+        "spoolmandb_id": "das-filament/petg/petg/maisgelb"
+      },
+      "hex": "#E8BD00",
+      "id": "das-filament-petg-maisgelb",
+      "name": "Maisgelb",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0808107-745b-49d4-8c2e-a5843b41885f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6107cdb-6f74-41c5-befa-2ea724102dc3",
+        "spoolmandb_id": "das-filament/petg/petg/melonengelb"
+      },
+      "hex": "#FF9A14",
+      "id": "das-filament-petg-melonengelb",
+      "name": "Melonengelb",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31817e9a-58f6-4e4f-a0da-374e68f17129"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f08880d-ed11-4766-9a87-76400800c455",
+        "spoolmandb_id": "das-filament/petg/petg/metallic-blau"
+      },
+      "finish": "glossy",
+      "hex": "#0353BA",
+      "id": "das-filament-petg-metallic-blau",
+      "name": "Metallic Blau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a47641b5-1da4-4e89-a366-3567378b067c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "854bb72a-e007-4eb0-ac04-dd69dd734fbc",
+        "spoolmandb_id": "das-filament/petg/petg/militar-grun"
+      },
+      "hex": "#6E8451",
+      "id": "das-filament-petg-militar-grun",
+      "name": "Militär-Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61b0460b-f540-4f8a-ac2b-53d51f467ae5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "faf0c988-d830-4cd2-a6a0-c3f65967772a",
+        "spoolmandb_id": "das-filament/petg/petg/natur"
+      },
+      "hex": "#D9D8DE",
+      "id": "das-filament-petg-natur",
+      "name": "Natur",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "401e56a0-579b-4a49-8bd8-c1485eccd21c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a2f5bfa-2946-4b3f-abe7-3e66df02e1c3",
+        "spoolmandb_id": "das-filament/petg/petg/opalgrun"
+      },
+      "hex": "#008059",
+      "id": "das-filament-petg-opalgrun",
+      "name": "Opalgrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d0ceb74-86f9-44ab-8aaa-6a6ace4b6900"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c8b2fe2-dca9-4347-a4f9-8c2296798df1"
+      },
+      "hex": "#55657C",
+      "id": "das-filament-petg-ral-7016",
+      "name": "RAL 7016",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c8aebba-aff5-490a-8ad2-8a562429523e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b2a65d67-1db8-47b7-9d4e-dce1f7d7aee3",
+        "spoolmandb_id": "das-filament/petg/petg/rubinrot"
+      },
+      "hex": "#AC1A17",
+      "id": "das-filament-petg-rubinrot",
+      "name": "Rubinrot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ce4077f-f799-4998-910d-5cb38d6b15d8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de968f85-0170-468e-87b8-75cb3cccfac2",
+        "spoolmandb_id": "das-filament/petg/petg/saphirblau"
+      },
+      "hex": "#0353BA",
+      "id": "das-filament-petg-saphirblau",
+      "name": "Saphirblau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4745fa0e-0e1d-47a8-9a13-080e3dd65119"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "469128af-e820-46cb-a67e-3a4459fbd2bc",
+        "spoolmandb_id": "das-filament/petg/petg/schiefergrau"
+      },
+      "hex": "#5A696C",
+      "id": "das-filament-petg-schiefergrau",
+      "name": "Schiefergrau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94ae6495-a384-469d-b7d3-e81b11ecb989"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d24e2cc9-58a7-4b30-8b1e-21b369501bee",
+        "spoolmandb_id": "das-filament/petg/petg/schwarz"
+      },
+      "hex": "#000000",
+      "id": "das-filament-petg-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9eb99868-6f2d-43aa-bc28-6fe87b9ae757"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "71105fb1-91fd-40f1-a793-366af14bb66b",
+        "spoolmandb_id": "das-filament/petg/petg/silber"
+      },
+      "finish": "glossy",
+      "hex": "#A8B0BD",
+      "id": "das-filament-petg-silber",
+      "name": "Silber",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1be3e64-1608-45cf-aad9-2c40d1f1e7aa"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c128e00-0f6d-4a41-aa3c-ca58443283c0",
+        "spoolmandb_id": "das-filament/petg/petg/sturmgrau"
+      },
+      "hex": "#808080",
+      "id": "das-filament-petg-sturmgrau",
+      "name": "Sturmgrau",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfeabec4-e4ed-4467-9f7e-574472d64d9b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "das-filament/petg/petg/transl-wassergrun"
+      },
+      "id": "das-filament-petg-transl-wassergrun",
+      "name": "Transl. Wassergrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fbf37b93-0ac7-4aa0-9581-c292494b92fa",
+        "spoolmandb_id": "das-filament/petg/petg/transluzent-neongelb"
+      },
+      "hex": "#E4FF33",
+      "id": "das-filament-petg-transluzent-neongelb",
+      "name": "Transluzent Neongelb",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59f136bb-0809-4d1d-aca1-e13456f62701"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "691a2f3b-05e5-44d9-8256-43f11f224825",
+        "spoolmandb_id": "das-filament/petg/petg/transluzent-neongrun"
+      },
+      "hex": "#70FA00",
+      "id": "das-filament-petg-transluzent-neongrun",
+      "name": "Transluzent Neongrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a04f949d-3cdc-4c87-a0f1-fed69fbfaa6f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d700328-c20c-453c-944f-089d69bc707c"
+      },
+      "hex": "#98FBCB",
+      "id": "das-filament-petg-transluzent-wassergrun",
+      "name": "Transluzent Wassergrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e38a046d-9ea2-41a9-b614-d6d3b53f8e8c"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a7f3847-261a-49f0-b342-692d527ccdac",
+        "spoolmandb_id": "das-filament/petg/petg/transparent-blau"
+      },
+      "hex": "#0353BA",
+      "id": "das-filament-petg-transparent-blau",
+      "name": "Transparent Blau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b666f25e-48fb-4901-a6e8-ee46b4a7b230"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b4b039b6-86a1-43b2-80d7-0a9fbdab6089",
+        "spoolmandb_id": "das-filament/petg/petg/transparent-neongrun"
+      },
+      "hex": "#06B100",
+      "id": "das-filament-petg-transparent-neongrun",
+      "name": "Transparent Neongrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38567a35-ba5a-462e-b383-5b37c1abb591"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1fb63f9e-bd37-481a-b640-2a9b50c51ea7",
+        "spoolmandb_id": "das-filament/petg/petg/transparent-rot"
+      },
+      "hex": "#AC1A17",
+      "id": "das-filament-petg-transparent-rot",
+      "name": "Transparent Rot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47e0ca32-5c07-428d-b3a8-d561adf2cde9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f77a5b97-7597-43c6-956d-e4dfa831d5c8",
+        "spoolmandb_id": "das-filament/petg/petg/wei"
+      },
+      "hex": "#ECECE7",
+      "id": "das-filament-petg-wei",
+      "name": "Weiß",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37ad6be9-3548-425d-b806-f1771b1fbb5f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    }
+  ]
+}

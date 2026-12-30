@@ -1,0 +1,61 @@
+{
+  "brand_id": "kexcelled",
+  "external_ids": {
+    "ofd_path": "kexcelled/TPU/the_k8_tpu_64d",
+    "ofd_uuid": "f47f5cad-a13c-4a55-881f-21e9e6deae6c"
+  },
+  "id": "kexcelled-the-k8-tpu-64d",
+  "material_class": "TPU",
+  "name": "The K8 TPU 64D",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f47f5cad-a13c-4a55-881f-21e9e6deae6c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kexcelled/TPU/the_k8_tpu_64d"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "shore_hardness": "64D",
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "14010c10-a368-474a-8bd1-970f838a5e7d"
+      },
+      "hex": "#FFFFFF",
+      "id": "kexcelled-the-k8-tpu-64d-transparent-white",
+      "name": "Transparent White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "900a4b6f-8b3a-4355-b21c-703899923fb6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PA6/polymide_copa_pa6",
+    "ofd_uuid": "f1663d63-9f48-486a-9947-c0f503a4c034"
+  },
+  "id": "polymaker-polymide-copa-pa6",
+  "material_class": "PA6",
+  "name": "Polymide Copa PA6",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f1663d63-9f48-486a-9947-c0f503a4c034",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PA6/polymide_copa_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 25
+    },
+    "density_g_cm3": 1.12,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e3b849e3-6b96-46da-814d-db67ca029d6c"
+      },
+      "hex": "#000000",
+      "id": "polymaker-polymide-copa-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9441e676-3e31-4088-a426-cc2356aaabcb"
+          },
+          "gtin": {
+            "spool": "6938936710738"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b7441782-35fa-4312-b730-259ef65ec446"
+          },
+          "gtin": {
+            "spool": "6938936711612"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d70728d6-58c9-4e1f-94af-69a728a06b3c"
+      },
+      "hex": "#F1E6B2",
+      "id": "polymaker-polymide-copa-pa6-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c3f1ecd-4aca-482e-b8c4-78945ef62d12"
+          },
+          "gtin": {
+            "spool": "6938936711629"
+          },
+          "net_weight_g": 750,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

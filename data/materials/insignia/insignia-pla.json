@@ -1,0 +1,88 @@
+{
+  "brand_id": "insignia",
+  "external_ids": {
+    "ofd_path": "insignia/PLA/insignia",
+    "ofd_uuid": "76e4f7b9-77b4-4296-bd49-02eb169d69ed"
+  },
+  "id": "insignia-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "76e4f7b9-77b4-4296-bd49-02eb169d69ed",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/insignia/PLA/insignia"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "86b2b9b1-74ba-49a9-8389-f303548ad939"
+      },
+      "hex": "#0F12B8",
+      "id": "insignia-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb29d27e-4cc7-4981-88c1-6493e48a1e0d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9da4275-1944-4a64-a01b-50daf3d87552"
+      },
+      "hex": "#FF0000",
+      "id": "insignia-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d351ce85-51cd-44ce-a87f-264dc4834b4c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7534b334-6307-48e5-9634-afbf8eeb82d2"
+      },
+      "hex": "#FFFFFF",
+      "id": "insignia-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd4b951e-9982-4011-a76c-3b02ffc628bb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

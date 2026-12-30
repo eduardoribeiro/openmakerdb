@@ -1,0 +1,100 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PETG/petg_cf",
+    "ofd_uuid": "68b5cf05-ae8a-4a62-8e65-29b3c6cc6a15"
+  },
+  "id": "flashforge-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "68b5cf05-ae8a-4a62-8e65-29b3c6cc6a15",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PETG/petg_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ede3fa5d-2010-43b8-8d8d-5a4fd656cfff"
+      },
+      "hex": "#000000",
+      "id": "flashforge-petg-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "385c368c-75ac-41c2-abfc-f8490c3be0d7"
+          },
+          "gtin": {
+            "spool": "6937120317579"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52886b5c-f01f-4d5b-9914-1cd45855d33e"
+      },
+      "hex": "#4E7642",
+      "id": "flashforge-petg-cf-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ea162b0-3836-49ff-bef3-87fdf3d233f7"
+          },
+          "gtin": {
+            "spool": "6937120325239"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b38b45e7-76bf-4105-8510-e29a46efb3fa"
+      },
+      "hex": "#964F4C",
+      "id": "flashforge-petg-cf-marsala",
+      "name": "Marsala",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e1a8545-5c78-482a-a023-f5f9c8225591"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

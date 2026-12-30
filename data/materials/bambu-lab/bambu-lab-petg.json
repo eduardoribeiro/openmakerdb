@@ -1,0 +1,596 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "spoolmandb_id": "bambu-lab/petg/petg"
+  },
+  "id": "bambu-lab-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/blue"
+      },
+      "hex": "#001489",
+      "id": "bambu-lab-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/blue-gray"
+      },
+      "hex": "#688197",
+      "id": "bambu-lab-petg-blue-gray",
+      "name": "Blue Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/brick-red"
+      },
+      "hex": "#9F332A",
+      "id": "bambu-lab-petg-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/bright-green"
+      },
+      "hex": "#97D700",
+      "id": "bambu-lab-petg-bright-green",
+      "name": "Bright Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/clear"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-petg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/dark-beige"
+      },
+      "hex": "#DBC8B6",
+      "id": "bambu-lab-petg-dark-beige",
+      "name": "Dark Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/dark-brown"
+      },
+      "hex": "#4F2C1D",
+      "id": "bambu-lab-petg-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/gold"
+      },
+      "hex": "#B28B33",
+      "id": "bambu-lab-petg-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/gray"
+      },
+      "hex": "#7F7E83",
+      "id": "bambu-lab-petg-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/green"
+      },
+      "hex": "#009639",
+      "id": "bambu-lab-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/hot-pink"
+      },
+      "hex": "#F277C6",
+      "id": "bambu-lab-petg-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/indigue-blue"
+      },
+      "hex": "#324585",
+      "id": "bambu-lab-petg-indigue-blue",
+      "name": "Indigue Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/lake-blue"
+      },
+      "hex": "#0069B1",
+      "id": "bambu-lab-petg-lake-blue",
+      "name": "Lake Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/lime-green"
+      },
+      "hex": "#7CD82B",
+      "id": "bambu-lab-petg-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/malachite-green"
+      },
+      "hex": "#16B08E",
+      "id": "bambu-lab-petg-malachite-green",
+      "name": "Malachite Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/misty-blue"
+      },
+      "hex": "#688197",
+      "id": "bambu-lab-petg-misty-blue",
+      "name": "Misty Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/nature"
+      },
+      "hex": "#F9F7F2",
+      "id": "bambu-lab-petg-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/navy-blue"
+      },
+      "hex": "#0086D6",
+      "id": "bambu-lab-petg-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/orange"
+      },
+      "hex": "#FF671F",
+      "id": "bambu-lab-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/pine-green"
+      },
+      "hex": "#034638",
+      "id": "bambu-lab-petg-pine-green",
+      "name": "Pine Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/purple"
+      },
+      "hex": "#9E007E",
+      "id": "bambu-lab-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/red"
+      },
+      "hex": "#D6001C",
+      "id": "bambu-lab-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/reflex-blue"
+      },
+      "hex": "#001489",
+      "id": "bambu-lab-petg-reflex-blue",
+      "name": "Reflex Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/sunflower-yellow"
+      },
+      "hex": "#FFB81C",
+      "id": "bambu-lab-petg-sunflower-yellow",
+      "name": "Sunflower Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/titan-gray"
+      },
+      "hex": "#565656",
+      "id": "bambu-lab-petg-titan-gray",
+      "name": "Titan Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-brown"
+      },
+      "hex": "#C9A381",
+      "id": "bambu-lab-petg-translucent-brown",
+      "name": "Translucent Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-gray"
+      },
+      "hex": "#8E8E8E",
+      "id": "bambu-lab-petg-translucent-gray",
+      "name": "Translucent Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-light-blue"
+      },
+      "hex": "#61B0FF",
+      "id": "bambu-lab-petg-translucent-light-blue",
+      "name": "Translucent Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-olive"
+      },
+      "hex": "#748C45",
+      "id": "bambu-lab-petg-translucent-olive",
+      "name": "Translucent Olive",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-orange"
+      },
+      "hex": "#FF911A",
+      "id": "bambu-lab-petg-translucent-orange",
+      "name": "Translucent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-pink"
+      },
+      "hex": "#F9C1BD",
+      "id": "bambu-lab-petg-translucent-pink",
+      "name": "Translucent Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-purple"
+      },
+      "hex": "#D6ABFF",
+      "id": "bambu-lab-petg-translucent-purple",
+      "name": "Translucent Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/translucent-teal"
+      },
+      "hex": "#77EDD7",
+      "id": "bambu-lab-petg-translucent-teal",
+      "name": "Translucent Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/violet-purple"
+      },
+      "hex": "#583061",
+      "id": "bambu-lab-petg-violet-purple",
+      "name": "Violet Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/petg/petg/yellow"
+      },
+      "hex": "#FCE300",
+      "id": "bambu-lab-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/PLA/pla_matte",
+    "ofd_uuid": "df20d868-fa80-4a84-9002-8d894f8c5a63",
+    "spoolmandb_id": "professional-lab/matte/pla"
+  },
+  "id": "professional-lab-pla-matte",
+  "material_class": "PLA",
+  "name": "PLA Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "df20d868-fa80-4a84-9002-8d894f8c5a63",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/PLA/pla_matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b7790938-6eb0-4002-a607-7f6e3a71300b",
+        "spoolmandb_id": "professional-lab/matte/pla/black"
+      },
+      "hex": "#000000",
+      "id": "professional-lab-pla-matte-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c3094b7-b4ae-457b-868e-f88eaeacfbe1"
+          },
+          "gtin": {
+            "spool": "5903707918454"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P21-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a661f0ce-8360-4b3e-94fc-015cb05f6f63",
+        "spoolmandb_id": "professional-lab/matte/pla/blue"
+      },
+      "hex": "#0056D6",
+      "id": "professional-lab-pla-matte-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a52a387d-df64-48ce-9706-4b921a33ec6e"
+          },
+          "gtin": {
+            "spool": "5903707918485"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P24-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38db7c47-207f-4dc9-8315-389b1b32fd16",
+        "spoolmandb_id": "professional-lab/matte/pla/gray"
+      },
+      "hex": "#7A7A7A",
+      "id": "professional-lab-pla-matte-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b66fff9-df37-4f5c-88b6-f54ec44c43f7"
+          },
+          "gtin": {
+            "spool": "5903707918478"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P23-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "891cf29e-46b1-4148-9647-593aa22afe60",
+        "spoolmandb_id": "professional-lab/matte/pla/red"
+      },
+      "hex": "#B51A00",
+      "id": "professional-lab-pla-matte-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6469ea8-62a6-4fb6-bcc4-5dfa3fcab95a"
+          },
+          "gtin": {
+            "spool": "5903707918492"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P25-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62bd2a0a-56b5-422d-8328-f753b9385d5e",
+        "spoolmandb_id": "professional-lab/matte/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "professional-lab-pla-matte-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22522815-9dea-4446-8006-e51ef9336e81"
+          },
+          "gtin": {
+            "spool": "5903707918461"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-P22-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

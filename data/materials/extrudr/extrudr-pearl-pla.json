@@ -1,0 +1,86 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/PLA/pearl_pla",
+    "ofd_uuid": "5c78526d-837f-4770-8dd5-fd02fb75148f"
+  },
+  "id": "extrudr-pearl-pla",
+  "material_class": "PLA",
+  "name": "Pearl PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5c78526d-837f-4770-8dd5-fd02fb75148f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/PLA/pearl_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 140
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b1e3aebd-3e3b-4bf9-ac94-ee995efbceab"
+      },
+      "hex": "#EFE8D8",
+      "id": "extrudr-pearl-pla-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c0227a7-228f-4bdf-afbd-854a332629c4"
+          },
+          "gtin": {
+            "spool": "9010241403035"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9ca7515a-3fda-468e-8f66-6ef919c34177"
+          },
+          "gtin": {
+            "spool": "9010241413034"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1817e1cc-4504-47dd-aff7-5bd9c5e43708"
+          },
+          "gtin": {
+            "spool": "9010241404032"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20f628ce-4fa7-488e-b99a-bb29de70eb26"
+          },
+          "gtin": {
+            "spool": "9010241405039"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    }
+  ]
+}

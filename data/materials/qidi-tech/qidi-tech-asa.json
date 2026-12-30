@@ -1,0 +1,214 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/ASA/asa",
+    "ofd_uuid": "d1c13e65-74e8-4e3b-acdf-a060aa33feee",
+    "spoolmandb_id": "qidi-tech/asa/asa"
+  },
+  "id": "qidi-tech-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d1c13e65-74e8-4e3b-acdf-a060aa33feee",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "69196954-962f-48cf-ad47-c11b1f622661",
+        "spoolmandb_id": "qidi-tech/asa/asa/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd71255b-b97b-4428-a233-98455b705415"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "990111b8-eb68-4943-b729-68314ca8ef4f",
+        "spoolmandb_id": "qidi-tech/asa/asa/blue"
+      },
+      "hex": "#0F55C6",
+      "id": "qidi-tech-asa-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "479a6ea0-0831-4173-bee3-52c4e15c602d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e9a4534-be6d-471e-b709-e5c1eaa0845b",
+        "spoolmandb_id": "qidi-tech/asa/asa/brown"
+      },
+      "hex": "#593729",
+      "id": "qidi-tech-asa-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff3a750a-936b-4f05-8a7c-792efb6789cf"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23557757-5d1f-4b8e-98b2-76d9f58d86bf",
+        "spoolmandb_id": "qidi-tech/asa/asa/gray"
+      },
+      "hex": "#BEBFC2",
+      "id": "qidi-tech-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "176fb735-b76e-4276-b2bf-d5c65301b25d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fdca0d79-2106-4188-a672-9ca0c7466583",
+        "spoolmandb_id": "qidi-tech/asa/asa/green"
+      },
+      "hex": "#7FC61B",
+      "id": "qidi-tech-asa-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b909c3b8-863c-4d05-a5ca-80664365f396"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b20a730-528e-4dd8-bbe1-4ab4fd56af76",
+        "spoolmandb_id": "qidi-tech/asa/asa/red"
+      },
+      "hex": "#C51223",
+      "id": "qidi-tech-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd267097-6802-4283-b53f-3d0bc7cb1af9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9b204194-f659-4139-b09c-3dd180897921",
+        "spoolmandb_id": "qidi-tech/asa/asa/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "qidi-tech-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64c7f6db-7443-49ba-afde-1113e9fe29ff"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b262784d-8c5a-4f72-91f8-12c006cf90ef",
+        "spoolmandb_id": "qidi-tech/asa/asa/yellow"
+      },
+      "hex": "#F4DB67",
+      "id": "qidi-tech-asa-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04b40c95-a0aa-41b6-8528-bcba8e320a42"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

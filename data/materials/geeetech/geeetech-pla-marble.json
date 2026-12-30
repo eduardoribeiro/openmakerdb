@@ -1,0 +1,90 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/PLA/marble_pla",
+    "ofd_uuid": "7d6326f3-d931-4804-8244-458414335ab6"
+  },
+  "id": "geeetech-pla-marble",
+  "material_class": "PLA",
+  "name": "PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7d6326f3-d931-4804-8244-458414335ab6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/PLA/marble_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 185
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fc244cb3-5588-4584-ac5e-5644d9d72a00"
+      },
+      "hex": "#B0B0B0",
+      "id": "geeetech-pla-marble-grey",
+      "name": "Grey",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4589ca5-69dc-46b5-994b-c77ea32949e4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad1ba2e9-f584-4dfb-8d65-3c01654861e1"
+      },
+      "hex": "#C3CCD5",
+      "id": "geeetech-pla-marble-marble-white-blue-stone",
+      "name": "Marble White-Blue Stone",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c25bd68d-0a30-408d-8c24-3a735028820b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c8130c0-50b1-4989-85f5-56042d3ae5ef"
+      },
+      "hex": "#EFE8D8",
+      "id": "geeetech-pla-marble-marble-white-brown-stone",
+      "name": "Marble White-Brown Stone",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18edc274-c102-4ce4-9084-7739246f0ab3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

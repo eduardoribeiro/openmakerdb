@@ -1,0 +1,751 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PLA/pla",
+    "ofd_uuid": "f20fe582-2efd-4cc6-8f63-be8fd2d5e13a",
+    "spoolmandb_id": "flashforge/pla/pla"
+  },
+  "id": "flashforge-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f20fe582-2efd-4cc6-8f63-be8fd2d5e13a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "flashforge/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/flashforge.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 142,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 170,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0a850164-9e3f-40d6-b9a1-ea4c5185dc14",
+        "spoolmandb_id": "flashforge/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "flashforge-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03a2e852-b67b-495c-9ce2-cf13b53a2cee"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2712591a-ba59-42c1-8d25-19a7172586e8",
+        "spoolmandb_id": "flashforge/pla/pla/blue"
+      },
+      "hex": "#0E21AE",
+      "id": "flashforge-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f96f9b4a-4955-43d0-a35b-1c1e4001a8bc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96412a5a-3de6-4ad8-973a-b6cf9b25f83b"
+      },
+      "id": "flashforge-pla-blue-to-pink-gradient",
+      "multi_color_hexes": [
+        "#4F7BBB",
+        "#BB5152"
+      ],
+      "name": "Blue to Pink Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ff2f7b4-25ed-46a9-9e0f-571c65c9a12c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3448f100-f24d-484f-85bd-2a9788d174e2"
+      },
+      "id": "flashforge-pla-blue-to-yellow-gradient",
+      "multi_color_hexes": [
+        "#C6F666",
+        "#5FBCDD"
+      ],
+      "name": "Blue to Yellow Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87eda7de-1dd0-4647-aeb8-9556ee701a28"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b3e4ad1-1895-444a-9cc7-91cb3d75c632",
+        "spoolmandb_id": "flashforge/pla/pla/brown"
+      },
+      "hex": "#A45B27",
+      "id": "flashforge-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "778f5a2c-fc85-4705-bf37-5d8371e32dd9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8837cdda-fef7-4443-9fbe-4456aee8cb96"
+      },
+      "id": "flashforge-pla-burnt-titanium",
+      "multi_color_hexes": [
+        "#492972",
+        "#0E304F"
+      ],
+      "name": "Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2dc5909c-86c1-4943-bd51-ef6a427073da"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e82c8a92-61c5-40c7-983f-ae42bd882fbe"
+      },
+      "hex": "#7AB352",
+      "id": "flashforge-pla-flexible-green",
+      "name": "Flexible Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f207069-1c13-4ecd-b766-6d9aa9be0f97"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "524a8258-05ea-4edc-ba72-34c89712a9a9"
+      },
+      "hex": "#F2EFE9",
+      "id": "flashforge-pla-flexible-natural",
+      "name": "Flexible Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75bb4d07-ba17-45b9-81b0-c0e74bbea9b9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b77f34c0-5d39-48a2-92da-5b1349b72160"
+      },
+      "hex": "#F67405",
+      "id": "flashforge-pla-flexible-orange",
+      "name": "Flexible Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da6e0337-e3da-4d19-8856-d3b615ebd456"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd03d649-6dcd-4c99-92c1-3eb9d1cb9bf2"
+      },
+      "hex": "#6000B0",
+      "id": "flashforge-pla-flexible-purple",
+      "name": "Flexible Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a88ef4c4-7e64-473e-a3d7-7cc6ae08d68f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "997cc129-cd38-4286-a9ec-c16d9a240dd8"
+      },
+      "hex": "#C01616",
+      "id": "flashforge-pla-flexible-red",
+      "name": "Flexible Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1bdfc233-3177-470f-8aaa-fa7b31ab5320"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "667f4921-1c3e-4d0b-9f31-9c6b74803eec"
+      },
+      "hex": "#F3C102",
+      "id": "flashforge-pla-flexible-yellow",
+      "name": "Flexible Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01be7958-5326-4943-8516-b252f294fe44"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e12d380-a415-45ab-9f56-c08f8505cd38"
+      },
+      "hex": "#183681",
+      "id": "flashforge-pla-galaxy-blue",
+      "name": "Galaxy Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a489c071-9779-466c-a4d6-573210761c82"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1eea2516-c6e1-4dec-8b80-17f51e53a544",
+        "spoolmandb_id": "flashforge/pla/pla/gold"
+      },
+      "hex": "#F6C500",
+      "id": "flashforge-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5feed9c3-139f-41f2-86c7-239c23759ec0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "flashforge/pla/pla/gray"
+      },
+      "hex": "#515F6C",
+      "id": "flashforge-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe99456a-2258-4eab-8a82-fed57779a137",
+        "spoolmandb_id": "flashforge/pla/pla/green"
+      },
+      "hex": "#41A840",
+      "id": "flashforge-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d474bec1-ba31-4f9d-b7d5-5d263107b06f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b6a2f8b-38d6-49fc-89bf-8dd50f76d15d"
+      },
+      "hex": "#4D6383",
+      "id": "flashforge-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71895f42-3de5-4464-bc5e-0c01b3ddec91"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "flashforge/pla/pla/light-green"
+      },
+      "hex": "#8AC54B",
+      "id": "flashforge-pla-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b48bb183-271c-4f8f-95e3-0955410152c3"
+      },
+      "hex": "#6E485F",
+      "id": "flashforge-pla-marsala",
+      "name": "Marsala",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86a8fe44-975a-417a-85f6-707202599459"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dacbc07a-e929-4e29-8da0-ba42de29b878",
+        "spoolmandb_id": "flashforge/pla/pla/natural"
+      },
+      "hex": "#D9D8DE",
+      "id": "flashforge-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e7c3e349-04eb-4895-b124-8b4f787e90b7"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76f37e74-fa33-4a3b-b3b4-b0d53aa4838c",
+        "spoolmandb_id": "flashforge/pla/pla/orange"
+      },
+      "hex": "#FA8423",
+      "id": "flashforge-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43e24625-cffb-4166-9990-1270dd36ed4d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85e8fe71-a425-4419-a417-c3fe25f43938"
+      },
+      "id": "flashforge-pla-orange-to-green-gradient",
+      "multi_color_hexes": [
+        "#FD9106",
+        "#BBDB4B"
+      ],
+      "name": "Orange to Green Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c20deefa-3258-4043-bd70-9a2cbbc48cc3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "flashforge/pla/pla/pink"
+      },
+      "hex": "#F3B4CD",
+      "id": "flashforge-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "26fb8dee-13a9-4afe-b6fe-16a21a7b4e15",
+        "spoolmandb_id": "flashforge/pla/pla/purple"
+      },
+      "hex": "#6000B0",
+      "id": "flashforge-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0643ede-8309-4c9b-8b8e-590b9dbe95a9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15d87cd4-7431-405e-a9e2-afe15125e140"
+      },
+      "id": "flashforge-pla-rainbow",
+      "multi_color_hexes": [
+        "#0378D0",
+        "#D33D3D",
+        "#62E480"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5797bf54-e54a-4146-9e58-3973dc06cf62"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0446cd18-1e30-46fc-96e8-ff53be66841a",
+        "spoolmandb_id": "flashforge/pla/pla/red"
+      },
+      "hex": "#E20010",
+      "id": "flashforge-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2d3c3f3-1038-4780-8b98-0b576227ee12"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce374015-a459-40c5-8e4e-567790fca1bf"
+      },
+      "hex": "#C80181",
+      "id": "flashforge-pla-rose",
+      "name": "Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b53d8d36-56d1-4e7d-b324-36b4b39295c8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6c0d5a5-80be-4ef2-952b-b7ef6d3312ad",
+        "spoolmandb_id": "flashforge/pla/pla/silver"
+      },
+      "hex": "#ABACB0",
+      "id": "flashforge-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "977cf700-2e76-4450-9a46-3d40359bee33"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1031a7c2-4598-4af5-b57c-c22d5b99a41a",
+        "spoolmandb_id": "flashforge/pla/pla/skin"
+      },
+      "hex": "#E6BA83",
+      "id": "flashforge-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa84dbb6-df6b-4701-b7f4-3f55d0bb6ca8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6fe5a60d-67a6-4a74-9238-60a4cf7a36ea"
+      },
+      "hex": "#2E56F1",
+      "id": "flashforge-pla-skydiver-blue",
+      "name": "Skydiver Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a2d3f03-34e2-450d-b71f-5f63fbd68ae9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "134b9f86-3442-4511-8af3-2db6ed35a9ef"
+      },
+      "hex": "#E4E7E5",
+      "id": "flashforge-pla-sparkle-clear",
+      "name": "Sparkle Clear",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc5797e0-107d-485c-a4c3-1d21c1ee7bff"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16a4ffc7-8fdc-484b-ba84-2733209b4152"
+      },
+      "hex": "#F55928",
+      "id": "flashforge-pla-tangerine",
+      "name": "Tangerine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf39f09f-74b6-4349-b91b-c5a478f9a6f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d54a148-3bcf-4b1f-8435-704e2190279b",
+        "spoolmandb_id": "flashforge/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "flashforge-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "892fd58f-78cc-4720-a5da-be12faf397e1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "flashforge/pla/pla/yellow"
+      },
+      "hex": "#FED212",
+      "id": "flashforge-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "tare_weight_g": 142
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    }
+  ]
+}

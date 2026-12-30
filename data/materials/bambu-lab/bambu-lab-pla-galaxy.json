@@ -1,0 +1,152 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/galaxy",
+    "ofd_uuid": "0cfd67db-fe36-4a97-9dbd-7a633ad15fb9",
+    "spoolmandb_id": "bambu-lab/galaxy/pla"
+  },
+  "id": "bambu-lab-pla-galaxy",
+  "material_class": "PLA",
+  "name": "PLA Galaxy",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0cfd67db-fe36-4a97-9dbd-7a633ad15fb9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/galaxy"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/galaxy/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fe076133-2e35-43b2-8418-629b28176e39",
+        "spoolmandb_id": "bambu-lab/galaxy/pla/brown"
+      },
+      "finish": "glossy",
+      "hex": "#684A43",
+      "id": "bambu-lab-pla-galaxy-brown",
+      "name": "Brown",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a4a00b2-e6e2-40b3-8335-5da00e78c70e"
+          },
+          "net_weight_g": 1000,
+          "sku": "13203",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e36c3129-a0fb-48f6-8eae-0df7b77e752c",
+        "spoolmandb_id": "bambu-lab/galaxy/pla/green"
+      },
+      "finish": "glossy",
+      "hex": "#3B665E",
+      "id": "bambu-lab-pla-galaxy-green",
+      "name": "Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55160019-f49f-4007-b940-b1ee45fac22c"
+          },
+          "net_weight_g": 1000,
+          "sku": "13503",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc971435-c7bb-47ab-ada4-59b0c9830349",
+        "spoolmandb_id": "bambu-lab/galaxy/pla/nebulae"
+      },
+      "finish": "glossy",
+      "hex": "#424379",
+      "id": "bambu-lab-pla-galaxy-nebulae",
+      "name": "Nebulae",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9deaf783-9abb-433a-a067-59a79bab09c6"
+          },
+          "gtin": {
+            "spool": "6975337036111"
+          },
+          "net_weight_g": 1000,
+          "sku": "13504",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fdd63180-6341-49d2-b745-824eab8bcd36",
+        "spoolmandb_id": "bambu-lab/galaxy/pla/purple"
+      },
+      "finish": "glossy",
+      "hex": "#594177",
+      "id": "bambu-lab-pla-galaxy-purple",
+      "name": "Purple",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bafc9771-05a5-40b4-9529-c372960a6a88"
+          },
+          "gtin": {
+            "spool": "6975337036135"
+          },
+          "net_weight_g": 1000,
+          "sku": "13602",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

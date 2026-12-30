@@ -1,0 +1,787 @@
+{
+  "brand_id": "cc3d",
+  "external_ids": {
+    "ofd_path": "cc3d/PLA/silk_pla",
+    "ofd_uuid": "559bd1de-e526-4070-9552-8746b89fabbd",
+    "spoolmandb_id": "cc3d/silk/pla"
+  },
+  "id": "cc3d-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "559bd1de-e526-4070-9552-8746b89fabbd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cc3d/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "cc3d/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/cc3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ba9c276e-5b44-4611-badc-542fa5f58ea4"
+      },
+      "finish": "silk",
+      "hex": "#ACA078",
+      "id": "cc3d-silk-pla-antique-gold",
+      "name": "Antique Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35518a99-d93e-44a0-9906-e519c9e61d21"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1581b06-c899-43db-b9d6-034d08e4f0c1"
+      },
+      "finish": "silk",
+      "hex": "#FAD61B",
+      "id": "cc3d-silk-pla-bright-yellow",
+      "name": "Bright Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33c0b25c-371a-4131-91bd-4fb4f96255ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2351e30f-61e2-48e4-a4f2-2ab19efa87d3"
+      },
+      "finish": "silk",
+      "hex": "#99A45F",
+      "id": "cc3d-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0deafa7-2b29-46f4-9a5b-deb895421663"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55f394ba-93da-4edd-9e6d-d9e7fd06f5de"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-candy-gold-blue-green",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#41A840",
+        "#0353BA"
+      ],
+      "name": "Candy Gold Blue Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f8710f5-233c-46ae-9802-2188d500c8cf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7dbc77a-f836-4060-9f0c-d464c87dab47"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-candy-gold-red",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#ED1536"
+      ],
+      "name": "Candy Gold Red",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42a30967-2c91-4df4-9b4f-ed400cd79a05"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b09e6348-448f-47f9-ad5c-73ae3215d355"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-candy-green-blue",
+      "multi_color_hexes": [
+        "#41A840",
+        "#0353BA"
+      ],
+      "name": "Candy Green Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af0d6b6f-4550-465f-9016-1e36f42d445e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a8d3e33-7b85-4995-8d14-fdd302012357"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-candy-red-gold-blue",
+      "multi_color_hexes": [
+        "#C01616",
+        "#F6C500",
+        "#0353BA"
+      ],
+      "name": "Candy Red Gold Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a2f03a2-8470-484b-a931-2d305ba20e94"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d52d40f-f426-4c3a-b6b8-ec8fcdeb05f2"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-dual-color-black-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#BB2E33"
+      ],
+      "name": "Dual Color Black/Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c55ac6c-24af-4ac9-a74c-b83b72be2ace"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6fc410a2-0460-432e-bfb1-6a95f1566c3c"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-dual-color-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0378D0",
+        "#3D9441"
+      ],
+      "name": "Dual Color Blue/Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aacd8124-1fd4-48a5-a3b4-ab9837a3021d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "307a691a-12eb-4808-bc70-09f058a9d001"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-dual-color-gold-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#8846AE"
+      ],
+      "name": "Dual Color Gold/Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fe499d8-0e1e-4795-b7f0-fdef067282e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3484b083-2c99-4206-bb80-48ea17156eee"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-dual-color-red-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C4376D",
+        "#3D9441"
+      ],
+      "name": "Dual Color Red Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0cd2c650-fada-4f34-869b-ad6ebd6cfc98"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "cc3d/silk/pla/enamel-blue"
+      },
+      "hex": "#05DFD9",
+      "id": "cc3d-silk-pla-enamel-blue",
+      "name": "Enamel Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "cc3d/silk/pla/gold"
+      },
+      "hex": "#FFDF00",
+      "id": "cc3d-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0890d5c9-5d8b-4e52-ba38-590a8cf3da5f"
+      },
+      "finish": "silk",
+      "hex": "#AE00FF",
+      "id": "cc3d-silk-pla-grape-purple",
+      "name": "Grape Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eaec8b56-0ee4-48d6-9f75-217b0dbfca1d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f44d2451-8571-47c5-9abf-b56389567cbb"
+      },
+      "finish": "silk",
+      "hex": "#02A76B",
+      "id": "cc3d-silk-pla-jade-green",
+      "name": "Jade Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a65b25c9-bbf6-44e8-9333-7626ad5d3485"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d78c8a6-02dc-4afe-9817-4f07b73548a8"
+      },
+      "finish": "silk",
+      "hex": "#FF7A33",
+      "id": "cc3d-silk-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b99f8a6-2735-4bac-a15d-81e011223d1b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78becc59-347e-401f-b7d5-327836f9357a"
+      },
+      "finish": "silk",
+      "hex": "#FFFFFF",
+      "id": "cc3d-silk-pla-pearl-white",
+      "name": "Pearl White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de344b89-80de-4ffd-98c7-d2d9c7d1b4a4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa6f4db8-8674-4c46-a073-8450fca00153"
+      },
+      "finish": "silk",
+      "hex": "#F2A3B7",
+      "id": "cc3d-silk-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1023fac1-cddc-42f7-b4ed-802cb3bd1a5a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a829be4d-16d6-41c8-9a8b-da2c03e541f2"
+      },
+      "finish": "silk",
+      "hex": "#C63DBA",
+      "id": "cc3d-silk-pla-purple-rose",
+      "name": "Purple Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9966994b-08df-4d61-af17-9477d2a7caac"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0e7d926-6caf-4345-ab73-f9c18900b4c0"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-a-cosmic-series",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#0353BA",
+        "#F300EA",
+        "#EA9E3F",
+        "#008059"
+      ],
+      "name": "Rainbow A Cosmic Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4383c52e-34b3-4fab-a45c-9a55eda2bd0c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cea42c41-be56-44cb-b918-810e2300800d"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-b",
+      "multi_color_hexes": [
+        "#C80181",
+        "#EEEA44",
+        "#3D9441",
+        "#00A594",
+        "#0353BA"
+      ],
+      "name": "Rainbow B",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6479418-26fa-4b46-9765-1bb00db17c30"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a464f54-860f-4356-b36f-3923e6288234"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-c-macaron-series",
+      "multi_color_hexes": [
+        "#40E0D0",
+        "#B13566",
+        "#E8BD00"
+      ],
+      "name": "Rainbow C Macaron Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a505e54e-20f8-4350-b531-a7d90c5c7a63"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "690e38c3-0f67-4459-bff6-9969b74f0d9c"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-d-blue-series",
+      "multi_color_hexes": [
+        "#6C47B2",
+        "#0353BA",
+        "#0CCF81",
+        "#7FE200",
+        "#C80181"
+      ],
+      "name": "Rainbow D Blue Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "486cda4d-18c4-4d1c-a4a5-ad779bacf96a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d62d2b32-49b9-4005-bd95-644e6cb3cbe2"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-e-red-series",
+      "multi_color_hexes": [
+        "#AA0101",
+        "#6802BC",
+        "#C80181",
+        "#0378D0",
+        "#3D9441"
+      ],
+      "name": "Rainbow E Red Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61a7120d-2f57-456d-9cb2-944f2b40d185"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9136abd4-8a14-4419-938a-59a4e0d2ea49"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-f-forest-series",
+      "multi_color_hexes": [
+        "#7FE200",
+        "#515234",
+        "#15817B",
+        "#00A594"
+      ],
+      "name": "Rainbow F Forest Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ecb7412-d27d-4710-a674-cbfddf12ce99"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed7e7711-2eb6-4e8f-8889-88e43b76b9c7"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-g-yellow-series",
+      "multi_color_hexes": [
+        "#018E63",
+        "#7FE200",
+        "#9A491A",
+        "#EFDC4C",
+        "#36DBE7"
+      ],
+      "name": "Rainbow G Yellow Series",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3fd673ab-b769-4ba7-808c-5d3ee1f2e282"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bcadf11e-a713-4e54-8a27-84de44c608f9"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-rainbow-multicolor",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#492972",
+        "#F6C500",
+        "#4E7642"
+      ],
+      "name": "Rainbow Multicolor",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf723d09-1199-4bfd-9374-6bb6e5b6195c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "518135c6-659b-4294-bf18-cf66e3957b2e"
+      },
+      "finish": "silk",
+      "hex": "#8D5D4F",
+      "id": "cc3d-silk-pla-rose-gold-dark",
+      "name": "Rose Gold (Dark)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0481109b-158f-42ae-8c5f-95dc4ec503ff"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2da05813-25d2-492a-980c-fcfbbd13f4b9"
+      },
+      "finish": "silk",
+      "hex": "#4921C1",
+      "id": "cc3d-silk-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd079ffb-7c1e-4189-b13b-5535c6b3c52f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "33325b19-3c19-4a16-9aad-7f8673635aa8"
+      },
+      "finish": "silk",
+      "id": "cc3d-silk-pla-shiny-fast-color-gradient-change-rainbow",
+      "multi_color_hexes": [
+        "#E3B145",
+        "#6C47B2",
+        "#F06E92",
+        "#15817B",
+        "#E03F26"
+      ],
+      "name": "Shiny Fast Color Gradient Change Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20f37042-de84-40fb-a3a4-b1a376d4a2bc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf2abd40-b152-4c24-aaf3-32604b124aa9"
+      },
+      "finish": "silk",
+      "hex": "#00A594",
+      "id": "cc3d-silk-pla-shiny-sage-green",
+      "name": "Shiny Sage Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "772f203a-6f07-4629-825d-5a59f4f2d8a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1f21c22-711f-4c7a-b7c5-169481c5ed69"
+      },
+      "finish": "silk",
+      "hex": "#C9774B",
+      "id": "cc3d-silk-pla-shiny-shine-copper",
+      "name": "Shiny Shine Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68f6bf9d-a640-4f77-ba8a-24a4905a84c3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1bda85fd-51a6-44e2-8c85-9afb121beff3"
+      },
+      "finish": "silk",
+      "hex": "#F9E352",
+      "id": "cc3d-silk-pla-shiny-shine-golden-yellow",
+      "name": "Shiny Shine Golden Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0cb9a532-89b9-4398-aa71-e1490857e5e1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b8e94de-7cf1-4907-a1d7-055edab725b9"
+      },
+      "finish": "silk",
+      "hex": "#C9D0D4",
+      "id": "cc3d-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a37930b-f05b-4871-b446-c3b739038099"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "084d5888-84bd-49c7-96f6-bb3a11cc959d"
+      },
+      "finish": "silk",
+      "hex": "#8997C4",
+      "id": "cc3d-silk-pla-silver-blue",
+      "name": "Silver Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08d55945-1d9a-481d-9c9b-fb4561918e01"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "620971c3-ca7d-4468-83bb-4c4f8cb98171"
+      },
+      "finish": "silk",
+      "hex": "#00688D",
+      "id": "cc3d-silk-pla-teal-blue",
+      "name": "Teal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "470299af-6a88-4920-9717-6c6d8d1ee752"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/silk_pla",
+    "ofd_uuid": "986f104a-c45d-451b-b33b-11b9448cb5c5"
+  },
+  "id": "add-north-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "986f104a-c45d-451b-b33b-11b9448cb5c5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3eab0e90-d944-4baa-a120-1f3ba48b0003"
+      },
+      "finish": "silk",
+      "hex": "#FFCB47",
+      "id": "add-north-silk-pla-premium",
+      "name": "Premium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd491395-a4c1-4402-99da-2ed7dd269a6c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9bad583e-e83d-4d40-afa6-3ec4edb233cf"
+      },
+      "finish": "silk",
+      "hex": "#2E56F1",
+      "id": "add-north-silk-pla-premium-blue",
+      "name": "Premium Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91e50b9d-9683-4a32-8cbc-1146ad8183c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2b6a1ab2-596f-4edf-9309-c9ae24ed3c4c"
+      },
+      "finish": "silk",
+      "hex": "#018E63",
+      "id": "add-north-silk-pla-premium-green",
+      "name": "Premium Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "568f0539-1520-4e9b-babd-babdeae51d13"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30bc76bc-6a6b-44f5-a726-95e27726cf19"
+      },
+      "finish": "silk",
+      "hex": "#ED1536",
+      "id": "add-north-silk-pla-premium-red",
+      "name": "Premium Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27f35013-0fd1-4a84-ac27-0d6c69d4030c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4668993c-708d-4df2-9416-fc944414d647"
+      },
+      "finish": "silk",
+      "hex": "#A8B0BD",
+      "id": "add-north-silk-pla-premium-silver",
+      "name": "Premium Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25926c45-1eaa-4ab5-b331-16a3693ad2c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PA12/cf",
+    "ofd_uuid": "3e8bab2d-7d4a-492b-8643-54c8559cef24"
+  },
+  "id": "qidi-tech-pa12-cf",
+  "material_class": "PA12",
+  "name": "PA12-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3e8bab2d-7d4a-492b-8643-54c8559cef24",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PA12/cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 40
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 280
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6497d788-bad9-4b60-b9a6-115b23692798"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-pa12-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d343170a-870c-452b-8f9d-5b236432e89e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

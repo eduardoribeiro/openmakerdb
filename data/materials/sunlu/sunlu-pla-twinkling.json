@@ -1,0 +1,168 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/pla_twinkling",
+    "ofd_uuid": "14f12138-fed8-44cb-bccb-d6b05e1285df"
+  },
+  "id": "sunlu-pla-twinkling",
+  "material_class": "PLA",
+  "name": "PLA Twinkling",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "14f12138-fed8-44cb-bccb-d6b05e1285df",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/pla_twinkling"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8f394151-6a04-48ad-ad64-4bc5f43afbcd"
+      },
+      "hex": "#000000",
+      "id": "sunlu-pla-twinkling-black",
+      "name": "Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16cea8c3-f540-48bb-bee7-69d03be0b3be"
+          },
+          "gtin": {
+            "spool": "717144278386"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e143cb5-6c6e-4b20-8344-9f8e6f271d34"
+      },
+      "hex": "#39B9DB",
+      "id": "sunlu-pla-twinkling-blue",
+      "name": "Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21975ccb-e1cd-4e2d-a2f5-089d848b5eae"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4773a9f9-0874-45ba-b9e3-44b936204ae3"
+      },
+      "hex": "#87CBF2",
+      "id": "sunlu-pla-twinkling-twinkling-blue",
+      "name": "Twinkling Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3be9dd65-6afa-4549-9789-7a667c9ef5ea"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "99a63646-97ca-4c5e-9e39-8c18e51af360"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22d8e10e-21bc-4138-b877-9479f35e6812"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c5fa5094-2046-41c1-b343-4199002b5d9c"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3101355c-b977-4378-9263-068ec98fed5b"
+          },
+          "gtin": {
+            "spool": "717144278362"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "90620c92-fa0d-4ed8-9328-dca417963826"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09451682-39a6-4ee1-b75c-ce3ba16a49d1"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fc094f03-0958-4c7f-b592-fc68f0db22f9"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2758245a-e4b2-4d0e-98c1-92c9d3b8979b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c407210d-6b73-4e81-8a04-52b61182f678"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "586131ed-aaff-405f-b848-ca75230ee6bb"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

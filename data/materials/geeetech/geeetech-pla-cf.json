@@ -1,0 +1,87 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/PLA/pla_cf",
+    "ofd_uuid": "150bfcb5-3215-4dcd-87b6-8a6671ac60af"
+  },
+  "id": "geeetech-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "150bfcb5-3215-4dcd-87b6-8a6671ac60af",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/PLA/pla_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2f95f269-96d8-4b09-9540-de789dc767fa"
+      },
+      "hex": "#232834",
+      "id": "geeetech-pla-cf-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ecd372d-9b24-442a-8c31-5dbad897d589"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58b71b08-f98b-41cc-a99a-cdb8d7628fd8"
+      },
+      "hex": "#462B2E",
+      "id": "geeetech-pla-cf-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e43d1971-42b3-4839-afc2-3385a5ff3337"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dafe214e-940c-4c06-af9c-0c09bd0ea94f"
+      },
+      "hex": "#363C32",
+      "id": "geeetech-pla-cf-matcha-green",
+      "name": "Matcha Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34051769-e347-47d4-9bea-61c61f48efa9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

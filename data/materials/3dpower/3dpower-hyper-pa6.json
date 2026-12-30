@@ -1,0 +1,71 @@
+{
+  "brand_id": "3dpower",
+  "external_ids": {
+    "ofd_path": "3dpower/PA6/hyper_pa6",
+    "ofd_uuid": "ea9242db-d9de-483c-8bd5-432d5330ef2e"
+  },
+  "id": "3dpower-hyper-pa6",
+  "material_class": "PA6",
+  "name": "Hyper PA6",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ea9242db-d9de-483c-8bd5-432d5330ef2e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dpower/PA6/hyper_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c2060102-dc2a-46ab-891a-cafd94bbd6c7"
+      },
+      "hex": "#232323",
+      "id": "3dpower-hyper-pa6-ink-black",
+      "name": "Ink Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab6f2556-2b55-49cd-9ab6-cdb5550c7fe4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f335694-af1a-4c27-b5de-0d0f9c027104"
+      },
+      "hex": "#DFDFD3",
+      "id": "3dpower-hyper-pa6-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ebdb26b-6db2-4e58-8f18-38ea1ddc71be"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

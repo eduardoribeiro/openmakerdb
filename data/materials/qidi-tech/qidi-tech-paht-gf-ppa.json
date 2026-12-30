@@ -1,0 +1,78 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PPA/gf",
+    "ofd_uuid": "8079a045-0e03-4ce2-a4c8-048d650246f2"
+  },
+  "id": "qidi-tech-paht-gf-ppa",
+  "material_class": "PPA",
+  "name": "PAHT-GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8079a045-0e03-4ce2-a4c8-048d650246f2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PPA/gf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 320,
+      "min": 300
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5d59558a-6313-4b8b-8bd5-a05cd71a1444"
+      },
+      "hex": "#7CA6DE",
+      "id": "qidi-tech-paht-gf-ppa-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "298c51f0-f92b-4c3b-b14e-1207237ad746"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7575379-38e8-4e37-b73f-eddc2e0ca74a"
+      },
+      "hex": "#A2AAAD",
+      "id": "qidi-tech-paht-gf-ppa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "facdc57d-b992-4870-a546-22a8dee52a03"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

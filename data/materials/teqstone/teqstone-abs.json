@@ -1,0 +1,98 @@
+{
+  "brand_id": "teqstone",
+  "external_ids": {
+    "ofd_path": "teqstone/ABS/abs",
+    "ofd_uuid": "b7123b7d-e6b1-4d4e-a536-0e45682fc683",
+    "spoolmandb_id": "teqstone/abs/abs"
+  },
+  "id": "teqstone-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b7123b7d-e6b1-4d4e-a536-0e45682fc683",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/teqstone/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "teqstone/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/teqstone.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cb35e457-2278-4481-ab07-175da4856ecf",
+        "spoolmandb_id": "teqstone/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "teqstone-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70531ce2-8123-4044-9bb9-bb6ed9e72bb8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2f42156-dd3c-4e46-b642-aff9ad5a5946",
+        "spoolmandb_id": "teqstone/abs/abs/grey"
+      },
+      "hex": "#808080",
+      "id": "teqstone-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6f4e044-8bf8-457b-8c9d-2498a02efb56"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a01b64d-b66b-4796-b31e-e017ecb8246e",
+        "spoolmandb_id": "teqstone/abs/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "teqstone-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e067439-39ff-42fd-957f-b89626700fc3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

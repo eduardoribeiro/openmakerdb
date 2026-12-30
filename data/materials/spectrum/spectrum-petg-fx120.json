@@ -1,0 +1,132 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PETG/petg_fx120",
+    "ofd_uuid": "c19b3d8a-fb0c-435e-8ecb-db07d7f83a89"
+  },
+  "id": "spectrum-petg-fx120",
+  "material_class": "PETG",
+  "name": "PETG FX120",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c19b3d8a-fb0c-435e-8ecb-db07d7f83a89",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PETG/petg_fx120"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.13,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b73c1d22-a063-4894-96ba-7050750c2e3b"
+      },
+      "hex": "#434645",
+      "id": "spectrum-petg-fx120-iron-grey",
+      "name": "Iron Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db2cdc62-a47d-46dc-bd66-fad99b7d42eb"
+          },
+          "gtin": {
+            "spool": "5903175650412"
+          },
+          "net_weight_g": 500,
+          "sku": "80475"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0055bf61-5476-4a5e-894f-cd6c76b5a68e"
+          },
+          "gtin": {
+            "spool": "5903175650344"
+          },
+          "net_weight_g": 1000,
+          "sku": "80476"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06cc168b-916c-4fd5-bf39-ae092ddcaa0f"
+      },
+      "hex": "#EAD1B3",
+      "id": "spectrum-petg-fx120-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c32bb5de-abc0-4b28-9023-c50d291b227e"
+          },
+          "gtin": {
+            "spool": "5903175650375"
+          },
+          "net_weight_g": 500,
+          "sku": "80416"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a981a2ea-ac38-4e55-af8b-eed8bbf312a1"
+          },
+          "gtin": {
+            "spool": "5903175650306"
+          },
+          "net_weight_g": 1000,
+          "sku": "80415"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "598b174a-8875-4b98-8975-88d20e24dfc8"
+      },
+      "hex": "#080A09",
+      "id": "spectrum-petg-fx120-obsidian-black",
+      "name": "Obsidian Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d5f1203-a297-4e9d-bc30-0e63e540ae06"
+          },
+          "gtin": {
+            "spool": "5903175650429"
+          },
+          "net_weight_g": 500,
+          "sku": "80477"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1009f6ee-0d48-4688-a201-83fd02b76f53"
+          },
+          "gtin": {
+            "spool": "5903175650351"
+          },
+          "net_weight_g": 1000,
+          "sku": "80478"
+        }
+      ]
+    }
+  ]
+}

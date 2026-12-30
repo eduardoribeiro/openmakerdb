@@ -1,0 +1,80 @@
+{
+  "brand_id": "ziro-3d",
+  "external_ids": {
+    "ofd_path": "ziro_3d/PLA/gradient_color_pla",
+    "ofd_uuid": "54c833f0-d7ff-47ab-80b6-8ddb427dc298"
+  },
+  "id": "ziro-3d-gradient-color-pla-silk",
+  "material_class": "PLA",
+  "name": "Gradient Color PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "54c833f0-d7ff-47ab-80b6-8ddb427dc298",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ziro_3d/PLA/gradient_color_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5c4ac76d-d435-40f5-95b3-7e7362cb04ea"
+      },
+      "finish": "silk",
+      "hex": "#FFB6C1",
+      "id": "ziro-3d-gradient-color-pla-silk-earth-tone",
+      "name": "Earth Tone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7331637c-5ee1-4048-aa34-db1b035629aa"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "caf2e673-9644-450a-856e-7213321c6580"
+      },
+      "finish": "silk",
+      "hex": "#99C5C4",
+      "id": "ziro-3d-gradient-color-pla-silk-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "466f98d6-9480-4cb5-8ea7-d29551cec95e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

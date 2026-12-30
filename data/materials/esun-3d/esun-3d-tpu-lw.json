@@ -1,0 +1,126 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/TPU/tpu_lw",
+    "ofd_uuid": "57ba52b8-2113-40fb-b6eb-21e92e894808"
+  },
+  "id": "esun-3d-tpu-lw",
+  "material_class": "TPU",
+  "name": "TPU-LW",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "57ba52b8-2113-40fb-b6eb-21e92e894808",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/TPU/tpu_lw"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.12,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5c1768cb-aac5-466f-b82e-e3e841789959"
+      },
+      "hex": "#4C4C4C",
+      "id": "esun-3d-tpu-lw-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e3a783f-d6a3-4dd9-82a7-668ab44cecb3"
+          },
+          "gtin": {
+            "spool": "6922572209244"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9140f1b-093c-42b3-aecc-8a2c25f0a766"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54ba47cb-1ac3-4370-8e36-e74216695a21"
+      },
+      "hex": "#E1D8D6",
+      "id": "esun-3d-tpu-lw-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c094e0b4-6327-4680-85ed-25127758c1e1"
+          },
+          "gtin": {
+            "spool": "6922572209251"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ac0199c-66f6-4013-b86e-be1b40d28bf3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aca83eb4-d4d7-4c9c-8065-96e80908dc00"
+      },
+      "hex": "#E1E1DB",
+      "id": "esun-3d-tpu-lw-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fe860ef-75ef-4768-93f6-f071e24e402c"
+          },
+          "gtin": {
+            "spool": "6922572209237"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b611346-c833-42cc-81d9-8a5cff6c236b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

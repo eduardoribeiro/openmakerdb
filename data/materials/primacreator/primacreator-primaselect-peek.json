@@ -1,0 +1,53 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PEEK/primaselect_peek",
+    "ofd_uuid": "1319f76c-e706-4c13-b3d0-4969ef08179e"
+  },
+  "id": "primacreator-primaselect-peek",
+  "material_class": "PEEK",
+  "name": "Primaselect PEEK",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1319f76c-e706-4c13-b3d0-4969ef08179e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PEEK/primaselect_peek"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 120
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 400,
+      "min": 360
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "059b7df5-d5a2-4dbe-bdb0-33edfdfe071b"
+      },
+      "hex": "#EADAC2",
+      "id": "primacreator-primaselect-peek-luvocom-3f-9581-natural",
+      "name": "Luvocom 3F 9581 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50196f2b-d346-47d0-a282-ea54d565f16c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

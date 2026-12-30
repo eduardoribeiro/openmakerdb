@@ -1,0 +1,53 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PLA/high_speed_pla",
+    "ofd_uuid": "bdd8ea2c-344e-4638-9e83-8a15e33d53ef"
+  },
+  "id": "primacreator-high-speed-pla",
+  "material_class": "PLA",
+  "name": "High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bdd8ea2c-344e-4638-9e83-8a15e33d53ef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PLA/high_speed_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ba4d969d-194e-4fa7-a2f8-bd6a64ca9c20"
+      },
+      "hex": "#C3CCD5",
+      "id": "primacreator-high-speed-pla-primavalue",
+      "name": "PrimaValue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f29a81a-d4f0-42fd-99cd-d9132b8810b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

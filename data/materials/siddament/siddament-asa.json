@@ -1,0 +1,130 @@
+{
+  "brand_id": "siddament",
+  "discontinued": true,
+  "external_ids": {
+    "ofd_path": "siddament/ASA/asa",
+    "ofd_uuid": "c32e0d2d-96b0-4ae9-919e-26558fecfc20"
+  },
+  "id": "siddament-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c32e0d2d-96b0-4ae9-919e-26558fecfc20",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "f49e726c-2f9a-4f41-83ec-7e7a4f4f9ac8"
+      },
+      "hex": "#1C1C1C",
+      "id": "siddament-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e2e93e88-095f-4549-ba8e-63c89c8efa0d"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.058",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "61b2347e-048b-4489-8673-1770213f5aa6"
+      },
+      "hex": "#D99CA4",
+      "id": "siddament-asa-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "8fcb16a4-b9bb-4b44-af6d-6ffda26b63e2"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.066",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "9b2c26e2-5bb7-47fe-aa10-0e5b2b363ce8"
+      },
+      "hex": "#BA481B",
+      "id": "siddament-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "e84573d1-529d-4f04-98ed-e88213c8d1b5"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.060",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "601a3851-4f35-4f1b-bd0b-91ea37746adc"
+      },
+      "hex": "#F1F0EA",
+      "id": "siddament-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "72292611-c2cb-42d3-85ef-99d13eb54f28"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.059",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

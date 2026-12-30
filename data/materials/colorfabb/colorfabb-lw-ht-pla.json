@@ -1,0 +1,104 @@
+{
+  "brand_id": "colorfabb",
+  "external_ids": {
+    "ofd_path": "colorfabb/PLA/lw_ht_pla",
+    "ofd_uuid": "076b2bea-6391-4179-9c56-ce2e18f8e592"
+  },
+  "id": "colorfabb-lw-ht-pla",
+  "material_class": "PLA",
+  "name": "LW-HT PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "076b2bea-6391-4179-9c56-ce2e18f8e592",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/colorfabb/PLA/lw_ht_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4cc814e3-7834-4972-851c-fd0d7c9ba39b"
+      },
+      "hex": "#000000",
+      "id": "colorfabb-lw-ht-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "faf83953-464c-4357-bfa9-a4a23e8121f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c246faa-fab5-413f-bae2-a389b902023d"
+      },
+      "hex": "#6A6C6E",
+      "id": "colorfabb-lw-ht-pla-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "891267ed-0b13-4b0a-805d-674439a49f8f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22669467-f968-4970-8d13-e84c7bfaf166"
+      },
+      "hex": "#4D5D4C",
+      "id": "colorfabb-lw-ht-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02aeffd1-68b9-4766-83c8-b976a604a106"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d72d447e-1e39-448d-9807-4fd717b1b089"
+      },
+      "hex": "#FFFFFF",
+      "id": "colorfabb-lw-ht-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "accb976c-d133-4cd9-8a91-7c85d867d5e7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

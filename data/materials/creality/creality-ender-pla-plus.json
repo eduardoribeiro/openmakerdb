@@ -1,0 +1,60 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/PLA/ender_pla",
+    "ofd_uuid": "9a7e1af5-6305-4751-aecb-ef2b5bf9e3af"
+  },
+  "id": "creality-ender-pla-plus",
+  "material_class": "PLA",
+  "name": "Ender PLA+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9a7e1af5-6305-4751-aecb-ef2b5bf9e3af",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/PLA/ender_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "de890f29-d878-4575-a1a1-01be28fd3562"
+      },
+      "hex": "#D5552F",
+      "id": "creality-ender-pla-plus-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24cee277-b8bb-4bd7-a2c5-b8011d5562d4"
+          },
+          "gtin": {
+            "spool": "6971636403135"
+          },
+          "net_weight_g": 1000,
+          "sku": "3301010307"
+        }
+      ]
+    }
+  ]
+}

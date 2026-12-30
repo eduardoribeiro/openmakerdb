@@ -1,0 +1,70 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/HIPS/hips",
+    "ofd_uuid": "aa31aebc-6d41-4087-937e-993406d4ce55"
+  },
+  "id": "smart-materials-3d-hips",
+  "material_class": "HIPS",
+  "name": "HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aa31aebc-6d41-4087-937e-993406d4ce55",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/HIPS/hips"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "472695e7-d30c-4fac-8fd8-123fbed74f2b"
+      },
+      "hex": "#F2EFE9",
+      "id": "smart-materials-3d-hips-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a71f290-a5b8-4463-a661-86a82309b3f0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5273987a-7bd9-4af3-8b0e-623c180ab792"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-hips-true-black",
+      "name": "True black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88303147-35f3-4f4b-b68f-09cd14304f01"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "ataraxia-art",
+  "external_ids": {
+    "ofd_path": "ataraxia_art/PLA/high_speed_pla",
+    "ofd_uuid": "e9a23d02-8995-4f61-8e24-dc89cb493737"
+  },
+  "id": "ataraxia-art-high-speed-pla",
+  "material_class": "PLA",
+  "name": "High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e9a23d02-8995-4f61-8e24-dc89cb493737",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ataraxia_art/PLA/high_speed_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5cb3b994-4e8d-433e-a65b-24c11cebe0c1"
+      },
+      "hex": "#E72F1D",
+      "id": "ataraxia-art-high-speed-pla-turbo-red",
+      "name": "Turbo Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ea091df-5c05-4a10-afbd-de73d836edc7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

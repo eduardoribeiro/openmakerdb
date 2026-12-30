@@ -1,0 +1,104 @@
+{
+  "brand_id": "xzn",
+  "external_ids": {
+    "ofd_path": "xzn/PLA/pla_cf",
+    "ofd_uuid": "f1346893-cd54-45b7-9d21-b9036c7bd689"
+  },
+  "id": "xzn-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f1346893-cd54-45b7-9d21-b9036c7bd689",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/xzn/PLA/pla_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ad7bf816-f907-4568-8b8c-5a95a4dd85ce"
+      },
+      "hex": "#1A1A1A",
+      "id": "xzn-pla-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8dbb8cd-a83c-4ed8-abed-cb6c38b24a8d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40e83858-3fdb-462f-af13-13e55e41ad8b"
+      },
+      "hex": "#000080",
+      "id": "xzn-pla-cf-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de5fe5af-a99a-474c-b21b-998d26f882bb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "622d2798-d7a1-4326-abf0-fd8ac87f0831"
+      },
+      "hex": "#CB4154",
+      "id": "xzn-pla-cf-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "737dfad6-d02d-46b4-b3d5-b94d069bb8e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a4f635c-b973-4b62-80c9-6a4a9adfbe93"
+      },
+      "hex": "#38571A",
+      "id": "xzn-pla-cf-matcha-green",
+      "name": "Matcha Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d57a8d17-c6b9-4301-9cf4-25abd02a69e2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

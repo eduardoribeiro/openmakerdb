@@ -1,0 +1,526 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/PLA/pla",
+    "ofd_uuid": "b618ab27-fa5a-48dc-a66c-c38e0e8c69e3",
+    "spoolmandb_id": "creality/pla/pla"
+  },
+  "id": "creality-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b618ab27-fa5a-48dc-a66c-c38e0e8c69e3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "creality/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/creality.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 120,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "912c1a07-fda0-4018-b0c6-44017b13cc41"
+      },
+      "hex": "#9AEE6C",
+      "id": "creality-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0aa1f875-4722-49e9-b357-74f06ca63190"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8249641c-f85a-4fac-b9a1-1579b807b102"
+      },
+      "hex": "#EFE8D8",
+      "id": "creality-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88a5f3d3-5608-4b94-a28c-ef637f6210d9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3ec801f-e212-4262-aade-2b58a9f7e0ff",
+        "spoolmandb_id": "creality/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "creality-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6de49bd-0c37-4ff5-bea3-7832cb5db33b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19eaa908-bf78-4373-9c2c-28515c74953e",
+        "spoolmandb_id": "creality/pla/pla/blue"
+      },
+      "hex": "#40B6E4",
+      "id": "creality-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bcb4f67a-4dcf-499b-a3ad-5d3e9ac8fdda"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0de95156-8b0b-4745-bdbb-ed569d7a77ed"
+      },
+      "hex": "#FD64B3",
+      "id": "creality-pla-deep-pink",
+      "name": "Deep Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "974adb15-d795-414b-97f6-d09c33e9d45a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8dae109c-22c8-47c3-91b2-5622eb56c404"
+      },
+      "hex": "#D33D3D",
+      "id": "creality-pla-deep-red",
+      "name": "Deep Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9afcd06a-3e98-423d-b038-ac5cf293af78"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f226e9b1-b426-469d-85bd-1b377ae4e39d"
+      },
+      "hex": "#06B100",
+      "id": "creality-pla-fluorescent-green",
+      "name": "Fluorescent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5b937c2-78f8-4e82-ab78-1af0dbabebcd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d046940-44cb-490a-b051-4732d98caae1"
+      },
+      "hex": "#FF5F2E",
+      "id": "creality-pla-fluorescent-orange",
+      "name": "Fluorescent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2479a872-44d4-4643-815e-24d274060aa2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e87f51d6-b470-46c0-8f40-299e302dfa14"
+      },
+      "hex": "#F14147",
+      "id": "creality-pla-fluorescent-pink",
+      "name": "Fluorescent Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5222f40c-4d0b-4bc4-9a41-0ea0dae7a25f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4d18bc24-a2ea-4d64-ae44-e3a5c264d735"
+      },
+      "hex": "#E4FF33",
+      "id": "creality-pla-fluorescent-yellow",
+      "name": "Fluorescent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "444fcada-805f-4925-a302-074985e49593"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05e02819-970a-4a4a-802c-23146b3fef1b"
+      },
+      "hex": "#959FA1",
+      "id": "creality-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb1e9f45-ff3e-45ad-ba87-2d486011a5ec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "890b6c96-7f8d-4c5e-b384-84c9aa1d6385",
+        "spoolmandb_id": "creality/pla/pla/green"
+      },
+      "hex": "#5AEB90",
+      "id": "creality-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f78b5c0-8094-46f0-9539-5937771a0f80"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "949d5139-9d25-4fda-9629-00ad4f1dd1ca",
+        "spoolmandb_id": "creality/pla/pla/grey"
+      },
+      "hex": "#ACB1BA",
+      "id": "creality-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "504e5ab7-654e-4835-a999-6559c2b75196"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07a175db-b33b-4fd2-95e0-0bf464e0f397"
+      },
+      "hex": "#E2DEDB",
+      "id": "creality-pla-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aefccde9-a213-4939-b5b1-80087d0517c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e2d4771-9353-434c-b761-c0ed783d86f4"
+      },
+      "hex": "#98FBCB",
+      "id": "creality-pla-jade-green",
+      "name": "Jade Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ee68a63-2066-4993-8310-b278dee2ecc8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06c79e42-d557-4583-acfa-96395d59f35d"
+      },
+      "hex": "#005DA4",
+      "id": "creality-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12bdd1ad-eb1c-4869-925a-a189d4f7c271"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6c019ea-bda7-4f96-9d55-2558854908bd"
+      },
+      "id": "creality-pla-rainbow",
+      "multi_color_hexes": [
+        "#FF8B47",
+        "#771B6B",
+        "#00A594",
+        "#F5E457"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95973402-edcd-4ec8-aad6-dbba7f1da879"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cce40b48-dc21-4440-a3b8-fb3c7eb2a6d8"
+      },
+      "id": "creality-pla-rainbow-upgrade",
+      "multi_color_hexes": [
+        "#36DBE7",
+        "#F7A7A1",
+        "#F297DA",
+        "#8846AE"
+      ],
+      "name": "Rainbow Upgrade",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9603dc04-2242-4cb3-8b5f-87d3ba66607b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "creality/pla/pla/raindow"
+      },
+      "id": "creality-pla-raindow",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#37C597",
+        "#FDFF79",
+        "#E95F2A",
+        "#A15160",
+        "#84ADCF"
+      ],
+      "name": "Raindow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb7089a6-f8b1-4d2e-96c8-3beaaf50d2f0",
+        "spoolmandb_id": "creality/pla/pla/red"
+      },
+      "hex": "#D21B3C",
+      "id": "creality-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a47ad6a9-9c5d-4748-9088-acef8636f82d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45a0636c-6b5b-4cb8-be96-6d25a4d34009",
+        "spoolmandb_id": "creality/pla/pla/silver"
+      },
+      "hex": "#C9D0D4",
+      "id": "creality-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae86dff3-1923-4a83-a435-d943bfbe2d6b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbad7245-5139-4471-af5a-3b15d5d29271"
+      },
+      "hex": "#98FBCB",
+      "id": "creality-pla-upgrade-plus-jade-green",
+      "name": "Upgrade + Jade Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1acc50c0-f658-45e9-8ec1-bbada0f3ef36"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49063c3c-270e-4d0d-9205-7612251b435f"
+      },
+      "hex": "#A048F2",
+      "id": "creality-pla-violet",
+      "name": "Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1fd4857-3457-4f32-907d-afe2f4bd9bcb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a701c103-e96d-40e8-bb4a-37c4f1644456",
+        "spoolmandb_id": "creality/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "creality-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "decb62df-621b-44c0-be1c-9368081d30b6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b520f1b0-c579-477a-a18a-6ab4f396e77f"
+      },
+      "hex": "#CAAC78",
+      "id": "creality-pla-wood",
+      "name": "Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d0872d8-f568-4c93-9896-5f79dfa7c999"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3f81399-54d0-445f-8f83-1f9b53f7e05d",
+        "spoolmandb_id": "creality/pla/pla/yellow"
+      },
+      "hex": "#FBE200",
+      "id": "creality-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2ec6d76-69b7-4a15-ac4a-339ad6cd37c8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 120
+        }
+      ]
+    }
+  ]
+}

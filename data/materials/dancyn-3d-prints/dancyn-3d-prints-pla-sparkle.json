@@ -1,0 +1,78 @@
+{
+  "brand_id": "dancyn-3d-prints",
+  "external_ids": {
+    "ofd_path": "dancyn_3d_prints/PLA/pla_sparkle",
+    "ofd_uuid": "b13c8f73-21d2-492f-bc68-c2e9724826d0"
+  },
+  "id": "dancyn-3d-prints-pla-sparkle",
+  "material_class": "PLA",
+  "name": "PLA Sparkle",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b13c8f73-21d2-492f-bc68-c2e9724826d0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/dancyn_3d_prints/PLA/pla_sparkle"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1ce2770c-752d-4b40-884c-8a2bc426cfe7"
+      },
+      "hex": "#18CE97",
+      "id": "dancyn-3d-prints-pla-sparkle-green-sparkle",
+      "name": "Green Sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a0d5f80-c63e-490f-a170-d97b7f1a0b16"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "289fc73f-577b-40b4-be16-c16bb059347e"
+      },
+      "hex": "#F91B80",
+      "id": "dancyn-3d-prints-pla-sparkle-pink-sparkle",
+      "name": "Pink Sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03d8243c-260e-4e1b-92c9-2d0f84fd40a7"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

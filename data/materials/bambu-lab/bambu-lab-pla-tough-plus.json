@@ -1,0 +1,222 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/tough+",
+    "ofd_uuid": "6ad3d77b-0d9f-46c7-8955-139740c874cd",
+    "spoolmandb_id": "bambu-lab/tough-plus/pla"
+  },
+  "id": "bambu-lab-pla-tough-plus",
+  "material_class": "PLA",
+  "name": "PLA Tough+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6ad3d77b-0d9f-46c7-8955-139740c874cd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/tough+"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/tough-plus/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cac85c56-4684-444a-8916-1f147ccc4492",
+        "spoolmandb_id": "bambu-lab/tough-plus/pla/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-pla-tough-plus-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4cf94f3-570c-4dfc-bb44-3c93af2b63a5"
+          },
+          "gtin": {
+            "refill": "6937285508560",
+            "spool": "6937285500694"
+          },
+          "net_weight_g": 1000,
+          "sku": "12104",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de10f8c8-df0a-4f80-b2dc-b77a98a0548a",
+        "spoolmandb_id": "bambu-lab/tough-plus/pla/cyan"
+      },
+      "hex": "#009BD8",
+      "id": "bambu-lab-pla-tough-plus-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1947e8f7-a4d2-4629-a3b2-0e1bad036be1"
+          },
+          "gtin": {
+            "spool": "6937285500663"
+          },
+          "net_weight_g": 1000,
+          "sku": "12601",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "473ab975-bf4f-40f9-b7f1-0ef859d7cf31",
+        "spoolmandb_id": "bambu-lab/tough-plus/pla/gray"
+      },
+      "hex": "#AFB1AE",
+      "id": "bambu-lab-pla-tough-plus-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62f04745-f2f5-472a-8b2d-44c9f3f3e2ca"
+          },
+          "gtin": {
+            "refill": "6937285508577",
+            "spool": "6937285500700"
+          },
+          "net_weight_g": 1000,
+          "sku": "12105",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb277b85-5721-4c86-a366-47c70cb3bf65",
+        "spoolmandb_id": "bambu-lab/tough-plus/pla/orange"
+      },
+      "hex": "#DC3A27",
+      "id": "bambu-lab-pla-tough-plus-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2384965-9775-4772-8597-217dcdc24838"
+          },
+          "gtin": {
+            "spool": "6937285500724"
+          },
+          "net_weight_g": 1000,
+          "sku": "12301",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ddd64dad-7dff-42b3-8c93-ab45ee273017",
+        "spoolmandb_id": "bambu-lab/tough-plus/pla/silver"
+      },
+      "hex": "#959698",
+      "id": "bambu-lab-pla-tough-plus-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a4cf564-f12c-444d-b267-012b455b72a5"
+          },
+          "net_weight_g": 1000,
+          "sku": "12106",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "491beba6-fd3a-411f-8301-065f27b28a4c",
+        "spoolmandb_id": "bambu-lab/tough-plus/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-pla-tough-plus-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a7a5c9c-503e-4035-b343-f4960ee06725"
+          },
+          "gtin": {
+            "refill": "6937285508553",
+            "spool": "6977252427432"
+          },
+          "net_weight_g": 1000,
+          "sku": "12107",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6ce3a6b2-fe81-4bcb-87e1-b6f78d4d3ae6",
+        "spoolmandb_id": "bambu-lab/tough-plus/pla/yellow"
+      },
+      "hex": "#F4D53F",
+      "id": "bambu-lab-pla-tough-plus-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3bab9ae-8be3-4712-a86e-9afdc7bc72db"
+          },
+          "gtin": {
+            "spool": "6937285500670"
+          },
+          "net_weight_g": 1000,
+          "sku": "12401",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

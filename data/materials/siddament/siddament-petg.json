@@ -1,0 +1,762 @@
+{
+  "brand_id": "siddament",
+  "external_ids": {
+    "ofd_path": "siddament/PETG/petg",
+    "ofd_uuid": "e5c09ce9-c5e1-4f03-ac9c-af16f84c2d25",
+    "spoolmandb_id": "siddament/petg/petg"
+  },
+  "id": "siddament-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e5c09ce9-c5e1-4f03-ac9c-af16f84c2d25",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "siddament/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/siddament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 70
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 60
+    },
+    "flags": [
+      "carbon-fiber",
+      "wood-fill"
+    ],
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 160,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 200,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 240,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "885ad2f7-013d-4cf7-92d5-b5f58712076a",
+        "spoolmandb_id": "siddament/petg/petg/aquatic-blue"
+      },
+      "glow": true,
+      "hex": "#00CFFF",
+      "id": "siddament-petg-aquatic-blue",
+      "name": "Aquatic Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e120f98b-dc21-40bc-968b-2bdb9d561890"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.018",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/black"
+      },
+      "hex": "#0E0E10",
+      "id": "siddament-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55ddb7cc-a902-4636-aa10-a0dc4c18a0ad",
+        "spoolmandb_id": "siddament/petg/petg/blue"
+      },
+      "hex": "#00378B",
+      "id": "siddament-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aaf58c53-84e7-487c-98bc-2b4250d30055"
+          },
+          "net_weight_g": 1000,
+          "sku": "7.008",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8708a85-5892-4669-b4c3-37906b1848b3",
+        "spoolmandb_id": "siddament/petg/petg/bright-magenta"
+      },
+      "glow": true,
+      "hex": "#FF00CC",
+      "id": "siddament-petg-bright-magenta",
+      "name": "Bright Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfcf3a9c-9bf1-4fe4-b949-819e1266959b"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.019",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "56cc8717-aff6-481e-b493-1f90903a116c",
+        "spoolmandb_id": "siddament/petg/petg/bright-purple"
+      },
+      "glow": true,
+      "hex": "#D200FF",
+      "id": "siddament-petg-bright-purple",
+      "name": "Bright Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e055e863-13f2-4186-a450-f5936a416aef"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.020",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fd2b97e3-643a-4698-989a-0c263c050865",
+        "spoolmandb_id": "siddament/petg/petg/bright-turquoise"
+      },
+      "glow": true,
+      "hex": "#40E0D0",
+      "id": "siddament-petg-bright-turquoise",
+      "name": "Bright Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42df21af-e8cb-460d-a14b-417a78e269e6"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.021",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/burnt-titanium"
+      },
+      "finish": "glossy",
+      "hex": "#152532",
+      "id": "siddament-petg-burnt-titanium",
+      "name": "Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 240
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/earth-brown"
+      },
+      "hex": "#623E2A",
+      "id": "siddament-petg-earth-brown",
+      "name": "Earth Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb30d108-8970-4be2-bd49-4f4b6feb7919",
+        "spoolmandb_id": "siddament/petg/petg/electric-green"
+      },
+      "glow": true,
+      "hex": "#33FF00",
+      "id": "siddament-petg-electric-green",
+      "name": "Electric Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "331b764c-d780-4989-91b2-ac15dd2771f2"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.017",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02088bad-ba0d-4cb6-a021-4e390f63511a",
+        "spoolmandb_id": "siddament/petg/petg/fluro-lavender"
+      },
+      "glow": true,
+      "hex": "#CC99FF",
+      "id": "siddament-petg-fluro-lavender",
+      "name": "Fluro Lavender",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd1dac0e-e877-479d-b6b1-ce0f06662fef"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.022",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0debf145-9833-416a-ac9c-07e23bc7e6ab",
+        "spoolmandb_id": "siddament/petg/petg/fluro-red"
+      },
+      "glow": true,
+      "hex": "#FF2200",
+      "id": "siddament-petg-fluro-red",
+      "name": "Fluro Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3edb743b-d638-4654-9603-77622bc73a93"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.023",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/green"
+      },
+      "hex": "#529B26",
+      "id": "siddament-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9b7f2a6-1f51-4ce7-b85b-35e5606e5dd1",
+        "spoolmandb_id": "siddament/petg/petg/grey"
+      },
+      "hex": "#C5C7C4",
+      "id": "siddament-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "174f04fd-674f-4fb0-be3d-38a6ff548991"
+          },
+          "net_weight_g": 1000,
+          "sku": "7.004",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "36b9f17d-2ea2-400a-881b-58137f1ad8bb",
+        "spoolmandb_id": "siddament/petg/petg/hot-pink"
+      },
+      "glow": true,
+      "hex": "#FF007F",
+      "id": "siddament-petg-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdf2f850-76c9-4c8f-9ef7-12c3b46d64ed"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.024",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/marble"
+      },
+      "finish": "matte",
+      "hex": "#A1A9B2",
+      "id": "siddament-petg-marble",
+      "name": "Marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/nebula"
+      },
+      "finish": "glossy",
+      "hex": "#791CFD",
+      "id": "siddament-petg-nebula",
+      "name": "Nebula",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 240
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a3dc48c-1785-4b90-a37f-a5dd6a5693e2",
+        "spoolmandb_id": "siddament/petg/petg/neon-yellow"
+      },
+      "glow": true,
+      "hex": "#DFFF00",
+      "id": "siddament-petg-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "041b61b6-aa0d-424d-affe-17c2c7b0f43a"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.016",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ed2f066-afb1-4bfb-81ed-3c7e97cd562c"
+      },
+      "hex": "#FF6600",
+      "id": "siddament-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6f940af-4618-4cc0-b388-317a6c1a0ff0"
+          },
+          "net_weight_g": 1000,
+          "sku": "7.006",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/orange-bright"
+      },
+      "hex": "#FF2A00",
+      "id": "siddament-petg-orange-bright",
+      "name": "Orange (Bright)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/pink"
+      },
+      "hex": "#D99CA4",
+      "id": "siddament-petg-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/purple"
+      },
+      "hex": "#694482",
+      "id": "siddament-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d21edb77-c64f-48bd-96d4-e9156fbd2ed1",
+        "spoolmandb_id": "siddament/petg/petg/red"
+      },
+      "hex": "#BF3922",
+      "id": "siddament-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf421f47-0c60-4d78-b18f-024621471154"
+          },
+          "net_weight_g": 1000,
+          "sku": "7.005",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/silver"
+      },
+      "hex": "#A7A7A7",
+      "id": "siddament-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-black"
+      },
+      "hex": "#1C1C1C",
+      "id": "siddament-petg-translucent-black",
+      "name": "Translucent Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-blood-red"
+      },
+      "hex": "#861A22",
+      "id": "siddament-petg-translucent-blood-red",
+      "name": "Translucent Blood Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-dark-blue"
+      },
+      "hex": "#193153",
+      "id": "siddament-petg-translucent-dark-blue",
+      "name": "Translucent Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-dark-green"
+      },
+      "hex": "#81B36D",
+      "id": "siddament-petg-translucent-dark-green",
+      "name": "Translucent Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-orange"
+      },
+      "hex": "#FF2A00",
+      "id": "siddament-petg-translucent-orange",
+      "name": "Translucent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-purple"
+      },
+      "hex": "#193153",
+      "id": "siddament-petg-translucent-purple",
+      "name": "Translucent Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-storm-grey"
+      },
+      "hex": "#A1A1A0",
+      "id": "siddament-petg-translucent-storm-grey",
+      "name": "Translucent Storm Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/translucent-yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "siddament-petg-translucent-yellow",
+      "name": "Translucent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/transparent"
+      },
+      "hex": "#FFFFFF",
+      "id": "siddament-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f61891d-3522-49ec-abad-ada97a6b37a2",
+        "spoolmandb_id": "siddament/petg/petg/ultra-violet"
+      },
+      "glow": true,
+      "hex": "#9400D3",
+      "id": "siddament-petg-ultra-violet",
+      "name": "Ultra Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "531c3a41-8797-4883-9640-e33e6069cfa8"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.025",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2644045e-7804-4402-9cc0-1d8b0c90f9a7",
+        "spoolmandb_id": "siddament/petg/petg/vivid-cyan"
+      },
+      "glow": true,
+      "hex": "#00FFFF",
+      "id": "siddament-petg-vivid-cyan",
+      "name": "Vivid Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1712d4be-054e-4652-8d03-ce8861732850"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.026",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "siddament-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "siddament/petg/petg/wood"
+      },
+      "hex": "#9A7F42",
+      "id": "siddament-petg-wood",
+      "name": "Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 160
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4be3d582-0f70-4ec7-90b8-6056b91d3213",
+        "spoolmandb_id": "siddament/petg/petg/yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "siddament-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8de845ff-f472-4563-8d99-4d937b9146cc"
+          },
+          "net_weight_g": 1000,
+          "sku": "7.007",
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

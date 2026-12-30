@@ -1,0 +1,62 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PPA/ppa_cf",
+    "ofd_uuid": "8628cdcd-b3b0-4438-97e3-9e1bd2308c04"
+  },
+  "id": "bambu-lab-ppa-cf",
+  "material_class": "PPA",
+  "name": "PPA-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8628cdcd-b3b0-4438-97e3-9e1bd2308c04",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PPA/ppa_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "max": 80,
+      "min": 50
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 310,
+      "min": 280
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4b06c9fc-463b-4029-a772-a4efc2a5139a"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-ppa-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29f18c47-e313-4e87-95a5-98717bf3a215"
+          },
+          "gtin": {
+            "spool": "6977252422192"
+          },
+          "net_weight_g": 750,
+          "sku": "73100",
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

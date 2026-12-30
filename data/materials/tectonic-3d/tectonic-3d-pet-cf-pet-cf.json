@@ -1,0 +1,51 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "spoolmandb_id": "tectonic-3d/pet-cf/pet-cf"
+  },
+  "id": "tectonic-3d-pet-cf-pet-cf",
+  "material_class": "PET-CF",
+  "name": "PET-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/pet-cf/pet-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "tectonic-3d/pet-cf/pet-cf/kratir-cf-black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-pet-cf-pet-cf-kratir-cf-black",
+      "name": "KRATIR CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

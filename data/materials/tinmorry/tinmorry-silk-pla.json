@@ -1,0 +1,177 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/PLA/silk_pla",
+    "ofd_uuid": "4a2fe171-d591-4762-bd31-9f03f070cef8",
+    "spoolmandb_id": "tinmorry/silk/pla"
+  },
+  "id": "tinmorry-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4a2fe171-d591-4762-bd31-9f03f070cef8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6da768a1-0b5d-4499-824e-311199510fff",
+        "spoolmandb_id": "tinmorry/silk/pla/bronze"
+      },
+      "finish": "silk",
+      "hex": "#999F89",
+      "id": "tinmorry-silk-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8027481-bb7f-4674-badb-85d78054e805"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0698036-92a2-4dd8-90d8-db1efd543ee8",
+        "spoolmandb_id": "tinmorry/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#C25C56",
+      "id": "tinmorry-silk-pla-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11a3cf9a-2094-440d-82e7-4237f9fbe63b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5dcdea7-1f9e-4b0e-b6be-94b338ae1caa",
+        "spoolmandb_id": "tinmorry/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#F6C500",
+      "id": "tinmorry-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "298fb844-71d7-42b3-8b53-bbced4afb323"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e59c25e2-08ff-4caf-b2e6-e636330fdc71",
+        "spoolmandb_id": "tinmorry/silk/pla/iron-black"
+      },
+      "finish": "silk",
+      "hex": "#4C4E56",
+      "id": "tinmorry-silk-pla-iron-black",
+      "name": "Iron Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4796fc5-70a4-4d52-a7a5-4c43ae2b4eef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e2c36ae-ed12-4f04-88be-5b9c0d9b5a83",
+        "spoolmandb_id": "tinmorry/silk/pla/light-gold-like-green-gold"
+      },
+      "finish": "silk",
+      "hex": "#A38D00",
+      "id": "tinmorry-silk-pla-light-gold-like-green-gold",
+      "name": "Light Gold (like Green Gold)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f541cbb-5b1a-4701-ae13-757c46a5acba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa2e545a-aca8-4dec-be0b-de5db1aec75d",
+        "spoolmandb_id": "tinmorry/silk/pla/red"
+      },
+      "finish": "silk",
+      "hex": "#CF4042",
+      "id": "tinmorry-silk-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f1a089b-ef93-4e0d-b559-f7df615f9d1f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0a7124c-233c-402d-91e3-0834e60f7457",
+        "spoolmandb_id": "tinmorry/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#AABCCF",
+      "id": "tinmorry-silk-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ccce9e1-3633-44ed-83c8-543b92fac3b7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

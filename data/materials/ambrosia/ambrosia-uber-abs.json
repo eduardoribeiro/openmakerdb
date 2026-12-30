@@ -1,0 +1,174 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "ofd_path": "ambrosia/ABS/uber",
+    "ofd_uuid": "eb1c58a3-a47a-4183-ac5a-0a08908636fb",
+    "spoolmandb_id": "ambrosia/uber/abs"
+  },
+  "id": "ambrosia-uber-abs",
+  "material_class": "ABS",
+  "name": "Über ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "eb1c58a3-a47a-4183-ac5a-0a08908636fb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ambrosia/ABS/uber"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/uber/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 75
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 225
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 130,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9e0dd916-7fd6-4f51-b473-a6d40b9e18e1",
+        "spoolmandb_id": "ambrosia/uber/abs/black"
+      },
+      "hex": "#434243",
+      "id": "ambrosia-uber-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "962cbfaf-90b0-4070-a9a1-53cb4b8e26d1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1105c75b-e1a1-4d12-ac6b-669dfa715b0a",
+        "spoolmandb_id": "ambrosia/uber/abs/natural"
+      },
+      "hex": "#E0D9CD",
+      "id": "ambrosia-uber-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa4e2069-d840-4c28-8d5a-0ae0c2730e41"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8fdc748-2d9a-4153-86fc-8274cd811774",
+        "spoolmandb_id": "ambrosia/uber/abs/pastel-pink"
+      },
+      "hex": "#EEAACE",
+      "id": "ambrosia-uber-abs-pastel-pink",
+      "name": "Pastel Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f71154b3-f9ec-4444-81fb-3b5d1fde9735"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3d80670-5820-4bc1-8815-0ff43210f41c",
+        "spoolmandb_id": "ambrosia/uber/abs/purple"
+      },
+      "hex": "#5E4690",
+      "id": "ambrosia-uber-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de3b7bb6-5655-4b9e-aa63-36737639f4f3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90819761-f8dd-4459-ac4c-01e369543081",
+        "spoolmandb_id": "ambrosia/uber/abs/red"
+      },
+      "hex": "#F12D43",
+      "id": "ambrosia-uber-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "910f43f0-dd7f-4e72-b0d7-c6b52fb67665"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "36e34bd2-5d1f-4a54-bc89-7c35642225b0",
+        "spoolmandb_id": "ambrosia/uber/abs/white"
+      },
+      "hex": "#E3E0DC",
+      "id": "ambrosia-uber-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d746361-a919-43ed-8907-19c8e1b5d8cd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/ABS/r_abs",
+    "ofd_uuid": "45407875-7254-4555-a976-fd2595570c66"
+  },
+  "id": "fiberlogy-r-abs",
+  "material_class": "ABS",
+  "name": "R ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "45407875-7254-4555-a976-fd2595570c66",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/ABS/r_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 320,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ccde8fac-a5cd-4bf3-99a1-ab8d334b9398"
+      },
+      "hex": "#0E100D",
+      "id": "fiberlogy-r-abs-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a4c687d-4db6-490b-ac4d-e3895d1f056f"
+          },
+          "gtin": {
+            "spool": "5902560997200"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 320
+        }
+      ]
+    }
+  ]
+}

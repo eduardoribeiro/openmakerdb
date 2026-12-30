@@ -1,0 +1,70 @@
+{
+  "brand_id": "matter3d-inc",
+  "external_ids": {
+    "ofd_path": "matter3d_inc/PETG/high_speed_cf_petg",
+    "ofd_uuid": "6b66ce78-124c-4e8c-b6b6-cf201db20a2d"
+  },
+  "id": "matter3d-inc-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6b66ce78-124c-4e8c-b6b6-cf201db20a2d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/matter3d_inc/PETG/high_speed_cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "112b1f11-e1d0-4a73-8d16-ecb4552c46bf"
+      },
+      "hex": "#545252",
+      "id": "matter3d-inc-petg-cf-10-prototyping",
+      "name": "10% - Prototyping",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b512c492-d42c-4bf6-83ac-c4b32568b484"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b421294a-a4a2-42b7-bbaa-b8cb30f6ce1f"
+      },
+      "hex": "#545252",
+      "id": "matter3d-inc-petg-cf-15-functional-use",
+      "name": "15% - Functional Use",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c98b40b5-47c6-4d27-bfbc-fff8c0c873d6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/PETG/cf_petg",
+    "ofd_uuid": "b312192a-aa42-4651-869f-5f04f249d0eb"
+  },
+  "id": "winkle-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b312192a-aa42-4651-869f-5f04f249d0eb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3fb4de92-141e-4eb6-9276-098bd905c1e5"
+      },
+      "hex": "#545252",
+      "id": "winkle-petg-cf-carbon-black",
+      "name": "Carbon Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0179eaeb-272c-49ab-821f-1c9a38c4dc47"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

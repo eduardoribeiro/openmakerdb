@@ -2,6 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://openmakerdb.org/schemas/material.schema.json",
   "title": "Material",
+  "description": "A product line (e.g. eSUN PLA+), with its colours/finishes as variants and its packagings as sizes.",
   "type": "object",
   "required": ["schema_version", "id", "name", "brand_id", "tech_type", "material_class", "specs", "variants", "provenance"],
   "additionalProperties": false,
@@ -11,51 +12,143 @@
     "name": { "type": "string", "minLength": 1 },
     "brand_id": { "$ref": "common.schema.json#/$defs/id" },
     "tech_type": { "$ref": "common.schema.json#/$defs/techType" },
-    "material_class": { "type": "string", "pattern": "^[A-Z0-9][A-Za-z0-9+-]*$", "description": "e.g. PLA, PETG, ABS, ASA, TPU, PA, PC" },
-    "specs": {
+    "material_class": { "type": "string", "pattern": "^[A-Z0-9][A-Za-z0-9+-]*$", "description": "e.g. PLA, PETG, ABS, ASA, TPU, PA, PC; resins: STANDARD, ABS-LIKE, WATER-WASHABLE, …" },
+    "discontinued": { "type": "boolean" },
+    "country_of_origin": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO 3166-1 alpha-2 country where the product is made" },
+    "external_ids": {
       "type": "object",
-      "description": "Technology-specific properties. FDM keys are typed below; other tech types may add keys.",
+      "additionalProperties": false,
       "properties": {
-        "diameter_mm": { "enum": [1.75, 2.85] },
-        "density_g_cm3": { "type": "number", "exclusiveMinimum": 0 },
-        "nozzle_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
-        "bed_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
-        "drying": {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": { "temp_c": { "type": "number" }, "hours": { "type": "number" } }
-        },
-        "abrasive": { "type": "boolean" },
-        "flags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+        "openprinttag_uuid": { "type": "string" },
+        "ofd_uuid": { "type": "string" },
+        "ofd_path": { "type": "string", "description": "brand/TYPE/filament path inside the Open Filament Database" },
+        "spoolmandb_id": { "type": "string" },
+        "filamandb_id": { "type": "string" }
       }
     },
+    "specs": { "type": "object" },
     "variants": {
       "type": "array",
       "minItems": 1,
-      "items": {
-        "type": "object",
-        "required": ["id", "color_name"],
-        "additionalProperties": false,
-        "properties": {
-          "id": { "$ref": "common.schema.json#/$defs/id" },
-          "color_name": { "type": "string" },
-          "color_hex": { "$ref": "common.schema.json#/$defs/hexColor" },
-          "finish": { "enum": ["standard", "matte", "silk", "transparent", "glow", "metallic", "other"] },
-          "net_weight_g": { "type": "number", "exclusiveMinimum": 0 },
-          "gtin": { "type": "string", "pattern": "^[0-9]{8,14}$" },
-          "sku": { "type": "string" }
-        }
-      }
+      "items": { "$ref": "#/$defs/variant" }
     },
-    "provenance": {
+    "notes": { "type": "string" },
+    "locked_fields": { "$ref": "common.schema.json#/$defs/lockedFields" },
+    "provenance": { "$ref": "common.schema.json#/$defs/provenance" }
+  },
+  "allOf": [
+    { "if": { "properties": { "tech_type": { "const": "fdm" } } }, "then": { "properties": { "specs": { "$ref": "#/$defs/fdmSpecs" } } } },
+    { "if": { "properties": { "tech_type": { "const": "sla" } } }, "then": { "properties": { "specs": { "$ref": "#/$defs/slaSpecs" } } } }
+  ],
+  "$defs": {
+    "fdmSpecs": {
       "type": "object",
-      "required": ["source", "upstream_id", "license", "last_synced"],
       "additionalProperties": false,
       "properties": {
-        "source": { "type": "string", "description": "e.g. seed, manufacturer, community, spoolman-db" },
-        "upstream_id": { "type": ["string", "null"] },
-        "license": { "type": "string", "description": "SPDX identifier or free text" },
-        "last_synced": { "type": "string", "format": "date" }
+        "diameter_mm": { "type": "number", "exclusiveMinimum": 0, "maximum": 4 },
+        "diameter_tolerance_mm": { "type": "number", "minimum": 0, "maximum": 1 },
+        "density_g_cm3": { "type": "number", "exclusiveMinimum": 0, "maximum": 10 },
+        "nozzle_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
+        "bed_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
+        "chamber_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
+        "softening_temp_c": { "type": "number" },
+        "softening_temp_method": { "enum": ["vicat", "hdt", "glass-transition", "other"] },
+        "drying": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "temp_c": { "type": "number" }, "duration_h": { "type": "number", "exclusiveMinimum": 0 } }
+        },
+        "abrasive": { "type": "boolean" },
+        "shore_hardness": { "type": "string", "pattern": "^[0-9]{2,3}[ADad]$" },
+        "multi_material_compat": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "ams": { "type": "boolean" },
+            "cfs": { "type": "boolean" },
+            "enclosed_feeder": { "type": "boolean" },
+            "needs_spool_adapter": { "type": "boolean" }
+          }
+        },
+        "recommended_plates": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "spool_types": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "type": "string", "description": "e.g. plastic, cardboard, metal, refill" },
+              "tare_weight_g": { "type": "number", "minimum": 0 },
+              "outer_diameter_mm": { "type": "number", "exclusiveMinimum": 0 },
+              "width_mm": { "type": "number", "exclusiveMinimum": 0 },
+              "hub_diameter_mm": { "type": "number", "exclusiveMinimum": 0 }
+            }
+          }
+        },
+        "flags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+      }
+    },
+    "slaSpecs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "wavelength_nm": { "type": "number", "minimum": 300, "maximum": 500 },
+        "wash_type": { "enum": ["water", "ipa", "bio_ethanol", "other"] },
+        "density_g_ml": { "type": "number", "exclusiveMinimum": 0, "maximum": 5 },
+        "viscosity_cps": { "type": "number", "exclusiveMinimum": 0 },
+        "shore_hardness": { "type": "string", "pattern": "^[0-9]{2,3}[ADad]$" },
+        "shrinkage_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "bottle_sizes_ml": { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0 }, "uniqueItems": true },
+        "flags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+      }
+    },
+    "variant": {
+      "type": "object",
+      "required": ["id", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/id" },
+        "name": { "type": "string", "minLength": 1 },
+        "hex": { "$ref": "common.schema.json#/$defs/hexColor" },
+        "multi_color_hexes": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/hexColor" }, "minItems": 2 },
+        "multi_color_direction": { "enum": ["coaxial", "longitudinal"] },
+        "finish": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "e.g. glossy, matte, silk, satin" },
+        "pattern": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "e.g. marble, sparkle, wood, gradient" },
+        "translucent": { "type": "boolean" },
+        "glow": { "type": "boolean" },
+        "transmission_distance_mm": { "type": "number", "exclusiveMinimum": 0, "description": "HueForge-style TD" },
+        "discontinued": { "type": "boolean" },
+        "external_ids": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "ofd_uuid": { "type": "string" },
+            "openprinttag_uuid": { "type": "string" },
+            "spoolmandb_id": { "type": "string" }
+          }
+        },
+        "sizes": { "type": "array", "items": { "$ref": "#/$defs/size" } }
+      }
+    },
+    "size": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "net_weight_g": { "type": "number", "exclusiveMinimum": 0 },
+        "volume_ml": { "type": "number", "exclusiveMinimum": 0 },
+        "diameter_mm": { "type": "number", "exclusiveMinimum": 0, "maximum": 4 },
+        "spool_type": { "type": "string" },
+        "tare_weight_g": { "type": "number", "minimum": 0 },
+        "gtin": { "$ref": "common.schema.json#/$defs/gtin" },
+        "sku": { "type": "string" },
+        "discontinued": { "type": "boolean" },
+        "external_ids": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "ofd_uuid": { "type": "string" } }
+        }
       }
     }
   }

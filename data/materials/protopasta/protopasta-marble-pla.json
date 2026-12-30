@@ -1,0 +1,166 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/marble_pla",
+    "ofd_uuid": "7a4734da-7e7c-4216-a090-443dbc825739",
+    "spoolmandb_id": "protopasta/marble/pla"
+  },
+  "id": "protopasta-marble-pla",
+  "material_class": "PLA",
+  "name": "Marble PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7a4734da-7e7c-4216-a090-443dbc825739",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/marble_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cbfbb451-f924-44e7-a32e-0b60cb56b29e",
+        "spoolmandb_id": "protopasta/marble/pla/dragonfruit-smoothie"
+      },
+      "hex": "#C5354C",
+      "id": "protopasta-marble-pla-dragonfruit-smoothie",
+      "name": "Dragonfruit Smoothie",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f175273-f3b7-40c1-ac8f-09fadd1c8092"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0cbb977-9f4d-4ac3-862e-da3dea966075"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "890e1a0b-b538-4dd6-8fbd-c6abdf2df7bf",
+        "spoolmandb_id": "protopasta/marble/pla/orange-papaya-smoothie"
+      },
+      "hex": "#EC8C1E",
+      "id": "protopasta-marble-pla-orange-papaya-smoothie",
+      "name": "Orange Papaya Smoothie",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d69ecd86-b22c-4393-9aa7-a7a36f49e510"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5944c2d-7312-4195-bfa4-4b90789b5660"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7136e7dc-33f0-4819-bb25-cb98939e452c",
+        "spoolmandb_id": "protopasta/marble/pla/pineapple-banana-smoothie"
+      },
+      "hex": "#ECC72C",
+      "id": "protopasta-marble-pla-pineapple-banana-smoothie",
+      "name": "Pineapple Banana Smoothie",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3cf7194-f6b2-4977-b5f6-5b6b52246692"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7d9c15a-4f2d-4ebe-b949-d32dd74f3470"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "071321c0-f6c2-46a7-9aa1-380b051640bc",
+        "spoolmandb_id": "protopasta/marble/pla/white"
+      },
+      "hex": "#F2EEEB",
+      "id": "protopasta-marble-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c295756-5039-4c3a-8fe3-d2dc3ee56dd6"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ec09f47-5934-443b-8c5a-56f58d39d5d5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

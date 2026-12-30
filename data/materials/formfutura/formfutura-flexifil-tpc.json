@@ -1,0 +1,121 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/TPC/flexifil_tpc",
+    "ofd_uuid": "e793fb71-4716-4e02-b75a-e93c01f003e5"
+  },
+  "id": "formfutura-flexifil-tpc",
+  "material_class": "TPC",
+  "name": "Flexifil Tpc",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e793fb71-4716-4e02-b75a-e93c01f003e5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/TPC/flexifil_tpc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dbd8dcb0-c437-4046-8b72-7bb08356e10a"
+      },
+      "hex": "#000000",
+      "id": "formfutura-flexifil-tpc-30d-black",
+      "name": "30D Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07fa4954-eb99-42d3-9870-7a7637db6a8f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f1d012b-5b93-4b7b-8297-35dcfff36129"
+      },
+      "hex": "#F5F5F4",
+      "id": "formfutura-flexifil-tpc-30d-white",
+      "name": "30D White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "adb84cfb-5bb8-4815-bad6-68068ec822e3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f89d0c8-c968-476d-bdf8-9a8aef05d01d"
+      },
+      "hex": "#000000",
+      "id": "formfutura-flexifil-tpc-40d",
+      "name": "40D",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d81cbdd5-91ff-4814-a448-d23101e836dc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e31d6ef-a564-421f-85cc-f7c0768d5e3c"
+      },
+      "hex": "#000000",
+      "id": "formfutura-flexifil-tpc-40d-black",
+      "name": "40D Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14db4064-e802-4ec5-a5a1-41d3bfeb0a93"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88971539-20c2-4903-b4cd-20d87f31ccb7"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-flexifil-tpc-40d-white",
+      "name": "40D White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef97df16-4184-4530-a319-6666f0b3c14e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

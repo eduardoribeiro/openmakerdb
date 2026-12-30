@@ -1,0 +1,79 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/ABS/primaselect_glow_abs",
+    "ofd_uuid": "0117e4c3-1315-46d2-b71f-ae100026a3ea"
+  },
+  "id": "primacreator-primaselect-glow-abs",
+  "material_class": "ABS",
+  "name": "Primaselect Glow ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0117e4c3-1315-46d2-b71f-ae100026a3ea",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/ABS/primaselect_glow_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "45539359-800e-491b-907f-66928b37e360"
+      },
+      "glow": true,
+      "id": "primacreator-primaselect-glow-abs-blue",
+      "multi_color_hexes": [
+        "#0E21AE",
+        "#EFE8D8"
+      ],
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "068fdc4b-a976-4486-bf09-fddc977b77c4"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbfb401c-3a61-4fdb-a711-0e8e736bb022"
+      },
+      "glow": true,
+      "id": "primacreator-primaselect-glow-abs-green",
+      "multi_color_hexes": [
+        "#E4E7E5",
+        "#06B100"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6af33fe0-0ec5-4aa1-b92d-871cfefb5005"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

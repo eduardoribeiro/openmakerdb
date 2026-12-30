@@ -1,0 +1,614 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PLA/primaselect_pla",
+    "ofd_uuid": "1c61249d-c1cc-49c8-a64d-3d953aa65d12"
+  },
+  "id": "primacreator-primaselect-pla",
+  "material_class": "PLA",
+  "name": "Primaselect PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1c61249d-c1cc-49c8-a64d-3d953aa65d12",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PLA/primaselect_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b8e4203e-69c4-4d7f-9e44-7356060fef06"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primaselect-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab7d9acd-282b-401b-8be0-919de6834201"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14256302-189c-4c5a-acfb-da88585344e6"
+      },
+      "hex": "#990303",
+      "id": "primacreator-primaselect-pla-blood-red",
+      "name": "Blood Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ede782f9-3cb4-44e7-826e-ae7a0dd2e266"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afe2ea83-f519-4c0c-85bf-2ccc8f3525f6"
+      },
+      "hex": "#0E21AE",
+      "id": "primacreator-primaselect-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d80770f-a579-443c-a21c-e77bb6787236"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c63da2c-c285-469a-8898-4f28c427b746"
+      },
+      "hex": "#A45B27",
+      "id": "primacreator-primaselect-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "99f5fd02-522b-4511-b045-4a55d21e9eb7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83ccd554-0929-49a1-bfcc-5ee4c90390d8"
+      },
+      "hex": "#FC496D",
+      "id": "primacreator-primaselect-pla-cerise",
+      "name": "Cerise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f35a4301-34ac-43f8-bf28-0dc0b397111f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b22f7534-134c-408b-a9b0-e82cf5439959"
+      },
+      "hex": "#503529",
+      "id": "primacreator-primaselect-pla-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f79d299-cbb3-468b-98d8-bccb35498c02"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9467005d-2586-45fb-bdff-d13e4a6b6dac"
+      },
+      "hex": "#FFB031",
+      "id": "primacreator-primaselect-pla-dandelion-yellow",
+      "name": "Dandelion Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2409a16-f69d-4301-933d-e64e8d2bb941"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b0324da-0e35-44d1-9073-2073cdfbe014"
+      },
+      "hex": "#0E21AE",
+      "id": "primacreator-primaselect-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08c5c21b-b668-4aa7-ad64-6782e09169b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4cacf0ee-8a1b-44ba-a13c-c8df4569b822"
+      },
+      "hex": "#006272",
+      "id": "primacreator-primaselect-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "044641ce-6024-4ac8-b827-976555b1e4ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "887823d4-82b9-46db-b0aa-a297078c846d"
+      },
+      "hex": "#5A696C",
+      "id": "primacreator-primaselect-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "441ca1f8-5241-4230-9148-8ad9a8286614"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab582708-2348-494c-b3e0-16ce72261dd5"
+      },
+      "hex": "#5C50E0",
+      "id": "primacreator-primaselect-pla-dark-purple",
+      "name": "Dark Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b997f8b-fde1-4701-af12-dd00097a6465"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afafcfc0-608a-4d5e-97ef-984e766c613f"
+      },
+      "hex": "#314C42",
+      "id": "primacreator-primaselect-pla-forest-green",
+      "name": "Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1c34b98-20b6-449b-8bca-371fc75c56a4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b7b4a53-809a-408d-b6de-c1de8c094060"
+      },
+      "hex": "#58C91B",
+      "id": "primacreator-primaselect-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0442e87a-60a8-469d-bb49-4c4e7e0329fa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "949fc1c4-e1ae-4d9f-b377-26a6e32decf1"
+      },
+      "hex": "#41A840",
+      "id": "primacreator-primaselect-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2fc361f8-8445-4ab5-a043-40d1474e435a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ac984ca-a8cf-4c4d-92a9-789db71a14f7"
+      },
+      "hex": "#959FA1",
+      "id": "primacreator-primaselect-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8cbd274-ae23-4760-9766-1fc9ff32642a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af824965-5b9d-4c19-bec1-c38911e733ae"
+      },
+      "hex": "#40719A",
+      "id": "primacreator-primaselect-pla-grey-blue",
+      "name": "Grey Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19783555-9dde-40bb-a18d-8ed246e74036"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "08f45dfd-b735-4ac6-93d0-86e8c2da9190"
+      },
+      "hex": "#2E56F1",
+      "id": "primacreator-primaselect-pla-lake-blue",
+      "name": "Lake Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "488d5760-7533-4e8a-b18c-a72962e75f15"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c7d6223-c42c-457d-8eb4-99b0409fd69d"
+      },
+      "hex": "#C5C5BF",
+      "id": "primacreator-primaselect-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa75693d-68ac-411f-baa5-f01b7b4482d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62aff39a-95d9-4982-b832-d8a29d99294d"
+      },
+      "hex": "#C80181",
+      "id": "primacreator-primaselect-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e4c83cb-db2d-47c6-ab96-9559772938a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50910c3c-726b-463d-b01f-d22676f44548"
+      },
+      "hex": "#FF7A33",
+      "id": "primacreator-primaselect-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4c3b655-a5ab-429c-9eb9-8c2536a6ce0c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d729bd0f-dc83-4f0d-a6f8-8901564063b7"
+      },
+      "hex": "#40B6E4",
+      "id": "primacreator-primaselect-pla-peacock-blue",
+      "name": "Peacock Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78a18e8e-6edb-44f9-8a34-a42bda0b09b6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b98de13b-216c-46f7-b115-af3b2f2eced1"
+      },
+      "hex": "#FB6066",
+      "id": "primacreator-primaselect-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc47fc82-a31d-4250-b508-a7db12c6abaf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42a979c1-5659-42ca-b1fc-809d3f7144c7"
+      },
+      "hex": "#0099E6",
+      "id": "primacreator-primaselect-pla-prima-blue",
+      "name": "Prima Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b32a5b12-0b3f-4f6e-a0a2-0cd3d8820829"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a2682d3-42f5-41bd-b82f-35d63e355f69"
+      },
+      "hex": "#C63DBA",
+      "id": "primacreator-primaselect-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af4557b9-3c9b-4e80-ac57-55cd665311eb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8cbe759e-8f20-49b6-bc43-6c5fd55df0de"
+      },
+      "hex": "#F00C00",
+      "id": "primacreator-primaselect-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "356e33e8-9c4f-41eb-8e66-05fc6cd381d5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b5046375-b9d8-426d-b918-63a000513387"
+      },
+      "hex": "#2E56F1",
+      "id": "primacreator-primaselect-pla-satin",
+      "name": "Satin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0e133210-a29d-4b73-9a62-5193211aad42"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8657dd2f-b4c0-4e8e-b50f-db1a213e7ba8"
+      },
+      "hex": "#FF5F2E",
+      "id": "primacreator-primaselect-pla-signal-orange",
+      "name": "Signal Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c0e0ad9-fc1d-4981-b9cc-1c631ff10a6d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9a299bd-5991-495a-a907-6c40a513ad0d"
+      },
+      "hex": "#F0DDC2",
+      "id": "primacreator-primaselect-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b0b529c-b7b6-4387-8249-0c19caecb4dc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e881f9c0-7407-4f0f-8fa2-c0763e5b8371"
+      },
+      "hex": "#0095FF",
+      "id": "primacreator-primaselect-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67e6eec6-a9d1-4804-9f04-9fd5747be945"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d19d295b-a854-4828-b559-dc149e094407"
+      },
+      "hex": "#F67405",
+      "id": "primacreator-primaselect-pla-tangerine-orange",
+      "name": "Tangerine Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b42b0164-d789-4454-87e3-6ee0cfd9800b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b79599da-c634-4055-881c-f798c0c6cb6a"
+      },
+      "hex": "#7CEF83",
+      "id": "primacreator-primaselect-pla-toxic-green",
+      "name": "Toxic Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b531bcb-f643-496b-a196-041de0d54470"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a59d89a-ba52-4393-8f41-e59f1901b6e7"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-primaselect-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7486850b-21ed-4aa7-9d8f-02c7bc9a4fd3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0dde3a90-233d-45c0-bb7b-3eff5fed0792"
+      },
+      "hex": "#FAD61B",
+      "id": "primacreator-primaselect-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3160aa5e-17e0-4de7-bfe9-34f92ef17b30"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c742be6-3077-40e2-9040-e753aa417ac3"
+      },
+      "hex": "#9AED51",
+      "id": "primacreator-primaselect-pla-yellow-green",
+      "name": "Yellow Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad1d9443-0edc-4b69-bc89-3836d73de37a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

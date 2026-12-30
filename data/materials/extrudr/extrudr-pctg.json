@@ -1,0 +1,359 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/PCTG/pctg",
+    "ofd_uuid": "d8eff996-bac1-4529-9e77-1b94aa5409b4",
+    "spoolmandb_id": "extrudr/pctg/pctg"
+  },
+  "id": "extrudr-pctg",
+  "material_class": "PCTG",
+  "name": "PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d8eff996-bac1-4529-9e77-1b94aa5409b4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/PCTG/pctg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "extrudr/pctg/pctg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/extrudr.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4d38085a-7d85-4959-9672-5d014a3582f5",
+        "spoolmandb_id": "extrudr/pctg/pctg/anthracite"
+      },
+      "hex": "#697272",
+      "id": "extrudr-pctg-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8b8bde0-a1f8-4f9d-a612-1f243dd7b58e"
+          },
+          "gtin": {
+            "spool": "9010241526062"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "793d2dfb-fa00-4c77-a45e-fe3fd6bdb600"
+          },
+          "gtin": {
+            "spool": "9010241524068"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85ad27d3-3826-4cc9-a7c3-5cf4e95fdd9d",
+        "spoolmandb_id": "extrudr/pctg/pctg/black"
+      },
+      "hex": "#000000",
+      "id": "extrudr-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42ef4d08-5d9c-4ef2-beb8-da2d39d507be"
+          },
+          "gtin": {
+            "spool": "9010241526024"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe373997-b07b-430a-88bf-63bafa050ed9"
+          },
+          "gtin": {
+            "spool": "9010241524020"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5abbbb82-14d7-45ad-a139-9ab64af1edc9"
+      },
+      "hex": "#CE5D4C",
+      "id": "extrudr-pctg-hellfire-red",
+      "name": "Hellfire Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf1275e5-bd42-47ce-a2a0-a5a8ceed8e87"
+          },
+          "gtin": {
+            "spool": "9010241526260"
+          },
+          "net_weight_g": 800
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6edf10cb-a0cb-4319-b311-0f3d4b75e825",
+        "spoolmandb_id": "extrudr/pctg/pctg/metallic"
+      },
+      "hex": "#6A6C6E",
+      "id": "extrudr-pctg-metallic",
+      "name": "Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dc4460b-8089-4eed-aa2c-524a5b8dcb61"
+          },
+          "gtin": {
+            "spool": "9010241526055"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "385c7d89-71f8-40d5-ab34-62a3954afd6e"
+          },
+          "gtin": {
+            "spool": "9010241524051"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de6ea0ae-f2d3-4f27-ba48-f2d24db0627f",
+        "spoolmandb_id": "extrudr/pctg/pctg/navy-blue"
+      },
+      "hex": "#0353BA",
+      "id": "extrudr-pctg-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc6da556-18af-42ba-97fb-df41691417c7"
+          },
+          "gtin": {
+            "spool": "9010241526147"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07fe9fd8-1a83-410b-9636-9470213ce7b0"
+          },
+          "gtin": {
+            "spool": "9010241524143"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1696332-26a8-4745-bbcd-25c9aa4431cc",
+        "spoolmandb_id": "extrudr/pctg/pctg/red"
+      },
+      "hex": "#E72F1D",
+      "id": "extrudr-pctg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9f86801-4426-4232-8631-8f34377b5875"
+          },
+          "gtin": {
+            "spool": "9010241526154"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80f0b5bf-0405-4f2b-b0c7-ec3f8a644f12"
+          },
+          "gtin": {
+            "spool": "9010241524150"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "04044ca1-0db6-43f3-8885-72f8953aa418",
+        "spoolmandb_id": "extrudr/pctg/pctg/silver"
+      },
+      "hex": "#818184",
+      "id": "extrudr-pctg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43d0cee1-e7f8-4fdc-b772-3768f4040d8a"
+          },
+          "gtin": {
+            "spool": "9010241526086"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e810bf1a-40ec-4534-9228-7e9c294116d2",
+        "spoolmandb_id": "extrudr/pctg/pctg/transparent"
+      },
+      "hex": "#E4E7E5",
+      "id": "extrudr-pctg-transparent",
+      "name": "transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ccabce1-1ff1-425f-bd86-2a464f5b4054"
+          },
+          "gtin": {
+            "spool": "9010241526000"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5953512-f426-4450-9cf3-39ad51f727b9"
+          },
+          "gtin": {
+            "spool": "9010241524006"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca622cd0-5771-4520-922a-98abe7d40f7a"
+          },
+          "gtin": {
+            "spool": "9010241525003"
+          },
+          "net_weight_g": 10000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b34081ef-0bfb-4ca7-b6fe-7cdf13e3f15b",
+        "spoolmandb_id": "extrudr/pctg/pctg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "extrudr-pctg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bcbd7ea8-c54a-4dac-91f3-65fb41d0404f"
+          },
+          "gtin": {
+            "spool": "9010241526017"
+          },
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6333a3e8-e10e-4e30-a425-4019300fe189"
+          },
+          "gtin": {
+            "spool": "9010241524013"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    }
+  ]
+}

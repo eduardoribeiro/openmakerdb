@@ -1,0 +1,225 @@
+{
+  "brand_id": "smartprint",
+  "external_ids": {
+    "ofd_path": "smartprint/ASA/asa",
+    "ofd_uuid": "97736a29-d4f4-4ef7-be1b-83092bf4cf72"
+  },
+  "id": "smartprint-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "97736a29-d4f4-4ef7-be1b-83092bf4cf72",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smartprint/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "chamber_temp_c": {
+      "max": 65,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 85
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "eb1e9973-ecf6-4a7d-952e-927934f99e95"
+      },
+      "hex": "#000000",
+      "id": "smartprint-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf95a597-730f-41c9-8cc2-85f1612c377c"
+          },
+          "gtin": {
+            "spool": "5903707922543"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S132-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9824fb74-c124-4f64-a209-9cb827e139c2"
+      },
+      "hex": "#0372E9",
+      "id": "smartprint-asa-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "763852fc-d523-44cd-bb1b-fc4ee66de6de"
+          },
+          "gtin": {
+            "spool": "5903707922581"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S136-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70e15fd2-159b-45a2-a403-832b2a82b439"
+      },
+      "hex": "#050B11",
+      "id": "smartprint-asa-glass-fiber-black",
+      "name": "glass fiber black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16fd2770-d325-4714-9af9-a38308c36b13"
+          },
+          "gtin": {
+            "spool": "5903707922611"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S139-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b0d6cbe-90cb-446e-9c67-b4f4428a838e"
+      },
+      "hex": "#9FA9B6",
+      "id": "smartprint-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "abee3c5a-9477-4bcc-a661-8a6fec1396c9"
+          },
+          "gtin": {
+            "spool": "5903707922574"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S135-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc61d9f9-befb-473d-8c5b-522d98269f98"
+      },
+      "hex": "#0EFF26",
+      "id": "smartprint-asa-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6389f35-3c1d-4ef1-b61a-d663ae48c5b4"
+          },
+          "gtin": {
+            "spool": "5903707922598"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S137-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4d4575f7-c65c-450d-b31d-d6c4a6cc7e87"
+      },
+      "hex": "#FF1942",
+      "id": "smartprint-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9184a5bc-fdbd-46d0-92f2-6bf7dac6bc22"
+          },
+          "gtin": {
+            "spool": "5903707922604"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S138-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce3277cc-f93e-4b91-b278-60c89d8f33f9"
+      },
+      "hex": "#E5ECF1",
+      "id": "smartprint-asa-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "099cafe8-be9a-4995-a6a9-c08c2bc2f6de"
+          },
+          "gtin": {
+            "spool": "5903707922567"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S134-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27bbaa9a-6295-4db4-8d35-a2e84bff4927"
+      },
+      "hex": "#F5F5F5",
+      "id": "smartprint-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ef215e0-c962-4e3c-9b27-130592fc5a29"
+          },
+          "gtin": {
+            "spool": "5903707922550"
+          },
+          "net_weight_g": 1000,
+          "sku": "FG-S133-E1",
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

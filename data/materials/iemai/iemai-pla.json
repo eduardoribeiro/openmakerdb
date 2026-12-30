@@ -1,0 +1,70 @@
+{
+  "brand_id": "iemai",
+  "external_ids": {
+    "ofd_path": "iemai/PLA/pla",
+    "ofd_uuid": "f0243652-54b4-4193-bdd3-cbe059600bae"
+  },
+  "id": "iemai-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f0243652-54b4-4193-bdd3-cbe059600bae",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iemai/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.17,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f80f3ec9-0ee6-46e4-8236-82ce586b7f13"
+      },
+      "hex": "#000000",
+      "id": "iemai-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e533a5f4-e803-4ce6-9849-5f8e7688d8b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34d48640-e1dd-4fbe-b4a1-22fdec222d18"
+      },
+      "hex": "#FFFFFF",
+      "id": "iemai-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "818d47e3-0f92-4976-bf69-3925cb17b118"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

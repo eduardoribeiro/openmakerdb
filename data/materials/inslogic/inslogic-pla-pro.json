@@ -1,0 +1,274 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PLA/pla_pro",
+    "ofd_uuid": "b0e2a390-4f8a-4a3e-9f1b-1b8cec10b7f2",
+    "spoolmandb_id": "inslogic/pro/pla"
+  },
+  "id": "inslogic-pla-pro",
+  "material_class": "PLA",
+  "name": "PLA Pro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b0e2a390-4f8a-4a3e-9f1b-1b8cec10b7f2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PLA/pla_pro"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "inslogic/pro/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/inslogic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 232,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "02a752a4-ac1d-4444-88a0-0cf15956a736",
+        "spoolmandb_id": "inslogic/pro/pla/beige"
+      },
+      "hex": "#F3DFD5",
+      "id": "inslogic-pla-pro-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5472b710-4d4c-4c30-a76e-149eac8ee7df"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8773d70a-dc72-4104-99de-eb088361f8fb",
+        "spoolmandb_id": "inslogic/pro/pla/black"
+      },
+      "hex": "#101820",
+      "id": "inslogic-pla-pro-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1aa8d9b1-cd8b-4fb7-bade-17a52bbf953b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49688eda-9216-43d2-aa0d-354b8ee72fec",
+        "spoolmandb_id": "inslogic/pro/pla/blue"
+      },
+      "hex": "#0032A0",
+      "id": "inslogic-pla-pro-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5c51c75-1a1c-4cca-8185-89a9266ec7e7"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inslogic/pro/pla/bone-white"
+      },
+      "hex": "#F1F0E8",
+      "id": "inslogic-pla-pro-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cbc2a095-dae2-4067-969e-0769b3291400",
+        "spoolmandb_id": "inslogic/pro/pla/brown"
+      },
+      "hex": "#623412",
+      "id": "inslogic-pla-pro-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c85127f2-1d73-490d-8c2c-b336eccaa462"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90e66799-ae88-46bb-80b6-73e8686d6b1f",
+        "spoolmandb_id": "inslogic/pro/pla/green"
+      },
+      "hex": "#00AA13",
+      "id": "inslogic-pla-pro-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b84040ec-22e4-49e9-83dd-3328e287e76d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a930b09-312c-4de2-b07d-6674743252d5",
+        "spoolmandb_id": "inslogic/pro/pla/grey"
+      },
+      "hex": "#A7A8A9",
+      "id": "inslogic-pla-pro-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e24cec46-8907-4716-bc70-bd55f240e9ce"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inslogic/pro/pla/olive-green"
+      },
+      "hex": "#67823A",
+      "id": "inslogic-pla-pro-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2dba5cec-103c-498a-861c-61b2ea102b7e",
+        "spoolmandb_id": "inslogic/pro/pla/orange"
+      },
+      "hex": "#FF6A14",
+      "id": "inslogic-pla-pro-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df4d0cb1-2417-4a38-a833-8adecd4dd1a1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e7da95f-50e6-404b-902e-0afef8a8e550",
+        "spoolmandb_id": "inslogic/pro/pla/red"
+      },
+      "hex": "#CD001A",
+      "id": "inslogic-pla-pro-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1f8490b-017e-4c7f-b2cc-323c9ef14d7e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e062d513-4186-4193-8efe-1016dee858d6",
+        "spoolmandb_id": "inslogic/pro/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "inslogic-pla-pro-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b60f09b-0c41-4391-a772-70f3c5313712"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e538ce0-0355-45e0-ad04-ebb07e5b5d7f",
+        "spoolmandb_id": "inslogic/pro/pla/yellow"
+      },
+      "hex": "#F8E600",
+      "id": "inslogic-pla-pro-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6cc98bfd-5ffb-46f6-a3d5-0731c0dd39f1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    }
+  ]
+}

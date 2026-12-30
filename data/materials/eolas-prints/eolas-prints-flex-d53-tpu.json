@@ -1,0 +1,88 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/TPU/flex_d53_tpu",
+    "ofd_uuid": "92e58b86-0957-44b0-bd86-99cb1a49a5cc"
+  },
+  "id": "eolas-prints-flex-d53-tpu",
+  "material_class": "TPU",
+  "name": "Flex D53 TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "92e58b86-0957-44b0-bd86-99cb1a49a5cc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/TPU/flex_d53_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.08,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "shore_hardness": "53D"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a35f89d0-5d01-415a-9d1a-bb0cf8c271f7"
+      },
+      "hex": "#000000",
+      "id": "eolas-prints-flex-d53-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8b5b2fa-2e0f-4d57-b77e-388038e04712"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "24a73a7a-1c97-4388-be6c-cade381f01f4"
+      },
+      "hex": "#9C9D9D",
+      "id": "eolas-prints-flex-d53-tpu-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ac380d8-06fc-4f63-9895-39576a39f52f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "93c7920b-bb9a-4028-b617-43bd085aa6ef"
+      },
+      "hex": "#F5F5F5",
+      "id": "eolas-prints-flex-d53-tpu-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6ff8499-f291-41eb-9b85-b1bb24a00655"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

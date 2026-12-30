@@ -1,0 +1,54 @@
+{
+  "brand_id": "primavalue",
+  "external_ids": {
+    "ofd_path": "primavalue/PLA/pla+",
+    "ofd_uuid": "cd922af6-80c1-4815-bd22-db4c2f125235"
+  },
+  "id": "primavalue-pla-plus",
+  "material_class": "PLA",
+  "name": "PLA+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cd922af6-80c1-4815-bd22-db4c2f125235",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primavalue/PLA/pla+"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f8a520d4-7c06-41b5-969f-057ba2000938"
+      },
+      "finish": "matte",
+      "hex": "#1A1A1A",
+      "id": "primavalue-pla-plus-matte-black",
+      "name": "Matte Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "958d7d95-5702-4980-adf2-a1352a38e5dd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

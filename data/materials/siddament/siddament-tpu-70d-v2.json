@@ -1,0 +1,102 @@
+{
+  "brand_id": "siddament",
+  "external_ids": {
+    "ofd_path": "siddament/TPU/tpu_70d_v2",
+    "ofd_uuid": "864632aa-4344-46f6-9b59-045da991ec1c"
+  },
+  "id": "siddament-tpu-70d-v2",
+  "material_class": "TPU",
+  "name": "TPU 70D V2",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "864632aa-4344-46f6-9b59-045da991ec1c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/TPU/tpu_70d_v2"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 400,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "485c4e57-ad1d-4f48-8a36-59714a6bf0f7"
+      },
+      "hex": "#000000",
+      "id": "siddament-tpu-70d-v2-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4bf3fd95-21e2-4c03-9f2f-a905341b15ae"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.077",
+          "tare_weight_g": 400
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6c77587-f510-47de-895d-00fe348b21cd"
+      },
+      "hex": "#808080",
+      "id": "siddament-tpu-70d-v2-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e886e34-dd5a-4476-85d4-b6e0d4b6fca1"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.078",
+          "tare_weight_g": 400
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be786282-281c-4e0d-8971-680b689eb47b"
+      },
+      "hex": "#FFFFFF",
+      "id": "siddament-tpu-70d-v2-pure-white",
+      "name": "Pure White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15ea657e-a708-4b59-a8cd-75254bb97321"
+          },
+          "net_weight_g": 1000,
+          "sku": "6.079",
+          "tare_weight_g": 400
+        }
+      ]
+    }
+  ]
+}

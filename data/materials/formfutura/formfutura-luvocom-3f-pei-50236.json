@@ -1,0 +1,64 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PEI/luvocom_3f_pei_50236",
+    "ofd_uuid": "8fdf3960-1877-4507-a423-1a04d357a886"
+  },
+  "id": "formfutura-luvocom-3f-pei-50236",
+  "material_class": "PEI",
+  "name": "LUVOCOM 3F PEI 50236",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8fdf3960-1877-4507-a423-1a04d357a886",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PEI/luvocom_3f_pei_50236"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 150,
+      "min": 130
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 450,
+      "min": 400
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2f2583dd-bc13-4699-a544-5217ec5fee86"
+      },
+      "hex": "#5E5E5E",
+      "id": "formfutura-luvocom-3f-pei-50236-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4861d53-1d68-4959-b1d3-67138f5f1945"
+          },
+          "gtin": {
+            "spool": "8720629068237"
+          },
+          "net_weight_g": 500,
+          "sku": "PI50-175GREY-00500",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

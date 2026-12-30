@@ -1,12 +1,16 @@
 {
   "name": "openmakerdb",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "license": "CC0-1.0",
   "scripts": {
     "validate": "tsx scripts/build-dist.ts --validate-only",
-    "build": "tsx scripts/build-dist.ts"
+    "build": "tsx scripts/build-dist.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "sync:ofd": "tsx scripts/sync-ofd.ts",
+    "sync:spoolmandb": "tsx scripts/sync-spoolmandb.ts"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

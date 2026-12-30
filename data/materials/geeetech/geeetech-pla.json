@@ -1,0 +1,447 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/PLA/pla",
+    "ofd_uuid": "f034a45b-61a5-4cec-bcca-9f40128ba578",
+    "spoolmandb_id": "geeetech/pla/pla"
+  },
+  "id": "geeetech-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f034a45b-61a5-4cec-bcca-9f40128ba578",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "geeetech/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/geeetech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 185
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 114,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 180,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d66bf6d6-e7ab-48b1-b348-04a2eb920f34",
+        "spoolmandb_id": "geeetech/pla/pla/apple-green"
+      },
+      "hex": "#BBDB4B",
+      "id": "geeetech-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8a4ca62-899b-4c7d-887c-42c0ea0910a4"
+          },
+          "gtin": {
+            "spool": "6974994170763"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1232",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d987ae2a-9672-4034-825f-f968df36ca3b",
+        "spoolmandb_id": "geeetech/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "geeetech-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61e5618a-ac2c-4a86-98c4-c6dd944a5466"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6adfd5ac-a26a-48e3-8a9e-fefbe6d8bec5",
+        "spoolmandb_id": "geeetech/pla/pla/blue"
+      },
+      "hex": "#2E56F1",
+      "id": "geeetech-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb1ef232-e89d-4f92-a168-8d51fe537043"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1fdbd761-ebcb-4cc7-ba6e-da7f37d1cd9b"
+      },
+      "hex": "#EADAC2",
+      "id": "geeetech-pla-bone",
+      "name": "Bone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdf6f256-c7fb-4527-a8fb-b7c230fbd6c2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/pla/pla/brown"
+      },
+      "hex": "#885E3E",
+      "id": "geeetech-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "035c9dcd-0b1c-4032-a7d3-9fcf47ceb1cd"
+      },
+      "hex": "#E4E7E5",
+      "id": "geeetech-pla-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "113f3003-b43d-4c3b-a46b-546a2e58aee7"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19724206-0ea0-40e1-8664-dc62da2801ef"
+      },
+      "hex": "#4F7B57",
+      "id": "geeetech-pla-dark-green-bronze",
+      "name": "Dark Green Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9baa1e6-7859-4f21-8bc1-36ca94135cd0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe75058d-b6bf-4943-9957-d4d0e54a3409"
+      },
+      "hex": "#EADAC2",
+      "id": "geeetech-pla-default",
+      "name": "Default",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b9a61e3-feea-4db6-8f0a-e49ce9b8125e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64c273b2-8ec4-4ab0-b139-2dedfc790d90"
+      },
+      "hex": "#06B100",
+      "id": "geeetech-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "501e232a-695f-464b-a7bd-6cefef76c986"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3879682-c6fb-41d4-bb89-55f5fbeb0c50",
+        "spoolmandb_id": "geeetech/pla/pla/grey"
+      },
+      "hex": "#C3CCD5",
+      "id": "geeetech-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "793d5186-2d5b-4db1-b59f-577f40d74bf9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb4567e0-1838-4fc6-a77f-5d68c7dda721"
+      },
+      "hex": "#9CA7B0",
+      "id": "geeetech-pla-new-grey",
+      "name": "New Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0acf662-31e0-4316-9c00-c8f3ec1b5686"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1186",
+          "tare_weight_g": 114
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/pla/pla/new-purple"
+      },
+      "hex": "#813F92",
+      "id": "geeetech-pla-new-purple",
+      "name": "New Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7945fce-e2ef-418c-84e2-0f28966adbf6"
+      },
+      "hex": "#ABACB0",
+      "id": "geeetech-pla-new-silver",
+      "name": "New Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d27aacdd-df09-4201-94b3-80cfe57a4f2b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d740dbc-8175-44dd-afaa-1c86aff2185e",
+        "spoolmandb_id": "geeetech/pla/pla/orange"
+      },
+      "hex": "#FF9100",
+      "id": "geeetech-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2cf9b9f9-06b6-4938-ad54-5ae0aae37a88"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "511d7bd9-54a8-4593-af28-5a29fca75405"
+      },
+      "hex": "#8846AE",
+      "id": "geeetech-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dadcc741-4d9b-43d6-bf1c-a940ef7039be"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9269781b-4e94-4c41-be1c-56d77d8708c9"
+      },
+      "id": "geeetech-pla-rainbow",
+      "multi_color_hexes": [
+        "#FD9106",
+        "#6299DF",
+        "#7AB352",
+        "#FCE575"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b1bd369-cc52-4c8c-b838-220efd5777e0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54e15d3b-480b-4dbc-9cfb-269ba4b40921",
+        "spoolmandb_id": "geeetech/pla/pla/red"
+      },
+      "hex": "#000000",
+      "id": "geeetech-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eccf0946-b33c-4130-a32d-c714c6e4afef"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c1bc0530-0fd2-4610-aacf-3dbe1e1c9d78"
+      },
+      "hex": "#E4E7E5",
+      "id": "geeetech-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34e405fa-f22b-40c5-b11a-b8e91804d739"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "535b5336-dcaa-40c0-89da-5078a47892ae",
+        "spoolmandb_id": "geeetech/pla/pla/water-blue"
+      },
+      "hex": "#1ADAFB",
+      "id": "geeetech-pla-water-blue",
+      "name": "Water Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34d4cf39-c535-460f-89f3-a33a24782255"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "72f433d3-8d04-4cc6-91b6-45bc3d600061",
+        "spoolmandb_id": "geeetech/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "geeetech-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22acb15a-59f2-4171-9ae6-e13fc63f38fc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "40d5b4e4-77fe-4a14-8fc7-a93b7b8fa634"
+      },
+      "hex": "#FBE200",
+      "id": "geeetech-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2131575-4e26-41b0-a2bb-7c236bb79e48"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

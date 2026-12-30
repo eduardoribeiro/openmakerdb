@@ -1,0 +1,121 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PVB/fibersmooth_pvb",
+    "ofd_uuid": "4be35f9d-eb78-452c-952d-9b66ec41cc16"
+  },
+  "id": "fiberlogy-fibersmooth-pvb",
+  "material_class": "PVB",
+  "name": "Fibersmooth PVB",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4be35f9d-eb78-452c-952d-9b66ec41cc16",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PVB/fibersmooth_pvb"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 75
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ba69a5f3-1348-4ce7-ba28-7d6aca6e6c86"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-fibersmooth-pvb-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c8d9cf6-c678-4595-a08a-4dd172975e90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74eee371-70db-46f2-bdb8-d660dab49997"
+      },
+      "hex": "#0378D0",
+      "id": "fiberlogy-fibersmooth-pvb-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c50bc6b-ce7c-456f-b23a-a48640cfc03b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "623c1062-7931-463c-bde1-eadd682bf162"
+      },
+      "hex": "#55555E",
+      "id": "fiberlogy-fibersmooth-pvb-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3fd7aacc-b618-43f6-b0b8-8035e8cd2417"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "674f8647-e95f-4bda-a227-acd26af6a574"
+      },
+      "hex": "#ECEFED",
+      "id": "fiberlogy-fibersmooth-pvb-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6639e563-dc47-4c2a-9083-3522f7a7ae9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c12046b7-f08b-4c8f-bd43-217dc94eab3e"
+      },
+      "hex": "#E20010",
+      "id": "fiberlogy-fibersmooth-pvb-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1ed18dc-0350-4e32-8568-3782c6002113"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

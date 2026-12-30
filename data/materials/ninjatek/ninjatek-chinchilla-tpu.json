@@ -1,0 +1,104 @@
+{
+  "brand_id": "ninjatek",
+  "external_ids": {
+    "ofd_path": "ninjatek/TPU/chinchilla_tpu",
+    "ofd_uuid": "aa82dc7d-b380-4597-a23b-6ca1a804aef0"
+  },
+  "id": "ninjatek-chinchilla-tpu",
+  "material_class": "TPU",
+  "name": "Chinchilla TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aa82dc7d-b380-4597-a23b-6ca1a804aef0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ninjatek/TPU/chinchilla_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 40,
+      "min": 0
+    },
+    "density_g_cm3": 1.13,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 225
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ad43211c-375b-47c8-97b8-f811e2e6d049"
+      },
+      "hex": "#000000",
+      "id": "ninjatek-chinchilla-tpu-midnight-black",
+      "name": "Midnight Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a0100b5-e2f6-406d-a4c9-13df62b36611"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9844271-f6fd-42ad-b7b2-20a677b82e30"
+      },
+      "hex": "#0099E6",
+      "id": "ninjatek-chinchilla-tpu-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2d18bf5-64b7-442d-aa0d-0a3c83562949"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a06e5686-e4cb-4fdc-9b70-32fd691e9124"
+      },
+      "hex": "#FFFFFF",
+      "id": "ninjatek-chinchilla-tpu-snow-white",
+      "name": "Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97c790e5-6b6b-4831-a709-2bfae33873db"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6b8958e-eb45-4691-96f5-6a98568a859f"
+      },
+      "hex": "#AFAEAB",
+      "id": "ninjatek-chinchilla-tpu-steel-gray",
+      "name": "Steel Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd941dd6-5c30-4296-9ef3-31ef6b609683"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

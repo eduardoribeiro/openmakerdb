@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PEI/gf_pei",
+    "ofd_uuid": "8a75ae28-2e70-4770-aa2a-1c890afabe99"
+  },
+  "id": "3dxtech-pei-gf",
+  "material_class": "PEI",
+  "name": "PEI GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8a75ae28-2e70-4770-aa2a-1c890afabe99",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PEI/gf_pei"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.51,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 390,
+      "min": 370
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f9a921bf-8087-4dc4-ac30-81ea08b112d5"
+      },
+      "hex": "#FADCA4",
+      "id": "3dxtech-pei-gf-fibrex-plus-gf30-natural",
+      "name": "FIBREX +GF30 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b65f9a95-038f-4efb-93d0-076cec2c06ef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

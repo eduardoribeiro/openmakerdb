@@ -1,0 +1,57 @@
+{
+  "brand_id": "kingroon",
+  "external_ids": {
+    "ofd_path": "kingroon/PLA/glow_pla",
+    "ofd_uuid": "3f0c59d8-203b-45a8-ad64-85a47839027b"
+  },
+  "id": "kingroon-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3f0c59d8-203b-45a8-ad64-85a47839027b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kingroon/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4c9ddaac-0310-4eba-aa1b-3cb01babeb74"
+      },
+      "glow": true,
+      "id": "kingroon-glow-pla-in-dark",
+      "multi_color_hexes": [
+        "#39B9DB",
+        "#EFEADF"
+      ],
+      "name": "In Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5496170-1b8e-4edd-9090-441d25551532"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

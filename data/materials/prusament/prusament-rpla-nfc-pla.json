@@ -1,0 +1,104 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/rpla-nfc/pla"
+  },
+  "id": "prusament-rpla-nfc-pla",
+  "material_class": "PLA",
+  "name": "rPLA (NFC)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/rpla-nfc/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 278,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/rpla-nfc/pla/algae-pigment"
+      },
+      "hex": "#674B41",
+      "id": "prusament-rpla-nfc-pla-algae-pigment",
+      "name": "Algae Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/rpla-nfc/pla/corn-pigment"
+      },
+      "hex": "#B37B46",
+      "id": "prusament-rpla-nfc-pla-corn-pigment",
+      "name": "Corn Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/rpla-nfc/pla/risotto-pigment"
+      },
+      "hex": "#CCC9BF",
+      "id": "prusament-rpla-nfc-pla-risotto-pigment",
+      "name": "Risotto Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/rpla-nfc/pla/wine-pigment"
+      },
+      "hex": "#5E493F",
+      "id": "prusament-rpla-nfc-pla-wine-pigment",
+      "name": "Wine Pigment",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    }
+  ]
+}

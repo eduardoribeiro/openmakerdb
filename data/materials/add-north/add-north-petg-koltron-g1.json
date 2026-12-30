@@ -1,0 +1,96 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PETG/koltron_g1",
+    "ofd_uuid": "093f7fef-0615-4160-8359-8b77d7b05932"
+  },
+  "id": "add-north-petg-koltron-g1",
+  "material_class": "PETG",
+  "name": "PETG Koltron G1",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "093f7fef-0615-4160-8359-8b77d7b05932",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PETG/koltron_g1"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.8,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 3,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 295,
+      "min": 280
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 100,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "191b84ec-0792-4f77-b956-0d9143b1a911"
+      },
+      "hex": "#000000",
+      "id": "add-north-petg-koltron-g1-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15439bd0-23dd-434d-80db-49e22be4a7b9"
+          },
+          "net_weight_g": 100,
+          "tare_weight_g": 100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9d2f7fb4-2eaa-4cd7-b3a7-8cefac93a27c"
+          },
+          "gtin": {
+            "spool": "7340182903168"
+          },
+          "net_weight_g": 100,
+          "sku": "ANKG211BLA",
+          "tare_weight_g": 100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4a62e76-daa0-4760-a0b3-155820693b1f"
+          },
+          "net_weight_g": 250,
+          "tare_weight_g": 100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f8c94827-568b-4697-9be9-e2e91f7934cb"
+          },
+          "gtin": {
+            "spool": "7340182903076"
+          },
+          "net_weight_g": 250,
+          "sku": "ANKG210BLA",
+          "tare_weight_g": 100
+        }
+      ]
+    }
+  ]
+}

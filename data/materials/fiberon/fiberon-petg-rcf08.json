@@ -1,0 +1,70 @@
+{
+  "brand_id": "fiberon",
+  "external_ids": {
+    "ofd_path": "fiberon/PETG/petg_rcf08",
+    "ofd_uuid": "5e858d77-a954-4945-821f-bd3a6bcaea26"
+  },
+  "id": "fiberon-petg-rcf08",
+  "material_class": "PETG",
+  "name": "PETG-rCF08",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5e858d77-a954-4945-821f-bd3a6bcaea26",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberon/PETG/petg_rcf08"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 3,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "11ba7ea3-880e-4ac8-9210-89714c044198"
+      },
+      "hex": "#161618",
+      "id": "fiberon-petg-rcf08-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f659a447-190c-4567-8ba9-77434ec00c0f"
+          },
+          "gtin": {
+            "spool": "6938936714606"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e929205-d59e-4b33-8811-1da105589db9"
+          },
+          "gtin": {
+            "spool": "6938936716143"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

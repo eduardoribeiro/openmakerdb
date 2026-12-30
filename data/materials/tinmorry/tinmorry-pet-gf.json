@@ -1,0 +1,53 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/PET/gf_pet",
+    "ofd_uuid": "5b40e3dc-d281-4c15-a8aa-e8d5a8b24593"
+  },
+  "id": "tinmorry-pet-gf",
+  "material_class": "PET",
+  "name": "PET GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5b40e3dc-d281-4c15-a8aa-e8d5a8b24593",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/PET/gf_pet"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.38,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3a645c3a-9d13-4a9b-931d-c9ea3b1586ab"
+      },
+      "hex": "#3E413F",
+      "id": "tinmorry-pet-gf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a5e22fc-163f-42f9-a3b1-2df52dbe1ee8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

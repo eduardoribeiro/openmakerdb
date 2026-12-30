@@ -1,0 +1,53 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PA6/primaselect_cf_pa6",
+    "ofd_uuid": "40166ad2-1203-4308-882c-5109782bf956"
+  },
+  "id": "primacreator-primaselect-pa6-cf",
+  "material_class": "PA6",
+  "name": "Primaselect PA6 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "40166ad2-1203-4308-882c-5109782bf956",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PA6/primaselect_cf_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c62f0aeb-6312-4726-b95c-b7d4ed82d529"
+      },
+      "hex": "#000000",
+      "id": "primacreator-primaselect-pa6-cf-luvocom-3f-paht-cf-9891-black",
+      "name": "Luvocom 3F Paht Cf 9891 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd3311d2-3884-4dda-8acb-be474c290940"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

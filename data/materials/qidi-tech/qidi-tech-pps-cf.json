@@ -1,0 +1,60 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PPS/cf",
+    "ofd_uuid": "a6c64ce4-9cc4-4ad2-ae5b-d3756449e167"
+  },
+  "id": "qidi-tech-pps-cf",
+  "material_class": "PPS",
+  "name": "PPS-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a6c64ce4-9cc4-4ad2-ae5b-d3756449e167",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PPS/cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 100
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 350,
+      "min": 310
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ef201f9d-6ca1-4586-9cb3-698f2c3e065d"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-pps-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0816456c-4faf-4eb4-8a91-f93b0c388d6d"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

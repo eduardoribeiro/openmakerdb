@@ -1,0 +1,294 @@
+{
+  "brand_id": "3dhojor",
+  "external_ids": {
+    "ofd_path": "3dhojor/PETG/petg_basic",
+    "ofd_uuid": "35b50cf2-a650-464e-8942-ad40390ed3fa",
+    "spoolmandb_id": "3dhojor/basic/petg"
+  },
+  "id": "3dhojor-petg-basic",
+  "material_class": "PETG",
+  "name": "PETG Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "35b50cf2-a650-464e-8942-ad40390ed3fa",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dhojor/PETG/petg_basic"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3dhojor/basic/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3dhojor.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "chamber_temp_c": {
+      "max": -2,
+      "min": -2
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 168,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 168,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 168.7,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/blue"
+      },
+      "hex": "#000CBF",
+      "id": "3dhojor-petg-basic-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aff3a399-bbd3-48fe-a5b4-3ae91cb75c57"
+      },
+      "hex": "#FAF1F8",
+      "id": "3dhojor-petg-basic-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efa55405-5d46-40fd-aecf-8b0591d3bd7a"
+          },
+          "net_weight_g": 1174,
+          "spool_type": "cardboard",
+          "tare_weight_g": 168
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/green"
+      },
+      "hex": "#10D060",
+      "id": "3dhojor-petg-basic-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/natural"
+      },
+      "hex": "#E1D9E9",
+      "id": "3dhojor-petg-basic-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/orange"
+      },
+      "hex": "#FE7B05",
+      "id": "3dhojor-petg-basic-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/solid-black"
+      },
+      "hex": "#171720",
+      "id": "3dhojor-petg-basic-solid-black",
+      "name": "Solid Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/solid-blue"
+      },
+      "hex": "#1A3374",
+      "id": "3dhojor-petg-basic-solid-blue",
+      "name": "Solid Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/solid-grey"
+      },
+      "hex": "#707589",
+      "id": "3dhojor-petg-basic-solid-grey",
+      "name": "Solid Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/solid-red"
+      },
+      "hex": "#FD5959",
+      "id": "3dhojor-petg-basic-solid-red",
+      "name": "Solid Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/solid-silver"
+      },
+      "hex": "#D6DBDE",
+      "id": "3dhojor-petg-basic-solid-silver",
+      "name": "Solid Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3dhojor/basic/petg/solid-white"
+      },
+      "hex": "#FCFAFF",
+      "id": "3dhojor-petg-basic-solid-white",
+      "name": "Solid White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 168.7
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9deab1bc-7dbe-4503-83f3-054e22cf4c82"
+      },
+      "hex": "#031DD5",
+      "id": "3dhojor-petg-basic-translucent-blue",
+      "name": "Translucent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cbde965a-ac84-4102-b4eb-38245ac17e2e"
+          },
+          "net_weight_g": 1174,
+          "spool_type": "cardboard",
+          "tare_weight_g": 168
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1de7f091-2b7f-4370-8ee1-af4249df2c45"
+      },
+      "hex": "#76BB40",
+      "id": "3dhojor-petg-basic-translucent-green",
+      "name": "Translucent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "089667e1-6926-4748-bdb6-f6edc4a5c103"
+          },
+          "net_weight_g": 1174,
+          "spool_type": "cardboard",
+          "tare_weight_g": 168
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb2ce23a-2534-495e-b7d3-92d3761e3e42"
+      },
+      "hex": "#FF8040",
+      "id": "3dhojor-petg-basic-translucent-orange",
+      "name": "Translucent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8bf0fb07-085c-4ac2-824a-0239432594c8"
+          },
+          "net_weight_g": 1174,
+          "tare_weight_g": 168
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

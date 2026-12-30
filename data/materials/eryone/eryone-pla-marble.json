@@ -1,0 +1,53 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PLA/pla_marble",
+    "ofd_uuid": "37bfe82d-4aea-40ee-98fd-8f6c4dce1006"
+  },
+  "id": "eryone-pla-marble",
+  "material_class": "PLA",
+  "name": "PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "37bfe82d-4aea-40ee-98fd-8f6c4dce1006",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PLA/pla_marble"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 55
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "93f62cf2-b69d-4465-9ecf-9cb87c209b2a"
+      },
+      "hex": "#C1C7CC",
+      "id": "eryone-pla-marble-pla-marble",
+      "name": "PLA Marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9008cf5-9bff-42e1-8b8a-ea7760810a75"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

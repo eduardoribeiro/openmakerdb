@@ -1,0 +1,64 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PA11/pa11_cf",
+    "ofd_uuid": "1ec27950-070b-44fb-a319-5dfad3ecede1"
+  },
+  "id": "prusament-pa11-cf",
+  "material_class": "PA11",
+  "name": "PA11-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1ec27950-070b-44fb-a319-5dfad3ecede1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PA11/pa11_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "max": 90,
+      "min": 50
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 295,
+      "min": 275
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b03ef168-86a9-47b3-b82c-469b66be764a"
+      },
+      "hex": "#535456",
+      "id": "prusament-pa11-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a3f1403-5786-4d30-a497-11a597aa4ea0"
+          },
+          "net_weight_g": 25
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a25892a-1e86-4736-985e-8670f11c9099"
+          },
+          "net_weight_g": 800
+        }
+      ]
+    }
+  ]
+}

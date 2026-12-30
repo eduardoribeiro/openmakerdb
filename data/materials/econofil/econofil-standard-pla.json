@@ -1,0 +1,620 @@
+{
+  "brand_id": "econofil",
+  "external_ids": {
+    "ofd_path": "econofil/PLA/standard_pla",
+    "ofd_uuid": "01547cc4-5033-4429-854e-532d240fdf38"
+  },
+  "id": "econofil-standard-pla",
+  "material_class": "PLA",
+  "name": "Standard PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "01547cc4-5033-4429-854e-532d240fdf38",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/econofil/PLA/standard_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f1534c72-d0ed-4d5a-8761-7c20b22617a1"
+      },
+      "hex": "#75733F",
+      "id": "econofil-standard-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6a58b2b-7937-46b0-8dee-422596195a69"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41907f07-e733-496e-9a9c-d2a883b9ea0b"
+      },
+      "hex": "#ABD5F3",
+      "id": "econofil-standard-pla-baby-blue",
+      "name": "Baby Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60a0dfd6-8eda-48c5-bcfd-98f0eab646a3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0db65c14-4224-4ba0-acbb-ca164118d9c5"
+      },
+      "hex": "#F1859A",
+      "id": "econofil-standard-pla-baby-pink",
+      "name": "Baby Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6050b717-c098-4ded-948c-1be5c42ff02f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea15b72f-d64f-44fd-bbeb-836e6b41d28d"
+      },
+      "hex": "#000000",
+      "id": "econofil-standard-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0b001d9-e2ee-4e9a-986c-0e58e9a56305"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4eb275f1-4f23-4d3a-8c95-6b603993b05a"
+      },
+      "hex": "#0066D9",
+      "id": "econofil-standard-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a762133-e7c4-4236-86a0-c98ef70a1b1f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7cdd15b7-84ac-4a8a-be67-2ba9a4955b38"
+      },
+      "hex": "#BE6730",
+      "id": "econofil-standard-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1bf56d0c-4d21-4576-8482-d016a211542c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c80a1f63-9a54-4856-9b58-594675fbdc56"
+      },
+      "hex": "#09048E",
+      "id": "econofil-standard-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af944585-f74b-44b6-a9fd-4a00c950de4c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af64d278-6aa6-4fc1-ac23-b4a0e43cf634"
+      },
+      "hex": "#503529",
+      "id": "econofil-standard-pla-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4257c997-e0f6-45c3-a85d-9b9c3e0c7825"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cac10e9e-8d58-4eb5-8f63-d77efb662920"
+      },
+      "hex": "#01E041",
+      "id": "econofil-standard-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c48a074f-8555-4fe1-84ff-a2250bbfe427"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e3e74a5-83ae-4f8d-90dc-750d3e73831b"
+      },
+      "hex": "#FF5A00",
+      "id": "econofil-standard-pla-dark-orange",
+      "name": "Dark Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd826eff-2768-4b97-868b-0b2751f3c9d8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79908532-57bb-4c43-89e4-e465a4fe388b"
+      },
+      "hex": "#EFD00B",
+      "id": "econofil-standard-pla-dark-yellow",
+      "name": "Dark Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ad01557-65e7-416d-afe0-6e9a9f254d6b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b945085b-e52a-4d03-a333-f547e6490056"
+      },
+      "hex": "#F00C00",
+      "id": "econofil-standard-pla-flag-red",
+      "name": "Flag Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24b7dd5f-cd98-4e0c-ae25-f45588790f8c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "33051430-b57a-498c-98ed-a2b3cfdb1d12"
+      },
+      "hex": "#B38E3F",
+      "id": "econofil-standard-pla-golden",
+      "name": "Golden",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3816d81-c841-47ca-85e3-ecdf1307265f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0bca22f-6099-4caf-9d0e-49c7483127a3"
+      },
+      "hex": "#00F03C",
+      "id": "econofil-standard-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5221abc-49fe-4ed9-b558-e3012da48c58"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14ebcd0c-0817-41d7-b173-7c2ad014ee83"
+      },
+      "hex": "#828E88",
+      "id": "econofil-standard-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "121f7964-0074-4240-8cdf-982a42184fbf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42f7f475-bec3-4293-a134-63ebb28aee5d"
+      },
+      "hex": "#E3D99F",
+      "id": "econofil-standard-pla-ivory",
+      "name": "Ivory",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7ca5230-66ad-41a0-ae29-e34492a42896"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c113ef9-4dc2-4116-a0aa-01f59f335c07"
+      },
+      "hex": "#2EC2F6",
+      "id": "econofil-standard-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0929ac2-6891-49e1-92ed-8b698a55168c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "325be4f1-dae6-483d-a743-58567204a614"
+      },
+      "hex": "#F6DFB7",
+      "id": "econofil-standard-pla-light-skin-tone",
+      "name": "Light Skin Tone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f0f5b62-98ea-4aaf-835f-14abd880f97c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2de817ed-74a6-4373-8ca8-3624910f0cb7"
+      },
+      "hex": "#F0F1EA",
+      "id": "econofil-standard-pla-natural-translucent",
+      "name": "Natural Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f4b1318-06dc-4926-ac2d-be06337db99f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b0f6a2d-a9ba-48f7-b366-7dc9b8d0b961"
+      },
+      "hex": "#60DBC5",
+      "id": "econofil-standard-pla-pastel-green",
+      "name": "Pastel Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdaa0ec8-dfc7-4190-b4aa-18962b07273d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e2a991f-bfc3-4d56-9ef7-cd611b29e8fd"
+      },
+      "hex": "#DDB95D",
+      "id": "econofil-standard-pla-pearl-gold",
+      "name": "Pearl Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d6246b3-b630-424b-aa25-275714bb84c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba76a609-8bbb-491d-af4a-c3d18802ab92"
+      },
+      "hex": "#F0F1EA",
+      "id": "econofil-standard-pla-pearl-white",
+      "name": "Pearl White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14bddad6-c961-4469-b9a9-2246677afedd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b09eaedc-8698-4ec1-ba56-b790a161c15a"
+      },
+      "hex": "#FD3DB5",
+      "id": "econofil-standard-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee1c4291-428a-4747-8c74-55a84149fd22"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "125592d9-998f-4e59-87a0-766eeb7aceda"
+      },
+      "hex": "#E8E5CD",
+      "id": "econofil-standard-pla-pure-warm-white",
+      "name": "Pure/Warm White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c282e72-5eb2-4414-b1fa-edc72a664dee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c82ae8b-2227-4029-af95-3f112837be39"
+      },
+      "hex": "#C00698",
+      "id": "econofil-standard-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6a862ed-e870-4837-b4b9-433faa4ce1ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9efef78-3528-4abe-839d-b6efeb6fc899"
+      },
+      "hex": "#E20010",
+      "id": "econofil-standard-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3dd9f23-6d95-4782-98f1-5782109bb60a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d8b0596-c3b6-4dff-a35f-c38630c4c957"
+      },
+      "hex": "#839495",
+      "id": "econofil-standard-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4bb366d3-96e2-4be4-8600-444d3b0854ca"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfae2487-3179-4774-9773-66608a06e160"
+      },
+      "hex": "#473FC9",
+      "id": "econofil-standard-pla-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03ab517a-7cef-4896-9947-6c804b839e53"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5eba6344-565c-4956-9994-1dd939394105"
+      },
+      "hex": "#70FA00",
+      "id": "econofil-standard-pla-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "808b3cbf-ae32-4e14-a8d6-dfe12c736bf3"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a708269-4e28-43ef-8f2c-e1ed91902a3a"
+      },
+      "hex": "#FF9A14",
+      "id": "econofil-standard-pla-transparent-orange",
+      "name": "Transparent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71ce742e-4438-4631-9211-283f51adf68e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0f175ae8-2d28-4bbe-b75b-34806eeb1ab3"
+      },
+      "hex": "#E60000",
+      "id": "econofil-standard-pla-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dba0c205-bc9a-45d8-afe4-bc23663e3988"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a51cb5cf-c1d5-4010-9dee-f471e99d8ed9"
+      },
+      "hex": "#D0FF61",
+      "id": "econofil-standard-pla-transparent-yellow",
+      "name": "Transparent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f1fed65-a9d9-4dbb-ac4d-56b4f5e04419"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2b7cb56-0a3d-4abf-bf04-e6626f27f5c9"
+      },
+      "hex": "#FFFFFF",
+      "id": "econofil-standard-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1336708c-b61b-445e-9daa-1ce2c4a5e723"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30dfa670-07a9-4c5e-9760-b2a929b54186"
+      },
+      "hex": "#E4FF33",
+      "id": "econofil-standard-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "397e0645-6563-45f7-944e-3cabd90c4d06"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

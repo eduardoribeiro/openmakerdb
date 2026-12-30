@@ -1,0 +1,87 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/PLA/pearl_pla",
+    "ofd_uuid": "a15ceba5-6eb2-443b-8f6a-ab10e856a2ce"
+  },
+  "id": "filamentpm-pearl-pla",
+  "material_class": "PLA",
+  "name": "Pearl PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a15ceba5-6eb2-443b-8f6a-ab10e856a2ce",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/PLA/pearl_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "703904a1-1b15-48fa-8813-65d3b7066c1d"
+      },
+      "hex": "#005DA4",
+      "id": "filamentpm-pearl-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "845cccf8-20dd-4aab-8a5e-bd5324f548c7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07108b9a-a5bc-4312-a33d-a669304cc1a3"
+      },
+      "hex": "#089A45",
+      "id": "filamentpm-pearl-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8587ef1-d879-4647-84c6-052b89d11ac6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0403e78b-3bcb-407f-a229-d1d177549385"
+      },
+      "hex": "#861D2B",
+      "id": "filamentpm-pearl-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0988bf37-b2a4-4b1b-bfc0-3c744b73c19c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

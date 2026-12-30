@@ -1,0 +1,696 @@
+{
+  "brand_id": "das-filament",
+  "external_ids": {
+    "ofd_path": "das_filament/PLA/pla",
+    "ofd_uuid": "e4c6cd36-c495-4c77-958c-2c601fb34f88",
+    "spoolmandb_id": "das-filament/pla/pla"
+  },
+  "id": "das-filament-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e4c6cd36-c495-4c77-958c-2c601fb34f88",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/das_filament/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "das-filament/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/dasfilament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 214,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0c0e3825-9460-41fe-a5ec-ab08ad8e4321",
+        "spoolmandb_id": "das-filament/pla/pla/anthrazit-v2"
+      },
+      "finish": "glossy",
+      "hex": "#6A6C6E",
+      "id": "das-filament-pla-anthrazit-v2",
+      "name": "Anthrazit V2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ce2c05c-d51d-41f0-9791-e7ad06a69020"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d344c0cc-81e4-4f66-857e-18dc6f4d102c",
+        "spoolmandb_id": "das-filament/pla/pla/schwarz-matt"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "das-filament-pla-blue-pearl",
+      "name": "Blue Pearl",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6e7c60e-d750-40e6-95ba-5b6bc228bb9a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9926ad65-9eed-4b6b-b1ef-ba1f3774b64d",
+        "spoolmandb_id": "das-filament/pla/pla/bronze"
+      },
+      "finish": "glossy",
+      "hex": "#664C28",
+      "id": "das-filament-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e145ee60-2eef-461d-a8ef-09b47da0aaa0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "das-filament/pla/pla/das-filament-grun"
+      },
+      "hex": "#85FF58",
+      "id": "das-filament-pla-das-filament-grun",
+      "name": "DAS FILAMENT Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e482a3c-8946-4d5c-a5ff-1e0838b4c9c1",
+        "spoolmandb_id": "das-filament/pla/pla/feuerrot"
+      },
+      "hex": "#EC0000",
+      "id": "das-filament-pla-feuerrot",
+      "name": "Feuerrot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3bfb3e4d-51d2-49ef-b95e-b2c3686113b8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb041ee0-ebc6-41f3-b4ca-a1b9a7f0c5d5",
+        "spoolmandb_id": "das-filament/pla/pla/gold-v2"
+      },
+      "finish": "glossy",
+      "hex": "#AF7D00",
+      "id": "das-filament-pla-gold-v2",
+      "name": "Gold V2",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9981d72a-0cee-4dcf-aec5-fb9601faa925"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1eb59ee9-1e86-446f-b622-ba247f164719",
+        "spoolmandb_id": "das-filament/pla/pla/grasgrun"
+      },
+      "hex": "#26A648",
+      "id": "das-filament-pla-grasgrun",
+      "name": "Grasgrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0baf6374-f496-4dbd-a630-517cbf0e3e05"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e2ae627-e61e-4c5a-94ee-04736efadede",
+        "spoolmandb_id": "das-filament/pla/pla/grau"
+      },
+      "hex": "#A2AAAD",
+      "id": "das-filament-pla-grau",
+      "name": "Grau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fca501f3-817a-4000-bec8-b77980822322"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb0c7599-7e94-41ba-a2b6-a313032a3133"
+      },
+      "hex": "#7FE200",
+      "id": "das-filament-pla-grun",
+      "name": "Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f8687fb-8623-47d6-9c14-784de2386481"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6760365d-39ff-4961-aadf-5076bcab6ad5"
+      },
+      "hex": "#686751",
+      "id": "das-filament-pla-grungold",
+      "name": "Grüngold",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf4b02d0-72b7-41b9-b1e1-51a659f0e022"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eeeb242b-d518-408b-9366-19037b0e22ad",
+        "spoolmandb_id": "das-filament/pla/pla/himmelblau"
+      },
+      "hex": "#0099E6",
+      "id": "das-filament-pla-himmelblau",
+      "name": "Himmelblau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36e98f29-cdbe-471c-934c-c57d7f81f48c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f85fc767-cc83-497c-bea0-7905774c6ff4",
+        "spoolmandb_id": "das-filament/pla/pla/kastanienbraun"
+      },
+      "hex": "#9A491A",
+      "id": "das-filament-pla-kastanienbraun",
+      "name": "Kastanienbraun",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b58a7284-65d4-470d-893e-533aa70cc1be"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "54048fd3-05d3-40c2-8784-8ce479dbc879",
+        "spoolmandb_id": "das-filament/pla/pla/kirschrot"
+      },
+      "hex": "#EC0000",
+      "id": "das-filament-pla-kirschrot",
+      "name": "Kirschrot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d41e585-61c0-4d88-9f05-cd42a3feed41"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a663cc23-d783-4129-a617-49a39ffebae5",
+        "spoolmandb_id": "das-filament/pla/pla/konigsblau"
+      },
+      "hex": "#2F4285",
+      "id": "das-filament-pla-konigsblau",
+      "name": "Königsblau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "310e1360-5aec-4c64-879c-cc067fea4d25"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf41bac1-cddd-444e-a149-0b9d6428dc04"
+      },
+      "hex": "#D9D5EA",
+      "id": "das-filament-pla-lavendel",
+      "name": "Lavendel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3e11fbd-cfc0-4b5f-b650-5727365fdaa5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5752e289-5bec-46bf-bdc7-19ca72463727",
+        "spoolmandb_id": "das-filament/pla/pla/magenta"
+      },
+      "hex": "#F14147",
+      "id": "das-filament-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "691260f5-81bb-475f-a429-b3f976b8b37b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f054bca-4c06-43d5-9842-202ddafae8c6",
+        "spoolmandb_id": "das-filament/pla/pla/metallic-rot"
+      },
+      "finish": "glossy",
+      "hex": "#8F3C3C",
+      "id": "das-filament-pla-metallic-rot",
+      "name": "Metallic Rot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ba7e481-bd75-45a6-bdc1-7b7d3c07261e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d00b1c37-52bb-433d-92ba-d42aaa7fa5db"
+      },
+      "id": "das-filament-pla-multicolor-galaxy",
+      "multi_color_hexes": [
+        "#0066D9",
+        "#C90D6E"
+      ],
+      "name": "Multicolor Galaxy",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd7b17dc-f163-4ed5-abbc-4830f5568ac6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5bab7ca2-a6f0-45a2-b755-72e38a801873"
+      },
+      "id": "das-filament-pla-multicolor-polarlicht",
+      "multi_color_hexes": [
+        "#97D7D0",
+        "#39B9DB",
+        "#0353BA"
+      ],
+      "name": "Multicolor Polarlicht",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed8dc70c-fc82-4dc5-baef-693c9694dcfe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "33329d9f-f27a-4115-aa6d-055b045ab471",
+        "spoolmandb_id": "das-filament/pla/pla/natur"
+      },
+      "hex": "#DFDFD3",
+      "id": "das-filament-pla-natur",
+      "name": "Natur",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f14b18d1-ba98-4685-927c-4b2ebcd3e213"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11f47082-c59c-47d0-a194-784057f6337f",
+        "spoolmandb_id": "das-filament/pla/pla/neonorange"
+      },
+      "hex": "#FF7A33",
+      "id": "das-filament-pla-neonorange",
+      "name": "Neonorange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "141557d0-8bad-4d40-8fb0-05da57f884ec"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6339265d-61d1-41d0-91d2-893d1e30d0ed"
+      },
+      "hex": "#6FEEDB",
+      "id": "das-filament-pla-pfefferminze",
+      "name": "Pfefferminze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20607a8d-b962-48f6-8dd0-abe3cb600e70"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "640d547f-8cc9-4718-9550-5238bda2731e",
+        "spoolmandb_id": "das-filament/pla/pla/reinorange"
+      },
+      "hex": "#FF5F2E",
+      "id": "das-filament-pla-reinorange",
+      "name": "Reinorange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "46897cd5-c664-473e-b04e-1f800a730c87"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0593791-f85c-44ff-8900-0ae43c21a6bf",
+        "spoolmandb_id": "das-filament/pla/pla/schwarz"
+      },
+      "hex": "#000000",
+      "id": "das-filament-pla-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "563e49eb-69a3-48e6-81ec-9306c01f03b8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dad09b02-9461-4feb-8705-e20ab21d0714",
+        "spoolmandb_id": "das-filament/pla/pla/silber"
+      },
+      "finish": "glossy",
+      "hex": "#C5C5BF",
+      "id": "das-filament-pla-silber",
+      "name": "Silber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39bfe303-5727-43f9-9a31-175b21fc871c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ef27b09-d3c0-411b-8507-9088c30c9758",
+        "spoolmandb_id": "das-filament/pla/pla/sonnengelb"
+      },
+      "hex": "#F7C800",
+      "id": "das-filament-pla-sonnengelb",
+      "name": "Sonnengelb",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b04228b-0149-4fc6-bbec-b118e6cc1ea8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "68a6a98c-d367-46d6-9868-fff4ecd6e174",
+        "spoolmandb_id": "das-filament/pla/pla/tannengrun"
+      },
+      "hex": "#024442",
+      "id": "das-filament-pla-tannengrun",
+      "name": "Tannengrün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36864548-5197-45ff-a7a2-07233a6afc49"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15b977cc-f901-4b1a-b1f9-2b6b5bbdbfed",
+        "spoolmandb_id": "das-filament/pla/pla/thermo-rot"
+      },
+      "hex": "#BD0000",
+      "id": "das-filament-pla-thermo-rot",
+      "multi_color_hexes": [
+        "#EC0000",
+        "#FF7D7A"
+      ],
+      "name": "Thermo-Rot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a75ab217-9be2-40ab-90cf-7dbbdc402022"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "das-filament/pla/pla/toms3d-infinity-blue"
+      },
+      "hex": "#007FD4",
+      "id": "das-filament-pla-toms3d-infinity-blue-2",
+      "name": "Toms3D Infinity Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "das-filament/pla/pla/tonwei-matt"
+      },
+      "finish": "matte",
+      "hex": "#FFF0F0",
+      "id": "das-filament-pla-tonwei-matt",
+      "name": "Tonweiß matt",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c7a75ca-08a6-4df9-89e9-814463a91b0e",
+        "spoolmandb_id": "das-filament/pla/pla/transluzent-blau"
+      },
+      "hex": "#0078BF",
+      "id": "das-filament-pla-transluzent-blau",
+      "name": "Transluzent-Blau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85f64562-1086-4868-821a-2cbe809df04d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af593e80-4f4c-413a-af26-53802182b7d0",
+        "spoolmandb_id": "das-filament/pla/pla/transluzent-grun"
+      },
+      "hex": "#97D7D0",
+      "id": "das-filament-pla-transluzent-grun",
+      "name": "Transluzent-Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0dedd52-888d-47ac-964a-38d624be3ab6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a2c9179-640f-4354-9943-46bc614143a0"
+      },
+      "hex": "#FFF5B5",
+      "id": "das-filament-pla-vanille",
+      "name": "Vanille",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38397aa1-1592-4bcc-98d1-64552770b148"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca5930d5-b538-47b0-9e70-40584848d457",
+        "spoolmandb_id": "das-filament/pla/pla/wei"
+      },
+      "hex": "#F4F4F4",
+      "id": "das-filament-pla-wei",
+      "name": "Weiß",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c22eb164-769c-493b-b21d-8a6d5ef76afa"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 214
+        }
+      ]
+    }
+  ]
+}

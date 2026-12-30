@@ -1,0 +1,163 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ABS/flame_retardant_abs",
+    "ofd_uuid": "d83d6af6-5d0e-4728-893b-96fed3f5060c"
+  },
+  "id": "formfutura-abspro-flame-retardant-abs",
+  "material_class": "ABS",
+  "name": "ABSpro Flame Retardant",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d83d6af6-5d0e-4728-893b-96fed3f5060c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ABS/flame_retardant_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f2493b1f-a2f9-466c-842e-7ea2319be789"
+      },
+      "hex": "#000000",
+      "id": "formfutura-abspro-flame-retardant-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b0f2079-ec25-471d-9ad5-d6a2f2b1bdeb"
+          },
+          "net_weight_g": 500,
+          "sku": "APFR-175BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d733b3c1-21a0-4af1-a708-c243b7753b09"
+          },
+          "gtin": {
+            "spool": "8718924475546"
+          },
+          "net_weight_g": 500,
+          "sku": "APFR-285BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "024363bc-95d8-4154-9e38-aefcbcc5ac2b"
+          },
+          "gtin": {
+            "spool": "8718924477304"
+          },
+          "net_weight_g": 2300,
+          "sku": "APFR-175BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c14b18bb-5c64-45ad-8d15-042036d34125"
+          },
+          "gtin": {
+            "spool": "8718924479964"
+          },
+          "net_weight_g": 4500,
+          "sku": "APFR-175BLCK-04500",
+          "tare_weight_g": 785
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b740398-5e1d-4a11-b805-d423f108214c"
+      },
+      "hex": "#FFFFFF",
+      "id": "formfutura-abspro-flame-retardant-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6891026c-cd7a-44fb-97ea-e1a8fe4a8961"
+          },
+          "gtin": {
+            "spool": "8720574293982"
+          },
+          "net_weight_g": 500,
+          "sku": "APFR-175WHTE-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "17bf12c7-210e-4037-898a-fd95bab49d36"
+          },
+          "gtin": {
+            "spool": "8720574294033"
+          },
+          "net_weight_g": 500,
+          "sku": "APFR-285WHTE-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c64290f8-7830-4e1b-9038-7460a7c98734"
+          },
+          "gtin": {
+            "spool": "8720574293999"
+          },
+          "net_weight_g": 2300,
+          "sku": "APFR-175WHTE-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0543a2e9-f332-42bd-90b2-cfad9a919419"
+          },
+          "gtin": {
+            "spool": "8720574294002"
+          },
+          "net_weight_g": 4500,
+          "sku": "APFR-175WHTE-04500",
+          "tare_weight_g": 785
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "brand_id": "siddament",
+  "external_ids": {
+    "ofd_path": "siddament/TPU/tpu_85a_v2",
+    "ofd_uuid": "ebcef940-d00b-45a6-b161-c34c3b5282d9"
+  },
+  "id": "siddament-tpu-85a-v2",
+  "material_class": "TPU",
+  "name": "TPU 85A V2",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ebcef940-d00b-45a6-b161-c34c3b5282d9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/TPU/tpu_85a_v2"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "shore_hardness": "85A",
+    "spool_types": [
+      {
+        "tare_weight_g": 400,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a4bb14f2-200d-4124-8633-37107aa67d31"
+      },
+      "hex": "#000000",
+      "id": "siddament-tpu-85a-v2-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e499d5ca-84a4-4e19-9a75-d7fc44b01138"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.023",
+          "tare_weight_g": 400
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6c922ea-d51b-494e-96cf-2caa77d41a07"
+      },
+      "hex": "#808080",
+      "id": "siddament-tpu-85a-v2-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3035047d-ba47-461b-aa6d-9a35706c06ee"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.024",
+          "tare_weight_g": 400
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c57e0d5-dc92-415e-8e11-1ebf13809b39"
+      },
+      "hex": "#FFFFFF",
+      "id": "siddament-tpu-85a-v2-pure-white",
+      "name": "Pure White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2e6ad43-ecd0-4477-8be6-0ea2ccd24a1c"
+          },
+          "net_weight_g": 1000,
+          "sku": "4.025",
+          "tare_weight_g": 400
+        }
+      ]
+    }
+  ]
+}

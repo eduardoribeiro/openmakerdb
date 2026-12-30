@@ -1,0 +1,2876 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/PLA/nx2_matt",
+    "ofd_uuid": "8caa28cd-f7fc-474c-b6e8-ade13df60709",
+    "spoolmandb_id": "extrudr/nx2-matt/pla"
+  },
+  "id": "extrudr-pla-nx2-matt",
+  "material_class": "PLA",
+  "name": "PLA NX2 Matt",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8caa28cd-f7fc-474c-b6e8-ade13df60709",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/PLA/nx2_matt"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "extrudr/nx2-matt/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/extrudr.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1020,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 260,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 820,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/active-green"
+      },
+      "finish": "matte",
+      "hex": "#47A185",
+      "id": "extrudr-pla-nx2-matt-active-green",
+      "name": "Active Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0704195a-f8c2-493f-95e9-a071ae7f8f1d",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/anthracite"
+      },
+      "finish": "matte",
+      "hex": "#697272",
+      "id": "extrudr-pla-nx2-matt-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23ffab86-e581-4f6c-90e4-0c101dbca308"
+          },
+          "gtin": {
+            "spool": "9010241043064"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2b0d94a0-e0de-4d0a-9be8-41fefbcb052b"
+          },
+          "gtin": {
+            "spool": "9010241053063"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37af4847-123c-4e8e-a9bc-02de7d118640"
+          },
+          "gtin": {
+            "spool": "9010241044061"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8371e04d-1fc7-4557-9e8e-1b896e1e2448"
+          },
+          "gtin": {
+            "spool": "9010241045068"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/autumn-yellow"
+      },
+      "finish": "matte",
+      "hex": "#D6A209",
+      "id": "extrudr-pla-nx2-matt-autumn-yellow",
+      "name": "Autumn Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/beige"
+      },
+      "finish": "matte",
+      "hex": "#C6B286",
+      "id": "extrudr-pla-nx2-matt-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/bird-blue-grey"
+      },
+      "finish": "matte",
+      "hex": "#818E9E",
+      "id": "extrudr-pla-nx2-matt-bird-blue-grey",
+      "name": "Bird Blue Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed214e2c-1b5a-4ff1-b8c3-b8a7c02ece52",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "extrudr-pla-nx2-matt-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "76b0975e-e21e-4a0c-875d-4ca2eb2e1bd6"
+          },
+          "gtin": {
+            "spool": "9010241043026"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "17bb7b59-87a1-4aa0-96a4-e845e92d31f6"
+          },
+          "gtin": {
+            "spool": "9010241053025"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd8aafb0-038d-4d19-bb9b-f9383d8485dc"
+          },
+          "gtin": {
+            "spool": "9010241044023"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "46942e51-553c-4c2b-b075-5bfa16f7e8ac"
+          },
+          "gtin": {
+            "spool": "9010241054022"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b58e3e8c-e3c8-4fd5-8110-54bcd4fbfe98"
+          },
+          "gtin": {
+            "spool": "9010241047024"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "57d8d7af-dcf6-4d71-aea0-d6136d9c5df1"
+          },
+          "gtin": {
+            "spool": "9010241057023"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aaa45376-e306-4c6e-9ccf-1d629e419aa0"
+          },
+          "gtin": {
+            "spool": "9010241045020"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d2bb345f-cde6-454a-a7b2-57a014e632d8"
+          },
+          "gtin": {
+            "spool": "9010241055029"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b1d6e9e-dfba-4dd5-a29d-45e75c6d4676",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/blue-steel"
+      },
+      "finish": "matte",
+      "hex": "#033877",
+      "id": "extrudr-pla-nx2-matt-blue-steel",
+      "name": "Blue Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a1e52c7-9708-4a99-8c89-8fc5a8a0989f"
+          },
+          "gtin": {
+            "spool": "9010241043422"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f514a6ba-f3aa-47ee-8e93-98a342697429"
+          },
+          "gtin": {
+            "spool": "9010241073429"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "476f92ca-6a38-4d6e-87d7-e30d02eee4df"
+          },
+          "gtin": {
+            "spool": "9010241044429"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27a55db9-1221-4ea4-9171-70d82d07c292"
+          },
+          "gtin": {
+            "spool": "9010241047420"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/brick-brown"
+      },
+      "finish": "matte",
+      "hex": "#804D48",
+      "id": "extrudr-pla-nx2-matt-brick-brown",
+      "name": "Brick Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9641db6e-0a0f-489e-94bf-63cf8e353ccd",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/brown"
+      },
+      "finish": "matte",
+      "hex": "#A47C48",
+      "id": "extrudr-pla-nx2-matt-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15f56ed5-bb50-48b8-9833-7eca0a5b5480"
+          },
+          "gtin": {
+            "spool": "9010241043224"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "748a1730-399d-44d2-aa1f-16c593197530"
+          },
+          "gtin": {
+            "spool": "9010241044221"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/cardinal-red"
+      },
+      "finish": "matte",
+      "hex": "#8F355A",
+      "id": "extrudr-pla-nx2-matt-cardinal-red",
+      "name": "Cardinal Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/carmine-red"
+      },
+      "finish": "matte",
+      "hex": "#8D1F24",
+      "id": "extrudr-pla-nx2-matt-carmine-red",
+      "name": "Carmine Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/carriage-yellow"
+      },
+      "finish": "matte",
+      "hex": "#EFBF5D",
+      "id": "extrudr-pla-nx2-matt-carriage-yellow",
+      "name": "Carriage Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/caviar-black"
+      },
+      "finish": "matte",
+      "hex": "#4E413A",
+      "id": "extrudr-pla-nx2-matt-caviar-black",
+      "name": "Caviar Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/chestnut-red"
+      },
+      "finish": "matte",
+      "hex": "#633640",
+      "id": "extrudr-pla-nx2-matt-chestnut-red",
+      "name": "Chestnut Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/colombo-red-mauve"
+      },
+      "finish": "matte",
+      "hex": "#B273AE",
+      "id": "extrudr-pla-nx2-matt-colombo-red-mauve",
+      "name": "Colombo Red Mauve",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/concrete-grey"
+      },
+      "finish": "matte",
+      "hex": "#7D7F76",
+      "id": "extrudr-pla-nx2-matt-concrete-grey",
+      "name": "Concrete Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/coral-red"
+      },
+      "finish": "matte",
+      "hex": "#963D2F",
+      "id": "extrudr-pla-nx2-matt-coral-red",
+      "name": "Coral Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/cucumber-green"
+      },
+      "finish": "matte",
+      "hex": "#4C6356",
+      "id": "extrudr-pla-nx2-matt-cucumber-green",
+      "name": "Cucumber Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/dark-grey"
+      },
+      "finish": "matte",
+      "hex": "#5C5C5C",
+      "id": "extrudr-pla-nx2-matt-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/date-fruit-brown"
+      },
+      "finish": "matte",
+      "hex": "#A06932",
+      "id": "extrudr-pla-nx2-matt-date-fruit-brown",
+      "name": "Date Fruit Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/dream-green"
+      },
+      "finish": "matte",
+      "hex": "#4C816E",
+      "id": "extrudr-pla-nx2-matt-dream-green",
+      "name": "Dream Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5530f522-23d1-4c74-9704-8a8c3595db55",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/emerald-green"
+      },
+      "finish": "matte",
+      "hex": "#41A840",
+      "id": "extrudr-pla-nx2-matt-emerald-green",
+      "name": "Emerald Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7a10d44-1e77-49a7-a017-70d63f4ca365"
+          },
+          "gtin": {
+            "spool": "9010241043194"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a4a4430e-52f5-4834-bb2f-5d6b2b83c683"
+          },
+          "gtin": {
+            "spool": "9010241053193"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c91d870b-b428-4565-b2cd-c595deae4177"
+          },
+          "gtin": {
+            "spool": "9010241044191"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ff6aaa67-2186-4d33-ac6b-abd55eb64a1d"
+          },
+          "gtin": {
+            "spool": "9010241054190"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6269f760-1c1f-4e05-a7cc-ae939e667d98"
+          },
+          "gtin": {
+            "spool": "9010241045198"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/enamel-green"
+      },
+      "finish": "matte",
+      "hex": "#B8CFAD",
+      "id": "extrudr-pla-nx2-matt-enamel-green",
+      "name": "Enamel Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa45704c-aaf9-4912-b581-8231656c8757",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/epic-purple"
+      },
+      "finish": "matte",
+      "hex": "#7142A3",
+      "id": "extrudr-pla-nx2-matt-epic-purple",
+      "name": "Epic Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44547bf5-fe48-40df-9a56-48775f0778af"
+          },
+          "gtin": {
+            "spool": "9010241043415"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fa9b453b-4caa-473d-8cde-5979324bce59"
+          },
+          "gtin": {
+            "spool": "9010241053414"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a2f3dd3-1a5f-4939-b858-0ed278f63f19"
+          },
+          "gtin": {
+            "spool": "9010241044412"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/fire-yellow"
+      },
+      "finish": "matte",
+      "hex": "#F1C12B",
+      "id": "extrudr-pla-nx2-matt-fire-yellow",
+      "name": "Fire Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/flax-fibre-grey"
+      },
+      "finish": "matte",
+      "hex": "#B1AB99",
+      "id": "extrudr-pla-nx2-matt-flax-fibre-grey",
+      "name": "Flax Fibre Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/florentine-brown"
+      },
+      "finish": "matte",
+      "hex": "#6E5644",
+      "id": "extrudr-pla-nx2-matt-florentine-brown",
+      "name": "Florentine Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/foggy-grey"
+      },
+      "finish": "matte",
+      "hex": "#C6C6C5",
+      "id": "extrudr-pla-nx2-matt-foggy-grey",
+      "name": "Foggy Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/fox-red"
+      },
+      "finish": "matte",
+      "hex": "#BB5237",
+      "id": "extrudr-pla-nx2-matt-fox-red",
+      "name": "Fox Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/fresh-green"
+      },
+      "finish": "matte",
+      "hex": "#729E65",
+      "id": "extrudr-pla-nx2-matt-fresh-green",
+      "name": "Fresh Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/gentian-violet"
+      },
+      "finish": "matte",
+      "hex": "#A283A0",
+      "id": "extrudr-pla-nx2-matt-gentian-violet",
+      "name": "Gentian Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e9a6701b-6dd1-4bb2-b2b0-ca20633a96ec",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/grey"
+      },
+      "finish": "matte",
+      "hex": "#C5C5BF",
+      "id": "extrudr-pla-nx2-matt-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "557c828d-e7c4-492f-8cf6-c4064c948a2a"
+          },
+          "gtin": {
+            "spool": "9010241043040"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d95a444a-d14d-444f-875a-c51c1e9a1b50"
+          },
+          "gtin": {
+            "spool": "9010241053049"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48171e4a-0a34-4913-8f79-7cb8e22481e8"
+          },
+          "gtin": {
+            "spool": "9010241044047"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "07e378f4-c624-4880-a4bd-b467b8033b84"
+          },
+          "gtin": {
+            "spool": "9010241054046"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "759ad08b-452a-4715-9aad-bfe3c4412e81"
+          },
+          "gtin": {
+            "spool": "9010241047048"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9737a05a-838f-4f68-b45c-e7872c5cff45"
+          },
+          "gtin": {
+            "spool": "9010241045044"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/halite-blue"
+      },
+      "finish": "matte",
+      "hex": "#1E314B",
+      "id": "extrudr-pla-nx2-matt-halite-blue",
+      "name": "Halite Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c819a13-aeea-4150-8c3a-13a91e181045",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/hellfire-red"
+      },
+      "finish": "matte",
+      "hex": "#C05447",
+      "id": "extrudr-pla-nx2-matt-hellfire-red",
+      "name": "Hellfire Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe4b6a52-bb74-4407-bfa7-8f41e274291b"
+          },
+          "gtin": {
+            "spool": "9010241043262"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "770b4af1-786c-4586-9e28-937730b8ad61"
+          },
+          "gtin": {
+            "spool": "9010241053261"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "680d4852-b749-4d9d-a854-6371e751492c"
+          },
+          "gtin": {
+            "spool": "9010241044269"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "744013a8-c919-4fe9-a670-ef14fb21131b"
+          },
+          "gtin": {
+            "spool": "9010241045266"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "69123eec-bdde-444f-9d81-888d1d67bc28"
+          },
+          "gtin": {
+            "spool": "9010241055265"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/holland-red"
+      },
+      "finish": "matte",
+      "hex": "#BC4444",
+      "id": "extrudr-pla-nx2-matt-holland-red",
+      "name": "Holland Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/indian-yellow"
+      },
+      "finish": "matte",
+      "hex": "#E79539",
+      "id": "extrudr-pla-nx2-matt-indian-yellow",
+      "name": "Indian Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/japanese-white"
+      },
+      "finish": "matte",
+      "hex": "#ECE6D9",
+      "id": "extrudr-pla-nx2-matt-japanese-white",
+      "name": "Japanese White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/kingfisher-blue"
+      },
+      "finish": "matte",
+      "hex": "#1F5B90",
+      "id": "extrudr-pla-nx2-matt-kingfisher-blue",
+      "name": "Kingfisher Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/laundry-blue"
+      },
+      "finish": "matte",
+      "hex": "#A2AAB1",
+      "id": "extrudr-pla-nx2-matt-laundry-blue",
+      "name": "Laundry Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/led-blue"
+      },
+      "finish": "matte",
+      "hex": "#134A85",
+      "id": "extrudr-pla-nx2-matt-led-blue",
+      "name": "Led Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "47a01a3f-46f1-4b5c-84e5-1bb90414893e",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/light-blue"
+      },
+      "finish": "matte",
+      "hex": "#0099E6",
+      "id": "extrudr-pla-nx2-matt-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0568ed85-83f7-43e6-ba9a-f1fa8f77f5f8"
+          },
+          "gtin": {
+            "spool": "9010241043231"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "72b94d50-20b8-44a2-a0eb-90fc6ed7e548"
+          },
+          "gtin": {
+            "spool": "9010241053230"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48b22fc2-de7f-41ec-a2ef-93e5ca31285c"
+          },
+          "gtin": {
+            "spool": "9010241044238"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0053f72a-24f7-49f8-918f-b8013165cd6f"
+          },
+          "gtin": {
+            "spool": "9010241054237"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/light-corn"
+      },
+      "finish": "matte",
+      "hex": "#EEE3D0",
+      "id": "extrudr-pla-nx2-matt-light-corn",
+      "name": "Light Corn",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/light-pink"
+      },
+      "finish": "matte",
+      "hex": "#CC9EA4",
+      "id": "extrudr-pla-nx2-matt-light-pink",
+      "name": "Light Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/lingonberry-red"
+      },
+      "finish": "matte",
+      "hex": "#BF4355",
+      "id": "extrudr-pla-nx2-matt-lingonberry-red",
+      "name": "Lingonberry Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/linoleum-green"
+      },
+      "finish": "matte",
+      "hex": "#5AA178",
+      "id": "extrudr-pla-nx2-matt-linoleum-green",
+      "name": "Linoleum Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/mango-orange"
+      },
+      "finish": "matte",
+      "hex": "#E98F57",
+      "id": "extrudr-pla-nx2-matt-mango-orange",
+      "name": "Mango Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/marble-grey"
+      },
+      "finish": "matte",
+      "hex": "#B7B8B8",
+      "id": "extrudr-pla-nx2-matt-marble-grey",
+      "name": "Marble Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/metallic"
+      },
+      "finish": "matte",
+      "hex": "#767779",
+      "id": "extrudr-pla-nx2-matt-metallic",
+      "name": "Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b4026513-2902-4be5-8213-c11751bb5dbc",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/metallic-grey"
+      },
+      "finish": "matte",
+      "hex": "#6A6C6E",
+      "id": "extrudr-pla-nx2-matt-metallic-grey",
+      "name": "Metallic Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18e6326e-1e17-4edc-8353-3244e961eb45"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d632e4fc-2ac7-43d3-9fac-f200ca415355",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/military-beige"
+      },
+      "finish": "matte",
+      "hex": "#D4B6A3",
+      "id": "extrudr-pla-nx2-matt-military-beige",
+      "name": "Military Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15d3ae23-4f47-468d-b49c-2de143012eca"
+          },
+          "gtin": {
+            "spool": "9010241043439"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "534651c6-f594-4398-b569-08c98c80cf0d"
+          },
+          "gtin": {
+            "spool": "9010241044436"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/military-dark-green"
+      },
+      "finish": "matte",
+      "hex": "#2A372C",
+      "id": "extrudr-pla-nx2-matt-military-dark-green",
+      "name": "Military Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c195ee0-b6fe-4d8d-8bc5-172c7a320bc0",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/military-green"
+      },
+      "finish": "matte",
+      "hex": "#4C645B",
+      "id": "extrudr-pla-nx2-matt-military-green",
+      "name": "Military Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87ba04d1-172a-4602-8ab9-9a1f09830eb7"
+          },
+          "gtin": {
+            "spool": "9010241043255"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "62e089a0-b0cb-4e1f-a987-b05e3fc1bac3"
+          },
+          "gtin": {
+            "spool": "9010241053254"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07323241-ff10-401c-a8eb-3137b22cc623"
+          },
+          "gtin": {
+            "spool": "9010241044252"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/mortar-grey"
+      },
+      "finish": "matte",
+      "hex": "#9C9C9D",
+      "id": "extrudr-pla-nx2-matt-mortar-grey",
+      "name": "Mortar Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/naples-yellow"
+      },
+      "finish": "matte",
+      "hex": "#D99D2C",
+      "id": "extrudr-pla-nx2-matt-naples-yellow",
+      "name": "Naples Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5591aa8-d7db-4c14-8ae5-6c6b8a45e398",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/navy-blue"
+      },
+      "finish": "matte",
+      "hex": "#2E56F1",
+      "id": "extrudr-pla-nx2-matt-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5691dc2-1c38-4c35-9117-86146236af80"
+          },
+          "gtin": {
+            "spool": "9010241043149"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dffe0cd6-d078-4d63-8366-fcd5e4d90eb4"
+          },
+          "gtin": {
+            "spool": "9010241044146"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1c359da7-46ac-479e-bbdb-219105a8c16f"
+          },
+          "gtin": {
+            "spool": "9010241054145"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6699a013-c442-4360-b5a3-dfceb10fd32b"
+          },
+          "gtin": {
+            "spool": "9010241045143"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/neon-green"
+      },
+      "finish": "matte",
+      "hex": "#20A339",
+      "id": "extrudr-pla-nx2-matt-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fc371c0d-fa7a-410e-abbe-ae0e84154e30",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/neon-orange"
+      },
+      "finish": "matte",
+      "hex": "#F67405",
+      "id": "extrudr-pla-nx2-matt-neon-orange",
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "daeda889-e66f-4fa7-9576-5bb7a49f64ec"
+          },
+          "gtin": {
+            "spool": "9010241043286"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "952512c4-b42c-429e-a7f2-5ed4f888ec60"
+          },
+          "gtin": {
+            "spool": "9010241053285"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb831e5e-20ae-4a29-9115-8108c14d0025"
+          },
+          "gtin": {
+            "spool": "9010241044283"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/neon-pink"
+      },
+      "finish": "matte",
+      "hex": "#FFFF00",
+      "id": "extrudr-pla-nx2-matt-neon-pink",
+      "name": "Neon Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/neon-yellow"
+      },
+      "finish": "matte",
+      "hex": "#FFFF00",
+      "id": "extrudr-pla-nx2-matt-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/neptune-blue"
+      },
+      "finish": "matte",
+      "hex": "#425499",
+      "id": "extrudr-pla-nx2-matt-neptune-blue",
+      "name": "Neptune Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/northern-light-grey"
+      },
+      "finish": "matte",
+      "hex": "#A6ABB3",
+      "id": "extrudr-pla-nx2-matt-northern-light-grey",
+      "name": "Northern Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb5580ae-e800-4617-91bb-b50f12a715b2",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/orange"
+      },
+      "finish": "matte",
+      "hex": "#FF9A14",
+      "id": "extrudr-pla-nx2-matt-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2576547-e0d3-4f1f-a4e0-611be8749990"
+          },
+          "gtin": {
+            "spool": "9010241043170"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a96cda23-5539-4bcd-8f63-b1f77108e11d"
+          },
+          "gtin": {
+            "spool": "9010241053179"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94ca86e9-a763-48ea-95e7-af3b4a794d9e"
+          },
+          "gtin": {
+            "spool": "9010241044177"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3cbb678-f5c2-4b83-b525-1561c76beaee"
+          },
+          "gtin": {
+            "spool": "9010241045174"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/pastel-blue"
+      },
+      "finish": "matte",
+      "hex": "#6C8DAA",
+      "id": "extrudr-pla-nx2-matt-pastel-blue",
+      "name": "Pastel Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/peach-yellow"
+      },
+      "finish": "matte",
+      "hex": "#C4A079",
+      "id": "extrudr-pla-nx2-matt-peach-yellow",
+      "name": "Peach Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/pear-yellow"
+      },
+      "finish": "matte",
+      "hex": "#ECC345",
+      "id": "extrudr-pla-nx2-matt-pear-yellow",
+      "name": "Pear Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/pebble-grey"
+      },
+      "finish": "matte",
+      "hex": "#B1B1A1",
+      "id": "extrudr-pla-nx2-matt-pebble-grey",
+      "name": "Pebble Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/pond-green"
+      },
+      "finish": "matte",
+      "hex": "#9A906E",
+      "id": "extrudr-pla-nx2-matt-pond-green",
+      "name": "Pond Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/primal-blue"
+      },
+      "finish": "matte",
+      "hex": "#3074B4",
+      "id": "extrudr-pla-nx2-matt-primal-blue",
+      "name": "Primal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8035832-7670-4964-8c4e-13c201c6e241",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/purple"
+      },
+      "finish": "matte",
+      "hex": "#C63DBA",
+      "id": "extrudr-pla-nx2-matt-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e4cb7f2-d091-4a50-b50d-dc835fa36df4"
+          },
+          "gtin": {
+            "spool": "9010241043217"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36d06f90-6c43-456f-99c3-a118a6332b8c"
+          },
+          "gtin": {
+            "spool": "9010241044214"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f4d59a9-1cc0-40c2-b2f0-cdb58bf9f4b4"
+          },
+          "gtin": {
+            "spool": "9010241045211"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/sandstone-grey"
+      },
+      "finish": "matte",
+      "hex": "#7E7466",
+      "id": "extrudr-pla-nx2-matt-sandstone-grey",
+      "name": "Sandstone Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "141fb21a-47a0-4920-8be2-9a514cac3dda",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/signal-green"
+      },
+      "finish": "matte",
+      "hex": "#7CEF83",
+      "id": "extrudr-pla-nx2-matt-signal-green",
+      "name": "Signal Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87ae6025-44b6-4df8-b30b-15ff8658334e"
+          },
+          "gtin": {
+            "spool": "9010241043187"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "19f8cc26-2509-410c-ae15-9d336ef4e15a"
+          },
+          "gtin": {
+            "spool": "9010241053186"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2bdd8f1-cbb4-4bd1-9775-29bfa6723870"
+          },
+          "gtin": {
+            "spool": "9010241044184"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dc5cf739-8ada-442c-81be-46281480bc58"
+          },
+          "gtin": {
+            "spool": "9010241054183"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1996f632-cd85-4a77-a17c-eae46e786d7b"
+          },
+          "gtin": {
+            "spool": "9010241045181"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a1de9ae-5122-4f6e-890b-619413d8a9b5",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/silver"
+      },
+      "finish": "matte",
+      "hex": "#A8B0BD",
+      "id": "extrudr-pla-nx2-matt-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "875df4ec-a4b7-4a41-a6ad-70e00fb88542"
+          },
+          "gtin": {
+            "spool": "9010241043088"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64c8d8bf-6771-4732-afb1-4b506683442a"
+          },
+          "gtin": {
+            "spool": "9010241044085"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "82a3e92c-dd29-45fe-9ce8-22c23c00e199"
+          },
+          "gtin": {
+            "spool": "9010241054084"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "237b1292-0cc4-4cfe-b82d-2de1d2481b62"
+          },
+          "gtin": {
+            "spool": "9010241601509"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c630600b-117a-4f5d-9f41-ddd6207c5c3e"
+          },
+          "gtin": {
+            "spool": "9010241045082"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/tiger-yellow"
+      },
+      "finish": "matte",
+      "hex": "#F5E485",
+      "id": "extrudr-pla-nx2-matt-tiger-yellow",
+      "name": "Tiger Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "33281210-cc6a-4ea9-81b9-fa78726b0c1e"
+      },
+      "finish": "matte",
+      "hex": "#FBE200",
+      "id": "extrudr-pla-nx2-matt-traffic-yellow",
+      "name": "Traffic Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb37837e-206a-40f7-88e3-978191577f0c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3cb648e-99ac-4277-b382-55dd5429bbbe",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/turquoise"
+      },
+      "finish": "matte",
+      "hex": "#6AC4CD",
+      "id": "extrudr-pla-nx2-matt-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec76f7c4-6c2c-4b9c-bb90-9b2b1e828a35"
+          },
+          "gtin": {
+            "spool": "9010241043200"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "712c9ba8-f610-47f2-8823-cf3caca031af"
+          },
+          "gtin": {
+            "spool": "9010241053209"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4514bee-6c68-43a9-853d-a7950d00e228"
+          },
+          "gtin": {
+            "spool": "9010241044207"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "670aee47-4626-4232-8533-cf8f535c8f3e"
+          },
+          "gtin": {
+            "spool": "9010241045204"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/vibrant-red"
+      },
+      "finish": "matte",
+      "hex": "#B54867",
+      "id": "extrudr-pla-nx2-matt-vibrant-red",
+      "name": "Vibrant Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef7fa781-aa3b-4468-bec5-7ad10211fe0c",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "extrudr-pla-nx2-matt-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2763dde-2f15-4af1-99b2-4e98a820d4c3"
+          },
+          "gtin": {
+            "spool": "9010241043019"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cdb5fe59-1e0b-4845-abe0-e241b3b84696"
+          },
+          "gtin": {
+            "spool": "9010241053018"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab7e1952-b7f9-4f69-af4c-a82c36bb7973"
+          },
+          "gtin": {
+            "spool": "9010241044016"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c66f40b1-c2f2-4479-9e9a-8ee1f238b163"
+          },
+          "gtin": {
+            "spool": "9010241054015"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d91f690-597c-49eb-b11d-f760eb62d4e5"
+          },
+          "gtin": {
+            "spool": "9010241047017"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ae32c417-58e9-467a-8418-25449c5a0e28"
+          },
+          "gtin": {
+            "spool": "9010241057016"
+          },
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9570c865-e203-41a2-8c8c-b443a411e602"
+          },
+          "gtin": {
+            "spool": "9010241045013"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a7ac2286-9dc1-4c66-ba77-c49b33d051b2"
+          },
+          "gtin": {
+            "spool": "9010241055012"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/nx2-matt/pla/winter-white"
+      },
+      "finish": "matte",
+      "hex": "#E0E1DF",
+      "id": "extrudr-pla-nx2-matt-winter-white",
+      "name": "Winter White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e079897c-a017-483a-8f8f-86c4dbfe4233",
+        "spoolmandb_id": "extrudr/nx2-matt/pla/yellow"
+      },
+      "finish": "matte",
+      "hex": "#E4FF33",
+      "id": "extrudr-pla-nx2-matt-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca5f28ee-6fe8-4003-a74e-180d79cf66af"
+          },
+          "gtin": {
+            "spool": "9010241043163"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c7c6c9ee-82be-443f-a528-ac4d82f9eaaf"
+          },
+          "gtin": {
+            "spool": "9010241053162"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a84c392-efe9-4369-a509-8edeb57d4b1b"
+          },
+          "gtin": {
+            "spool": "9010241044160"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "236abe0e-287e-4ee5-bfa6-df2c7842a358"
+          },
+          "gtin": {
+            "spool": "9010241054169"
+          },
+          "net_weight_g": 2500,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 5000,
+          "spool_type": "plastic",
+          "tare_weight_g": 820
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e02249b6-837b-4f6f-83ab-df6bbe7e33c3"
+          },
+          "gtin": {
+            "spool": "9010241045167"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    }
+  ]
+}

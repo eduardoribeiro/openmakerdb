@@ -1,0 +1,70 @@
+{
+  "brand_id": "devil-design",
+  "external_ids": {
+    "ofd_path": "devil_design/PLA/glow_pla",
+    "ofd_uuid": "59dfbe48-4f1f-4852-adc5-b6a3935f6e15"
+  },
+  "id": "devil-design-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "59dfbe48-4f1f-4852-adc5-b6a3935f6e15",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/devil_design/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b9045489-af59-49f7-a138-96747fb6d762"
+      },
+      "glow": true,
+      "id": "devil-design-glow-pla-blue",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#EFEADF"
+      ],
+      "name": "BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "710a9a11-648d-4ff0-9e4c-7ddd5e0bb5bd"
+          },
+          "gtin": {
+            "spool": "5902280031635"
+          },
+          "net_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fd0132b-9ab0-4e8f-9166-ce5d3969a79f"
+          },
+          "gtin": {
+            "spool": "5902280031727"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

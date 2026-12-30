@@ -1,0 +1,95 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "spoolmandb_id": "snapmaker/wood-rfid/pla"
+  },
+  "id": "snapmaker-wood-rfid-pla",
+  "material_class": "PLA",
+  "name": "Wood (RFID)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/wood-rfid/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.17,
+    "diameter_mm": 1.75,
+    "flags": [
+      "wood-fill"
+    ],
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "snapmaker/wood-rfid/pla/maple"
+      },
+      "hex": "#F2C6A2",
+      "id": "snapmaker-wood-rfid-pla-maple",
+      "name": "Maple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "snapmaker/wood-rfid/pla/oak"
+      },
+      "hex": "#C0A086",
+      "id": "snapmaker-wood-rfid-pla-oak",
+      "name": "Oak",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "snapmaker/wood-rfid/pla/rosewood"
+      },
+      "hex": "#AE7575",
+      "id": "snapmaker-wood-rfid-pla-rosewood",
+      "name": "Rosewood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "snapmaker/wood-rfid/pla/walnut"
+      },
+      "hex": "#775C50",
+      "id": "snapmaker-wood-rfid-pla-walnut",
+      "name": "Walnut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/PETG/petg_transparent",
+    "ofd_uuid": "7be5881b-0a4a-4256-a1fb-6be8c2e686d5",
+    "spoolmandb_id": "professional-lab/transparent/petg"
+  },
+  "id": "professional-lab-petg-transparent",
+  "material_class": "PETG",
+  "name": "PETG Transparent",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7be5881b-0a4a-4256-a1fb-6be8c2e686d5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/PETG/petg_transparent"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/transparent/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 60
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d4a3168f-0c35-4f9f-a460-9626f8b9a0fb",
+        "spoolmandb_id": "professional-lab/transparent/petg/blue"
+      },
+      "hex": "#0056D6",
+      "id": "professional-lab-petg-transparent-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04714758-5b74-47a6-b148-73f8a6fa2309"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44753b2d-622e-4c67-b80d-1d61b71c21f6",
+        "spoolmandb_id": "professional-lab/transparent/petg/clear"
+      },
+      "hex": "#FFFFFF",
+      "id": "professional-lab-petg-transparent-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b9194f7-44fc-443c-b6fa-fa82c4093903"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78e4421f-18e2-4aba-b702-af4ffe17dae1",
+        "spoolmandb_id": "professional-lab/transparent/petg/green"
+      },
+      "hex": "#669C35",
+      "id": "professional-lab-petg-transparent-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3642b5ca-b1f7-4d51-affc-486c2d19231d"
+          },
+          "gtin": {
+            "spool": "5903707923694"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1cf0116-8354-49e1-907d-14d2d29d078d",
+        "spoolmandb_id": "professional-lab/transparent/petg/red"
+      },
+      "hex": "#B51A00",
+      "id": "professional-lab-petg-transparent-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2aab838-c902-4c31-a93a-ec235cb6f878"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ef824c9-6f6b-44b7-be21-9e4e903de3b3",
+        "spoolmandb_id": "professional-lab/transparent/petg/yellow"
+      },
+      "hex": "#C4BC00",
+      "id": "professional-lab-petg-transparent-yellow",
+      "name": "yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4d803e1-135c-47c9-9e11-4efee2dd460c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

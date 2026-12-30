@@ -1,0 +1,72 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PETG/pet_g_glow_in_the_dark",
+    "ofd_uuid": "42c4e140-e423-4676-81df-c293dba42e11"
+  },
+  "id": "bavaria-filaments-pet-g-glow-in-the-dark-petg",
+  "material_class": "PETG",
+  "name": "PET-G Glow in the Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "42c4e140-e423-4676-81df-c293dba42e11",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PETG/pet_g_glow_in_the_dark"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ca0335a8-3483-4741-834b-604a0f2e9880"
+      },
+      "glow": true,
+      "hex": "#BFE3EC",
+      "id": "bavaria-filaments-pet-g-glow-in-the-dark-petg-blau",
+      "name": "Blau",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9b3bfe9-c429-4e84-80fa-d5b22a403fb4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87704e38-ea8e-4784-9234-4b77803423d6"
+      },
+      "glow": true,
+      "hex": "#D4E6A5",
+      "id": "bavaria-filaments-pet-g-glow-in-the-dark-petg-grun",
+      "name": "Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25058d3a-9437-4d5b-bc5e-5b644b50bb99"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

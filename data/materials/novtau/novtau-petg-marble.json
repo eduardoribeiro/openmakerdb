@@ -1,0 +1,82 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PETG/petg_marble",
+    "ofd_uuid": "5614681d-bbe4-4a14-ae5a-2d04589df6df",
+    "spoolmandb_id": "novtau/marble/petg"
+  },
+  "id": "novtau-petg-marble",
+  "material_class": "PETG",
+  "name": "PETG Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5614681d-bbe4-4a14-ae5a-2d04589df6df",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PETG/petg_marble"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/marble/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b94d73ad-3ee0-40df-9da9-1c87c3383d2d",
+        "spoolmandb_id": "novtau/marble/petg/light-gray"
+      },
+      "hex": "#B0B0B2",
+      "id": "novtau-petg-marble-marble",
+      "name": "Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38c56ebc-5d17-4285-b84d-74c1abf0bcf8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

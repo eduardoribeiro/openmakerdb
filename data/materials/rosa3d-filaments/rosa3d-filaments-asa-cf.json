@@ -1,0 +1,56 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/ASA/cf_asa",
+    "ofd_uuid": "353f2dd3-cbd4-4fcd-ac84-64b9943d8e46"
+  },
+  "id": "rosa3d-filaments-asa-cf",
+  "material_class": "ASA",
+  "name": "ASA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "353f2dd3-cbd4-4fcd-ac84-64b9943d8e46",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/ASA/cf_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 70
+    },
+    "density_g_cm3": 1.12,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "234301d5-6a20-4c87-8a9b-a75f84ae3a46"
+      },
+      "hex": "#292B2B",
+      "id": "rosa3d-filaments-asa-cf-10cf-black",
+      "name": "10CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c3e19e3-3bac-47bc-90e1-60c071dea192"
+          },
+          "gtin": {
+            "spool": "5907753137333"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

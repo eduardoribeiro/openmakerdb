@@ -1,0 +1,677 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/ABS/polylite_abs",
+    "ofd_uuid": "233940b6-4729-4042-b79b-8b9cd405c0c6"
+  },
+  "id": "polymaker-polylite-abs",
+  "material_class": "ABS",
+  "name": "Polylite ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "233940b6-4729-4042-b79b-8b9cd405c0c6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/ABS/polylite_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 245
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9b9f0943-bf15-41e1-8f86-0f255cfba4bf"
+      },
+      "hex": "#000000",
+      "id": "polymaker-polylite-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2792617-32e7-4e2d-b68a-0907bdffbd15"
+          },
+          "gtin": {
+            "spool": "6938936710158"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01001",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80fa6d79-96c4-45cd-8b8f-fbe5ffead5e3"
+          },
+          "gtin": {
+            "spool": "6938936708940"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64811a30-7c28-453f-a78d-373242345504"
+      },
+      "hex": "#2941BD",
+      "id": "polymaker-polylite-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37fc38f8-b67f-4665-a523-1a5ed0752708"
+          },
+          "gtin": {
+            "spool": "6938936710219"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01007",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f79ef364-fbc7-4215-949f-2a0580286bec"
+      },
+      "hex": "#5A696C",
+      "id": "polymaker-polylite-abs-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80180dd4-a936-4b4d-b41f-28667b9a66a5"
+          },
+          "gtin": {
+            "spool": "6938936702146"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01028",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4441fa9b-f6bb-46b8-93cf-f8439e8d7da4"
+      },
+      "hex": "#492972",
+      "id": "polymaker-polylite-abs-dark-purple",
+      "name": "Dark Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8da0dcd-aef5-4d96-bab5-3402fa618074"
+          },
+          "gtin": {
+            "spool": "6938936713821"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01054",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a3c1cee-529a-4b36-aa90-bd90a9f2cbc8"
+      },
+      "hex": "#000000",
+      "id": "polymaker-polylite-abs-galaxy-black",
+      "name": "Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e98ba6d0-67d7-4b50-be8b-9c991930aa84"
+          },
+          "gtin": {
+            "spool": "6938936713746"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01055",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fedf44f8-0d53-4ee8-b2a7-a58be7ef5cf3"
+      },
+      "hex": "#6A6C6E",
+      "id": "polymaker-polylite-abs-galaxy-dark-grey",
+      "name": "Galaxy Dark Grey",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b791f08-b7f3-4c8f-b146-7a93ad3c2932"
+          },
+          "gtin": {
+            "spool": "6938936707950"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01037",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "612451ac-27ad-4338-a3a8-a1edecce6843"
+      },
+      "hex": "#F97429",
+      "id": "polymaker-polylite-abs-galaxy-orange",
+      "name": "Galaxy Orange",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e5d39b9-70fd-4adb-b0a6-835d91556326"
+          },
+          "gtin": {
+            "spool": "6938936707936"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01035",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85eff6c0-fce9-47c9-947c-bb7e9e1f5d8b"
+      },
+      "hex": "#6C5BB1",
+      "id": "polymaker-polylite-abs-galaxy-purple",
+      "name": "Galaxy Purple",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b586a3bf-9c81-407a-93cc-745e9ed95723"
+          },
+          "gtin": {
+            "spool": "6938936707943"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01036",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "648b890d-b29a-4ae5-b7ab-d80d1c305823"
+      },
+      "hex": "#00B4BC",
+      "id": "polymaker-polylite-abs-galaxy-teal",
+      "name": "Galaxy Teal",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62035f66-8b15-4511-9069-7576931a5355"
+          },
+          "gtin": {
+            "spool": "6938936707967"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01038",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02b35aab-7daf-4150-99ca-1ae52997e391"
+      },
+      "hex": "#AA6500",
+      "id": "polymaker-polylite-abs-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "641eb5b7-3b72-4b4e-a77a-130c4279a2b8"
+          },
+          "gtin": {
+            "spool": "6938936707240"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01032",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb406c23-b82c-4e53-b924-a8f578630a7a"
+      },
+      "hex": "#06924D",
+      "id": "polymaker-polylite-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89542af8-279d-43ec-b7a3-26fef85dd073"
+          },
+          "gtin": {
+            "spool": "6938936710196"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01005",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b52c88f4-663e-4e2c-93f5-201afa64c1a4"
+      },
+      "hex": "#959FA1",
+      "id": "polymaker-polylite-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb456c8e-68ef-42f5-91ae-ce6a08f15f44"
+          },
+          "gtin": {
+            "spool": "6938936710172"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01003",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09ae9660-2939-40e0-8792-093e85b98679"
+          },
+          "gtin": {
+            "spool": "6938936712558"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3840c70d-aa87-4864-a511-1b7af31358be"
+          },
+          "gtin": {
+            "spool": "6938936712565"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a70841e9-9f65-4b77-851b-4715e7c51bc2"
+      },
+      "hex": "#36DBE7",
+      "id": "polymaker-polylite-abs-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "218ab98d-26d9-4b6c-964e-b91a1d86cafe"
+          },
+          "gtin": {
+            "spool": "6938936707233"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01031",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c1e5ec0-8639-4c8e-88d6-aeae2f6c74b8"
+      },
+      "hex": "#DEDE00",
+      "id": "polymaker-polylite-abs-lime",
+      "name": "Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b496af5b-9840-4579-8b5e-33fa9917f6e2"
+          },
+          "gtin": {
+            "spool": "6938936707226"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01030",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aefe3929-a341-4bf1-9125-19b5dac1aa0e"
+      },
+      "hex": "#F2EFE9",
+      "id": "polymaker-polylite-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d17b2336-b780-41bc-a02d-540f4fc03795"
+          },
+          "gtin": {
+            "spool": "6938936702154"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01042",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca82eae1-ddb6-4a69-bd3c-799af4917a42"
+      },
+      "id": "polymaker-polylite-abs-neon-green",
+      "multi_color_hexes": [
+        "#7CEF83",
+        "#6FEEDB"
+      ],
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23269b7a-a5c6-441f-898b-79bdca700c84"
+          },
+          "gtin": {
+            "spool": "6938936713562"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01051",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c78e6bf-4307-4729-9bd3-3db5760f37aa"
+      },
+      "id": "polymaker-polylite-abs-neon-magenta",
+      "multi_color_hexes": [
+        "#F300EA",
+        "#ED1536"
+      ],
+      "name": "Neon Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec95bb75-f284-4a30-92f2-826559f00eb0"
+          },
+          "gtin": {
+            "spool": "6938936713531"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01048",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9250f412-2856-4a7b-bf53-4f9b4db1ef1f"
+      },
+      "id": "polymaker-polylite-abs-neon-orange",
+      "multi_color_hexes": [
+        "#E20010",
+        "#F97429"
+      ],
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e047501-edf4-4cd3-aa92-c2befe44f82f"
+          },
+          "gtin": {
+            "spool": "6938936713548"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01049",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "279427e6-5e31-4e65-a663-19617ffe6566"
+      },
+      "hex": "#FBE200",
+      "id": "polymaker-polylite-abs-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "056f9e93-a97e-4320-8b7a-c2805d8715d8"
+          },
+          "gtin": {
+            "spool": "6938936713555"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01050",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cbdcc4b1-8c57-41b3-b33e-793dfab889eb"
+      },
+      "hex": "#F97429",
+      "id": "polymaker-polylite-abs-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "208062f3-d361-45b4-86c2-a8e30bba8c2a"
+          },
+          "gtin": {
+            "spool": "6938936710233"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01009",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10eb2579-3d3d-4d27-8095-b362a8d9d5a5"
+      },
+      "hex": "#F09BB5",
+      "id": "polymaker-polylite-abs-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42111c82-dc5a-45d4-8ffe-6391761908fd"
+          },
+          "gtin": {
+            "spool": "6938936707219"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01029",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64704fda-834a-4b4f-8ea1-c737abeeb728"
+      },
+      "hex": "#00B4BC",
+      "id": "polymaker-polylite-abs-polymaker-teal",
+      "name": "Polymaker Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc94ebf0-fc5e-48d2-a858-9580847d9681"
+          },
+          "gtin": {
+            "spool": "6938936710240"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1bd22ee-0ead-4eb0-b88e-533c9f152e43"
+      },
+      "hex": "#6C5BB1",
+      "id": "polymaker-polylite-abs-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d97093bb-feb4-4f81-8cd4-2d9bbb2e5338"
+          },
+          "gtin": {
+            "spool": "6938936710226"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01008",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "45466e54-316f-4d63-b22e-fe592e6516ce"
+          },
+          "gtin": {
+            "spool": "6938936701729"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1efa0d00-275a-43c9-ae25-2740706ee6a2"
+      },
+      "hex": "#E72F1D",
+      "id": "polymaker-polylite-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0949c6ac-8ca0-4b16-aa62-78fc51eda75a"
+          },
+          "gtin": {
+            "spool": "6938936710189"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01004",
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "337d87e5-4a52-4b34-90f5-e6addaed6691"
+      },
+      "hex": "#FFFFFF",
+      "id": "polymaker-polylite-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e029916-439a-4b76-b37e-8c4efd6a4d3d"
+          },
+          "gtin": {
+            "spool": "6938936710165"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01002",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fa831d4c-055e-4ab2-a4af-ff552391415a"
+          },
+          "gtin": {
+            "spool": "6938936711261"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8aacb98f-82c0-463f-961f-045c5aaddbb1"
+      },
+      "hex": "#F3C102",
+      "id": "polymaker-polylite-abs-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc66e81b-cf04-4d97-89a6-647fa941e784"
+          },
+          "gtin": {
+            "spool": "6938936710202"
+          },
+          "net_weight_g": 1000,
+          "sku": "PE01006",
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

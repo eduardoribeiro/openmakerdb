@@ -1,0 +1,87 @@
+{
+  "brand_id": "teqstone",
+  "external_ids": {
+    "ofd_path": "teqstone/TPU/tpu_95a",
+    "ofd_uuid": "148ea747-466c-4dff-b4ce-aa65a04fefdd"
+  },
+  "id": "teqstone-tpu-95a",
+  "material_class": "TPU",
+  "name": "TPU 95A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "148ea747-466c-4dff-b4ce-aa65a04fefdd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/teqstone/TPU/tpu_95a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d752ed43-1bd6-4ce9-896a-3cbcd5fe4cac"
+      },
+      "hex": "#000000",
+      "id": "teqstone-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f8e2e80-3a35-4dd6-a510-ecd03ea25011"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5ddd75b-b815-4b77-bfa7-43c374a2d0d4"
+      },
+      "hex": "#00AA00",
+      "id": "teqstone-tpu-95a-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da3d5784-1626-497f-be70-2895b226b254"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "654240b1-00b6-412d-81f8-c248d640dc66"
+      },
+      "hex": "#FFFFFF",
+      "id": "teqstone-tpu-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "026f1578-86aa-4a6e-9610-51f173f09139"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

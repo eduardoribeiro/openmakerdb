@@ -1,0 +1,76 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/PLA/luminous_glow_pla",
+    "ofd_uuid": "7ff6f27b-301e-4f52-925b-ee7895bb6d8d"
+  },
+  "id": "geeetech-luminous-glow-pla",
+  "material_class": "PLA",
+  "name": "Luminous Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7ff6f27b-301e-4f52-925b-ee7895bb6d8d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/PLA/luminous_glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "56789bb8-2123-4457-af5e-c02df0bd92ed"
+      },
+      "glow": true,
+      "hex": "#0078BF",
+      "id": "geeetech-luminous-glow-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6987320b-d3bd-4407-98c5-19b3ca37dc9d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c81eaf4b-84b3-4415-b6ec-381ac583bc6e"
+      },
+      "glow": true,
+      "id": "geeetech-luminous-glow-pla-multicolor",
+      "multi_color_hexes": [
+        "#CE92CE",
+        "#9DBD8B",
+        "#BBA0DA"
+      ],
+      "name": "Multicolor",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3faf983-9962-4a74-a302-08f6506dce7a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

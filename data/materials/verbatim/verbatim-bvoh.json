@@ -1,0 +1,62 @@
+{
+  "brand_id": "verbatim",
+  "external_ids": {
+    "ofd_path": "verbatim/BVOH/bvoh",
+    "ofd_uuid": "7c434e69-a974-4165-ba75-53d4cba9f27a",
+    "spoolmandb_id": "verbatim/bvoh/bvoh"
+  },
+  "id": "verbatim-bvoh",
+  "material_class": "BVOH",
+  "name": "BVOH",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7c434e69-a974-4165-ba75-53d4cba9f27a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/verbatim/BVOH/bvoh"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "verbatim/bvoh/bvoh",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/verbatim.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.07,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1d29a5b6-aedc-4881-83f4-88d500186730",
+        "spoolmandb_id": "verbatim/bvoh/bvoh/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "verbatim-bvoh-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a2bd70d-bbef-4866-8c20-23170ee70fe1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

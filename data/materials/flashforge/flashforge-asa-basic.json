@@ -1,0 +1,99 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/ASA/asa_basic",
+    "ofd_uuid": "ae3d591e-60a9-49cd-b3da-9e664077007f"
+  },
+  "id": "flashforge-asa-basic",
+  "material_class": "ASA",
+  "name": "ASA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ae3d591e-60a9-49cd-b3da-9e664077007f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/ASA/asa_basic"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f46208ad-2e3f-418c-a1be-23aa416d9bf4"
+      },
+      "hex": "#101820",
+      "id": "flashforge-asa-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b7a7984-01c6-4f6c-885c-bb5a6d6957df"
+          },
+          "gtin": {
+            "spool": "6937120316350"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ac1fc46-6c26-4d29-8569-b9ca9dc9efe1"
+      },
+      "hex": "#2F5B60",
+      "id": "flashforge-asa-basic-multicolor-burnt-titanium",
+      "name": "Multicolor Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb314e71-5fb7-419b-b219-782eb29d9ffb"
+          },
+          "gtin": {
+            "spool": "6937120319214"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39bbaa3d-5762-4557-8093-40031b3e7934"
+      },
+      "hex": "#FFFFFF",
+      "id": "flashforge-asa-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70adee72-9a5b-429a-b289-0ab2f21279b8"
+          },
+          "gtin": {
+            "spool": "6937120316336"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

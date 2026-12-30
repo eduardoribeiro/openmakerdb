@@ -1,0 +1,226 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/silk_dual_color_pla",
+    "ofd_uuid": "53d38ad2-54a1-40dd-83fd-35749b7ee5af",
+    "spoolmandb_id": "snapmaker/silk-dual-color/pla"
+  },
+  "id": "snapmaker-silk-dual-color-pla",
+  "material_class": "PLA",
+  "name": "Silk Dual-Color PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "53d38ad2-54a1-40dd-83fd-35749b7ee5af",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/silk_dual_color_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/silk-dual-color/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 25
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0f6160f3-e6d9-4793-ad86-b49dd8adf3fb",
+        "spoolmandb_id": "snapmaker/silk-dual-color/pla/aurora-gold"
+      },
+      "finish": "silk",
+      "id": "snapmaker-silk-dual-color-pla-aurora-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D9A63A",
+        "#9675CD"
+      ],
+      "name": "Aurora Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d0848f9-9658-403e-bbf4-8e1677627fe6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e07d602b-fa6d-46d9-9ffb-3bdfcffbfb60",
+        "spoolmandb_id": "snapmaker/silk-dual-color/pla/city-billboard"
+      },
+      "finish": "silk",
+      "id": "snapmaker-silk-dual-color-pla-city-billboard",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#CBF914",
+        "#D623AA"
+      ],
+      "name": "City Billboard",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37971c79-8cb9-4b75-be65-7c8f979a0033"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eece1609-8771-4660-bf47-e92eb2581c7e",
+        "spoolmandb_id": "snapmaker/silk-dual-color/pla/ice-lake"
+      },
+      "finish": "silk",
+      "id": "snapmaker-silk-dual-color-pla-ice-lake",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C4C7D9",
+        "#44ADE5"
+      ],
+      "name": "Ice Lake",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca503b8b-4743-49fc-918b-5cab596ab955"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e34113e-1086-444f-90a5-ef93908833c1",
+        "spoolmandb_id": "snapmaker/silk-dual-color/pla/mint-lemonade"
+      },
+      "finish": "silk",
+      "id": "snapmaker-silk-dual-color-pla-mint-lemonade",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#ECED17",
+        "#44ADE5"
+      ],
+      "name": "Mint Lemonade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "643fb37d-6b54-4d01-9d0b-6a26ede981bc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07c12e11-6358-49da-98e5-4027d18acca1",
+        "spoolmandb_id": "snapmaker/silk-dual-color/pla/sea-glass"
+      },
+      "finish": "silk",
+      "id": "snapmaker-silk-dual-color-pla-sea-glass",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#44ADE5",
+        "#18CCAF"
+      ],
+      "name": "Sea Glass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef5e7b15-cf94-447d-bf43-4ba9b73597a4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "106c2906-d794-4590-ba1d-f0f5b126b906",
+        "spoolmandb_id": "snapmaker/silk-dual-color/pla/solar-alloy"
+      },
+      "finish": "silk",
+      "id": "snapmaker-silk-dual-color-pla-solar-alloy",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D9A63A",
+        "#C4C7D9"
+      ],
+      "name": "Solar Alloy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b16454c5-e59d-46b9-aca0-08a914465596"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "779a8ed9-25e4-45f8-8e80-f76f9ca2dba3",
+        "spoolmandb_id": "snapmaker/silk-dual-color/pla/sunset-ember"
+      },
+      "finish": "silk",
+      "id": "snapmaker-silk-dual-color-pla-sunset-ember",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D9A63A",
+        "#CC434F"
+      ],
+      "name": "Sunset Ember",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "76ccd073-1a7a-438c-a221-c648a35cec5a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    }
+  ]
+}

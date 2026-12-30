@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/ASA/cf_asa",
+    "ofd_uuid": "2364ce21-7594-4c8b-95e2-4d40d5c5090f"
+  },
+  "id": "3dxtech-asa-cf",
+  "material_class": "ASA",
+  "name": "ASA CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2364ce21-7594-4c8b-95e2-4d40d5c5090f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/ASA/cf_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8f7ead70-b048-47a1-b01d-dcb13a7e7db4"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-asa-cf-carbonx-plus-cf",
+      "name": "CarbonX +CF",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0b558b4-7d42-4787-8aca-35aacbc792b9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

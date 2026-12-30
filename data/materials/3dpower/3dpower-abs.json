@@ -1,0 +1,121 @@
+{
+  "brand_id": "3dpower",
+  "external_ids": {
+    "ofd_path": "3dpower/ABS/abs",
+    "ofd_uuid": "7f0f1716-a0cd-4fbb-8672-8b86609c4e10"
+  },
+  "id": "3dpower-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7f0f1716-a0cd-4fbb-8672-8b86609c4e10",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dpower/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "431be7ef-fffc-4f3d-915c-5fa0080ceb38"
+      },
+      "hex": "#000000",
+      "id": "3dpower-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68788ddb-01ca-44c9-b285-dd0f8378f567"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ac01d9f-568c-459c-820c-0dbb40179841"
+      },
+      "hex": "#0353BA",
+      "id": "3dpower-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c542563e-7da0-40af-b1e4-0a1ea6b1280d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f391fb90-90bd-48f8-9049-8908c7b6d110"
+      },
+      "hex": "#6F727E",
+      "id": "3dpower-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e615274e-0de4-498e-aca3-ffe4ea717392"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0bcd025-ffa6-408e-a5a2-ad3adf483efe"
+      },
+      "hex": "#BF2B2B",
+      "id": "3dpower-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49566159-57ba-4e34-8d1d-ea29de365674"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb479e64-4f81-4df4-b898-258d27ba3df5"
+      },
+      "hex": "#F5F5F5",
+      "id": "3dpower-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ab18f54-026a-40e7-8e57-da60e4e4371e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

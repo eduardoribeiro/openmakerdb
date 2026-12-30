@@ -1,0 +1,104 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PCTG/pctg_cf",
+    "ofd_uuid": "e2485445-25ad-45b7-9dfe-d15e849e8caf"
+  },
+  "id": "formfutura-athenax-cf10-pctg",
+  "material_class": "PCTG",
+  "name": "AthenaX CF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e2485445-25ad-45b7-9dfe-d15e849e8caf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PCTG/pctg_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 85
+    },
+    "density_g_cm3": 1.28,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 24,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 20,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 40,
+        "type": "refill"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c111828a-9340-425c-9635-43286efe124a"
+      },
+      "hex": "#000000",
+      "id": "formfutura-athenax-cf10-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad1b06f2-bcbb-4c59-80ff-abafd0480419"
+          },
+          "gtin": {
+            "refill": "8720629067872"
+          },
+          "net_weight_g": 500,
+          "sku": "ATCF-175BLCK-C0500",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1eddfe6b-56b4-4781-97a2-590358a672bd"
+          },
+          "gtin": {
+            "refill": "8720629067889",
+            "spool": "8720629067865"
+          },
+          "net_weight_g": 1000,
+          "sku": "ATCF-175BLCK-C1000",
+          "spool_type": "refill",
+          "tare_weight_g": 20
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "689fc652-1e4f-42fd-bb84-a08864285999"
+          },
+          "gtin": {
+            "refill": "8720629067896"
+          },
+          "net_weight_g": 2000,
+          "sku": "ATCF-175BLCK-C2000",
+          "spool_type": "refill",
+          "tare_weight_g": 40
+        }
+      ]
+    }
+  ]
+}

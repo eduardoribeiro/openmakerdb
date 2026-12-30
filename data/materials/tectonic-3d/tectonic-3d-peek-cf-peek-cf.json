@@ -1,0 +1,51 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "spoolmandb_id": "tectonic-3d/peek-cf/peek-cf"
+  },
+  "id": "tectonic-3d-peek-cf-peek-cf",
+  "material_class": "PEEK-CF",
+  "name": "PEEK-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/peek-cf/peek-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 420,
+      "min": 360
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "tectonic-3d/peek-cf/peek-cf/kratir-r-cf-black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-peek-cf-peek-cf-kratir-r-cf-black",
+      "name": "KRATIR r CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

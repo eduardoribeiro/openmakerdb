@@ -1,0 +1,109 @@
+{
+  "brand_id": "filamentive",
+  "external_ids": {
+    "ofd_path": "filamentive/ASA/asa",
+    "ofd_uuid": "f15eccfa-9f40-464a-a85e-bc3af64311b7"
+  },
+  "id": "filamentive-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f15eccfa-9f40-464a-a85e-bc3af64311b7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentive/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "chamber_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 85
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6a28fd1b-3f38-4935-8617-fb1bc0631000"
+      },
+      "hex": "#0E1809",
+      "id": "filamentive-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38d6ea59-d1c7-4e6d-983f-eee784120baf"
+          },
+          "net_weight_g": 750,
+          "sku": "ASA-BK075-175",
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6f15755-14a2-4be1-81b5-31d939e67eac"
+      },
+      "hex": "#CC0000",
+      "id": "filamentive-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e018f20-a3d9-4a90-8e83-d85f1224c429"
+          },
+          "net_weight_g": 750,
+          "sku": "ASA-RD075-175",
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f3e6065-cf1f-4102-957d-b1e786525d36"
+      },
+      "hex": "#FFFFFF",
+      "id": "filamentive-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a5b52fc-d9cf-4c49-a3ef-028d9726007e"
+          },
+          "net_weight_g": 750,
+          "sku": "ASA-WH075-175",
+          "spool_type": "cardboard",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

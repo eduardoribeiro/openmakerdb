@@ -1,0 +1,56 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/nfc/tpu-95a"
+  },
+  "id": "prusament-nfc-tpu-95a",
+  "material_class": "TPU-95A",
+  "name": "(NFC)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/nfc/tpu-95a",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 55
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 278,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/nfc/tpu-95a/jet-black"
+      },
+      "hex": "#232323",
+      "id": "prusament-nfc-tpu-95a-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    }
+  ]
+}

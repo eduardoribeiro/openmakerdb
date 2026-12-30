@@ -1,0 +1,65 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/ABS/glow_abs",
+    "ofd_uuid": "d29b7c9f-5e4f-4ccf-8d88-77ca8851f202"
+  },
+  "id": "formfutura-easyfil-abs-glow-in-the-dark",
+  "material_class": "ABS",
+  "name": "EasyFil ABS - Glow in the Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d29b7c9f-5e4f-4ccf-8d88-77ca8851f202",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/ABS/glow_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 100
+    },
+    "density_g_cm3": 1.03,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7a29690b-2f14-4999-902f-58b30ad72c24"
+      },
+      "glow": true,
+      "hex": "#A8C9A6",
+      "id": "formfutura-easyfil-abs-glow-in-the-dark-easyfil-abs-glow-in-the-dark",
+      "name": "EasyFil ABS - Glow in the Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc31ed58-b20e-4fd8-8d3c-f203e958da0c"
+          },
+          "gtin": {
+            "spool": "8718924471326"
+          },
+          "net_weight_g": 750,
+          "sku": "EABG-175GREN-00750",
+          "tare_weight_g": 165
+        }
+      ]
+    }
+  ]
+}

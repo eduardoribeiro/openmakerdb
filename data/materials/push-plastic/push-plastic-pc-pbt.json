@@ -1,0 +1,87 @@
+{
+  "brand_id": "push-plastic",
+  "external_ids": {
+    "ofd_path": "push_plastic/PBT/pc_pbt",
+    "ofd_uuid": "ddbc05e7-b64b-426e-91ef-6bf48e61cc0b"
+  },
+  "id": "push-plastic-pc-pbt",
+  "material_class": "PBT",
+  "name": "PC PBT",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ddbc05e7-b64b-426e-91ef-6bf48e61cc0b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/push_plastic/PBT/pc_pbt"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 90
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 245
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3b02ad1c-a2b3-4d96-ab87-ab69e51a385d"
+      },
+      "hex": "#DFDFD3",
+      "id": "push-plastic-pc-pbt-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01b8d31f-45aa-4d44-be79-92e009a32b1a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52cc05e6-c8ec-4905-bd26-894be94af88c"
+      },
+      "hex": "#FF5F2E",
+      "id": "push-plastic-pc-pbt-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8aa90ce5-1e8d-4c37-94e1-e542574728cc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd6baf6e-dd32-49b7-b4ec-06e6702e34e0"
+      },
+      "hex": "#0022FF",
+      "id": "push-plastic-pc-pbt-ultra-blue",
+      "name": "Ultra Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0afec753-1da0-47e7-adb5-078df40f8680"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

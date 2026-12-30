@@ -1,0 +1,54 @@
+{
+  "brand_id": "fiberthree",
+  "external_ids": {
+    "ofd_path": "fiberthree/TPU/f3_80a",
+    "ofd_uuid": "ff990e86-39f1-4826-8919-15197d8e94d7"
+  },
+  "id": "fiberthree-tpu-f3-80a",
+  "material_class": "TPU",
+  "name": "TPU F3 80A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ff990e86-39f1-4826-8919-15197d8e94d7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberthree/TPU/f3_80a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 0,
+      "min": 0
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "shore_hardness": "80A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fde8def5-1ede-4bed-8a1b-e42d07e7121c"
+      },
+      "hex": "#AC1A17",
+      "id": "fiberthree-tpu-f3-80a-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da222ae5-fd1c-4b33-9568-029e071ca68e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

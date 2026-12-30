@@ -1,0 +1,197 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/thermochromic_pla",
+    "ofd_uuid": "0f049427-0b61-47e1-8010-91fed9fca0c1",
+    "spoolmandb_id": "protopasta/thermochromic/pla"
+  },
+  "id": "protopasta-thermochromic-pla",
+  "material_class": "PLA",
+  "name": "Thermochromic PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0f049427-0b61-47e1-8010-91fed9fca0c1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/thermochromic_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/thermochromic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4a1e57b0-cdcb-4e82-a64d-181198be7fc1",
+        "spoolmandb_id": "protopasta/thermochromic/pla/chlorophylled"
+      },
+      "hex": "#375B4E",
+      "id": "protopasta-thermochromic-pla-chlorophylled",
+      "name": "Chlorophylled",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33878635-5922-4cf4-806b-e37ba3665e0c"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d88f868-e69c-4313-9975-bcdc56f7f42d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c3db1afb-cce3-4902-ba19-c3a91c93af00",
+        "spoolmandb_id": "protopasta/thermochromic/pla/galactic-duel"
+      },
+      "hex": "#262629",
+      "id": "protopasta-thermochromic-pla-galactic-duel",
+      "name": "Galactic Duel",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98793b35-7345-4bff-a423-11f95b43adbc"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9aee353e-fb82-4dc4-8c7a-2c55a2e02196"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28bbca87-ab7a-42a5-8f0c-e56e2098d477",
+        "spoolmandb_id": "protopasta/thermochromic/pla/just-peachy"
+      },
+      "hex": "#E56161",
+      "id": "protopasta-thermochromic-pla-just-peachy",
+      "name": "Just Peachy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06b2d23c-31f2-4739-989f-51407f7aa9a0"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3c02e31-c1a7-4029-a361-d24ed996617c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6970e964-149e-4c27-91c0-ea72e243aa57",
+        "spoolmandb_id": "protopasta/thermochromic/pla/sour-apple"
+      },
+      "hex": "#127E81",
+      "id": "protopasta-thermochromic-pla-sour-apple",
+      "name": "Sour Apple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f49e902-401c-41b5-ad6b-f0b180a1243b"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a2e18b3-c7f8-4cf1-b82a-b75925e60931"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6037dd44-82cf-40f0-baa8-623ce25222a8",
+        "spoolmandb_id": "protopasta/thermochromic/pla/the-vine-fruit"
+      },
+      "hex": "#402F82",
+      "id": "protopasta-thermochromic-pla-the-vine-fruit",
+      "name": "The Vine Fruit",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4bdc2860-ff0d-48b3-b49d-f3430569a9c4"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b13d41fb-df22-4e86-aade-464cab136a19"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

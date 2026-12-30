@@ -1,0 +1,236 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/ABS/abs_fr",
+    "ofd_uuid": "dfcb0aa3-84d4-4938-8067-da8c3f3a8457",
+    "spoolmandb_id": "sunlu/fr/abs"
+  },
+  "id": "sunlu-abs-fr",
+  "material_class": "ABS",
+  "name": "ABS-FR",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dfcb0aa3-84d4-4938-8067-da8c3f3a8457",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/ABS/abs_fr"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/fr/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "002df55f-ed91-4574-b700-96af58f853c7",
+        "spoolmandb_id": "sunlu/fr/abs/black"
+      },
+      "hex": "#000000",
+      "id": "sunlu-abs-fr-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d010ac19-0933-4806-83e3-de0a73af6a70"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8e0a2e01-d3a9-46b1-b549-9eac8a65d390"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afd8d5fe-f68f-4630-9a0d-70e2bbba2d46"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5718183a-e81f-4a6b-8b22-768e5e49452b"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbdd2bda-a9c3-44fa-ae57-ffd822c0478f"
+          },
+          "gtin": {
+            "spool": "6933582317751"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c7c68e2d-30bc-43ee-971e-d83ad6dbaa41"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b2939e25-c3ec-471e-aed2-638894fe5b7a"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cae6527b-8f3f-4fc6-a89a-58ae909b7814"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d76635bc-8eca-4946-b2f2-b79d54d6e3f0"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "14add018-f4bf-4191-b737-6f6243101f5b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dd4243a3-a09b-4263-9783-d88c679b2c20"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70b0a38b-b280-41ea-a66c-36a1aaaafc9b",
+        "spoolmandb_id": "sunlu/fr/abs/natural"
+      },
+      "hex": "#F2EBDD",
+      "id": "sunlu-abs-fr-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d78edcb-fe36-4c16-b8f5-912b5f191ca1"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7e29e1a9-92f9-4f57-bf9a-ceb6612a7669"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7000f5f1-20e8-4806-8d49-c0bbaf3c0184"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7a79030c-b771-405b-8e15-699a140fb34f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48e91330-0e28-4c6f-a354-9b62ac4abbf4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "39e81771-47a1-4a49-abac-3414db58fd15"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6d214e5-a5a7-4c37-a18d-1881c39de08c"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cf1a7400-c58c-4725-94a6-d3b901ebf290"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1486e959-7525-4a01-bc5d-ef79af5c3b57"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3b13b767-64f0-4733-a3bd-129a4dee3c9e"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bd24d558-a328-4317-993d-ef25b964515a"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

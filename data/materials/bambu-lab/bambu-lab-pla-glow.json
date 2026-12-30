@@ -1,0 +1,178 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/glow",
+    "ofd_uuid": "eb6eadab-79f7-4cda-ba81-123151797ed1",
+    "spoolmandb_id": "bambu-lab/glow/pla"
+  },
+  "id": "bambu-lab-pla-glow",
+  "material_class": "PLA",
+  "name": "PLA Glow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "eb6eadab-79f7-4cda-ba81-123151797ed1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/glow"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/glow/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f4a2fa36-7482-4a93-b413-cb397db39e4c",
+        "spoolmandb_id": "bambu-lab/glow/pla/blue"
+      },
+      "glow": true,
+      "hex": "#7AC0E9",
+      "id": "bambu-lab-pla-glow-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae707ec3-a95c-4b48-bb3f-1a8e1f067210"
+          },
+          "gtin": {
+            "spool": "6975337033950"
+          },
+          "net_weight_g": 1000,
+          "sku": "15600",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afea8d60-64c0-459e-a7f5-6f3fd602eb79",
+        "spoolmandb_id": "bambu-lab/glow/pla/green"
+      },
+      "glow": true,
+      "hex": "#A1FFAC",
+      "id": "bambu-lab-pla-glow-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c85999d-16b9-436d-bbb6-1019c9e8c2b5"
+          },
+          "gtin": {
+            "spool": "6975337033943"
+          },
+          "net_weight_g": 1000,
+          "sku": "15500",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef5337b4-2e15-494b-bf61-57e45463508b",
+        "spoolmandb_id": "bambu-lab/glow/pla/orange"
+      },
+      "glow": true,
+      "hex": "#FF9D5B",
+      "id": "bambu-lab-pla-glow-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04e8d7ce-0ccf-4fad-98f7-6a1d42bab731"
+          },
+          "gtin": {
+            "spool": "6975337033967"
+          },
+          "net_weight_g": 1000,
+          "sku": "15300",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58930cfe-67b4-4e26-8222-93f43b6ecc5c",
+        "spoolmandb_id": "bambu-lab/glow/pla/pink"
+      },
+      "glow": true,
+      "hex": "#F17B8F",
+      "id": "bambu-lab-pla-glow-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4233d80b-f7fe-4b78-be0e-60444bc4fb38"
+          },
+          "gtin": {
+            "spool": "6975337033929"
+          },
+          "net_weight_g": 1000,
+          "sku": "15200",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f491740-752a-4977-9786-a0db7660d754",
+        "spoolmandb_id": "bambu-lab/glow/pla/yellow"
+      },
+      "glow": true,
+      "hex": "#F8FF80",
+      "id": "bambu-lab-pla-glow-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08f57549-c1cd-4c0c-a3b5-e89c020bfb46"
+          },
+          "gtin": {
+            "spool": "6975337033912"
+          },
+          "net_weight_g": 1000,
+          "sku": "15400",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

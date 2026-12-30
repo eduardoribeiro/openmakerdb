@@ -1,0 +1,77 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "spoolmandb_id": "polymaker/polylite/pc"
+  },
+  "id": "polymaker-polylite-pc-2",
+  "material_class": "PC",
+  "name": "PolyLite™",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "polymaker/polylite/pc",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/polymaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.19,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 425,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "polymaker/polylite/pc/clear"
+      },
+      "hex": "#F4FAFC",
+      "id": "polymaker-polylite-pc-2-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 425
+        }
+      ]
+    }
+  ]
+}

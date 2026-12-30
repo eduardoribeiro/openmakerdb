@@ -1,0 +1,50 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/TPU/tpu_95_shore_a",
+    "ofd_uuid": "9911f83c-1f5e-4604-885a-faa653ce2e59"
+  },
+  "id": "bavaria-filaments-tpu-95-shore-a",
+  "material_class": "TPU",
+  "name": "TPU 95 Shore A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9911f83c-1f5e-4604-885a-faa653ce2e59",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/TPU/tpu_95_shore_a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 210
+    },
+    "shore_hardness": "95A"
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "97fd1be6-0908-4fb6-9617-018b0141c9a4"
+      },
+      "hex": "#000000",
+      "id": "bavaria-filaments-tpu-95-shore-a-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7dd2f37-eee6-46b9-92f0-8dcf4e43b5e1"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

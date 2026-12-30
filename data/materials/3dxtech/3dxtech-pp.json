@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PP/pp",
+    "ofd_uuid": "55781d18-659d-4346-b1ea-eb117748c3f1"
+  },
+  "id": "3dxtech-pp",
+  "material_class": "PP",
+  "name": "PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "55781d18-659d-4346-b1ea-eb117748c3f1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PP/pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 0.81,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "930dd5e5-ea4d-42d7-a8be-1584e63fffaf"
+      },
+      "hex": "#F2EFE9",
+      "id": "3dxtech-pp-hyperlite-natural",
+      "name": "HYPERLITE™ Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9df615d7-e561-4395-94bf-2454a73ca3f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

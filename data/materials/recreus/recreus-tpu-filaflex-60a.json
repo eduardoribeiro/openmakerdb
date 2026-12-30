@@ -1,0 +1,94 @@
+{
+  "brand_id": "recreus",
+  "external_ids": {
+    "ofd_path": "recreus/TPU/filaflex_60a",
+    "ofd_uuid": "4abdaba7-dbaf-45b6-ae74-386f67775589"
+  },
+  "id": "recreus-tpu-filaflex-60a",
+  "material_class": "TPU",
+  "name": "TPU FilaFlex 60A",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4abdaba7-dbaf-45b6-ae74-386f67775589",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/recreus/TPU/filaflex_60a"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 0
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c6715a56-0f1c-4308-bffc-c929703c146a"
+      },
+      "hex": "#000000",
+      "id": "recreus-tpu-filaflex-60a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48166489-8a4c-47e8-bad5-03a5e3b3cc06"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9ce5792-7e0c-4395-a707-23d9775e1721"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "da65e587-a315-466d-9577-14e653d2e5b2"
+      },
+      "hex": "#FEC8A4",
+      "id": "recreus-tpu-filaflex-60a-nude",
+      "name": "Nude",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "183c61d6-96ad-4a67-add7-55db64917644"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc56528a-d30d-46c9-a6e3-947c2b9602fd"
+      },
+      "hex": "#F5F5F5",
+      "id": "recreus-tpu-filaflex-60a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c9b629d-d857-4dbb-850b-1c1d6b63c503"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

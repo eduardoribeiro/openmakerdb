@@ -1,0 +1,70 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/PLA/flame_retardant_primaselect_pla",
+    "ofd_uuid": "ae1dd166-fdf5-4429-83a7-c6cbc5f70867"
+  },
+  "id": "primacreator-flame-retardant-primaselect-pla",
+  "material_class": "PLA",
+  "name": "Flame Retardant PrimaSelect PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ae1dd166-fdf5-4429-83a7-c6cbc5f70867",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/PLA/flame_retardant_primaselect_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ed4d84d3-1be0-4f22-ad02-394be4b52289"
+      },
+      "hex": "#000000",
+      "id": "primacreator-flame-retardant-primaselect-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2fe7f55b-ea05-4dc0-bec4-93d8c4634dc4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4cfbf751-c8f3-4f09-b9cc-6f88dc513365"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-flame-retardant-primaselect-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49c64859-ed8b-471e-ab1c-63c90c8e399b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

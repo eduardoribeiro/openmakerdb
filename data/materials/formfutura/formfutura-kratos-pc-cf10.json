@@ -1,0 +1,132 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PC/pc_cf",
+    "ofd_uuid": "9ab3d579-fdfc-412e-9bff-44e84d790859"
+  },
+  "id": "formfutura-kratos-pc-cf10",
+  "material_class": "PC",
+  "name": "Kratos PC CF10",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9ab3d579-fdfc-412e-9bff-44e84d790859",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PC/pc_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 130,
+      "min": 100
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 24,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 310,
+      "min": 270
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8a4104e2-f68c-44c1-80b3-685536c9bfd0"
+      },
+      "hex": "#000000",
+      "id": "formfutura-kratos-pc-cf10-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85e3aaa7-a977-4c62-8cb6-56189c1b2978"
+          },
+          "gtin": {
+            "spool": "8720629068077"
+          },
+          "net_weight_g": 500,
+          "sku": "KPC1-175BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77cdfdb4-b4bd-4458-a92e-08f3003c956d"
+          },
+          "gtin": {
+            "spool": "8720629068084"
+          },
+          "net_weight_g": 1000,
+          "sku": "KPC1-175BLCK-01000",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a66293fb-b214-4e27-a9f2-81c557bd981b"
+          },
+          "gtin": {
+            "spool": "8720629068091"
+          },
+          "net_weight_g": 2300,
+          "sku": "KPC1-175BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7abd1410-cea1-468f-9295-57a4a31f9f72"
+          },
+          "gtin": {
+            "spool": "8720629068107"
+          },
+          "net_weight_g": 4500,
+          "sku": "KPC1-175BLCK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9aafd370-5664-40fc-b18b-35d03dc0ee03"
+          },
+          "gtin": {
+            "spool": "8720629068114"
+          },
+          "net_weight_g": 8000,
+          "sku": "KPC1-175BLCK-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1156 @@
+{
+  "brand_id": "nebula",
+  "external_ids": {
+    "ofd_path": "nebula/ABS/abs_tech_702",
+    "ofd_uuid": "7b39bcf8-2d2e-465e-b16b-b701d09d0f1c"
+  },
+  "id": "nebula-abs-tech-702",
+  "material_class": "ABS",
+  "name": "ABS Tech 702",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7b39bcf8-2d2e-465e-b16b-b701d09d0f1c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/nebula/ABS/abs_tech_702"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "35bc358b-2620-4d83-8d6c-42dddcc24c48"
+      },
+      "hex": "#002A98",
+      "id": "nebula-abs-tech-702-aquamarine-blue",
+      "name": "Aquamarine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c32b7c0c-daf2-4de5-8dd9-c2a1f83a26a4"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6c183f87-e6fc-4858-8c89-7a29f0269f09"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc66b345-dc08-475e-a4fa-ede84ad6dab6"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bd2f9164-94c6-4862-b9d4-22e945b2cc78"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db65c207-b8f2-4177-a376-4a6e424b64bd"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f6b8955c-b62f-4d20-9650-4af3e793fc89"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1588ac7a-c9c2-46cd-bed9-da157ae69c5b"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8527f597-c595-494b-9a04-b9c38b3a2f86"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba4ab877-04aa-4f15-8356-c202c80e8b96"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ee93f7d6-a464-49c3-98db-63ec1d81dc08"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b2e7517f-61aa-4327-9905-4af9f81a9b6d"
+      },
+      "hex": "#000000",
+      "id": "nebula-abs-tech-702-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "883ff6fb-0bad-47f7-af43-adb0e358efe5"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1fe4ab86-61c0-4594-b9a5-ec5f40ac80f5"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c2f69af-19d3-46ab-a70a-f2f8f015b4ba"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "58913fde-2922-4caf-82a0-278e73fd8f5f"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23823fde-1a11-4810-8e2b-688b671c7d56"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "10adecb0-d007-46a4-93c5-efc092e1ffa9"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a74d2255-57c9-413d-94b2-750bd04891e1"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "75f1c420-c1a2-46e1-aabd-95e2b11afcf5"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea31c2e9-9489-4a15-bf69-ec04dffdda96"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5a1ba269-1d2d-4cc0-8db3-2012c11f9cac"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "199744bd-a9da-4120-af64-94a3134c131e"
+      },
+      "hex": "#EA8945",
+      "id": "nebula-abs-tech-702-copper",
+      "name": "Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4acef8f5-5acf-4851-ab74-b2e51c86a89f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d2c9d929-a013-4ab1-8ca8-8d0d2e5e61e5"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f71a957-2079-41d6-ba7d-6e2a3f6e7dd1"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "40bfd6ed-9569-4fda-a68f-c30ee27b4c5e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe540c2f-0de2-4d06-ba3b-7d4abbcdb522"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ff44b9f0-2ea4-46c3-888a-4c88babdb883"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dcfa392-896c-41b9-ae18-30874547797e"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "73d9ffc0-34b6-41ae-ae8d-ea333c9a9262"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5acbcb40-5aaf-4bf4-b440-f1a5cd228f45"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "216b7019-0297-4aac-84bb-21ce09575023"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d39c8658-01d3-4924-919f-b0d2387ebc71"
+      },
+      "hex": "#7A837E",
+      "id": "nebula-abs-tech-702-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0247f3c7-aec4-4f82-899c-79f274705c18"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5de1353c-1a0d-4fe3-bc19-11e4d386f776"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1e9a93b-ac77-4f06-972f-a608b9964fee"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "52d067b0-a62e-41d2-b200-30ce5f5a0997"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d959dc07-ecc4-4678-9768-a9e11078de40"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1e583c67-db05-4480-aa62-979554c8c668"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ef9cf63-e01e-4d60-96c7-80f11b578362"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6a5d97dd-b93d-4f72-953b-b2400577f6a1"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6388697-ca9f-4f13-97a9-89ab2ae2a0e6"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "72243bf1-287b-4269-9d96-a74f399ed97e"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd07e291-444c-40ec-a4a3-50168d772a09"
+      },
+      "hex": "#F4EC00",
+      "id": "nebula-abs-tech-702-hay-yellow",
+      "name": "Hay Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6b21692-086d-4951-8db4-4c702813a2bd"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6d096a3c-7087-465b-9cb4-68df5dedcb72"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "275bb21c-4274-4d46-b623-d4b0acd8bc88"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "61bf7325-4f03-4059-9fe6-891b63295efe"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6628485-eddd-423e-855c-b189d87bad61"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b62a6f53-c54c-4403-bde9-61781ac6f8bd"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35db809e-4425-44d5-9264-817682a64299"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1139693c-c312-4414-a4c8-0d8b3d643587"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a21f989f-3551-4afa-bb5a-f15ce6ee85cf"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "224925bc-915e-4fe1-b57f-8b8abb2db744"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ea0e837-701e-45ab-a8dc-9a0aba6ca09a"
+      },
+      "hex": "#AB7C36",
+      "id": "nebula-abs-tech-702-metallic-gold",
+      "name": "Metallic Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16bb3d17-741d-4761-9771-6259545cdc93"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "91594af1-c3c2-461d-962e-6f1b2e06bf45"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6cf7f5c9-8025-4639-847b-d143cb78da70"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6612fc19-cb2d-4349-9b9d-ada1e7f16807"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84ecbe8c-fe1a-43df-880c-792713de6845"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a060fd3e-42ad-4e69-8689-b6b6498d2094"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5bf9c76e-e973-40ad-bee9-f8ed46b0d819"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b4f69692-23a1-44d7-90c2-765d0de9e4f8"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "114e2644-0c64-4ed3-85f4-345651f2135e"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e7c638e5-04dc-42a1-810b-bb32fd8bd240"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea06ac9b-4a16-451a-905d-4d1273c52f8d"
+      },
+      "hex": "#596C4E",
+      "id": "nebula-abs-tech-702-military-green",
+      "name": "Military Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de006508-d8bf-4a97-a75c-0ecd61751385"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c29e5240-785e-4a71-b730-96a7259e563e"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "383e48dc-47ab-4c55-ae39-00748179d728"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f492d53e-c29d-46fd-a7e9-567b85c2a37f"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b757a30-1f1d-4ae0-8dca-15f17ff7b4bc"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f428d128-0b60-4103-aa48-d7caa9f9dda3"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be76dc55-98bb-4b16-8457-dc48cb7bebae"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "25dcb798-e0cd-4988-a84f-b1fb12c89055"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d91dff4-3508-407a-b335-9aacd567b3fe"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6d7cebc3-b352-49a9-964d-4ce1fde87d4b"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0e4d378-5730-4d59-a181-b626f5fd8044"
+      },
+      "hex": "#EFEEDE",
+      "id": "nebula-abs-tech-702-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8588e0ec-ee63-452e-aae0-93113221562f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9160517d-bf03-4613-afc4-7e0b449f64e6"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39412b9d-4be8-4bab-a5b0-a12323da860b"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "25061176-9888-45bf-a624-b079581c64d4"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9225bbe8-f323-4401-a3ef-081047caa8c8"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fa5edc33-cef1-48e4-a10c-475970a5f1ac"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fc243ff-ac9b-477e-b117-37eaddb6dbc9"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4c1e1d57-a84a-46af-b27d-451f4d76994b"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b30b50b2-7311-4db8-9266-314f26f5780a"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "51b0e188-d719-4c5d-b7ba-165fe1fe6998"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b848bb4e-5be9-4aba-bde5-2400170e5757"
+      },
+      "hex": "#FC9B00",
+      "id": "nebula-abs-tech-702-orange-fluo",
+      "name": "Orange Fluo",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4af238c0-03f9-4f59-8d51-54f276892cbe"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8e1b4cc0-4f4a-44fe-b618-eccb64e71468"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb10ceee-a149-4f57-8520-956564ee7c19"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d24e7ef5-f305-4dcf-b184-23f2dfef9e7c"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50a40a20-a88e-4da7-8485-87adb15bcab7"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9fa1a83c-83cd-4b8c-848f-2d9418726c5f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9224946c-4ce8-49e4-9986-c5616fe9e6ba"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e1121f43-3434-4fac-9efd-32e48dcf6578"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbba7f91-b638-482b-89bb-0aab176f7138"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "94e1924d-8498-437f-a358-03e27e137714"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a5b8f52-154a-4129-8802-d33ed73f65b6"
+      },
+      "hex": "#848482",
+      "id": "nebula-abs-tech-702-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb09344f-8337-4e0f-abe9-0f70639512b0"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ea06fb89-035d-42b8-925b-2ed0bcece4a6"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "147ce7a3-7635-4849-b7ff-ca837bec44e6"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "40a6ab5c-5c40-4333-8c94-b48c642f147d"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d7c671f-1f12-46cf-ac0e-56136aa13d96"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a33762cf-1694-4d1a-8dfa-59a34cda4712"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b4a911c-22a5-4e1c-be79-20a38ad2ff46"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a1b70cea-b25f-4d9c-9f1d-1d09191f5e7d"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0c9a9d3-2d97-459b-9050-2f35bc35924e"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "70924b40-3869-4f4d-a561-9fd0cab58ff3"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed7e3b56-c239-4a3a-8997-72c698b84697"
+      },
+      "hex": "#0BA627",
+      "id": "nebula-abs-tech-702-spring-green",
+      "name": "Spring Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25915db7-f2a1-4297-a86b-2a441289e2a9"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "815a744e-7013-490a-8ac6-bb4f51914d61"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64013d2b-d71a-4c6b-a290-52426bd64299"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ef7ed4af-09fe-4ff5-aa08-15fc2d52f899"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4cad55be-d25e-492d-97e4-8f7097b086cd"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7de14693-2ce6-40a1-864e-7535977baace"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf7d4c93-8919-42ce-952e-eabb8d99bd2f"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6c2b2d83-53ed-4fdc-9d08-a8c1ba140f4b"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3a119b1-6e0f-4920-ac4a-0548b71fa8f1"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cbea986d-43ea-4c50-b62c-62501897cec5"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "abd99fd5-531d-48f4-9d1a-713f80e065a7"
+      },
+      "hex": "#DD3333",
+      "id": "nebula-abs-tech-702-traffic-red",
+      "name": "Traffic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee3cf357-9925-4fb1-8dfb-0a01ee76fb8e"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "365d2b33-c389-4dac-a468-07e0f6594f91"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc8da27f-4d18-445e-9acb-4e0d53c2a8e0"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "08cd7c8c-56b7-4345-adba-08c85e9b2a24"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b71cb8b-8860-4081-b4e3-3571c6eb2aed"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "14e4452b-37f3-4bbb-a0f9-d03724c256f3"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53428182-30c7-49b8-8977-de652e10bdae"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0f1bc09c-6e95-43d2-8072-df0c8a027220"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27cf3682-e5f8-4cf6-b562-1193904d742e"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "39ee06f4-d430-4fa6-85a6-8ffc9e208d65"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "703901d5-6b57-4d0d-8d8b-29f4e50f0ba9"
+      },
+      "hex": "#F9F9F9",
+      "id": "nebula-abs-tech-702-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e175c495-1a15-4310-b421-7f26ca29946e"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2a01d82d-8d4b-45b9-a83e-56a571b30b54"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d43127c6-1971-4568-9d01-69352a737ba2"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b02757ed-7e12-4681-b470-e66f66e754cb"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25f77d4f-53b5-4dbf-8d55-bcd87c332fd9"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b73c9423-ea50-42fb-a725-680a9396477c"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c19da58c-51df-4edb-89cc-a69b4e0a9fe4"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ad55a9ad-2cd0-4812-80e2-8feebb5b8879"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71758c6c-23a9-4b0d-a62e-7ab3dcf8314e"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "702b57cc-097a-42e4-8e1f-97cf6eb861d4"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6acbacd-9d88-4f16-910c-9e8ba42fda12"
+      },
+      "hex": "#EEEE22",
+      "id": "nebula-abs-tech-702-yellow-fluo",
+      "name": "Yellow Fluo",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae4e93b2-e0d3-4f5e-a129-7a1c3b7e4235"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "36a368ac-76b3-4be9-b8d8-ce4692270ca2"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d16b01b5-3204-4dab-bde6-6b7446cc91b9"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b703a377-c792-453c-bc22-1ab53ad033a7"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2eeb17d9-4f41-4e2d-b970-8064b3191473"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "94f7eec6-f718-4440-ba10-1f22a865ea65"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80874969-c3ba-41c0-afec-960ba7b20b5b"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cf3d86d7-f090-4796-ba4a-0f826a727952"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d5d68bb-8f9b-47ee-b299-440e47475e15"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ac8c0a57-e41f-48c6-9b0f-24feb0e17f8a"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    }
+  ]
+}

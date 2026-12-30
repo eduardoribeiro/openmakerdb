@@ -1,0 +1,53 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PA11/cf_pa11",
+    "ofd_uuid": "ba0c1330-4779-49fa-b8d1-2237477fe6a3"
+  },
+  "id": "tectonic-3d-pa11-cf",
+  "material_class": "PA11",
+  "name": "PA11 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ba0c1330-4779-49fa-b8d1-2237477fe6a3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PA11/cf_pa11"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.12,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9e80fd86-e176-4fb2-b3ca-5b4b7f83a706"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-pa11-cf-kratir-cf-black",
+      "name": "KRATIR CF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3dba5fe-1e04-446b-8e0e-bc31d52b3b51"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

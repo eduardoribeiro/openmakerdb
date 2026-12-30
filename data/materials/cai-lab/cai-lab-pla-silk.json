@@ -1,0 +1,152 @@
+{
+  "brand_id": "cai-lab",
+  "external_ids": {
+    "ofd_path": "cai_lab/PLA/pla_silk",
+    "ofd_uuid": "bc28146a-f7f9-4460-a051-3d3fcdc45198"
+  },
+  "id": "cai-lab-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bc28146a-f7f9-4460-a051-3d3fcdc45198",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cai_lab/PLA/pla_silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 185,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 185,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "11a33793-6c52-441a-b14b-5fcb0012a3d1"
+      },
+      "finish": "silk",
+      "hex": "#0033FF",
+      "id": "cai-lab-pla-silk-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "331bcd96-ac7e-4910-b085-5d7d9037fc4c"
+          },
+          "net_weight_g": 1000,
+          "sku": "AS2145",
+          "tare_weight_g": 185
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9cc02b63-bf8c-4335-afe9-2cf6e64782c2"
+      },
+      "finish": "silk",
+      "hex": "#FFCA2D",
+      "id": "cai-lab-pla-silk-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20f35e75-da9e-4125-9cfa-e1094990e713"
+          },
+          "net_weight_g": 1000,
+          "sku": "AC6006",
+          "spool_type": "plastic",
+          "tare_weight_g": 185
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "60b83490-d3e7-4fa7-9fe7-62c5c83bbf8d"
+      },
+      "finish": "silk",
+      "hex": "#D3CFC3",
+      "id": "cai-lab-pla-silk-pearl-white",
+      "name": "Pearl White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0d87853-b28e-497f-948d-f061d584ab96"
+          },
+          "net_weight_g": 1000,
+          "sku": "AS9003",
+          "spool_type": "plastic",
+          "tare_weight_g": 185
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4603d23-15e5-43d0-a6cb-589e6d573417"
+      },
+      "finish": "silk",
+      "hex": "#D90918",
+      "id": "cai-lab-pla-silk-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f7a672a-c1e0-477a-a3b2-c0abd7991b2f"
+          },
+          "net_weight_g": 1000,
+          "sku": "AS199",
+          "spool_type": "plastic",
+          "tare_weight_g": 185
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c6c1299-1317-4b8f-967d-bd07dcb779ad"
+      },
+      "finish": "silk",
+      "hex": "#00940A",
+      "id": "cai-lab-pla-silk-xmas-green",
+      "name": "Xmas Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "507ed6ef-1ab5-4993-861b-e015ebb30343"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 185
+        }
+      ]
+    }
+  ]
+}

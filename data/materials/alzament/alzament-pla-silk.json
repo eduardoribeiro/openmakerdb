@@ -1,0 +1,1035 @@
+{
+  "brand_id": "alzament",
+  "external_ids": {
+    "ofd_path": "alzament/PLA/pla_silk",
+    "ofd_uuid": "d346dc34-17b0-4bd6-84c0-80d13a7b8b1c"
+  },
+  "id": "alzament-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d346dc34-17b0-4bd6-84c0-80d13a7b8b1c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/alzament/PLA/pla_silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d9942742-cd81-42c7-89f5-b4c75e18722c"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "alzament-pla-silk-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c1633b3a-c73e-4642-a331-f0693af561c6"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS01"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4355272d-c8da-4b31-ba2e-5509de658313"
+      },
+      "finish": "silk",
+      "hex": "#62C2E8",
+      "id": "alzament-pla-silk-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "913713c0-5076-4dd4-b20e-db31767746e9"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS04"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96e686d1-62eb-4f0a-ac1e-427f8428ba3c"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-candy-black-silver",
+      "multi_color_hexes": [
+        "#000000",
+        "#969998"
+      ],
+      "name": "Candy Black-Silver",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3efbdb28-e506-4adb-b28a-8138126a588b"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSC01"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96351eb7-4630-4623-b34c-525adf865272"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-candy-blue-green",
+      "multi_color_hexes": [
+        "#2964A9",
+        "#2D7A39"
+      ],
+      "name": "Candy Blue-Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "caa6093c-1d52-4307-b304-06141c96f5cd"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSC02"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62a6115b-c431-4c8c-a72d-68829a10a3b8"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-candy-blue-silver",
+      "multi_color_hexes": [
+        "#2B3B8E",
+        "#969998"
+      ],
+      "name": "Candy Blue-Silver",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96d55d98-f0c7-4095-bbf8-7864efff9a02"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSC03"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f72e2f73-7cad-4ec9-bd83-7a5c3d217661"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-candy-gold-blue-green",
+      "multi_color_hexes": [
+        "#DEBA4F",
+        "#0867D2",
+        "#2D7A39"
+      ],
+      "name": "Candy Gold-Blue-Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00716bb3-fbd4-4254-9571-abb4cac6cd58"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSC06"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76de4123-e1c8-4354-bbdc-ee2026ad0a77"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-candy-gold-red",
+      "multi_color_hexes": [
+        "#DF903E",
+        "#CE3E36"
+      ],
+      "name": "Candy Gold-Red",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15096414-d1cb-4e34-81eb-d56dea07cf38"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSC04"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "978ea753-a3e6-42a5-a36f-7856dbb198b1"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-candy-red-gold-blue",
+      "multi_color_hexes": [
+        "#91303D",
+        "#E4CD5E",
+        "#5650C3"
+      ],
+      "name": "Candy Red-Gold-Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd7deb32-3762-4715-a0e4-edd63dba2954"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSC05"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8178b67a-2fd9-42f3-a989-d8b716f81e67"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-color-black-gold",
+      "multi_color_hexes": [
+        "#000000",
+        "#B89F4C"
+      ],
+      "name": "Dual Color Black-Gold",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f7d5bee-0fb0-45b1-ae49-7efa0315c0aa"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSD01"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1d89f7c2-a3aa-4846-a464-71a403388986"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-color-black-purple",
+      "multi_color_hexes": [
+        "#000000",
+        "#9A64A4"
+      ],
+      "name": "Dual Color Black-Purple",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ad745cc-de3d-4388-b42b-405c1f99ec43"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSD02"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7af9dd1-bc44-4ddc-9cba-ffc7cf022f20"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-color-black-rose-red",
+      "multi_color_hexes": [
+        "#000000",
+        "#91275C"
+      ],
+      "name": "Dual Color Black-Rose Red",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d3e2c09-c8bd-4f22-897f-b5ce7a72ebbc"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSD03"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "abf851ca-a32f-443a-98c2-4bc5ef7a401a"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-color-blue-green",
+      "multi_color_hexes": [
+        "#49C189",
+        "#0867D2"
+      ],
+      "name": "Dual Color Blue-Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "983198bf-7ed4-46ee-b930-2fe5085d1579"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSD05"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3cf3b77-5780-4e08-a1ab-d0634345e0d6"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-color-blue-pink",
+      "multi_color_hexes": [
+        "#1F4296",
+        "#C8569C"
+      ],
+      "name": "Dual Color Blue-Pink",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66ba175f-a6e8-499f-8234-973523fbf24e"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSD04"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e43837a4-dc47-4134-82fd-1ebf40fb5d7b"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-color-red-gold",
+      "multi_color_hexes": [
+        "#E6604C",
+        "#F7C987"
+      ],
+      "name": "Dual Color Red-Gold",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9147ca45-4f61-4e62-93fb-4a287b225fb7"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSD07"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6ede8e3-00c9-44f0-b534-5c5d88474c45"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-color-red-green",
+      "multi_color_hexes": [
+        "#781E29",
+        "#489245"
+      ],
+      "name": "Dual Color Red-Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65b39e9d-530b-4ab0-b300-145f97f27c3d"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSD06"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3cdd08b4-875f-4f51-8399-fc085a31e40b"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-colour-black-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#F6C500"
+      ],
+      "name": "Dual colour Black-Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ad9fb18-40c7-454b-9add-81a7e9abcfd7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b17c3578-617b-43b4-96ef-0e75cfb20aa1"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-colour-black-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#BE2ED6"
+      ],
+      "name": "Dual colour Black-Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba280fd4-6dec-4eef-8847-964378905331"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd669d60-b66e-4194-a5be-6701c0dd6478"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-colour-black-rose-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#BB264D"
+      ],
+      "name": "Dual colour Black-Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "920f9765-e29d-4e52-a0e8-edc4ca410297"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "560cca21-bd81-4099-bf37-d130527a96fa"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-colour-blue-pink",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0078BF",
+        "#FF72B6"
+      ],
+      "name": "Dual colour Blue-Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30658c33-47c2-4e5a-b46a-a33e37a6499c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5f3309b-edca-44ae-bd5c-0727b4b31d24"
+      },
+      "finish": "silk",
+      "hex": "#F6C500",
+      "id": "alzament-pla-silk-dual-colour-red-gold",
+      "multi_color_direction": "coaxial",
+      "name": "Dual colour Red-Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f2ccec4-fa55-4104-a6b8-a86bf6c520b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7bed07ff-5da3-4e2e-a20b-74bd46406576"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-dual-colour-red-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EC0000",
+        "#1DAF5E"
+      ],
+      "name": "Dual colour Red-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8972f06e-8f60-42ed-9214-b3b9e3c30401"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1818e882-a91e-4f07-921a-ea646094efa9"
+      },
+      "finish": "silk",
+      "hex": "#E4C33F",
+      "id": "alzament-pla-silk-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d88ce88-d12b-49b3-94b2-1271455b741f"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS07"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "299a756e-b290-4e5c-a20f-092474ac535e"
+      },
+      "finish": "silk",
+      "hex": "#A2A8AD",
+      "id": "alzament-pla-silk-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac0d5ef3-fb44-442d-87fb-447b51e83058"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS06"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7914b94-7fc4-4bed-8bd4-ff88081df56e"
+      },
+      "finish": "silk",
+      "hex": "#FEA6B3",
+      "id": "alzament-pla-silk-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f8aa673-2c74-418e-b368-dd34081adc95"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS03"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "18ad72ec-6c71-4569-bfbf-7cde97eee99b"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-rainbow",
+      "multi_color_hexes": [
+        "#2B836C",
+        "#8D161C",
+        "#B44905",
+        "#83B656"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa0cc8c2-250a-4b7e-afc2-a7e499e0e49d"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSR01"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37e5b118-f90f-4bdb-9a24-38946ea75108"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-rainbow-dragon-palace",
+      "multi_color_hexes": [
+        "#E3AB6E",
+        "#A4D8DD",
+        "#CD6310",
+        "#DA7880"
+      ],
+      "name": "Rainbow Dragon Palace",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0767be82-93eb-418a-ae73-8bfec36c8ba9"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSR05"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7db8cc9-fdd7-4a20-9ace-1c4252e0566b"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-rainbow-flame-mountain",
+      "multi_color_hexes": [
+        "#D2BDA1",
+        "#B25C10",
+        "#C65447"
+      ],
+      "name": "Rainbow Flame Mountain",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3017666-a652-41f9-ad4d-45aaec984d69"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSR02"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbb3eae7-913b-4b8d-a58d-7ea7c41fbbd4"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-rainbow-huaguo-mountain",
+      "multi_color_hexes": [
+        "#76A971",
+        "#D1AD61",
+        "#E6B7A9"
+      ],
+      "name": "Rainbow Huaguo Mountain",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "869dfbb9-2581-446d-9b6b-64b08cb1941d"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSR04"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15d9c70f-1623-4183-bf85-841c77de5b32"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-rainbow-jade-pool",
+      "multi_color_hexes": [
+        "#EADFAF",
+        "#C9ACCA",
+        "#A6B7D0",
+        "#F9B5B6"
+      ],
+      "name": "Rainbow Jade Pool",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed30c3db-4b94-49c2-9c07-61632ad1ab7f"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSR03"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0b8fdec-eb02-481d-8650-13a73b693a5a"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-rainbow-moon-palace",
+      "multi_color_hexes": [
+        "#AFA6CE",
+        "#93D7DD",
+        "#E3D4C0"
+      ],
+      "name": "Rainbow Moon Palace",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a257fa3-7071-4b75-8ab5-11a190b933b9"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTSR06"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1782c2f3-b5d2-48a6-b46c-8841d560b158"
+      },
+      "finish": "silk",
+      "hex": "#FC496D",
+      "id": "alzament-pla-silk-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "765d42ab-a2fe-481c-8c0d-39b3f82197c5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b80cdca3-5ee1-424c-8cb6-746a9c3dab5a"
+      },
+      "finish": "silk",
+      "hex": "#C88255",
+      "id": "alzament-pla-silk-red-copper",
+      "name": "Red Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13d97739-891d-4425-92b9-ef8ef5dee484"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS08"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c43a125e-295b-49cc-a4c9-0847a4267ad3"
+      },
+      "finish": "silk",
+      "hex": "#8ED9F9",
+      "id": "alzament-pla-silk-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14a8ffff-2c79-4373-a5e1-7ce434be3b16"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "82d1fa68-685a-4294-be4d-8b86480277bd"
+      },
+      "finish": "silk",
+      "hex": "#62CDEF",
+      "id": "alzament-pla-silk-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b52964d-a4ca-47ab-8771-6b3a25ab0e71"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS05"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2368079-f5b4-4dc2-9abc-34de6d420fc7"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-color-gold-green-black",
+      "multi_color_hexes": [
+        "#E6DB83",
+        "#2C681F",
+        "#000000"
+      ],
+      "name": "Tri Color Gold-Green-Black",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23031e8e-89e8-4c2b-89e5-751e397a9d93"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTST05"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e900037-3ed1-478f-98d0-bbc90890c9c5"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-color-gold-green-rose",
+      "multi_color_hexes": [
+        "#A2546A",
+        "#477531",
+        "#B6B125"
+      ],
+      "name": "Tri Color Gold-Green-Rose",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f2541d8-ed85-4961-b2ec-041ed3e675d2"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTST04"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ad6a19b-805b-44cd-8067-bdbfa2b46773"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-color-gold-silver-copper",
+      "multi_color_hexes": [
+        "#A14C2B",
+        "#E3B96E"
+      ],
+      "name": "Tri Color Gold-Silver-Copper",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "101c68dc-7714-450a-8d71-5bdb29fa1076"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTST01"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd30c34d-e8bb-4f68-9f64-f1024f6cf3bc"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-color-red-green-blue",
+      "multi_color_hexes": [
+        "#4C9A81",
+        "#81C4B2",
+        "#AA4F7B"
+      ],
+      "name": "Tri Color Red-Green-Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27a41e79-d85c-41aa-8760-c4bb4c3d8b65"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTST02"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f1a4f92-b958-46ef-9e71-3d721984b624"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-color-yellow-blue-green",
+      "multi_color_hexes": [
+        "#1E6028",
+        "#E4DB66",
+        "#65BD95"
+      ],
+      "name": "Tri Color Yellow-Blue-Green",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c7c1181-7a55-400c-bba5-887d1618f838"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTST03"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "31cc7255-8eb6-46ea-b721-d17d5f213aa1"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-colour-gold-green-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F3B400",
+        "#26A648",
+        "#000000"
+      ],
+      "name": "Tri colour Gold-Green-Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47ccaaa1-5b54-4061-a0aa-2a25cf8ae804"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3206a0e2-6d5d-41fc-9876-e105e1b984ce"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-colour-gold-green-rose-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F3B400",
+        "#26A648",
+        "#BB264D"
+      ],
+      "name": "Tri colour Gold-Green-Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7621ee9c-dcc6-4a0b-b3af-32c5f38f96b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10ab30fa-4638-4d5b-b1b5-7d6993f2f020"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-colour-gold-silver-copper",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F3B400",
+        "#AABCCF",
+        "#C06341"
+      ],
+      "name": "Tri colour Gold-Silver-Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "786b6449-770f-49d1-a6d6-7b4d49457f24"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d66aec3d-484a-4315-8dd1-9499a737f12a"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-colour-red-green-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EB0075",
+        "#008059",
+        "#00E3E2"
+      ],
+      "name": "Tri colour Red-Green-Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ce23a49-0a02-40af-8086-02484cb9500e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1862fbc0-d58f-4cd4-9e49-579ab32900a4"
+      },
+      "finish": "silk",
+      "id": "alzament-pla-silk-tri-colour-yellow-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FBF942",
+        "#0099E6",
+        "#26A648"
+      ],
+      "name": "Tri colour Yellow-Blue-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5724393-877c-4606-8660-078666e20e9e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "171cae87-520e-42ac-987a-870a59abdaae"
+      },
+      "finish": "silk",
+      "hex": "#FFFFFF",
+      "id": "alzament-pla-silk-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8263fc4-f653-4ea5-8f0b-d5a47d0419bf"
+          },
+          "net_weight_g": 1000,
+          "sku": "ALZMNTS02"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/HIPS/hips",
+    "ofd_uuid": "1fdf6916-2339-4b9b-b6fa-c2fe584234ff"
+  },
+  "id": "fiberlogy-hips",
+  "material_class": "HIPS",
+  "name": "HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1fdf6916-2339-4b9b-b6fa-c2fe584234ff",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/HIPS/hips"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 320,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2d5243f5-bc9b-4e2a-bb56-81781be707ce"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-hips-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42ead22f-3480-4d03-b7e0-839047488f25"
+          },
+          "gtin": {
+            "spool": "5902560994230"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5da28c0-c2a6-406c-b509-cf41938269e2"
+      },
+      "hex": "#53565A",
+      "id": "fiberlogy-hips-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "878becfc-1e32-4820-be9f-5f630cfb7906"
+          },
+          "gtin": {
+            "spool": "5902560994223"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d46308f-38b9-4cdb-bb17-24d30bec83dd"
+      },
+      "hex": "#FAF8DF",
+      "id": "fiberlogy-hips-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea51b967-5a79-419d-8519-5c0ba9cd7625"
+          },
+          "gtin": {
+            "spool": "5902560994209"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "495af382-5f1e-4ec3-b244-756dca9d3e16"
+      },
+      "hex": "#FFFFFF",
+      "id": "fiberlogy-hips-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c12557d6-1988-487f-82a3-dacaf3e3190a"
+          },
+          "gtin": {
+            "spool": "5902560994216"
+          },
+          "net_weight_g": 850,
+          "tare_weight_g": 320
+        }
+      ]
+    }
+  ]
+}

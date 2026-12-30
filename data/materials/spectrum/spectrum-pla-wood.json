@@ -1,0 +1,132 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/wood",
+    "ofd_uuid": "9f5088cc-be3e-46b5-8c52-37424fc6f8df"
+  },
+  "id": "spectrum-pla-wood",
+  "material_class": "PLA",
+  "name": "PLA WOOD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9f5088cc-be3e-46b5-8c52-37424fc6f8df",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/wood"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 0
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9a61ebd4-02d8-4180-9be3-0fe3a5386df8"
+      },
+      "hex": "#1B1A18",
+      "id": "spectrum-pla-wood-ebony-black",
+      "name": "Ebony Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b98be9a6-b206-49b7-9a0a-ca24b2069479"
+          },
+          "gtin": {
+            "spool": "5903175650061"
+          },
+          "net_weight_g": 500,
+          "sku": "80322"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73719fc4-f3c8-445d-8eeb-de7b362d6a12"
+          },
+          "gtin": {
+            "spool": "5903175650054"
+          },
+          "net_weight_g": 1000,
+          "sku": "80321"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a8a093f-fb0e-43f5-b2a6-96865fd1e8ab"
+      },
+      "hex": "#D1976F",
+      "id": "spectrum-pla-wood-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1004b4a-5956-4682-a8a3-fc8b63b3d0b9"
+          },
+          "gtin": {
+            "spool": "5903175651341"
+          },
+          "net_weight_g": 500,
+          "sku": "80169"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb81c919-ea33-4ef0-8c91-70a2a1725eba"
+          },
+          "gtin": {
+            "spool": "5903175651365"
+          },
+          "net_weight_g": 1000,
+          "sku": "80170"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6bbd5da-fbe4-4aa4-90ee-ccacdad16c83"
+      },
+      "hex": "#D3B9A2",
+      "id": "spectrum-pla-wood-oak",
+      "name": "Oak",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "572b0929-3877-4737-ac30-ae9e593a07a3"
+          },
+          "gtin": {
+            "spool": "5903175652751"
+          },
+          "net_weight_g": 500,
+          "sku": "80513"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "391b9031-c741-4b28-a7a9-93dbbe97b009"
+          },
+          "gtin": {
+            "spool": "5903175652744"
+          },
+          "net_weight_g": 1000,
+          "sku": "80514"
+        }
+      ]
+    }
+  ]
+}

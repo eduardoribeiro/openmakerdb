@@ -1,0 +1,53 @@
+{
+  "brand_id": "siraya-tech",
+  "external_ids": {
+    "ofd_path": "siraya_tech/PPA/fibreheart_ppa",
+    "ofd_uuid": "091e230b-62a8-4455-834e-89c902e101e2"
+  },
+  "id": "siraya-tech-fibreheart-ppa",
+  "material_class": "PPA",
+  "name": "Fibreheart PPA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "091e230b-62a8-4455-834e-89c902e101e2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siraya_tech/PPA/fibreheart_ppa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 280
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "01429d41-9001-414d-a2e6-174050aed4bb"
+      },
+      "hex": "#000000",
+      "id": "siraya-tech-fibreheart-ppa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "252774ac-2bb6-4b1f-91f9-5f756a122d3b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

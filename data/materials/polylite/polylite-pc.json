@@ -1,0 +1,80 @@
+{
+  "brand_id": "polylite",
+  "external_ids": {
+    "ofd_path": "polylite/PC/pc",
+    "ofd_uuid": "376942e6-63e2-4f72-b6b5-23ab057727e8"
+  },
+  "id": "polylite-pc",
+  "material_class": "PC",
+  "name": "PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "376942e6-63e2-4f72-b6b5-23ab057727e8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polylite/PC/pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 90
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "21b2b1f6-5e6b-4604-b21d-16fb107c6f15"
+      },
+      "hex": "#DBD5D6",
+      "id": "polylite-pc-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94b56a03-9e14-41cf-bf0a-3c19811c950e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e4c50a10-8746-41bf-89fa-659de9bbf74d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e21faf5e-64a3-433d-8887-586b38d26147"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "73ecaeec-736c-42e8-83f3-fbb9a09af1f8"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

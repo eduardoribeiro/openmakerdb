@@ -1,0 +1,56 @@
+{
+  "brand_id": "deeplee",
+  "external_ids": {
+    "spoolmandb_id": "deeplee/high-speed-2-0/pla"
+  },
+  "id": "deeplee-high-speed-2-0-pla",
+  "material_class": "PLA",
+  "name": "High Speed 2.0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "deeplee/high-speed-2-0/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/deeplee.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 113,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/high-speed-2-0/pla/hot-pink"
+      },
+      "hex": "#FF5CCD",
+      "id": "deeplee-high-speed-2-0-pla-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 113
+        }
+      ]
+    }
+  ]
+}

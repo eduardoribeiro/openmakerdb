@@ -1,0 +1,79 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PA12/nylon",
+    "ofd_uuid": "a6108956-d33e-4495-bffd-cba85674422c"
+  },
+  "id": "eryone-pa12-nylon",
+  "material_class": "PA12",
+  "name": "PA12 Nylon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a6108956-d33e-4495-bffd-cba85674422c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PA12/nylon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "328b8c52-a0a4-4219-975d-8812b072d856"
+      },
+      "hex": "#000000",
+      "id": "eryone-pa12-nylon-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "695b4ed1-ee19-44fa-a865-80a86c71ef9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0453baa7-b217-421a-a2fa-65b54d2ca84c"
+      },
+      "hex": "#BFBCAF",
+      "id": "eryone-pa12-nylon-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb87703b-96a2-4fdd-a3a3-50c9c8f5443a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b2741efa-9911-43b0-b19e-72aad90aa118"
+      },
+      "hex": "#DADADA",
+      "id": "eryone-pa12-nylon-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9c7b9ac-3978-4649-837e-4e901215f85e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

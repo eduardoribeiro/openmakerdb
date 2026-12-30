@@ -1,0 +1,185 @@
+{
+  "brand_id": "gst3d",
+  "external_ids": {
+    "ofd_path": "gst3d/PETG/petg",
+    "ofd_uuid": "f5fe0267-f60b-454d-905d-c410726e90bd",
+    "spoolmandb_id": "gst3d/petg/petg"
+  },
+  "id": "gst3d-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f5fe0267-f60b-454d-905d-c410726e90bd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gst3d/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "gst3d/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/gst3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d6e19972-ba68-47b7-872c-37ae91e41775",
+        "spoolmandb_id": "gst3d/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "gst3d-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d95c60e-3fff-44cb-9623-4c70f9b24824"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1256d27-1cce-4495-82da-a0ed40b7c7d1"
+          },
+          "net_weight_g": 3500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "132f96f2-a1c5-41f9-aee0-7dd2c4bbaea3"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/petg/petg/black-carbon-fiber"
+      },
+      "hex": "#000000",
+      "id": "gst3d-petg-black-carbon-fiber",
+      "name": "Black Carbon Fiber",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "968c1448-accb-4781-8444-a884e3172f3d"
+      },
+      "hex": "#F5F1D9",
+      "id": "gst3d-petg-crystal",
+      "name": "Crystal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e37af954-9aa8-44fa-a41f-8c1427fef6a0"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ca513fc-7ab2-4b7a-ba17-3aa37340c43a"
+          },
+          "net_weight_g": 3500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6d6cb8d-4dc6-4410-91aa-6c3f09523afe"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/petg/petg/crystal-clear"
+      },
+      "hex": "#EEEADD",
+      "id": "gst3d-petg-crystal-clear",
+      "name": "Crystal/Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49a9d6bf-25d7-4da6-9589-beac665c62f9",
+        "spoolmandb_id": "gst3d/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "gst3d-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a891fd33-6114-4b52-9e0f-90e7978e921a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e455397-6321-4dbb-b516-85155690f85d"
+          },
+          "net_weight_g": 3500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f74e9661-af83-4421-bde7-607553571303"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

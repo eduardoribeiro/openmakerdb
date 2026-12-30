@@ -1,0 +1,57 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PA6/nylon_pa6",
+    "ofd_uuid": "194f2656-6656-4b95-bb7f-8057ddc52bb5"
+  },
+  "id": "inslogic-nylon-pa6-66",
+  "material_class": "PA6",
+  "name": "Nylon PA6/66",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "194f2656-6656-4b95-bb7f-8057ddc52bb5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PA6/nylon_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 30
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 48,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8245c2fc-4bfb-440d-8623-f6059493d4a8"
+      },
+      "hex": "#F5F5DC",
+      "id": "inslogic-nylon-pa6-66-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7acd1bf6-28ec-47ce-98e7-8ffb8af316ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

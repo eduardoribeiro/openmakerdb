@@ -1,0 +1,62 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "ofd_path": "tectonic_3d/PEKK/vulcan_a_pekk",
+    "ofd_uuid": "6b26cac2-b686-4b45-a18e-562b1d16ec75",
+    "spoolmandb_id": "tectonic-3d/vulcan-a/pekk"
+  },
+  "id": "tectonic-3d-vulcan-a-pekk",
+  "material_class": "PEKK",
+  "name": "Vulcan A PEKK",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6b26cac2-b686-4b45-a18e-562b1d16ec75",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tectonic_3d/PEKK/vulcan_a_pekk"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/vulcan-a/pekk",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 400,
+      "min": 350
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7e8888d4-fb05-46b5-9812-c39b8c057ada",
+        "spoolmandb_id": "tectonic-3d/vulcan-a/pekk/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "tectonic-3d-vulcan-a-pekk-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b89dad9-23dc-43a6-8db5-8f995852aca6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

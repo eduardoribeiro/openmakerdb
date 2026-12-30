@@ -1,0 +1,60 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PPA/cf",
+    "ofd_uuid": "d080ad31-afcc-4078-b739-92c0b6905d56"
+  },
+  "id": "qidi-tech-paht-cf-ppa",
+  "material_class": "PPA",
+  "name": "PAHT-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d080ad31-afcc-4078-b739-92c0b6905d56",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PPA/cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 320,
+      "min": 300
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4f3988b9-3d0e-46d3-ab53-fe8fd500400c"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-paht-cf-ppa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fba90735-b281-4711-9b9d-6a1bfd4793c6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

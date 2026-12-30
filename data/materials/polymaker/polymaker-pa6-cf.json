@@ -1,0 +1,54 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PA6/cf_pa6",
+    "ofd_uuid": "840e6c7e-a549-4f60-aeb5-ab97daffb092"
+  },
+  "id": "polymaker-pa6-cf",
+  "material_class": "PA6",
+  "name": "PA6 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "840e6c7e-a549-4f60-aeb5-ab97daffb092",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PA6/cf_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "86c2cd20-09e6-4e9d-87e5-a7482de86873"
+      },
+      "hex": "#000000",
+      "id": "polymaker-pa6-cf-fiberon-cf20-black",
+      "name": "Fiberon™ -CF20 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cea76425-7973-4d7d-a21b-60413921c3bc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

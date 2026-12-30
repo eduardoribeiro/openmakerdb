@@ -1,0 +1,84 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PA6/luvocom_3f_paht_kk_50056_fr",
+    "ofd_uuid": "654d23eb-70a1-4260-a81c-4a3df4f5e7a5"
+  },
+  "id": "formfutura-luvocom-3f-paht-kk-50056-fr-pa6",
+  "material_class": "PA6",
+  "name": "LUVOCOM 3F PAHT KK 50056 FR",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "654d23eb-70a1-4260-a81c-4a3df4f5e7a5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PA6/luvocom_3f_paht_kk_50056_fr"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.49,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 270
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4311603f-2cbc-4ca6-8df1-2f2668e5c5dd"
+      },
+      "hex": "#000000",
+      "id": "formfutura-luvocom-3f-paht-kk-50056-fr-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d665aa3f-7d83-4667-a839-e584a74d9033"
+          },
+          "gtin": {
+            "spool": "8720629068213"
+          },
+          "net_weight_g": 500,
+          "sku": "PHKK-175BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39ed2a58-3178-4132-b3dd-d48b982db8e5"
+          },
+          "gtin": {
+            "spool": "8720629068220"
+          },
+          "net_weight_g": 2300,
+          "sku": "PHKK-175BLCK-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

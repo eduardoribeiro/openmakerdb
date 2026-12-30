@@ -1,0 +1,220 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/TPU/for_ams",
+    "ofd_uuid": "2c7c7aec-b9ae-4faf-9789-9dce969cd66e",
+    "spoolmandb_id": "bambu-lab/for-ams/tpu"
+  },
+  "id": "bambu-lab-tpu-for-ams",
+  "material_class": "TPU",
+  "name": "TPU for AMS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2c7c7aec-b9ae-4faf-9789-9dce969cd66e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/TPU/for_ams"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/for-ams/tpu",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 35,
+      "min": 30
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "shore_hardness": "68D",
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "88f2a5d4-2734-4ff3-bf5e-077fc6856313",
+        "spoolmandb_id": "bambu-lab/for-ams/tpu/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-tpu-for-ams-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7add3f8b-d218-415d-ac88-77dbf8a9ef30"
+          },
+          "gtin": {
+            "spool": "6977252425179"
+          },
+          "net_weight_g": 1000,
+          "sku": "53101",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2bea6ef9-8917-4ea1-9a5a-2cf5ff1a7d7d",
+        "spoolmandb_id": "bambu-lab/for-ams/tpu/blue"
+      },
+      "hex": "#5898DD",
+      "id": "bambu-lab-tpu-for-ams-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "245d6183-a5d1-45c4-a3a1-58add50e19d1"
+          },
+          "gtin": {
+            "spool": "6977252426183"
+          },
+          "net_weight_g": 1000,
+          "sku": "53600",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f5ad935b-0d07-4d8e-bcc2-0df577dff32b",
+        "spoolmandb_id": "bambu-lab/for-ams/tpu/gray"
+      },
+      "hex": "#939393",
+      "id": "bambu-lab-tpu-for-ams-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b7c3d54-83b5-4c33-b0c5-82cb9e13fb4c"
+          },
+          "gtin": {
+            "spool": "6977252426220"
+          },
+          "net_weight_g": 1000,
+          "sku": "53102",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80099458-d203-4774-87f3-1dc4b3daa00f",
+        "spoolmandb_id": "bambu-lab/for-ams/tpu/neon-green"
+      },
+      "hex": "#90FF1A",
+      "id": "bambu-lab-tpu-for-ams-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae4d801d-156e-4e30-a3b9-f55156862ebf"
+          },
+          "gtin": {
+            "spool": "6977252426190"
+          },
+          "net_weight_g": 1000,
+          "sku": "53500",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c732c94-26e9-42a5-aa5f-b03302bff4b5",
+        "spoolmandb_id": "bambu-lab/for-ams/tpu/red"
+      },
+      "hex": "#ED0000",
+      "id": "bambu-lab-tpu-for-ams-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3aa9eb03-88ed-4b4c-89e8-18b064048751"
+          },
+          "gtin": {
+            "spool": "6977252426213"
+          },
+          "net_weight_g": 1000,
+          "sku": "53200",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6eb3c1dd-5505-41d2-b880-10931ab7424e",
+        "spoolmandb_id": "bambu-lab/for-ams/tpu/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-tpu-for-ams-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c322ef14-2c98-4f54-989f-72406731d33a"
+          },
+          "gtin": {
+            "spool": "6977252425155"
+          },
+          "net_weight_g": 1000,
+          "sku": "53100",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e82a8f68-a69f-4753-8e61-7a3d7152bd53",
+        "spoolmandb_id": "bambu-lab/for-ams/tpu/yellow"
+      },
+      "hex": "#F9EF41",
+      "id": "bambu-lab-tpu-for-ams-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16be6c5b-6e1e-4e73-9a00-6a279a0bab49"
+          },
+          "gtin": {
+            "spool": "6977252426206"
+          },
+          "net_weight_g": 1000,
+          "sku": "53400",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

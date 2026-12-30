@@ -1,0 +1,716 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PETG/petg_premium",
+    "ofd_uuid": "9b5ada84-6f32-4c7f-9645-ee54f68c878f"
+  },
+  "id": "spectrum-petg-premium",
+  "material_class": "PETG",
+  "name": "PETG Premium",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9b5ada84-6f32-4c7f-9645-ee54f68c878f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PETG/petg_premium"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4b8b0615-426d-409c-9dbe-895b21c269f9"
+      },
+      "hex": "#5C6D75",
+      "id": "spectrum-petg-premium-anthracite-grey",
+      "name": "Anthracite Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44c23d10-cc1b-4b45-ae03-af580ebde896"
+          },
+          "gtin": {
+            "refill": "5905991404156"
+          },
+          "net_weight_g": 1000,
+          "sku": "81348",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0b62c64f-b994-495a-9a07-9db777342ff2"
+      },
+      "hex": "#E1EBED",
+      "id": "spectrum-petg-premium-arctic-white",
+      "name": "Arctic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56227fc8-20af-409f-85b1-f95a0cbb9b1c"
+          },
+          "gtin": {
+            "refill": "5905991404163",
+            "spool": "5903175657619"
+          },
+          "net_weight_g": 1000,
+          "sku": "80057",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "044f5135-f4fe-4679-855e-dabde89d7a3d"
+          },
+          "gtin": {
+            "spool": "5903175651297"
+          },
+          "net_weight_g": 2000,
+          "sku": "80161"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a591683c-a630-4bba-afa1-3e7c43d62257"
+          },
+          "gtin": {
+            "spool": "5903175653123"
+          },
+          "net_weight_g": 4500,
+          "sku": "80629"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90d9d52e-c192-40c4-a4ae-8bf5c1600139"
+          },
+          "gtin": {
+            "spool": "5903175654595"
+          },
+          "net_weight_g": 8000,
+          "sku": "80681"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1555608d-2f81-4c35-b552-53227ef58c9e"
+      },
+      "hex": "#EAC993",
+      "id": "spectrum-petg-premium-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63819b46-ce21-4230-8fe6-0b8c26b696f3"
+          },
+          "gtin": {
+            "refill": "5905991404170",
+            "spool": "5903175653895"
+          },
+          "net_weight_g": 1000,
+          "sku": "80599",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16c6e4eb-f460-4e12-9854-56748a20708e"
+      },
+      "hex": "#B8040D",
+      "id": "spectrum-petg-premium-bloody-red",
+      "name": "Bloody Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "069929c6-40c7-4e59-94dc-6ccc27d626f2"
+          },
+          "gtin": {
+            "refill": "5905991404187",
+            "spool": "5903175657596"
+          },
+          "net_weight_g": 1000,
+          "sku": "80059",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c09b090-b637-44e5-affa-dc4b97c0ac5d"
+          },
+          "gtin": {
+            "spool": "5903175650948"
+          },
+          "net_weight_g": 2000,
+          "sku": "80641"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b06af98-9909-45fe-be31-101ddb2a7075"
+          },
+          "gtin": {
+            "spool": "5903175654229"
+          },
+          "net_weight_g": 4500,
+          "sku": "80630"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f65f423-bc5e-4834-9d57-e6070302053f"
+          },
+          "gtin": {
+            "spool": "5903175654601"
+          },
+          "net_weight_g": 8000,
+          "sku": "80682"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77d9bfbe-63a9-4636-a94e-08ed4f620dc6"
+      },
+      "hex": "#97A29E",
+      "id": "spectrum-petg-premium-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2b1c4f1-68de-4b95-a9b7-5d157ec5201e"
+          },
+          "gtin": {
+            "refill": "5905991404194",
+            "spool": "5903175652102"
+          },
+          "net_weight_g": 1000,
+          "sku": "80310",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6dc02a23-20c5-4e10-9171-f954e3e4a256"
+          },
+          "gtin": {
+            "spool": "5903175650573"
+          },
+          "net_weight_g": 2000,
+          "sku": "80433"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2cfecdd0-308b-4b19-a58e-a6fcbe92d48f"
+          },
+          "gtin": {
+            "spool": "5903175654236"
+          },
+          "net_weight_g": 4500,
+          "sku": "80631"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b07e89a-cb81-461a-a423-48fbc9ac4ffa"
+          },
+          "gtin": {
+            "spool": "5903175654618"
+          },
+          "net_weight_g": 8000,
+          "sku": "80683"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00ff7bc9-329c-4924-b569-520cc54e1e7b"
+      },
+      "hex": "#232426",
+      "id": "spectrum-petg-premium-deep-black",
+      "name": "Deep Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f31c8a8a-74c9-4692-af01-40a9c6d29b39"
+          },
+          "gtin": {
+            "refill": "5905991404200",
+            "spool": "5903175657602"
+          },
+          "net_weight_g": 1000,
+          "sku": "80056",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e5f355d-3524-4a4f-a86a-b2f7fcffe281"
+          },
+          "gtin": {
+            "spool": "5903175651303"
+          },
+          "net_weight_g": 2000,
+          "sku": "80160"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58df708d-b29e-4bdf-8dc9-b0ff5578dc1b"
+          },
+          "gtin": {
+            "spool": "5903175653116"
+          },
+          "net_weight_g": 4500,
+          "sku": "80628"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "196c0447-baf9-4878-928d-6f063bbcf67b"
+          },
+          "gtin": {
+            "spool": "5903175654625"
+          },
+          "net_weight_g": 8000,
+          "sku": "80684"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "408b43c8-6d9f-4ecd-bbd7-f280d7576cb2"
+      },
+      "hex": "#C8D1D6",
+      "id": "spectrum-petg-premium-glassy",
+      "name": "Glassy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8504ef69-7857-4517-aef0-207e0a8e937a"
+          },
+          "gtin": {
+            "refill": "5905991404217",
+            "spool": "5903175657695"
+          },
+          "net_weight_g": 1000,
+          "sku": "80054",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16a68ff1-d8d2-4ae5-bb9e-1274eec5fd99"
+      },
+      "hex": "#BFDFEA",
+      "id": "spectrum-petg-premium-iceland-blue",
+      "name": "Iceland Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f44a3a4c-2fcb-4feb-b962-4bee8e185a2c"
+          },
+          "gtin": {
+            "refill": "5905991404224",
+            "spool": "5903175655219"
+          },
+          "net_weight_g": 1000,
+          "sku": "80733",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e9a6fb1e-7f56-41ba-b2ca-f4a88d653798"
+      },
+      "hex": "#CED0CB",
+      "id": "spectrum-petg-premium-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d1bb849-2c5b-4be7-b271-56ffcb910d35"
+          },
+          "gtin": {
+            "refill": "5905991404231",
+            "spool": "5903175653901"
+          },
+          "net_weight_g": 1000,
+          "sku": "80600",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51a14724-0b6f-4407-aab0-9e6c258729ba"
+      },
+      "hex": "#B3F205",
+      "id": "spectrum-petg-premium-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb8b658b-73cd-47e6-b8c5-9c538c02a798"
+          },
+          "gtin": {
+            "refill": "5905991404248",
+            "spool": "5903175657565"
+          },
+          "net_weight_g": 1000,
+          "sku": "80131",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4e811cb3-a264-4527-9ef9-9a3f97ebf582"
+      },
+      "hex": "#FFA010",
+      "id": "spectrum-petg-premium-lion-orange",
+      "name": "Lion Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dde221ec-851a-4e1a-a693-6d8060fd4c3c"
+          },
+          "gtin": {
+            "refill": "5905991404255",
+            "spool": "5903175657626"
+          },
+          "net_weight_g": 1000,
+          "sku": "80058",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e193dab4-67df-4d6a-af93-c772d0591ac7"
+      },
+      "hex": "#063682",
+      "id": "spectrum-petg-premium-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c3e5b6f-f168-4a81-b85a-ae894a8e3512"
+          },
+          "gtin": {
+            "refill": "5905991404262",
+            "spool": "5903175652119"
+          },
+          "net_weight_g": 1000,
+          "sku": "80309",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8cb0bdf-9e44-49db-a688-79c7a23bf2b4"
+          },
+          "gtin": {
+            "spool": "5903175654281"
+          },
+          "net_weight_g": 2000,
+          "sku": "80640"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6427f00c-715c-4d89-9a26-0aebc505077a"
+          },
+          "gtin": {
+            "spool": "5903175654243"
+          },
+          "net_weight_g": 4500,
+          "sku": "80632"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7677879b-ec81-49a5-9a7a-775006c39f5e"
+          },
+          "gtin": {
+            "spool": "5903175654632"
+          },
+          "net_weight_g": 8000,
+          "sku": "80685"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14a706e7-a5fc-42f0-a41e-5ac88f3faee7"
+      },
+      "hex": "#4C543F",
+      "id": "spectrum-petg-premium-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1eab34f-ea3b-4d59-8675-3fae7b94ec2c"
+          },
+          "gtin": {
+            "refill": "5905991404279",
+            "spool": "5903175653932"
+          },
+          "net_weight_g": 1000,
+          "sku": "80603",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6cedab6a-fff6-4c2d-9731-b782d22e6ca8"
+      },
+      "hex": "#0085CE",
+      "id": "spectrum-petg-premium-pacific-blue",
+      "name": "Pacific Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebbb0a7b-193b-4d05-a16b-913c7bf63c98"
+          },
+          "gtin": {
+            "refill": "5905991404286",
+            "spool": "5903175657589"
+          },
+          "net_weight_g": 1000,
+          "sku": "80061",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a9f6797-8736-42eb-93aa-80f802325152"
+      },
+      "hex": "#775B36",
+      "id": "spectrum-petg-premium-pearl-gold",
+      "name": "Pearl Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc503bb9-76fe-43dc-a080-4fd36f7e7669"
+          },
+          "gtin": {
+            "refill": "5905991404293",
+            "spool": "5903175653925"
+          },
+          "net_weight_g": 1000,
+          "sku": "80602",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21b3bf8d-187e-4be3-826b-7da90b171500"
+      },
+      "hex": "#D10576",
+      "id": "spectrum-petg-premium-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65dfb303-889c-4638-ab97-3072cbad3a40"
+          },
+          "gtin": {
+            "refill": "5905991404309",
+            "spool": "5903175653031"
+          },
+          "net_weight_g": 1000,
+          "sku": "80539",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea366d88-17e1-4247-bffc-94d2df64c962"
+      },
+      "hex": "#FAB704",
+      "id": "spectrum-petg-premium-signal-yellow",
+      "name": "Signal Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85828bad-fc0a-480e-91cd-8eb05bf2f3bf"
+          },
+          "gtin": {
+            "refill": "5905991404316",
+            "spool": "5903175653949"
+          },
+          "net_weight_g": 1000,
+          "sku": "80604",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91302745-1dc5-4250-b06b-f8ac87f56cf8"
+      },
+      "hex": "#B8B6B7",
+      "id": "spectrum-petg-premium-silver-star",
+      "name": "Silver Star",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "caad004f-db6e-49a6-bfc9-6d8a57709f9f"
+          },
+          "gtin": {
+            "refill": "5905991404323",
+            "spool": "5903175657633"
+          },
+          "net_weight_g": 1000,
+          "sku": "80062",
+          "spool_type": "refill"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d0e10a5-a91b-48e9-97ac-9af4f36f9438"
+          },
+          "gtin": {
+            "spool": "5903175652034"
+          },
+          "net_weight_g": 2000,
+          "sku": "80311"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7561d0f3-e918-41e6-b20b-660f5ccefb7a"
+          },
+          "gtin": {
+            "spool": "5903175654274"
+          },
+          "net_weight_g": 4500,
+          "sku": "80633"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcce562a-1635-40ca-a179-584804c209a4"
+          },
+          "gtin": {
+            "spool": "5903175654649"
+          },
+          "net_weight_g": 8000,
+          "sku": "80686"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90dd2580-c061-4a63-8baf-06ad0d4e4f57"
+      },
+      "hex": "#000002",
+      "id": "spectrum-petg-premium-transparent-black",
+      "name": "Transparent Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62411f13-aa2e-4e3a-b94f-7078b4304782"
+          },
+          "gtin": {
+            "refill": "5905991404330"
+          },
+          "net_weight_g": 1000,
+          "sku": "81366",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a0a81dc3-ef3d-4a7f-ba5a-c1f368594404"
+      },
+      "hex": "#151153",
+      "id": "spectrum-petg-premium-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3e62a7f-0cbf-46bd-9b43-d45f11872677"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ebb2a1e0-9cb7-4b60-b3a6-c4e0b4a043f1"
+      },
+      "hex": "#460104",
+      "id": "spectrum-petg-premium-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad754cda-857b-414c-8169-47ac8b55f893"
+          },
+          "gtin": {
+            "refill": "5905991404347",
+            "spool": "5903175657640"
+          },
+          "net_weight_g": 1000,
+          "sku": "80050",
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

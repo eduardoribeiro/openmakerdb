@@ -1,0 +1,400 @@
+{
+  "brand_id": "aurapol",
+  "external_ids": {
+    "ofd_path": "aurapol/ASA/asa",
+    "ofd_uuid": "dd6b322a-312e-4906-b95e-e51c0d380d89",
+    "spoolmandb_id": "aurapol/asa/asa"
+  },
+  "id": "aurapol-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "dd6b322a-312e-4906-b95e-e51c0d380d89",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/aurapol/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "aurapol/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/aurapol.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 105
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 3,
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d4c8ed73-fe68-415f-a5e7-03504d048ebc"
+      },
+      "hex": "#95908D",
+      "id": "aurapol-asa-aluminium-gray",
+      "name": "Aluminium Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef35de91-7fbf-4d94-8291-ff2cadad55d4"
+          },
+          "gtin": {
+            "spool": "739988435633"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA435633"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29735a22-be76-49ac-99e3-436599d7b178"
+      },
+      "hex": "#705939",
+      "id": "aurapol-asa-brown-khaki",
+      "name": "Brown Khaki",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab22cf33-dd87-4f05-beab-0e9d7b12b55b"
+          },
+          "gtin": {
+            "spool": "748367684876"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA684876"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "74a9c20c-d9ae-4e13-b54b-eda02e52dd27"
+      },
+      "hex": "#998D58",
+      "id": "aurapol-asa-dark-brass",
+      "name": "Dark Brass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56d89d4a-f3b1-4f88-9c09-9a3773efd3ae"
+          },
+          "gtin": {
+            "spool": "739988435619"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA435619"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64d5551a-1f1e-4393-b03f-f3b898b4f1f8"
+      },
+      "hex": "#75643E",
+      "id": "aurapol-asa-dark-bronze",
+      "name": "Dark Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3626b46b-4f69-4d74-a65e-255e306a8076"
+          },
+          "gtin": {
+            "spool": "739988435626"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA435626"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "407d0ea8-9e50-444a-8c73-5ad3955df2e5"
+      },
+      "hex": "#375680",
+      "id": "aurapol-asa-dark-turquoise",
+      "name": "Dark Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ae3a0ab-6cf1-4ebf-b488-653667c507bb"
+          },
+          "gtin": {
+            "spool": "739988435602"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA435602"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ffa9f04f-4ff6-470d-aefa-e56c8912f131",
+        "spoolmandb_id": "aurapol/asa/asa/graphite-black"
+      },
+      "hex": "#262727",
+      "id": "aurapol-asa-graphite-black",
+      "name": "Graphite Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67a7a9c6-7124-4de8-b357-bea6683206bf"
+          },
+          "gtin": {
+            "spool": "748367684739"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA684739",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbb2f407-5d5e-4470-9fb0-95d7ca17d924"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5da1d36a-97b8-4afb-a3ba-6e76436391c4"
+          },
+          "gtin": {
+            "spool": "731093606670"
+          },
+          "net_weight_g": 2000,
+          "sku": "ASA606670"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c3f33b43-1c7d-42fc-b62e-391444b876d2",
+        "spoolmandb_id": "aurapol/asa/asa/green-grass"
+      },
+      "hex": "#446B20",
+      "id": "aurapol-asa-green-grass",
+      "name": "Green Grass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13c901ce-0bb5-4bc1-826c-81aa509c2e86"
+          },
+          "gtin": {
+            "spool": "748367684869"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA684869",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e61a3f12-adc9-4623-bd78-07f5d18002d6",
+        "spoolmandb_id": "aurapol/asa/asa/light-grey"
+      },
+      "hex": "#8F927C",
+      "id": "aurapol-asa-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70b0a0ce-453c-44ae-9079-2724c4c45d5c"
+          },
+          "gtin": {
+            "spool": "739988435596"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA435596",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4fab7341-1073-4fdb-bee7-f20b31f11289",
+        "spoolmandb_id": "aurapol/asa/asa/natural"
+      },
+      "hex": "#E8EBCE",
+      "id": "aurapol-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c1af145-2263-43c0-80e7-8cb42e05b79f"
+          },
+          "gtin": {
+            "spool": "748367684708"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA684708",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0418458-340b-4094-9822-10cddf056844",
+        "spoolmandb_id": "aurapol/asa/asa/signal-orange"
+      },
+      "hex": "#F67405",
+      "id": "aurapol-asa-signal-orange",
+      "name": "Signal Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "717795fc-b072-4d63-aa4f-3b9284bd4643"
+          },
+          "gtin": {
+            "spool": "748367684852"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA684852",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c18e9d53-41fb-4277-a736-7643b339df02",
+        "spoolmandb_id": "aurapol/asa/asa/signal-white"
+      },
+      "hex": "#F0F1EA",
+      "id": "aurapol-asa-signal-white",
+      "name": "Signal White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbf5cfc7-c35d-4e84-8c4c-477748583332"
+          },
+          "gtin": {
+            "spool": "748367684715"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA684715",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc27e707-a1b1-4c34-a3df-32b6f0dbcd29",
+        "spoolmandb_id": "aurapol/asa/asa/sky-blue"
+      },
+      "hex": "#0378D0",
+      "id": "aurapol-asa-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e1098f2-b5ae-45ff-b490-87a8eb6626f0"
+          },
+          "gtin": {
+            "spool": "748367684722"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA684722",
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "aurapol/asa/asa/slate-gray"
+      },
+      "hex": "#606060",
+      "id": "aurapol-asa-slate-gray",
+      "name": "Slate Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afbca77a-04fe-425f-bc59-4d7e8a30b261"
+      },
+      "hex": "#5C5B59",
+      "id": "aurapol-asa-slate-grey",
+      "name": "Slate Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7900619-5089-4430-9f03-581a1e557c62"
+          },
+          "gtin": {
+            "spool": "731093606816"
+          },
+          "net_weight_g": 850,
+          "sku": "ASA606816"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9480b3a-3253-427e-8796-06f848d442d5"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57a198b0-6ccc-4c7d-848a-861ba91ab9bc"
+          },
+          "gtin": {
+            "spool": "731093606878"
+          },
+          "net_weight_g": 2000,
+          "sku": "ASA606878"
+        }
+      ]
+    }
+  ]
+}

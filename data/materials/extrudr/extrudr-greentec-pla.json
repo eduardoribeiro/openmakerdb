@@ -1,0 +1,513 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/PLA/greentec_pla",
+    "ofd_uuid": "cf7fb049-fbcf-4753-9b89-49ce194a818c"
+  },
+  "id": "extrudr-greentec-pla",
+  "material_class": "PLA",
+  "name": "GreenTEC PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "cf7fb049-fbcf-4753-9b89-49ce194a818c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/PLA/greentec_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 20
+    },
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6c2f4fc7-33d7-4b0f-a0db-e262add9d61b"
+      },
+      "finish": "matte",
+      "hex": "#55555E",
+      "id": "extrudr-greentec-pla-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ccce2b2-b9b3-4b80-ae4f-97bd380b773a"
+          },
+          "gtin": {
+            "spool": "9010241103065"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c333ec48-a023-479d-8a7e-2d8b9563a6d8"
+          },
+          "gtin": {
+            "spool": "9010241113064"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "608746ba-2df2-4065-b3dc-4df4083fe034"
+          },
+          "gtin": {
+            "spool": "9010241104062"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cff62fbc-7134-4b05-8558-d254267d0800"
+          },
+          "gtin": {
+            "spool": "9010241114061"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b27c58ed-6f5c-4cf8-8df2-8b3ca5f627c6"
+          },
+          "gtin": {
+            "spool": "9010241105069"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b2652a54-73a7-4288-9e5b-cc0e3ea31375"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "extrudr-greentec-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54db267c-f367-43db-a2ab-9a3be0bed812"
+          },
+          "gtin": {
+            "spool": "9010241103027"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5ab0766b-6d3a-431a-8609-e52f6f6909ea"
+          },
+          "gtin": {
+            "spool": "9010241113026"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4577182-03c3-4140-8715-170d5b70c0ef"
+          },
+          "gtin": {
+            "spool": "9010241104024"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "49d3b978-5ab2-44ac-812b-e720179bb5af"
+          },
+          "gtin": {
+            "spool": "9010241114023"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cef168e9-6d42-48e4-a7c3-f6b01dc07ba0"
+          },
+          "gtin": {
+            "spool": "9010241107025"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18cabd70-1c4f-4917-8521-9b8a1d413e87"
+          },
+          "gtin": {
+            "spool": "9010241105021"
+          },
+          "net_weight_g": 10000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e70be4ce-59aa-4d42-a22c-2b231dc71430"
+          },
+          "gtin": {
+            "spool": "9010241115020"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c93d93a4-9f53-4cc8-9eee-2d989b92b216"
+      },
+      "finish": "matte",
+      "hex": "#F1E6B2",
+      "id": "extrudr-greentec-pla-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fac8bc66-f5d3-4ffc-a298-02c70c153147"
+          },
+          "gtin": {
+            "spool": "9010241103034"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cb06aca0-3d9b-4e6b-926b-14e365113c15"
+          },
+          "gtin": {
+            "spool": "9010241113033"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7aa7e20c-639d-485c-ae77-de54b03f6a23"
+          },
+          "gtin": {
+            "spool": "9010241104031"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0c8c3108-cfbc-412a-8a1b-88adaa2e7fc0"
+          },
+          "gtin": {
+            "spool": "9010241114030"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3825b407-6b3e-49d6-96a1-eaa3c2a684ea"
+          },
+          "gtin": {
+            "spool": "9010241105038"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21f03390-3531-4eb7-959d-393b5dc7e55a"
+      },
+      "finish": "matte",
+      "hex": "#0353BA",
+      "id": "extrudr-greentec-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f7e7b0e-953a-4a70-9f7e-ef68a74d4074"
+          },
+          "gtin": {
+            "spool": "9010241103140"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "263e5bdc-8bde-4262-becf-d7a42f1d639a"
+          },
+          "gtin": {
+            "spool": "9010241113149"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b504474-2496-41a4-83a6-36714aa55f80"
+          },
+          "gtin": {
+            "spool": "9010241104147"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2a8c579d-3aee-4174-8cb2-aa50f5bd2080"
+          },
+          "gtin": {
+            "spool": "9010241114146"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4277a533-ce3f-4920-8465-8ad9753423e1"
+          },
+          "gtin": {
+            "spool": "9010241105144"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a16f3a8e-4c3b-43d8-b00c-66c90b95dd84"
+      },
+      "finish": "matte",
+      "hex": "#B9333B",
+      "id": "extrudr-greentec-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af8cb3a7-b102-4748-b241-e82c079c9f07"
+          },
+          "gtin": {
+            "spool": "9010241103157"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ea704f16-f355-4987-8acc-7c60303a1ebf"
+          },
+          "gtin": {
+            "spool": "9010241113156"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4760053e-e8ce-4c1b-bd96-52793060d628"
+          },
+          "gtin": {
+            "spool": "9010241104154"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3877689b-72da-479a-b872-1c7c044d2d86"
+          },
+          "gtin": {
+            "spool": "9010241114153"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "028d7e31-7b70-4954-a1b2-9762c547bc23"
+          },
+          "gtin": {
+            "spool": "9010241105151"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "050721b0-440e-4a84-9c1b-8f2bc944521a"
+      },
+      "finish": "matte",
+      "hex": "#999AA0",
+      "id": "extrudr-greentec-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79507174-1e53-4bb3-b3d2-bda51f1f8121"
+          },
+          "gtin": {
+            "spool": "9010241103089"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c22b8243-4acb-4e4a-bdb4-c17af7b787b4"
+          },
+          "gtin": {
+            "spool": "9010241113088"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58831922-46c4-4a3b-b4e4-b93317978c65"
+          },
+          "gtin": {
+            "spool": "9010241104086"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fac0a57d-edd5-4a51-a2fe-c4bb8317f49f"
+          },
+          "gtin": {
+            "spool": "9010241114085"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee86bc6b-6361-407f-9575-4d42b905b7e5"
+          },
+          "gtin": {
+            "spool": "9010241105083"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb36037e-985a-4755-a60b-8c55e41f2954"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "extrudr-greentec-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22bed276-423b-4c55-992c-53e3fd197126"
+          },
+          "gtin": {
+            "spool": "9010241103010"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5f62068e-9b3b-4775-a297-00e78c3f7f37"
+          },
+          "gtin": {
+            "spool": "9010241113019"
+          },
+          "net_weight_g": 1100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0fa09a2e-a07a-4c76-9418-3695f5e0aad9"
+          },
+          "gtin": {
+            "spool": "9010241104017"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "56ab2dbc-b69e-4985-8c7a-d77c3619d666"
+          },
+          "gtin": {
+            "spool": "9010241114016"
+          },
+          "net_weight_g": 2500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "445a02c4-fe2f-44f6-b0ce-b94f76f8474a"
+          },
+          "gtin": {
+            "spool": "9010241107018"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "66344f19-2456-4ea6-b045-074aee3a0a73"
+          },
+          "gtin": {
+            "spool": "9010241117017"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "215f0c83-b33a-443a-956b-7d81de362ba5"
+          },
+          "gtin": {
+            "spool": "9010241105014"
+          },
+          "net_weight_g": 10000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0ca3173b-ca95-48c9-849a-d2c5685a1ded"
+          },
+          "gtin": {
+            "spool": "9010241115013"
+          },
+          "net_weight_g": 10000
+        }
+      ]
+    }
+  ]
+}

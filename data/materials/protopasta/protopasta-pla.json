@@ -1,0 +1,2468 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/pla",
+    "ofd_uuid": "eef35375-d4cc-4b91-8a5f-dabedc6ececc",
+    "spoolmandb_id": "protopasta/pla/pla"
+  },
+  "id": "protopasta-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "eef35375-d4cc-4b91-8a5f-dabedc6ececc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b2e1b9ce-723a-473d-90d3-fb3f0115759e"
+      },
+      "hex": "#BE6730",
+      "id": "protopasta-pla-amber-alchemy-ht",
+      "name": "Amber Alchemy HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c9f7e9e-7bdf-469f-bbca-69275747dc62"
+          },
+          "gtin": {
+            "spool": "810157980229"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "510a4ce3-aea7-4343-8e9d-5eb36027693d"
+          },
+          "gtin": {
+            "spool": "810157980236"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "47d69b96-4ccd-46ce-b0f8-6a2c8bd38eb5"
+      },
+      "id": "protopasta-pla-amethyst-aria-multicolor-ht",
+      "multi_color_hexes": [
+        "#B33174",
+        "#D6ABFF"
+      ],
+      "name": "Amethyst Aria Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79d970c1-fa1c-4085-95c2-65582924f3bd"
+          },
+          "gtin": {
+            "spool": "640970866550"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "255005a8-e78e-496a-be4e-71d18d3bc58a"
+          },
+          "gtin": {
+            "spool": "640970866567"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f6335367-b8db-4c44-b3f4-144efad7b89d"
+      },
+      "hex": "#AD0028",
+      "id": "protopasta-pla-amie-s-blood-of-my-enemies-ht",
+      "name": "Amie's Blood of My Enemies HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b282d8a-feeb-41a6-bc61-dab40e25bb65"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "476a1c49-5451-4369-adeb-9e7c9a66050e"
+      },
+      "hex": "#00B4BC",
+      "id": "protopasta-pla-aqua-ice-translucent-ht",
+      "name": "Aqua Ice Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6941767-cb16-4677-8205-3a3cdfb1563d"
+          },
+          "gtin": {
+            "spool": "810157981370"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89b47406-981c-4a42-9760-723e6abe008b"
+          },
+          "gtin": {
+            "spool": "810157981387"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8097a03b-eab0-48f1-813c-5a6df63fbc92"
+      },
+      "hex": "#178B9F",
+      "id": "protopasta-pla-atikam-teal-ht",
+      "name": "Atikam Teal HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8e5748b-85cd-42ec-893c-1d4fc2110e93"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d294fc7e-02bb-476a-a103-0070ef592cf8"
+      },
+      "hex": "#C5C5BF",
+      "id": "protopasta-pla-atomic-age-gray-glitter-ht",
+      "name": "Atomic Age Gray Glitter HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a247223d-45c3-4054-9bcb-f8e1ad0e2c87"
+          },
+          "gtin": {
+            "spool": "640970866437"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bbec1b0e-6a50-4af1-85c2-8a129f06afd7"
+          },
+          "gtin": {
+            "spool": "640970866444"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e931d6a2-9f96-4ae8-ace2-c8a1c7a76062",
+        "spoolmandb_id": "protopasta/pla/pla/autumn-orange"
+      },
+      "hex": "#C25542",
+      "id": "protopasta-pla-autumn-orange",
+      "name": "Autumn Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75d3189a-b9cd-4672-a004-f0150965aaae"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfcc45e9-8422-42dc-92e3-735619f3e6fd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9ca393b-51ad-42e5-ab69-a34265e52ec4"
+      },
+      "id": "protopasta-pla-autumn-orange-thermochromic-ht",
+      "multi_color_hexes": [
+        "#FFC946",
+        "#FF5F2E"
+      ],
+      "name": "Autumn Orange Thermochromic HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0cc6395e-89a3-423d-a655-640bb7b444a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe454c71-d350-414f-826e-d40cbe8c6e5d"
+      },
+      "hex": "#DAC7A0",
+      "id": "protopasta-pla-beach-bum-beige-ht",
+      "name": "Beach Bum Beige HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "057eca26-e400-4791-80fb-487a30045eeb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cc9348e-9d7d-40d2-a523-2d8778aae7a2"
+      },
+      "hex": "#000000",
+      "id": "protopasta-pla-black-opaque-ht",
+      "name": "Black Opaque HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cf4ea99-76be-4efb-b7dc-3514fe68017c"
+          },
+          "gtin": {
+            "spool": "640970862668"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "26bac961-deff-4629-a35c-f39b609d6f58"
+          },
+          "gtin": {
+            "spool": "640970862675"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "097f4171-e78a-4437-bb9f-38a76f5b2cce"
+          },
+          "gtin": {
+            "spool": "640970863153"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07384967-2c55-4ffb-99aa-745bd2348d17"
+      },
+      "hex": "#000000",
+      "id": "protopasta-pla-black-recycled",
+      "name": "Black Recycled",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5700b3ad-cc8e-473e-8e6a-51848ba5b2af"
+          },
+          "gtin": {
+            "spool": "640970864600"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8230401b-8f28-4fd2-b002-1fc5fe8845c6"
+      },
+      "hex": "#39B9DB",
+      "id": "protopasta-pla-blue-ice-translucent-ht",
+      "name": "Blue Ice Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95a7d807-262f-41b0-93f7-1e04601f81ba"
+          },
+          "gtin": {
+            "spool": "810157981400"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9cbae005-dab1-4f51-a0f6-02985b78f736"
+          },
+          "gtin": {
+            "spool": "810157981417"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87d6b223-c4d4-4208-a4fa-36c766c11c82"
+      },
+      "hex": "#0353BA",
+      "id": "protopasta-pla-blue-opaque-ht",
+      "name": "Blue Opaque HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b2d3cb3-48a0-4a14-bad9-8f130ff29b2e"
+          },
+          "gtin": {
+            "spool": "640970863283"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ae1caedf-462d-4f3b-942b-9e6f4bd7df8a"
+          },
+          "gtin": {
+            "spool": "640970863290"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "084badf3-eba8-425e-af2b-6245617da529"
+          },
+          "gtin": {
+            "spool": "640970864563"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f77051d-0c44-42c1-a197-30289b165c00"
+      },
+      "hex": "#2C3294",
+      "id": "protopasta-pla-bluish-opaque-purple-ht",
+      "name": "Bluish Opaque Purple HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82014aa1-c927-44f3-ae2e-07dc7f347b35"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9b22ede-2c32-4828-9b21-889691eda109"
+      },
+      "hex": "#7142A3",
+      "id": "protopasta-pla-bobbi-s-purple-iris-ht",
+      "name": "Bobbi's Purple Iris HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28bb2130-fe36-44ee-8d75-048405a60dbc"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "48b3a025-b533-4744-a759-851dc9589cb7"
+      },
+      "hex": "#AB713E",
+      "id": "protopasta-pla-bottle-brown-translucent-ht",
+      "name": "Bottle Brown Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "193e57ce-207b-424f-87f5-b77a3ddd938c"
+          },
+          "gtin": {
+            "spool": "640970866802"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f9db89f-5d7e-4788-81ab-c792fe915cb7"
+          },
+          "gtin": {
+            "spool": "640970866819"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c47d5f5-8854-4025-88cd-55cab77c965b"
+      },
+      "hex": "#A6884C",
+      "id": "protopasta-pla-brass-filled-metal-composite-ht",
+      "name": "Brass-filled Metal Composite HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26191ad1-6595-4c00-9069-77db1d838edc"
+          },
+          "gtin": {
+            "spool": "640970863627"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82d6e6b1-6d19-4afc-8176-147b290fe22e"
+          },
+          "gtin": {
+            "spool": "810157981899"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02ee9f67-bfce-4d82-bad1-e7fbaca6edc2"
+      },
+      "hex": "#8C7354",
+      "id": "protopasta-pla-bronze-filled-metal-composite-ht",
+      "name": "Bronze-filled Metal Composite HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8909b365-ee6d-4c94-addd-78e4c1aa7cbc"
+          },
+          "gtin": {
+            "spool": "640970863665"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "882e4186-2efc-4a8e-b668-6cd48cd2f61d"
+          },
+          "gtin": {
+            "spool": "810157981905"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46ec099e-d26a-478e-95de-2655666703ea"
+      },
+      "hex": "#EAD7B8",
+      "id": "protopasta-pla-candle-light-white-ht-with-gold-glitter",
+      "name": "Candle Light White HT with Gold Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de72e144-2ad5-44f0-87d8-eb1885cd2559"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7db3f48-5074-414e-a836-ff76b7335e35"
+      },
+      "id": "protopasta-pla-candy-rainbow-multicolor-ht",
+      "multi_color_hexes": [
+        "#91C500",
+        "#0378D0",
+        "#D55D8C"
+      ],
+      "name": "Candy Rainbow Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "460e09b6-eaf1-4e27-8f98-49b24b4f85d5"
+          },
+          "gtin": {
+            "spool": "810157980670"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1957fb4b-fc9a-4671-b63f-2d718244245c"
+          },
+          "gtin": {
+            "spool": "810157980687"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c04e32c7-56f6-47f6-8539-0836500d48ef"
+      },
+      "hex": "#FFC946",
+      "id": "protopasta-pla-caution-opaque-yellow-ht",
+      "name": "Caution Opaque Yellow HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36d37396-672a-448a-afef-0ca99f860380"
+          },
+          "gtin": {
+            "spool": "810157980137"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5231ec9-e134-49e3-9dc6-0b53e4d50403"
+          },
+          "gtin": {
+            "spool": "810157980144"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bb251df-0ee9-4964-b250-10db6b5ccd02"
+      },
+      "id": "protopasta-pla-chlorophylled-thermochromic-ht",
+      "multi_color_hexes": [
+        "#FFD342",
+        "#206233"
+      ],
+      "name": "Chlorophylled Thermochromic HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78a288bc-92ea-4ae3-a8f9-de8dec31401f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a381175f-8739-4fae-8a08-3f8e88976121"
+      },
+      "id": "protopasta-pla-citrus-sunrise-orange-multicolor-ht",
+      "multi_color_hexes": [
+        "#FF5F2E",
+        "#FF8E24",
+        "#FFD342",
+        "#E72F1D"
+      ],
+      "name": "Citrus Sunrise Orange Multicolor HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2afa403-a8a1-4c64-bad1-a2609bc1c0a2"
+          },
+          "gtin": {
+            "spool": "640970864730"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3173386-e468-4911-828b-edecb85e7f20"
+          },
+          "gtin": {
+            "spool": "850039562877"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96b239f3-b55b-4876-a0bd-fcfcb9d77825"
+      },
+      "hex": "#0353BA",
+      "id": "protopasta-pla-cobalt-blue-translucent-ht",
+      "name": "Cobalt Blue Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "141f3fa8-07c6-4247-8d11-5e1ecd0526d4"
+          },
+          "gtin": {
+            "spool": "640970866741"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c831e9a4-1d54-463c-bc0f-cb59e152bdd9"
+          },
+          "gtin": {
+            "spool": "640970866758"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4775cc46-d43b-42cb-a788-c769751f1873"
+      },
+      "hex": "#C06341",
+      "id": "protopasta-pla-copper-filled-metal-composite-ht",
+      "name": "Copper-filled Metal Composite HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8d7d6d2-85b9-4730-8d71-cd0bdd1f38a0"
+          },
+          "gtin": {
+            "spool": "640970863467"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95fa7d8e-859e-48be-a43c-90bf8f24a4dd"
+          },
+          "gtin": {
+            "spool": "810157981875"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b13c20e4-fac1-4518-ad55-e94a1831d0fe"
+      },
+      "hex": "#7A838E",
+      "id": "protopasta-pla-derek-s-good-old-gray-ht",
+      "name": "Derek's Good Old Gray HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fd3139e-6356-41b5-8e7d-1f3255c64aa8"
+          },
+          "gtin": {
+            "spool": "640970865171"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25b651e7-d070-4a21-b454-2eac08d50e85"
+          },
+          "gtin": {
+            "spool": "640970865188"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ff67d99f-a9b9-45c6-9832-5887f038056a"
+      },
+      "hex": "#737254",
+      "id": "protopasta-pla-derek-s-olive-drab-ht",
+      "name": "Derek's Olive Drab HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3acf592-db5a-41be-8c5f-4fc69ca99a3a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4480b02-94b8-430f-97c5-57507d04a5e1"
+      },
+      "hex": "#8873C7",
+      "id": "protopasta-pla-dragon-scale-purple-ht",
+      "name": "Dragon Scale Purple HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8bb22590-a3af-4ccf-801e-7add8af87ee5"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9632f30d-9a81-4906-b24d-8e78b59dce97"
+      },
+      "hex": "#DA445A",
+      "id": "protopasta-pla-dragonfruit-smoothie-ht",
+      "name": "Dragonfruit Smoothie HT",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b5e715b-48b3-4575-a036-f845b66b47f6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89b20fc3-bd93-4eff-9d4e-a96e7232afca"
+      },
+      "id": "protopasta-pla-dusty-smoke-ht",
+      "multi_color_hexes": [
+        "#9F9F9F",
+        "#727376"
+      ],
+      "name": "Dusty Smoke HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8ba7a3f8-b0fa-43f2-8216-8d65f99e0032"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19343193-1098-41c2-925d-00ee4b6c330a"
+      },
+      "hex": "#95D05C",
+      "id": "protopasta-pla-ecto-ooze-green-ht",
+      "name": "Ecto Ooze Green HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f53d69e8-2f94-4d28-b157-3ccc23331d21"
+          },
+          "gtin": {
+            "spool": "810157980199"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0212a2b8-a088-4e24-ad68-906038098faf"
+          },
+          "gtin": {
+            "spool": "810157980205"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6153cbcf-d222-4a4c-b0a9-c0cffc2a4c6e"
+      },
+      "hex": "#000000",
+      "id": "protopasta-pla-empire-strikes-black-ht",
+      "name": "Empire Strikes Black HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca9f0204-fee3-47c0-b9b4-1f0bad9414e3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39b01f90-a210-4e4c-a1c9-17b9c4dbcb61"
+      },
+      "id": "protopasta-pla-erratic-indigo-multicolor-ht",
+      "multi_color_hexes": [
+        "#AAB1FF",
+        "#6C5BB1"
+      ],
+      "name": "Erratic Indigo Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4ca678d-34c2-485e-827b-ed65a885182a"
+          },
+          "gtin": {
+            "spool": "850039562549"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d795dcaf-9523-4e61-9983-7c6f09004729"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "889a2b8c-7dcb-4b0d-955f-b25d5b7cc3f8"
+      },
+      "id": "protopasta-pla-fading-rainbow-multicolor-ht",
+      "multi_color_hexes": [
+        "#9EF9FF",
+        "#DABCC8",
+        "#ADD8AB",
+        "#8ED9F9"
+      ],
+      "name": "Fading Rainbow Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c991f77-80cd-4ba3-8906-5c8ca537d2ca"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5aba7a30-8469-45ca-9490-2f08bf1c063b"
+      },
+      "hex": "#A35A4B",
+      "id": "protopasta-pla-fiber-ht-mahogany-wood",
+      "name": "Fiber HT - Mahogany Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "578b4b2f-97bc-484e-aff6-2ca6f7f576a1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6860986-a6f1-43f3-8dd5-997192a39c5c"
+      },
+      "hex": "#E3E0D3",
+      "id": "protopasta-pla-filafetti-confetti-frosting-ht",
+      "name": "Filafetti Confetti Frosting HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfc0865f-18b3-4396-8dab-fe301473fc2c"
+          },
+          "gtin": {
+            "spool": "810157981257"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41879a6c-052b-450d-a609-b6006392ded6"
+          },
+          "gtin": {
+            "spool": "810157981264"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ea40f41-b00d-4521-aebf-eeb9471c41a7"
+      },
+      "hex": "#D32E1A",
+      "id": "protopasta-pla-fleck-n-fire-red-glitter-ht",
+      "name": "Fleck 'n Fire Red Glitter HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c37029e-df03-4ac2-82d1-6a9304716636"
+          },
+          "gtin": {
+            "spool": "640970864907"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3cb28254-f233-4874-b0a6-3249497b2ead"
+          },
+          "gtin": {
+            "spool": "850039562945"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd176cf9-36d1-48fc-a0a1-754dc0ace5e6"
+      },
+      "hex": "#1E5A4F",
+      "id": "protopasta-pla-fleck-n-forest-green-glitter-ht",
+      "name": "Fleck 'n Forest Green Glitter HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9a38776-3437-44d6-b886-a8cbae1e7cbd"
+          },
+          "gtin": {
+            "spool": "640970866390"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34a06102-4051-4d6c-bf95-b90f457895a4"
+          },
+          "gtin": {
+            "spool": "640970866406"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "888b983b-e1c2-4fb0-9214-1a8c441a0c48"
+      },
+      "hex": "#EBFF57",
+      "id": "protopasta-pla-fluorescent-yellow-ht",
+      "name": "Fluorescent Yellow HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "24128b18-d837-4732-ac59-e9e83b5724dd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b06829d9-6a9a-4305-b5bd-78c23e416c52"
+      },
+      "id": "protopasta-pla-forest-fantasy-green-multicolor-ht",
+      "multi_color_hexes": [
+        "#91C500",
+        "#39B9DB",
+        "#15817B",
+        "#00A594"
+      ],
+      "name": "Forest Fantasy Green Multicolor HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf159c16-e3f2-4ac4-879d-fd35ffe82e5c"
+          },
+          "gtin": {
+            "spool": "640970864716"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23ec338f-135c-4593-82de-bfbde917510b"
+          },
+          "gtin": {
+            "spool": "850039562884"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8bb07a5-81cd-4f52-a8e7-5c83bf02e6dd"
+      },
+      "id": "protopasta-pla-galactic-duel-thermochromic-ht",
+      "multi_color_hexes": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "name": "Galactic Duel Thermochromic HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c639cac-09a4-4faf-af85-2c8dced28671"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34c57937-cb81-46d9-ae94-4d84bf5e3f93"
+      },
+      "hex": "#39B9DB",
+      "id": "protopasta-pla-glitter-s-mane-teal-ht",
+      "name": "Glitter's Mane Teal HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da636e10-dce9-4d52-a4fa-ee72345606d2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a29dedc-91d4-4ce5-b9d0-feaa03d2fae6"
+      },
+      "hex": "#663D7E",
+      "id": "protopasta-pla-gloop-purple-ht",
+      "name": "Gloop! Purple HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "856eb475-b7e1-4976-ba86-99d117b96732"
+          },
+          "gtin": {
+            "spool": "810157980168"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49da34a3-0eb3-4e6e-89f4-58f3e266d69b"
+          },
+          "gtin": {
+            "spool": "810157980175"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0baf81ea-d57b-49a6-96bc-63570d6c31b9"
+      },
+      "hex": "#DDB95D",
+      "id": "protopasta-pla-gold-dust-ht",
+      "name": "Gold Dust HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b2581d7-cdd6-4acb-8a8d-99dfa97df8a7"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b64533d2-a996-43ea-a2b2-03b729b0bde3"
+      },
+      "hex": "#935C34",
+      "id": "protopasta-pla-holiday-pine-ht-2023-special-edition",
+      "name": "Holiday Pine HT 2023 Special Edition",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6fa13ab-2d86-474d-a28c-531114fef6aa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "556fb14b-e5ef-49ee-9507-46113390b290"
+      },
+      "hex": "#EAECF5",
+      "id": "protopasta-pla-iridescent-ice-clear-translucent-ht",
+      "name": "Iridescent Ice Clear Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd31babb-5b49-40b6-b559-9d6dad8be8f4"
+          },
+          "gtin": {
+            "spool": "640970862026"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "659930c2-238d-40c2-ad56-d94f498d8ba9"
+          },
+          "gtin": {
+            "spool": "640970865713"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c26600e-1961-4060-a999-777fb215c404"
+      },
+      "hex": "#000000",
+      "id": "protopasta-pla-iron-filled-metal-composite",
+      "name": "Iron-filled Metal Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d255cbd8-ee5b-4a43-b39d-7500557ca183"
+          },
+          "gtin": {
+            "spool": "640970862095"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6255651a-96d9-4b86-bc50-2ba241b81d57"
+          },
+          "gtin": {
+            "spool": "810157981868"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cbada2be-a56d-47c1-be86-25cb0570bd0b"
+          },
+          "gtin": {
+            "spool": "640970862064"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d809691-ffe3-4349-981f-913173116e5e"
+      },
+      "hex": "#DA445A",
+      "id": "protopasta-pla-juliette-s-raspberry-jam-ht",
+      "name": "Juliette's Raspberry Jam HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e18c14d5-a9c5-4a73-adf3-e56fa5105abe"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a22f12fa-8e83-4d33-9a94-9fc55ff61258"
+      },
+      "id": "protopasta-pla-just-peachy-thermochromic-ht",
+      "multi_color_hexes": [
+        "#F3C102",
+        "#FB6066"
+      ],
+      "name": "Just Peachy Thermochromic HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e91dd085-29e4-4ac1-8f2d-8ea3fd502061"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f2a4b09-d087-4be4-99c6-b38e983b6398"
+      },
+      "id": "protopasta-pla-kermie-green-multicolor-ht",
+      "multi_color_hexes": [
+        "#41A840",
+        "#B3DF3A"
+      ],
+      "name": "Kermie Green Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae60c50b-c2de-4218-bf4d-aa6844afd9dd"
+          },
+          "gtin": {
+            "spool": "850039562518"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "113cbf31-0877-42a0-8191-646ce6ab307d"
+          },
+          "gtin": {
+            "spool": "850039562525"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd5538ea-9fc2-4284-a5cf-d6c9a487e0a7"
+      },
+      "hex": "#FFFFFF",
+      "id": "protopasta-pla-lab-coat-white-ht",
+      "name": "Lab Coat White HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59efacf2-ecb0-4617-83e3-e7f2fe47506b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65ed5f83-966f-413e-aa9a-a57d2a749402"
+      },
+      "hex": "#9AED51",
+      "id": "protopasta-pla-lootsef-green-ht",
+      "name": "Lootsef Green HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d66117c3-6695-4a8e-a0d8-899042944233"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6357871f-d6c0-4b20-8e3b-8f065c629070"
+      },
+      "id": "protopasta-pla-mango-medley-multicolor-ht",
+      "multi_color_hexes": [
+        "#E72F1D",
+        "#FA8423"
+      ],
+      "name": "Mango Medley Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e7fdb67-41b1-4387-a6cd-4082a7d2accb"
+          },
+          "gtin": {
+            "spool": "640970866598"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a1a5b22-6e7d-4d30-8222-21d7db4d90bb"
+          },
+          "gtin": {
+            "spool": "640970866604"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d580d50e-5ec9-4b66-a139-1b1c8abe0a4f"
+      },
+      "id": "protopasta-pla-marine-dream-blue-multicolor-ht",
+      "multi_color_hexes": [
+        "#00A594",
+        "#0099E6",
+        "#0378D0"
+      ],
+      "name": "Marine Dream Blue Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30451082-d71d-4a62-995e-e7595316badb"
+          },
+          "gtin": {
+            "spool": "640970864693"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "529ff92e-5f7a-4eea-8102-d02c2b6de7b4"
+          },
+          "gtin": {
+            "spool": "850039562860"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69f391d6-4e3f-4a77-9a9d-5cfe5a5ef985"
+      },
+      "id": "protopasta-pla-midnight-multicolor-ht",
+      "multi_color_hexes": [
+        "#818FA0",
+        "#005DA4",
+        "#0378D0",
+        "#0099E6",
+        "#003B80"
+      ],
+      "name": "Midnight Multicolor HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8961e9f6-d8ec-4d9f-8e65-e1e225ecacd0"
+          },
+          "gtin": {
+            "spool": "640970864785"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc1aa648-b139-44ad-913c-dfcb7fd4d1f7"
+          },
+          "gtin": {
+            "spool": "850039562921"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "005a63ef-3bc6-4a49-9225-ec9d6a81f099"
+      },
+      "hex": "#F0EBE5",
+      "id": "protopasta-pla-moonstruck-white-satin-ht",
+      "name": "Moonstruck White Satin HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57d68081-a85a-4ea3-bb5a-e70fc26dad20"
+          },
+          "gtin": {
+            "spool": "640970864624"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e87d3be1-1044-4d1b-b40d-7bf22cf09756"
+          },
+          "gtin": {
+            "spool": "850039562846"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3d6a123d-1d3e-4375-ae3f-7fdd85171354"
+      },
+      "hex": "#FF9A14",
+      "id": "protopasta-pla-nerfed-translucent-orange-ht",
+      "name": "Nerfed Translucent Orange HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fe1a1be4-f075-4236-8cf4-d6820cfda782"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52de77eb-2e9c-4d79-a942-4813cce94607"
+      },
+      "hex": "#062B4D",
+      "id": "protopasta-pla-nice-n-navy-blue-ht",
+      "name": "Nice 'n Navy Blue HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80efad5b-9a79-48c7-9539-ef03c50faf1d"
+          },
+          "gtin": {
+            "spool": "810157980076"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90d57347-12df-46f5-99fd-978d8d00b399"
+          },
+          "gtin": {
+            "spool": "810157980083"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4b0b086-3665-4268-9e1a-23611fcad687"
+      },
+      "hex": "#1E2F5A",
+      "id": "protopasta-pla-night-before-blue-ht-with-silver-glitter",
+      "name": "Night Before Blue HT with Silver Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18c74f02-2855-4ef4-82b6-7b236523a4f0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd24028a-d5db-4355-aa2b-4f1eda57f39a"
+      },
+      "hex": "#55555E",
+      "id": "protopasta-pla-obsidian-ht",
+      "name": "Obsidian HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8fc69e8-2f9a-4a04-af2b-b7ad3c289a46"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "efa83bed-c4b3-43cc-a725-2702155158d7"
+      },
+      "hex": "#FF8E24",
+      "id": "protopasta-pla-orange-papaya-smoothie-ht",
+      "name": "Orange Papaya Smoothie HT",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c07e8a23-7f98-4fc4-8577-2ad7b997ebed"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d5022cb-0c74-4949-9538-f91aae939246"
+      },
+      "hex": "#FA8423",
+      "id": "protopasta-pla-out-of-darts-orange-ht",
+      "name": "Out of Darts Orange HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aa8d83a6-e82e-4e9c-be41-a28ff8e1aca6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9b86a9ed-2ea9-4ab9-905d-a0e2958ec0b1"
+      },
+      "id": "protopasta-pla-partly-cloudy-blue-multicolor-ht",
+      "multi_color_hexes": [
+        "#0378D0",
+        "#39B9DB"
+      ],
+      "name": "Partly Cloudy Blue Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5620e97-4e46-474d-b9bc-52366cf95283"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb51f66d-0d41-42bb-851e-20b7acff6ada"
+      },
+      "id": "protopasta-pla-partly-sunny-yellow-multicolor-ht",
+      "multi_color_hexes": [
+        "#FBE200",
+        "#EEEA44"
+      ],
+      "name": "Partly Sunny Yellow Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23bc399c-2b64-4604-8fdd-eb9cb96f2b28"
+          },
+          "gtin": {
+            "spool": "640970866673"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1dcc902-93a1-49cf-ae0f-a9f7f91b53a3"
+          },
+          "gtin": {
+            "spool": "640970866680"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b92fd999-24d0-4a83-baf3-537ff144ec91"
+      },
+      "hex": "#FAD61B",
+      "id": "protopasta-pla-pineapple-banana-smoothie-ht",
+      "name": "Pineapple Banana Smoothie HT",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0244cac-2a9e-410f-8d77-b9e7b5cd226f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe4b222d-2bf5-4d13-8b96-ca779348d56d"
+      },
+      "hex": "#F092B3",
+      "id": "protopasta-pla-pretty-in-pink-pearl-ht",
+      "name": "Pretty in Pink Pearl HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6cde9820-39f1-4272-93e1-2b9957b59cc6"
+          },
+          "gtin": {
+            "spool": "640970864617"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "585aa981-6a0d-4bb1-9520-6781793df3ac"
+          },
+          "gtin": {
+            "spool": "850039562853"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4d094e81-b3ca-42c1-bc53-e4cd699d3553"
+      },
+      "hex": "#8873C7",
+      "id": "protopasta-pla-purple-ice-translucent-ht",
+      "name": "Purple Ice Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ba27974-a033-4600-bf07-c6fa6b97fb66"
+          },
+          "gtin": {
+            "spool": "810157981431"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85a8f205-2da8-417d-929e-99833cf41168"
+          },
+          "gtin": {
+            "spool": "810157981448"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9009596c-b6ff-43cc-8dfd-a56493fa104a"
+      },
+      "hex": "#641501",
+      "id": "protopasta-pla-red-hot-cinnamon-ht",
+      "name": "Red Hot Cinnamon HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cab78713-53f7-4633-a65b-38d255688ef5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cdd64ae1-d409-4d19-9a19-643488e985c8"
+      },
+      "hex": "#E72F1D",
+      "id": "protopasta-pla-red-opaque-ht",
+      "name": "Red Opaque HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33c63ac5-96e1-4e93-8ad7-e204097aae7a"
+          },
+          "gtin": {
+            "spool": "640970863221"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ae17a8de-42c3-4f81-af01-20a8f8173f88"
+          },
+          "gtin": {
+            "spool": "640970863238"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5cff497a-af07-440d-866c-5f2e37593672"
+      },
+      "id": "protopasta-pla-scarlet-symphony-multicolor-ht",
+      "multi_color_hexes": [
+        "#FF5786",
+        "#F09BB5"
+      ],
+      "name": "Scarlet Symphony Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14eadb4d-36fe-4695-bd6b-7a1b6da96afd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9051769b-d1f3-4915-be53-8afcdedd4f09"
+      },
+      "id": "protopasta-pla-seafoam-green-multicolor-ht",
+      "multi_color_hexes": [
+        "#40E0D0",
+        "#32A584"
+      ],
+      "name": "Seafoam Green Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6facd628-36cb-4730-979d-70ff6b73d022"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "090108ff-f8c7-4030-b46e-498dc8bd8373"
+      },
+      "hex": "#C5C5BF",
+      "id": "protopasta-pla-silver-smoke-grey-translucent-ht",
+      "name": "Silver Smoke Grey Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f59e6817-cba0-49dc-b530-f64650ba8fac"
+          },
+          "gtin": {
+            "spool": "640970862040"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4086ac61-5ef7-49ca-b697-304caa68919f"
+          },
+          "gtin": {
+            "spool": "640970862057"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7e2ea95-2c5e-416b-ac1a-37b2db8e6196"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7e840e4-a052-4f79-9223-902467fa3782"
+      },
+      "hex": "#3D9441",
+      "id": "protopasta-pla-soda-green-translucent-ht",
+      "name": "Soda Green Translucent HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb56651e-4a94-4f8a-816a-0fafd0d4f7b0"
+          },
+          "gtin": {
+            "spool": "640970866772"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2920a750-f07d-45c7-9b67-30c901e08ec3"
+          },
+          "gtin": {
+            "spool": "640970866789"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "787a166e-01ce-40f2-befb-2aa37f1bbae8"
+      },
+      "hex": "#A6DDD3",
+      "id": "protopasta-pla-sophy-s-aqua-phresh-ht",
+      "name": "Sophy's Aqua Phresh HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dd51f1d-94c7-4d53-8e2a-ff86cf680899"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae6d721b-62ac-4ae6-ae28-db35d1e3570e"
+      },
+      "id": "protopasta-pla-sour-apple-thermochromic-ht",
+      "multi_color_hexes": [
+        "#1E5A4F",
+        "#C4DC00"
+      ],
+      "name": "Sour Apple Thermochromic HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4cd55ab-d142-41f1-9e73-1a7257e4e5a2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dae90f51-fe4c-4b4e-b918-b32c1853c193"
+      },
+      "hex": "#0B6A2F",
+      "id": "protopasta-pla-sparkling-spruce-ht",
+      "name": "Sparkling Spruce HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4ac1c1c-ab0a-4ac4-bb30-b9c4c9dedf16"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5e56fe4-92d5-411a-ab44-bfc9b5c9509a"
+      },
+      "hex": "#C9D0D4",
+      "id": "protopasta-pla-stardust-silver-glitter-ht",
+      "name": "Stardust Silver Glitter HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de56e621-0f81-45e5-ab64-fcc00b635c52"
+          },
+          "gtin": {
+            "spool": "640970862576"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff76e5b3-41c2-418e-96b1-864b55707dac"
+          },
+          "gtin": {
+            "spool": "850039562679"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "573ece5a-6242-4286-a2ed-2b433c08f0c2"
+      },
+      "hex": "#6F727E",
+      "id": "protopasta-pla-steel-filled-metal-composite",
+      "name": "Steel-filled Metal Composite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "baa734d9-0d5b-4f71-89a9-579359d26cb1"
+          },
+          "gtin": {
+            "spool": "640970862194"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3dd0de75-1c58-4783-8864-c9ee0373e1a9"
+          },
+          "gtin": {
+            "spool": "810157981882"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9557892b-ea85-46c5-a817-ec78775b2ac2"
+          },
+          "gtin": {
+            "spool": "640970862163"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7be6f58b-e58f-446c-b15b-1ae5e2acbf2a"
+      },
+      "hex": "#E69E7A",
+      "id": "protopasta-pla-stef-s-rose-gold-ht",
+      "name": "Stef's Rose Gold HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1ab244a-d592-4c4f-ab5d-ddf0a62728bc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e524e37-d240-4a41-ad5d-c2104976b81e"
+      },
+      "id": "protopasta-pla-stratocumulus-multicolor-ht",
+      "multi_color_hexes": [
+        "#D7EDE6",
+        "#39B9DB",
+        "#C3CCD5"
+      ],
+      "name": "Stratocumulus Multicolor HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f6d12b9-726d-4d56-a222-546136131dbe"
+          },
+          "gtin": {
+            "spool": "640970864921"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ff3ac99-0add-4e04-8cc9-af748b525e3b"
+          },
+          "gtin": {
+            "spool": "850039562952"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7ea890e-5a13-4590-91a2-90b9b4001e54"
+      },
+      "hex": "#62E480",
+      "id": "protopasta-pla-summertime-green-ht",
+      "name": "Summertime Green HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1306950b-b505-4b2c-8abd-2fa44bfbc0ad"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4ad49d2-9df0-4f83-ba02-4330ad013ed6"
+      },
+      "hex": "#000000",
+      "id": "protopasta-pla-texas-tea-black-with-gold-glitter",
+      "name": "Texas Tea Black with Gold Glitter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d81956e3-be37-45ab-ac69-7d67d874346a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d5b8333-83b6-41c0-a043-f283e71b42e6"
+      },
+      "id": "protopasta-pla-the-original-nebula-multicolor-ht",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#0099E6",
+        "#6C47B2",
+        "#C80181"
+      ],
+      "name": "The Original Nebula Multicolor HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3a5ec8d-9782-4986-b936-553c1eb21fab"
+          },
+          "gtin": {
+            "spool": "640970864402"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77cbfd83-fd77-47bb-9664-b6fb7b708571"
+          },
+          "gtin": {
+            "spool": "640970865430"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c650fd4e-4ddb-4147-a2e5-f20b32bed8c3"
+      },
+      "id": "protopasta-pla-tidal-turquoise-multicolor-ht",
+      "multi_color_hexes": [
+        "#0378D0",
+        "#39B9DB"
+      ],
+      "name": "Tidal Turquoise Multicolor HT",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba176c8d-d6be-4ab3-9955-d2fcb1666036"
+          },
+          "gtin": {
+            "spool": "850039562488"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3fda39f6-7a1b-4cc1-9aae-f7c67d9c5ba1"
+          },
+          "gtin": {
+            "spool": "850039562495"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1bbdcbe7-ef28-43eb-a360-118cc9b85669"
+      },
+      "hex": "#FFD342",
+      "id": "protopasta-pla-totally-translucent-yellow-ht",
+      "name": "Totally Translucent Yellow HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "867de192-da25-4e08-9bca-781a08b0c3e4"
+          },
+          "gtin": {
+            "spool": "850039562594"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd1fe907-be05-4fbf-ac29-54eb2ab2ee6b"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bfab3d8d-81e9-4030-ac61-9f49497a9467"
+      },
+      "hex": "#317C2E",
+      "id": "protopasta-pla-tropical-palm-green-ht",
+      "name": "Tropical Palm Green HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0819dc35-2e13-4d87-9843-d75b0f4e65ba"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c79f129c-0ee3-498f-b7ea-326de442c766"
+      },
+      "hex": "#FFFFFF",
+      "id": "protopasta-pla-unicorn-tears-white-glitter-ht",
+      "name": "Unicorn Tears White Glitter HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afcdff80-eea9-4e9d-ae8e-acbbeff7bad6"
+          },
+          "gtin": {
+            "spool": "640970864914"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64b8746e-c38a-480a-bbf9-71351f1ac3a4"
+          },
+          "gtin": {
+            "spool": "640970866284"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cecaa8d6-3e23-45cf-a992-66e5cf4bee20"
+      },
+      "hex": "#E24749",
+      "id": "protopasta-pla-watermelon-crush-red-ht",
+      "name": "Watermelon Crush Red HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41d43181-69c6-4def-8daf-06f28d079d48"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6db4393-5cae-4032-ae8f-56f4de02e60f"
+      },
+      "hex": "#CE8D00",
+      "id": "protopasta-pla-what-karat-smooth-gold-ht",
+      "name": "What Karat? Smooth Gold HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c40e7c84-caad-4ecb-8c81-3d9a0f810a0d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e23149bb-719a-4c61-80d6-c52953abfb5f"
+      },
+      "hex": "#EDF0F2",
+      "id": "protopasta-pla-white-marble-ht",
+      "name": "White Marble HT",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "abdf5686-454e-4b5d-822c-563698e37eab"
+          },
+          "gtin": {
+            "spool": "640970864532"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b85137b4-a323-476f-aad6-fb6fad9bc27a"
+          },
+          "gtin": {
+            "spool": "640970865997"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac3bc7cd-9f2e-48a8-894d-a95f84dde8f5"
+      },
+      "hex": "#FFFFFF",
+      "id": "protopasta-pla-white-opaque-ht",
+      "name": "White Opaque HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5afb002f-b447-48a5-9357-ccdc81c12944"
+          },
+          "gtin": {
+            "spool": "640970863139"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "23dc25ca-e665-41ce-8d2c-577422f5de72"
+          },
+          "gtin": {
+            "spool": "640970863146"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4e58ce6-0f5c-4e47-8071-f03f1911a7f4"
+      },
+      "hex": "#0099E6",
+      "id": "protopasta-pla-winter-blue-glitter-flake-ht",
+      "name": "Winter Blue Glitter Flake HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d320e0a0-4fcc-4815-8b6e-f9bc20cf7ef9"
+          },
+          "gtin": {
+            "spool": "640970863368"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2260ceda-bcd8-40fc-ae9a-c4f69e2464eb"
+          },
+          "gtin": {
+            "spool": "850039562792"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb837ac4-cd8b-4c41-8617-5e627b987f45"
+      },
+      "hex": "#000000",
+      "id": "protopasta-pla-wonder-black-rainbow-glitter-ht",
+      "name": "Wonder Black Rainbow Glitter HT",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8b4af32-f864-42a7-b235-66a2ebc68ec9"
+          },
+          "gtin": {
+            "spool": "640970866475"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08ff1da1-8004-4697-92e1-062eda15d304"
+          },
+          "gtin": {
+            "spool": "640970866482"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

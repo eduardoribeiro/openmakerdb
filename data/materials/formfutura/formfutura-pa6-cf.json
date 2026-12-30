@@ -1,0 +1,70 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PA6/cf_pa6",
+    "ofd_uuid": "d3ca4219-aff7-43c2-a0f4-d2883fc3a3ef"
+  },
+  "id": "formfutura-pa6-cf",
+  "material_class": "PA6",
+  "name": "PA6 CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d3ca4219-aff7-43c2-a0f4-d2883fc3a3ef",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PA6/cf_pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bb512411-43e0-4113-bcb5-ad19dc06ed35"
+      },
+      "hex": "#000000",
+      "id": "formfutura-pa6-cf-luvocom-3f-paht-cf-9891-black",
+      "name": "LUVOCOM 3F PAHT CF 9891 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b889135c-5ae0-4d13-8e57-0584834555ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "051f5e47-8125-4629-8226-6a85eaae6ef2"
+      },
+      "hex": "#000000",
+      "id": "formfutura-pa6-cf-styx-cf15-black",
+      "name": "STYX -CF15 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e823d435-b2aa-4d93-af23-f0a930156ee3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

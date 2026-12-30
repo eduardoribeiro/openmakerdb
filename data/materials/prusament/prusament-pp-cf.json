@@ -1,0 +1,57 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PP/pp_cf",
+    "ofd_uuid": "098228e1-6c8e-4253-9a56-70cbc57ac86d"
+  },
+  "id": "prusament-pp-cf",
+  "material_class": "PP",
+  "name": "PP-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "098228e1-6c8e-4253-9a56-70cbc57ac86d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PP/pp_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 95,
+      "min": 75
+    },
+    "chamber_temp_c": {
+      "max": 90,
+      "min": 40
+    },
+    "density_g_cm3": 0.91,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a856db8c-6b2d-4a51-95c5-425f1de26aba"
+      },
+      "hex": "#333333",
+      "id": "prusament-pp-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97cd641a-aea9-4886-be72-858066353072"
+          },
+          "net_weight_g": 650
+        }
+      ]
+    }
+  ]
+}

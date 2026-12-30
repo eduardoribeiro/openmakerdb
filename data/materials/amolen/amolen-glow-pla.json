@@ -1,0 +1,353 @@
+{
+  "brand_id": "amolen",
+  "external_ids": {
+    "ofd_path": "amolen/PLA/glow_pla",
+    "ofd_uuid": "9fbab6a7-ee50-4a84-97a8-49fb01a2b955"
+  },
+  "id": "amolen-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9fbab6a7-ee50-4a84-97a8-49fb01a2b955",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/amolen/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3e556818-865c-41cd-bda0-4410276bcea9"
+      },
+      "glow": true,
+      "hex": "#0022FF",
+      "id": "amolen-glow-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e086a9a9-70f6-44bf-b99c-10e90e64f5fe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0d47903-37c4-44e9-846b-2a3e55e5db16"
+      },
+      "glow": true,
+      "hex": "#AE00FF",
+      "id": "amolen-glow-pla-blue-purple",
+      "name": "Blue Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c459289a-fd91-457b-86c9-846d9a8066cd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19269335-ef0e-4b0e-8032-fad4e686bf2a"
+      },
+      "glow": true,
+      "hex": "#0095FF",
+      "id": "amolen-glow-pla-firefly-blue",
+      "name": "Firefly Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "957ca370-c708-483f-a36d-32fb71c268fb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "698ca0bc-d694-4427-98c1-0bfd9c625165"
+      },
+      "glow": true,
+      "hex": "#00CC00",
+      "id": "amolen-glow-pla-firefly-green",
+      "name": "Firefly Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf73d7be-8986-4288-8243-8d9e631094a9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "994ea693-bd29-4420-938b-07f6fdacf0ea"
+      },
+      "glow": true,
+      "hex": "#00CC00",
+      "id": "amolen-glow-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62f018e4-662f-447f-9236-b49c117ab0b9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10c41000-7339-4c4e-afa8-44b607551cef"
+      },
+      "glow": true,
+      "hex": "#FA8423",
+      "id": "amolen-glow-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2c0cfbc-f914-49bf-bdb3-7a87c186481a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ce79504-d2de-4533-b0ea-da8755b10406"
+      },
+      "glow": true,
+      "hex": "#AE00FF",
+      "id": "amolen-glow-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eaed5f9b-3e22-4262-8339-dfe28ad7bb7a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0bb3caa-ef74-4635-aa50-a4f4adf5d331"
+      },
+      "glow": true,
+      "id": "amolen-glow-pla-rainbow-10m",
+      "multi_color_hexes": [
+        "#BE2ED6",
+        "#6459EB"
+      ],
+      "name": "Rainbow 10M",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d083f6b-6f04-4832-8f37-ee329761e72f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb39f6d3-e9c6-4e7f-94aa-2e9c6a222f07"
+      },
+      "glow": true,
+      "id": "amolen-glow-pla-rainbow-10m-neon-nightfall",
+      "multi_color_hexes": [
+        "#0095FF",
+        "#FF67F5",
+        "#1ADAFB",
+        "#AE00FF",
+        "#70FA00"
+      ],
+      "name": "Rainbow 10m -Neon Nightfall",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33740804-7e89-4588-98ad-79f31073ab04"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5902eca9-e272-4255-a59f-b2219e68b067"
+      },
+      "glow": true,
+      "id": "amolen-glow-pla-rainbow-5m",
+      "multi_color_hexes": [
+        "#FF67F5",
+        "#AE00FF",
+        "#1ADAFB",
+        "#0095FF"
+      ],
+      "name": "Rainbow 5m",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6112ee59-03de-4c00-9d65-2a35726781b8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7aac618b-de66-48d3-99d6-bd1d5cb50baa"
+      },
+      "glow": true,
+      "id": "amolen-glow-pla-rainbow-flux",
+      "multi_color_hexes": [
+        "#40B6E4",
+        "#F884E2",
+        "#BE2ED6"
+      ],
+      "name": "Rainbow Flux",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bd187b9-f992-479a-989d-c3574c37408e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9514c5e0-d807-4660-b50d-d3d0657b9684"
+      },
+      "glow": true,
+      "hex": "#ED2602",
+      "id": "amolen-glow-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d3099a7-9e62-46bc-8740-11068138a76f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44a66b44-e869-4ff1-99b2-431a05b68d5d"
+      },
+      "glow": true,
+      "id": "amolen-glow-pla-starry-sky-blue",
+      "multi_color_hexes": [
+        "#39B9DB",
+        "#545252"
+      ],
+      "name": "Starry Sky Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3bc04b3e-31a3-4cba-bf99-3838d4d80cb8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "785869bd-d4e3-472c-94ac-988e13d4dbb1"
+      },
+      "glow": true,
+      "hex": "#00CC00",
+      "id": "amolen-glow-pla-starry-sky-green",
+      "name": "Starry Sky Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50e3395c-8580-4156-b79b-9729acc1a76f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3a29ca44-8f61-4284-ad96-38f2a72cc6b7"
+      },
+      "glow": true,
+      "hex": "#FFFFFF",
+      "id": "amolen-glow-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78a7954e-986f-46f8-856a-5fbb43c690cd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1528b741-9156-46c1-869f-60778df67306"
+      },
+      "glow": true,
+      "hex": "#FFBF00",
+      "id": "amolen-glow-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ee7d1ad-e11c-4a3c-ba03-f4a5ea1e8127"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

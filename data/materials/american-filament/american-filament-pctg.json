@@ -1,0 +1,128 @@
+{
+  "brand_id": "american-filament",
+  "external_ids": {
+    "ofd_path": "american_filament/PCTG/pctg",
+    "ofd_uuid": "fa252c54-d58e-4c56-973d-f4b6201c7028"
+  },
+  "id": "american-filament-pctg",
+  "material_class": "PCTG",
+  "name": "PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fa252c54-d58e-4c56-973d-f4b6201c7028",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/american_filament/PCTG/pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c6720fa1-b24f-4ca1-8689-3d0e1a7e741c"
+      },
+      "hex": "#515234",
+      "id": "american-filament-pctg-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b808f2d-66d9-4640-a746-420280c01879"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14840191-c8c6-43f9-be75-45887bc6a19e"
+      },
+      "hex": "#FFFFFF",
+      "id": "american-filament-pctg-blizzard-white",
+      "name": "Blizzard White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5c50cae-7ebc-449a-82b4-7bae95199952"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6c0d0bf-491d-462f-9ef3-dfa3e5cba7b3"
+      },
+      "hex": "#6A6C6E",
+      "id": "american-filament-pctg-gunmetal-gray",
+      "name": "Gunmetal Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2ca86a5-5fb8-4ad3-9db0-4d1779f7ba92"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7a104177-f5ac-4bab-a5e0-09ab73c608ef"
+      },
+      "hex": "#000000",
+      "id": "american-filament-pctg-obsidian-black",
+      "name": "Obsidian Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74274614-138d-4960-9998-5227bab3d44c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ee9560aa-cd84-417a-bc85-200c279d8093"
+      },
+      "hex": "#3F0176",
+      "id": "american-filament-pctg-transparent-royal-purple",
+      "name": "Transparent Royal Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "766f3a9c-c382-46b9-8366-57fcd030419c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

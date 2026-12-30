@@ -1,0 +1,53 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PC/cf_pc",
+    "ofd_uuid": "bc408041-3307-4a07-b51d-c2641fafb76c"
+  },
+  "id": "add-north-pc-cf",
+  "material_class": "PC",
+  "name": "PC CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bc408041-3307-4a07-b51d-c2641fafb76c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PC/cf_pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "da1ae0fe-f57e-4caf-8dfd-b30b16c05575"
+      },
+      "hex": "#000000",
+      "id": "add-north-pc-cf-blend-ht-lcf-black",
+      "name": "Blend HT LCF Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8653f83-c0d1-4e8a-b8ed-0ca750bb23f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

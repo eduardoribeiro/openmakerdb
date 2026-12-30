@@ -1,0 +1,70 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PEI/9085_pei",
+    "ofd_uuid": "89bb7a56-bed7-4571-9018-27e2d5d22798"
+  },
+  "id": "fiberlogy-9085-pei",
+  "material_class": "PEI",
+  "name": "9085 PEI",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "89bb7a56-bed7-4571-9018-27e2d5d22798",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PEI/9085_pei"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 160
+    },
+    "density_g_cm3": 1.34,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 380,
+      "min": 350
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cc5aa706-af5a-4b2d-a888-360fd1fff6ee"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-9085-pei-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41d12822-0819-4d6c-b423-a695993e38d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9ccba3d-a887-4b33-8aed-dc7ae0960721"
+      },
+      "hex": "#EADAC2",
+      "id": "fiberlogy-9085-pei-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd7e3846-0904-46fa-b5d7-653f11fe71e0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PLA/pla_matte",
+    "ofd_uuid": "7dc49dc1-8caa-4a3f-ae42-5a98a5def2ed",
+    "spoolmandb_id": "sunlu/matte/pla"
+  },
+  "id": "sunlu-pla-matte",
+  "material_class": "PLA",
+  "name": "PLA Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7dc49dc1-8caa-4a3f-ae42-5a98a5def2ed",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PLA/pla_matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 166,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 170,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8e103a74-dcad-4aaf-bca8-7fbaf9b83be1",
+        "spoolmandb_id": "sunlu/matte/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "sunlu-pla-matte-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0faf5470-3654-474d-a412-fee308e62fc4"
+          },
+          "gtin": {
+            "spool": "6933582309626"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa13c407-d09b-4ffc-911a-35738bed2542"
+      },
+      "finish": "matte",
+      "hex": "#005BD3",
+      "id": "sunlu-pla-matte-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "372f7f78-205b-4a30-a829-f98bb942fd07"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "273ce387-1ab8-474d-9644-71ac492699bf",
+        "spoolmandb_id": "sunlu/matte/pla/bone-white"
+      },
+      "finish": "matte",
+      "hex": "#E3E0D3",
+      "id": "sunlu-pla-matte-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9062eaf1-8cd7-40ef-ab51-638a2e84ae95"
+          },
+          "gtin": {
+            "spool": "6933582323295"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed720caa-c701-44a6-b58e-6e9352c98811"
+      },
+      "finish": "matte",
+      "hex": "#C4D62D",
+      "id": "sunlu-pla-matte-bright-yellow",
+      "name": "Bright Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "095fa08e-47de-4636-8040-0e1315760ee6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af726126-1cce-4032-b102-ed667e806604",
+        "spoolmandb_id": "sunlu/matte/pla/clay"
+      },
+      "finish": "matte",
+      "hex": "#8B8372",
+      "id": "sunlu-pla-matte-clay",
+      "name": "Clay",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b268f8a-83f3-46c1-a28c-8aaa647be5bf"
+          },
+          "gtin": {
+            "spool": "6933582309695"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "493efb22-1ec4-47dc-9ca1-27e9522211f8"
+      },
+      "finish": "matte",
+      "hex": "#6A6C6E",
+      "id": "sunlu-pla-matte-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3835757c-7b12-45ca-b2b3-27e2033aae6c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d873fb0-01d0-46ca-9c8d-9bb902aab448",
+        "spoolmandb_id": "sunlu/matte/pla/green"
+      },
+      "finish": "matte",
+      "hex": "#08AA3D",
+      "id": "sunlu-pla-matte-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f353296-f03c-4b49-8546-8c689a016475"
+          },
+          "gtin": {
+            "spool": "6949575283132"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0191072f-37b9-4e56-a921-c700b893eaca",
+        "spoolmandb_id": "sunlu/matte/pla/grey"
+      },
+      "finish": "matte",
+      "hex": "#808080",
+      "id": "sunlu-pla-matte-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a81ecc12-a7c4-4ce9-b1f3-22e4badee3f8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3bd3774e-a27c-42d0-9681-9731619766b7",
+        "spoolmandb_id": "sunlu/matte/pla/klein-blue"
+      },
+      "finish": "matte",
+      "hex": "#1729AB",
+      "id": "sunlu-pla-matte-klein-blue",
+      "name": "Klein Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ffc216b-7a62-45e3-a19b-6646cad5467a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/matte/pla/lavender-purple"
+      },
+      "finish": "matte",
+      "hex": "#685BC7",
+      "id": "sunlu-pla-matte-lavender-purple",
+      "name": "Lavender Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ef8ff98-0bac-4a88-bd55-3c0e114d07b5"
+      },
+      "finish": "matte",
+      "hex": "#A1E1EA",
+      "id": "sunlu-pla-matte-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9eb411c-d693-4788-9b0e-9b8f686675df"
+          },
+          "gtin": {
+            "spool": "6949551816422"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ce89351-cdb7-4cfa-9875-bed942463e6f"
+      },
+      "finish": "matte",
+      "hex": "#EBFF57",
+      "id": "sunlu-pla-matte-light-yellow",
+      "name": "Light Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bdcdd1a-ffc3-4989-afa9-162e42eb43db"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/matte/pla/oak"
+      },
+      "finish": "matte",
+      "hex": "#C2B29A",
+      "id": "sunlu-pla-matte-oak",
+      "name": "Oak",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbb88fd7-1a2a-431f-aa9f-0036d8828bb6",
+        "spoolmandb_id": "sunlu/matte/pla/ocean-blue"
+      },
+      "finish": "matte",
+      "hex": "#A6D4E8",
+      "id": "sunlu-pla-matte-ocean-blue",
+      "name": "Ocean Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9adf52d0-5098-4bc9-8271-ee9d5dd02ec6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "981c2536-c7f5-4694-b97b-f8d048e2f37c",
+        "spoolmandb_id": "sunlu/matte/pla/olive-green"
+      },
+      "finish": "matte",
+      "hex": "#BAB86C",
+      "id": "sunlu-pla-matte-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c01cf9cf-6c83-4eb1-a5d4-6cfff50081b4"
+          },
+          "gtin": {
+            "spool": "6933582309718"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "53670fee-4e50-4ad9-a71e-f9f302b9d26f"
+      },
+      "finish": "matte",
+      "hex": "#FF8A2A",
+      "id": "sunlu-pla-matte-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3b42642-18db-4259-97d5-00b2e425503d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fb21e63-34cf-473d-aace-23f45ec00f5d",
+        "spoolmandb_id": "sunlu/matte/pla/pink"
+      },
+      "finish": "matte",
+      "hex": "#FFC0CB",
+      "id": "sunlu-pla-matte-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90e34909-a975-4f8a-ae23-8b8bebe3556b"
+          },
+          "gtin": {
+            "spool": "6949550961772"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4fd0c2a-00ec-44fe-a160-e7905e4339b0"
+      },
+      "finish": "matte",
+      "hex": "#B8E5E5",
+      "id": "sunlu-pla-matte-powder-blue",
+      "name": "Powder Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3e7adea-9f21-47ee-97b7-9d318208b97c"
+          },
+          "gtin": {
+            "spool": "6949575283149"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8899c8ce-bbc3-442f-94d4-fd36fb55320d"
+      },
+      "finish": "matte",
+      "hex": "#A54DCF",
+      "id": "sunlu-pla-matte-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e9beb23-cea3-4913-98a0-e7b705d25687"
+          },
+          "gtin": {
+            "spool": "6949575283194"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa67f1d9-dbc6-4cc0-a9b9-c203769108c2",
+        "spoolmandb_id": "sunlu/matte/pla/red"
+      },
+      "finish": "matte",
+      "hex": "#F61F1F",
+      "id": "sunlu-pla-matte-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a45c94a2-cd9a-4d82-901c-846ac82b565e"
+          },
+          "gtin": {
+            "spool": "6933582309640"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 170
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b6a1175-6ac1-45b6-9d51-2815bda86744",
+        "spoolmandb_id": "sunlu/matte/pla/sprout-green"
+      },
+      "finish": "matte",
+      "hex": "#DDF650",
+      "id": "sunlu-pla-matte-sprout-green",
+      "name": "Sprout Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60f7a551-f911-4000-8ffb-a26e6de726ce"
+          },
+          "gtin": {
+            "spool": "6933582323233"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/matte/pla/sunny-orange"
+      },
+      "finish": "matte",
+      "hex": "#ED7334",
+      "id": "sunlu-pla-matte-sunny-orange",
+      "name": "Sunny Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8f95278-07b2-4a87-bf15-f156e149eae6",
+        "spoolmandb_id": "sunlu/matte/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "sunlu-pla-matte-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fc8afb79-bfee-4f41-9c82-ae6cd6cfc433"
+          },
+          "gtin": {
+            "spool": "6933582309633"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 166
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/matte/pla/yellow"
+      },
+      "finish": "matte",
+      "hex": "#FFF13F",
+      "id": "sunlu-pla-matte-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    }
+  ]
+}

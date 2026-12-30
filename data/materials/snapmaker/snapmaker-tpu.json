@@ -1,0 +1,70 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/TPU/tpu",
+    "ofd_uuid": "03bb37bf-0e97-4282-a895-84e75c9fceba"
+  },
+  "id": "snapmaker-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "03bb37bf-0e97-4282-a895-84e75c9fceba",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "750215fd-8708-46bc-8a17-559c407da1d0"
+      },
+      "hex": "#000000",
+      "id": "snapmaker-tpu-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54b1d455-358e-41c5-8fa9-fb140c7402e0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dd09d55c-f18d-4cc7-90e9-b859ad5e6d8c"
+      },
+      "hex": "#F5CE00",
+      "id": "snapmaker-tpu-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "962c1a35-017d-4d6d-bc13-7949358bfedd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PLA/3d870",
+    "ofd_uuid": "3db1c4d0-dfd8-4b08-907c-3f10ba76d92f"
+  },
+  "id": "smart-materials-3d-pla-3d870",
+  "material_class": "PLA",
+  "name": "PLA 3D870",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3db1c4d0-dfd8-4b08-907c-3f10ba76d92f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PLA/3d870"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "db663f02-0277-47e1-9422-802c55c3d616"
+      },
+      "hex": "#DFDFD3",
+      "id": "smart-materials-3d-pla-3d870-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53d12a69-497f-4e63-81da-caf5f21fba9b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79bb4ae2-97e3-4d0b-9284-c81f0a734714"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-pla-3d870-true-black",
+      "name": "True Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b244dec8-076c-4762-96f1-53a72ff8b311"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

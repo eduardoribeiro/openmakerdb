@@ -1,0 +1,70 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/pla",
+    "ofd_uuid": "92be75e2-fa7a-4911-afa1-79af674db165",
+    "spoolmandb_id": "add-north/pla/pla"
+  },
+  "id": "add-north-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "92be75e2-fa7a-4911-afa1-79af674db165",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 238,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4228855e-5ae7-4b99-ab1b-4fb2d889badb",
+        "spoolmandb_id": "add-north/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-pla-r-re-add-black",
+      "name": "r RE-ADD Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df7e557b-236f-46a3-ac98-94d43fba7d8f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

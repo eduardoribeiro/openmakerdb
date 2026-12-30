@@ -1,0 +1,145 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PETG/petg_pro_matte",
+    "ofd_uuid": "3b566d45-c655-4524-82a2-c2aaf53ba280",
+    "spoolmandb_id": "add-north/pro-matte/petg"
+  },
+  "id": "add-north-petg-pro-matte",
+  "material_class": "PETG",
+  "name": "PETG PRO Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3b566d45-c655-4524-82a2-c2aaf53ba280",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PETG/petg_pro_matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/pro-matte/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 0
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6fc7f2b8-115d-42f9-adbb-0e6866c3f433",
+        "spoolmandb_id": "add-north/pro-matte/petg/black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "add-north-petg-pro-matte-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "699b5ba1-bcb3-4416-a38a-fcb9a92d96ff"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "17340a6b-b253-4d54-a0ce-f31789ef7938"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d28920e3-b8c8-41cc-9d89-5d61e7db5e9b"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c64d5ac8-ce3a-4119-95d3-177389a2c1ce",
+        "spoolmandb_id": "add-north/pro-matte/petg/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "add-north-petg-pro-matte-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1aedb1f9-4772-44c0-b039-df7154927988"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e208a59e-f8e6-4b56-9567-1e48562ce234"
+          },
+          "gtin": {
+            "spool": "7340182904073"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANPM14WHT"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e9da5ae8-a961-4efd-b2a8-bfdb988adb6b"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    }
+  ]
+}

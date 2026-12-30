@@ -1,0 +1,70 @@
+{
+  "brand_id": "ninjatek",
+  "external_ids": {
+    "ofd_path": "ninjatek/TPU/edge_tpu",
+    "ofd_uuid": "1685c8cd-2a89-4733-bae8-a4a726d9c3a0"
+  },
+  "id": "ninjatek-edge-tpu",
+  "material_class": "TPU",
+  "name": "Edge TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1685c8cd-2a89-4733-bae8-a4a726d9c3a0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/ninjatek/TPU/edge_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 0
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 225
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "13bc82e6-0711-45e2-99e0-0fe687177165"
+      },
+      "hex": "#000000",
+      "id": "ninjatek-edge-tpu-midnight-black",
+      "name": "Midnight Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14710cf3-9f19-45ba-893b-dfecc5974d12"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5be0709b-1b61-41f4-a81d-b835587e0de1"
+      },
+      "hex": "#FFFFFF",
+      "id": "ninjatek-edge-tpu-snow-white",
+      "name": "Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0959cfd5-6d52-4470-b21c-6e7ffffe8bb9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

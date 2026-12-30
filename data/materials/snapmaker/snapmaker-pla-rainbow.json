@@ -1,0 +1,113 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/pla_rainbow",
+    "ofd_uuid": "e0757371-ec36-4405-b719-1b161368f844",
+    "spoolmandb_id": "snapmaker/rainbow/pla"
+  },
+  "id": "snapmaker-pla-rainbow",
+  "material_class": "PLA",
+  "name": "PLA Rainbow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e0757371-ec36-4405-b719-1b161368f844",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/pla_rainbow"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/rainbow/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 25
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "snapmaker/rainbow/pla/pastel"
+      },
+      "id": "snapmaker-pla-rainbow-pastel",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#71D9F2",
+        "#77CEF0",
+        "#9AC5FB",
+        "#B5ACFF",
+        "#E29CE6",
+        "#FF9ED1",
+        "#FFC89B",
+        "#FBF4A3",
+        "#C6F5B5",
+        "#A1E7E3"
+      ],
+      "name": "Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aaec67b0-a5e7-4c74-8d43-8a9cd66a8cfd"
+      },
+      "id": "snapmaker-pla-rainbow-pastel-rainbow",
+      "multi_color_hexes": [
+        "#64C5D9",
+        "#68BFDF",
+        "#8CB1DF",
+        "#ABA5DC",
+        "#CB95D0",
+        "#D79FBD",
+        "#D7BFAA",
+        "#D0CEA9",
+        "#C6D4C0",
+        "#A1CECB"
+      ],
+      "name": "Pastel Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6acd451-69f4-4503-b2de-23143cf24d75"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,868 @@
+{
+  "brand_id": "devil-design",
+  "external_ids": {
+    "ofd_path": "devil_design/PLA/silk_pla",
+    "ofd_uuid": "e228adec-d8ff-4361-a465-8b8a946af8b6",
+    "spoolmandb_id": "devil-design/silk/pla"
+  },
+  "id": "devil-design-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e228adec-d8ff-4361-a465-8b8a946af8b6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/devil_design/PLA/silk_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "devil-design/silk/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/devildesign.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 225
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ea82d17f-f29a-4cbd-9300-74d24c3baecf",
+        "spoolmandb_id": "devil-design/silk/pla/blue"
+      },
+      "finish": "silk",
+      "hex": "#0066D9",
+      "id": "devil-design-silk-pla-blue",
+      "name": "BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8b5ca8d-2e35-46b8-bf5d-fefd4f6d6fdf"
+          },
+          "gtin": {
+            "spool": "5902280033646"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ebe535de-18ee-4297-80d1-823a8eb7c9a9",
+        "spoolmandb_id": "devil-design/silk/pla/bright-green"
+      },
+      "finish": "silk",
+      "hex": "#70A641",
+      "id": "devil-design-silk-pla-bright-green",
+      "name": "BRIGHT GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9f825c2-1640-40a2-9624-7306609f4b29"
+          },
+          "gtin": {
+            "spool": "5902280031512"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "devil-design/silk/pla/bright-orange"
+      },
+      "finish": "glossy",
+      "hex": "#EB9C52",
+      "id": "devil-design-silk-pla-bright-orange",
+      "name": "Bright orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94de81f6-19db-4abd-a856-0be6bf32b53f",
+        "spoolmandb_id": "devil-design/silk/pla/bright-pink"
+      },
+      "finish": "silk",
+      "hex": "#FD64B3",
+      "id": "devil-design-silk-pla-bright-pink",
+      "name": "BRIGHT PINK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d66e2e24-433d-4b61-95e0-11609385179d"
+          },
+          "gtin": {
+            "spool": "5902280031529"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbf11519-3b5f-4945-8ce6-ffee33ed8ee5",
+        "spoolmandb_id": "devil-design/silk/pla/bronze"
+      },
+      "finish": "silk",
+      "hex": "#A98C4B",
+      "id": "devil-design-silk-pla-bronze",
+      "name": "BRONZE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ffb865c7-9caf-4ecd-af01-021088ca37c0"
+          },
+          "gtin": {
+            "spool": "5902280031550"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "085bd788-34d4-4ff3-bec6-b605f015b7f0"
+      },
+      "finish": "silk",
+      "hex": "#875117",
+      "id": "devil-design-silk-pla-brown",
+      "name": "BROWN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ca97e7c-59a3-4069-b1f0-b0fb96cd8538"
+          },
+          "gtin": {
+            "spool": "5902280033868"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "132d5bcd-5fb3-4795-9c07-0f425f891ed9"
+      },
+      "finish": "silk",
+      "hex": "#32A584",
+      "id": "devil-design-silk-pla-cold-green",
+      "name": "COLD GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a72ee59-d2b2-4411-8842-12ac2036439c"
+          },
+          "gtin": {
+            "spool": "5902280033639"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0920f6a-baba-4368-85ef-26692ae1b883",
+        "spoolmandb_id": "devil-design/silk/pla/copper"
+      },
+      "finish": "silk",
+      "hex": "#C06341",
+      "id": "devil-design-silk-pla-copper",
+      "name": "COPPER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e35d96ea-6858-4664-912f-694899b7f65d"
+          },
+          "gtin": {
+            "spool": "5902280033387"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "53bda924-1684-4f69-b749-cd7d9e5c2674"
+      },
+      "finish": "silk",
+      "hex": "#C60F3E",
+      "id": "devil-design-silk-pla-dark-red",
+      "name": "DARK RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f1c0236-1b41-4107-9d5f-8a6ebabd1e90"
+          },
+          "gtin": {
+            "spool": "5902280033721"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "140dd23d-a453-461a-aae5-bc98b44b59e2"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-cold-green-plus-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#61C680"
+      ],
+      "name": "DUAL COLD GREEN + BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b380f96-6c35-4bc4-92b7-498967eb7015"
+          },
+          "gtin": {
+            "spool": "5902280033783"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14973ff1-d020-4210-9836-7ec699cf04fa"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-cold-green-plus-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#3292B2",
+        "#F6C500"
+      ],
+      "name": "DUAL COLD GREEN + GOLD",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "612611b4-3a31-4033-94e5-b1ffd7c4dd97"
+          },
+          "gtin": {
+            "spool": "5902280033790"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b0cb849-a435-4d92-989a-6f9c3fa80220"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-cold-green-plus-violet",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#02776F",
+        "#E34A94"
+      ],
+      "name": "DUAL COLD GREEN + VIOLET",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e459e900-0a5a-4053-ad26-2a5cef0f9eb1"
+          },
+          "gtin": {
+            "spool": "5902280033929"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dcfb9722-de0f-418f-859b-44f2e202cb0d"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-cold-green-plus-white",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F5F5F5",
+        "#00B4BC"
+      ],
+      "name": "DUAL COLD GREEN + WHITE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb7ff2a4-c831-4b76-afa5-5a92c520ff75"
+          },
+          "gtin": {
+            "spool": "5902280033806"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ac80848-1f10-440c-9f9b-75674ff2df5b"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-dark-red-plus-super-violet",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#CC393F",
+        "#0353BA"
+      ],
+      "name": "DUAL DARK RED + SUPER VIOLET",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bfcf414-b13a-4224-afd1-c557dffdd6b7"
+          },
+          "gtin": {
+            "spool": "5902280033936"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c603c528-83ee-4026-beb7-1a952f65d60f"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-gold-plus-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#0078BF"
+      ],
+      "name": "DUAL GOLD + BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "535f3b4d-1077-4ee0-9c14-8a3750cce073"
+          },
+          "gtin": {
+            "spool": "5902280033851"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09bae9b0-3264-490a-9e45-96c1c53f54db"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-gold-plus-brown",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F3B400",
+        "#875117"
+      ],
+      "name": "DUAL GOLD + BROWN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c659cf6-7b1a-4aa1-8beb-bc97a5f77ea4"
+          },
+          "gtin": {
+            "spool": "5902280033905"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f32f57ba-14d0-4d13-b4d4-c03002aad1f2"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-gold-plus-dark-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#CC393F",
+        "#F6C500"
+      ],
+      "name": "DUAL GOLD + DARK RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97275c88-f081-4efc-b843-e1c593f46c20"
+          },
+          "gtin": {
+            "spool": "5902280033899"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41a23c69-a77b-4ae1-b748-069355c19983"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-pink-pearl-plus-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0066D9",
+        "#E34A94"
+      ],
+      "name": "DUAL PINK PEARL + BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89eaa1f2-c42f-4f79-bd4a-fdae67d9195e"
+          },
+          "gtin": {
+            "spool": "5902280033844"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9aa8236-b1e7-4a2f-a972-34f0d306be32"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-pink-pearl-plus-cold-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E34A94",
+        "#02776F"
+      ],
+      "name": "DUAL PINK PEARL + COLD GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6abb5db-195f-4c4a-aca7-c1b87b4d6a1f"
+          },
+          "gtin": {
+            "spool": "5902280033820"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fd934b84-d075-41b0-9601-d0be334ed478"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-pink-pearl-plus-gold",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E34A94",
+        "#F6C500"
+      ],
+      "name": "DUAL PINK PEARL + GOLD",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13bbdcb2-8b7d-4f08-81e7-ce509399a51f"
+          },
+          "gtin": {
+            "spool": "5902280033813"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad3e0fc1-88c7-42f6-9c6b-3575c1fde0b4"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-pink-pearl-plus-orange",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E34A94",
+        "#FF8133"
+      ],
+      "name": "DUAL PINK PEARL + ORANGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f310191-2f1f-4e5e-8261-d237d234dfc3"
+          },
+          "gtin": {
+            "spool": "5902280033837"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e44c60f5-d83f-4c9f-b2e5-7db35df4fe64"
+      },
+      "finish": "silk",
+      "id": "devil-design-silk-pla-dual-pink-pearl-plus-violet",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E34A94",
+        "#0353BA"
+      ],
+      "name": "DUAL PINK PEARL + VIOLET",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a23ce941-b1f2-4aa8-b9c3-6431cc25365d"
+          },
+          "gtin": {
+            "spool": "5902280033912"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd38c23b-4dfa-4680-9da1-d564162f754f",
+        "spoolmandb_id": "devil-design/silk/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#F3B400",
+      "id": "devil-design-silk-pla-gold",
+      "name": "GOLD",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "165ac729-d91e-49dd-b776-5412823d5229"
+          },
+          "gtin": {
+            "spool": "5902280031543"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e154879f-5ff3-4ce3-85d3-0cdfffc36bec",
+        "spoolmandb_id": "devil-design/silk/pla/green"
+      },
+      "finish": "silk",
+      "hex": "#1DAF5E",
+      "id": "devil-design-silk-pla-green",
+      "name": "GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db05b07d-3524-4791-a78e-2a92a15fa2f8"
+          },
+          "gtin": {
+            "spool": "5902280033370"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5cccbf74-c0db-48a9-a09f-9f4a90022118",
+        "spoolmandb_id": "devil-design/silk/pla/light-gold"
+      },
+      "finish": "silk",
+      "hex": "#F6C500",
+      "id": "devil-design-silk-pla-light-gold",
+      "name": "LIGHT GOLD",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad52ab4f-9b1c-4a8b-b705-d7a240ca52e2"
+          },
+          "gtin": {
+            "spool": "5902280032175"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f517896-ca3e-4394-b4b2-5da6be0503a2"
+      },
+      "finish": "silk",
+      "hex": "#FA8423",
+      "id": "devil-design-silk-pla-orange",
+      "name": "ORANGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47c936f9-e243-4f63-95e0-a20b2c8c6f66"
+          },
+          "gtin": {
+            "spool": "5902280033615"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83d366bc-be29-4f63-95a2-73af4047b449"
+      },
+      "finish": "silk",
+      "hex": "#F2306E",
+      "id": "devil-design-silk-pla-pink-pearl",
+      "name": "PINK PEARL",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7487b580-6b15-479b-9873-8c8cd4a93974"
+          },
+          "gtin": {
+            "spool": "5902280033431"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "devil-design/silk/pla/red"
+      },
+      "finish": "glossy",
+      "hex": "#CB7375",
+      "id": "devil-design-silk-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e80e8c00-47c9-4083-95d2-1c869ba40e2b"
+      },
+      "finish": "silk",
+      "hex": "#CB4726",
+      "id": "devil-design-silk-pla-rusty",
+      "name": "RUSTY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da38f62b-527e-4077-af6c-aaaea06b8c4a"
+          },
+          "gtin": {
+            "spool": "5902280033738"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af94141e-d15f-49c9-8c68-93ba88a0a356",
+        "spoolmandb_id": "devil-design/silk/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#949597",
+      "id": "devil-design-silk-pla-silver",
+      "name": "SILVER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "497e1f35-af0b-4322-837b-09ad9a703bbd"
+          },
+          "gtin": {
+            "spool": "5902280033073"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8499784e-17c9-407b-9108-e6ceb3f70f43"
+      },
+      "finish": "silk",
+      "hex": "#70A641",
+      "id": "devil-design-silk-pla-super-green",
+      "name": "SUPER GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb759a01-6398-4191-b757-1659712ea336"
+          },
+          "gtin": {
+            "spool": "5902280033554"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "35779715-75d1-4fdf-b770-e03035e5c61d"
+      },
+      "finish": "silk",
+      "hex": "#4921C1",
+      "id": "devil-design-silk-pla-super-violet",
+      "name": "SUPER VIOLET",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b869658c-354b-4d34-8036-bd2d2e31168e"
+          },
+          "gtin": {
+            "spool": "5902280033592"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "447b7aed-7dfb-4338-85c2-b2be39aaaeef"
+      },
+      "finish": "silk",
+      "hex": "#F5E457",
+      "id": "devil-design-silk-pla-super-yellow",
+      "name": "SUPER YELLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "452b6645-783e-4567-ac15-bc380161e1c8"
+          },
+          "gtin": {
+            "spool": "5902280033882"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb7847ed-d8ff-4452-a845-e72fcd58adc8"
+      },
+      "finish": "silk",
+      "hex": "#C9D0D4",
+      "id": "devil-design-silk-pla-tinum",
+      "name": "TINUM",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c6272d1-3a72-49c1-87e9-534d3f91bdc4"
+          },
+          "gtin": {
+            "spool": "5902280033622"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a192155-9c26-4066-868c-18adb0971fb7"
+      },
+      "finish": "silk",
+      "hex": "#7769BC",
+      "id": "devil-design-silk-pla-violet",
+      "name": "VIOLET",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b9bb6be-6140-44b8-9599-bd62be26ba28"
+          },
+          "gtin": {
+            "spool": "5902280033875"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f25831cb-6d79-44d0-a3ce-e3be131b2228",
+        "spoolmandb_id": "devil-design/silk/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#F5F5F5",
+      "id": "devil-design-silk-pla-white",
+      "name": "WHITE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b224789-0d75-472a-9766-2e0b2212a6b0"
+          },
+          "gtin": {
+            "spool": "5902280031772"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    }
+  ]
+}

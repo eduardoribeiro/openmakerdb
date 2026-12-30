@@ -1,0 +1,70 @@
+{
+  "brand_id": "polylite",
+  "external_ids": {
+    "ofd_path": "polylite/ABS/metallic_abs",
+    "ofd_uuid": "84823c84-4274-4a54-a5c0-a7dd4b9b852a"
+  },
+  "id": "polylite-metallic-abs",
+  "material_class": "ABS",
+  "name": "Metallic ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "84823c84-4274-4a54-a5c0-a7dd4b9b852a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polylite/ABS/metallic_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.12,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "90d9157a-f5db-440f-8c24-3e6c56ce2791"
+      },
+      "hex": "#0D2441",
+      "id": "polylite-metallic-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c97aaaaf-8971-43b7-b882-c02a5562bda9"
+          },
+          "gtin": {
+            "spool": "6938936713807"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5a99e3c-9417-432d-b86b-c75d6669d78d"
+      },
+      "hex": "#3D441E",
+      "id": "polylite-metallic-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a4e7b8a-3fa7-40fc-8ba3-373c1c9bd43f"
+          },
+          "gtin": {
+            "spool": "6938936713814"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

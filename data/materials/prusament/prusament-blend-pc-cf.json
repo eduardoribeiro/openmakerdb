@@ -1,0 +1,56 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/blend/pc-cf"
+  },
+  "id": "prusament-blend-pc-cf",
+  "material_class": "PC-CF",
+  "name": "Blend",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/blend/pc-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 295,
+      "min": 275
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/blend/pc-cf/black"
+      },
+      "hex": "#262727",
+      "id": "prusament-blend-pc-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

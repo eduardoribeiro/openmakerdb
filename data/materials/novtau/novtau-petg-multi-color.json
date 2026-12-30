@@ -1,0 +1,402 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PETG/petg_multi_color",
+    "ofd_uuid": "6cabcd1e-11ae-4b3a-83df-9e4f7019e3fd",
+    "spoolmandb_id": "novtau/multi-color/petg"
+  },
+  "id": "novtau-petg-multi-color",
+  "material_class": "PETG",
+  "name": "PETG Multi-Color",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6cabcd1e-11ae-4b3a-83df-9e4f7019e3fd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PETG/petg_multi_color"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/multi-color/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f8279314-a0ee-4028-b271-aad7f05fd18c",
+        "spoolmandb_id": "novtau/multi-color/petg/autumn-blaze"
+      },
+      "id": "novtau-petg-multi-color-autumn-blaze",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F69154",
+        "#CC442B"
+      ],
+      "name": "Autumn Blaze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae91f54c-cc8a-474f-98d8-eb59291b702c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "945f604c-1da7-4234-a138-052c81c5dfce",
+        "spoolmandb_id": "novtau/multi-color/petg/candy-rainbow"
+      },
+      "id": "novtau-petg-multi-color-candy-rainbow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#5BA3BF",
+        "#E9B777"
+      ],
+      "name": "Candy Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c86039c4-39e6-4c9d-9cb3-4f4e90890777"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fcd7ae89-7e5e-4631-853c-355e0b6c8729",
+        "spoolmandb_id": "novtau/multi-color/petg/candy-rainbow-mix"
+      },
+      "id": "novtau-petg-multi-color-candy-rainbow-mix",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D868AF",
+        "#55C89E",
+        "#E1D172"
+      ],
+      "name": "Candy Rainbow Mix",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54eed334-cac8-45df-b0ce-6e0b986d7841"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9eeea3ec-87ec-44af-b496-0cc2a2218839",
+        "spoolmandb_id": "novtau/multi-color/petg/cosmic-rainbow"
+      },
+      "id": "novtau-petg-multi-color-cosmic-rainbow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#498CB6",
+        "#C6A360",
+        "#A25AAD"
+      ],
+      "name": "Cosmic Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5f38943-054e-4966-b46d-92f672998a10"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f93f988-94a4-4922-add8-f4da3d6105e2",
+        "spoolmandb_id": "novtau/multi-color/petg/macaron"
+      },
+      "id": "novtau-petg-multi-color-macaron",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E5CDAE",
+        "#8FC4BA"
+      ],
+      "name": "Macaron",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7df88c66-e05b-45d6-b8ef-7d058efc051e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83a42a25-94b2-4341-b701-304de87c689d",
+        "spoolmandb_id": "novtau/multi-color/petg/mini-rainbow"
+      },
+      "id": "novtau-petg-multi-color-mini-rainbow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#C1679F",
+        "#51A2D0",
+        "#D2C067"
+      ],
+      "name": "Mini Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64d41b52-5446-4ec0-a19b-1b9decd18cfc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a27a305-5361-4f12-9f93-41b0498746e3",
+        "spoolmandb_id": "novtau/multi-color/petg/rainbow-autumn"
+      },
+      "id": "novtau-petg-multi-color-rainbow-autumn",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E565AD",
+        "#F5A4CE"
+      ],
+      "name": "Rainbow Autumn",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae956c4a-b0a4-40fd-9ce1-9199fd30f0ac"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ab8830e-a971-4be1-a59e-a1da67ec0a24",
+        "spoolmandb_id": "novtau/multi-color/petg/rainbow-ice-crystal"
+      },
+      "id": "novtau-petg-multi-color-rainbow-ice-crystal",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E890B4",
+        "#FBAECF"
+      ],
+      "name": "Rainbow Ice Crystal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a991f8b-c137-4544-bb15-df4dd7010edc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "daa8f80b-d2da-4579-a7e9-f1f6b9b0d4fb",
+        "spoolmandb_id": "novtau/multi-color/petg/rainbow-mist"
+      },
+      "id": "novtau-petg-multi-color-rainbow-mist",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#46A6CF",
+        "#8C9CDF",
+        "#779EDA"
+      ],
+      "name": "Rainbow Mist",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c2fd22f-50cf-4417-b207-dad52a281cc8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb58f018-7abd-4ca0-a2c8-346291f9591d",
+        "spoolmandb_id": "novtau/multi-color/petg/rainbow-star-sand"
+      },
+      "id": "novtau-petg-multi-color-rainbow-star-sand",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D4C33A",
+        "#3FCFA0",
+        "#97CD76"
+      ],
+      "name": "Rainbow Star Sand",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cce9e5a8-1345-4555-91b0-bf2fb5869846"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8b668408-8d3c-42d1-885c-e01c421c0776",
+        "spoolmandb_id": "novtau/multi-color/petg/rainbow-summer"
+      },
+      "id": "novtau-petg-multi-color-rainbow-summer",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#59C996",
+        "#53BF86"
+      ],
+      "name": "Rainbow Summer",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64cb3e62-366e-492d-a79a-2d0b94c7f490"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "877c0b9e-cd1c-4346-a788-cdbc5306856c",
+        "spoolmandb_id": "novtau/multi-color/petg/spring-bloom"
+      },
+      "id": "novtau-petg-multi-color-spring-bloom",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#B0DC73",
+        "#38B96C"
+      ],
+      "name": "Spring Bloom",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c1d6fdc1-4acf-4dd0-a83b-5a476322c98a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4fb85054-a082-4ea0-9b95-a34153233cbd",
+        "spoolmandb_id": "novtau/multi-color/petg/summer-breeze"
+      },
+      "id": "novtau-petg-multi-color-summer-breeze",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#A9D3E2",
+        "#64A8CC"
+      ],
+      "name": "Summer Breeze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4a11e95-679e-4cbe-9dcd-8ec8141dd1d7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a69608dd-d8c6-4cb9-9eb8-acd10708d858",
+        "spoolmandb_id": "novtau/multi-color/petg/winter-glow"
+      },
+      "id": "novtau-petg-multi-color-winter-glow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#A7B9EF",
+        "#6886C3"
+      ],
+      "name": "Winter Glow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1443997f-92f3-431d-b9eb-457a2783b5c0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

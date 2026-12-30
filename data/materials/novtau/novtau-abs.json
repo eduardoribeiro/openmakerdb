@@ -1,0 +1,369 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/ABS/abs",
+    "ofd_uuid": "4eb9e653-3948-402b-9207-dccf54a96c43",
+    "spoolmandb_id": "novtau/abs/abs"
+  },
+  "id": "novtau-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4eb9e653-3948-402b-9207-dccf54a96c43",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "ad1ae98b-f689-4541-b7b2-745eb99d2cc1"
+      },
+      "hex": "#1B3596",
+      "id": "novtau-abs-azure",
+      "name": "Azure",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bafe6f95-34af-4d9c-9a08-c57814a52d1f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "779bd892-ae3d-4ed3-8a1c-2fa3bc93aa10",
+        "spoolmandb_id": "novtau/abs/abs/black"
+      },
+      "hex": "#313130",
+      "id": "novtau-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f3ea696-a487-4466-b200-bfc5f7a28ca4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "697c4b1c-ff3d-49b1-9ee8-1b276b5a7714",
+        "spoolmandb_id": "novtau/abs/abs/blue"
+      },
+      "hex": "#1B3595",
+      "id": "novtau-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20df3508-5c9c-419e-829e-ba4fa083f16c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9d76fac-3ee5-4845-8e5b-94dbbd863189",
+        "spoolmandb_id": "novtau/abs/abs/bronze"
+      },
+      "hex": "#706747",
+      "id": "novtau-abs-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c62c06b5-9ed7-4004-bde6-0650a75f7f91"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d20c18c0-b8ed-4d07-a28e-b19d9fd8450c",
+        "spoolmandb_id": "novtau/abs/abs/brown"
+      },
+      "hex": "#5D2F2A",
+      "id": "novtau-abs-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22e77f3e-4daa-454a-a007-529848f30160"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ffbafac0-6d09-491f-a206-fc4d6979b5f8",
+        "spoolmandb_id": "novtau/abs/abs/gold"
+      },
+      "hex": "#CA872E",
+      "id": "novtau-abs-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c914f14-70e0-4b3e-b304-67720dff178f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "035af06d-c053-44ed-be01-10700a8ed3f3",
+        "spoolmandb_id": "novtau/abs/abs/gray"
+      },
+      "hex": "#999C9B",
+      "id": "novtau-abs-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51995451-6d46-4ead-bcff-2620d93f5c37"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0f6cdf3e-f6b7-4e64-b0ff-f7060dd2427d",
+        "spoolmandb_id": "novtau/abs/abs/green"
+      },
+      "hex": "#067940",
+      "id": "novtau-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ed4b1ef5-844a-4760-a4bf-9a4edda63465"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6951cf7-2356-4466-94c6-66c1af99f29c",
+        "spoolmandb_id": "novtau/abs/abs/natural"
+      },
+      "hex": "#C8BCA1",
+      "id": "novtau-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a16f70e3-e23e-4617-b6c9-196691d8218e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2bc525ff-2355-4eb9-838d-2214b4e8a72a",
+        "spoolmandb_id": "novtau/abs/abs/pale-blue"
+      },
+      "hex": "#6CC1B3",
+      "id": "novtau-abs-pale-blue",
+      "name": "Pale Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0cd78a6-75cf-4c04-88b0-64c3a12dfe25"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6fff54cf-2f55-4d31-aa88-897ddb783072",
+        "spoolmandb_id": "novtau/abs/abs/red"
+      },
+      "hex": "#D91527",
+      "id": "novtau-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "183b7e96-96f4-4a85-b22d-7ade429beef2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e944d613-0fac-4444-80d5-481ae78f3985",
+        "spoolmandb_id": "novtau/abs/abs/skin-tone"
+      },
+      "hex": "#DCB289",
+      "id": "novtau-abs-skin-tone",
+      "name": "Skin Tone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a7d05fe-2b66-46c7-b221-d28f59726853"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "afc2aab2-4f49-4934-b217-53fced3ba310",
+        "spoolmandb_id": "novtau/abs/abs/sky-blue"
+      },
+      "hex": "#24A7D1",
+      "id": "novtau-abs-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "548d282a-d7de-447b-b41d-c0edc128b1dd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f445512-86a7-4b9a-85f9-0fb1ce011634",
+        "spoolmandb_id": "novtau/abs/abs/tangerine-yellow"
+      },
+      "hex": "#E8B20B",
+      "id": "novtau-abs-tangerine-yellow",
+      "name": "Tangerine Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d57a801f-5b00-44e9-a229-72142a57ae0f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f1ee65f-8046-4319-9cb0-cc29ba09866d",
+        "spoolmandb_id": "novtau/abs/abs/white"
+      },
+      "hex": "#E3E1D5",
+      "id": "novtau-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41c06119-e7aa-4f89-a558-3db54f552b97"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1719c455-2100-43c5-9bb0-b8de2dec2fc7",
+        "spoolmandb_id": "novtau/abs/abs/wood-tone"
+      },
+      "hex": "#AE9170",
+      "id": "novtau-abs-wood-tone",
+      "name": "Wood Tone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "297c39c3-5ccf-4feb-9c00-77990ea1d312"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

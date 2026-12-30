@@ -1,0 +1,57 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/nfc/pp-gf"
+  },
+  "id": "prusament-nfc-pp-gf",
+  "material_class": "PP-GF",
+  "name": "(NFC)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/nfc/pp-gf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 105,
+      "min": 85
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 235
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 278,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/nfc/pp-gf/natural"
+      },
+      "hex": "#FFFFFF",
+      "id": "prusament-nfc-pp-gf-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

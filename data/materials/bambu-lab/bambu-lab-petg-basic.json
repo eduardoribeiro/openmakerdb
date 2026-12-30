@@ -1,0 +1,378 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PETG/petg_basic",
+    "ofd_uuid": "6367af9f-db6d-492d-93f1-4398e064ad67"
+  },
+  "id": "bambu-lab-petg-basic",
+  "material_class": "PETG",
+  "name": "PETG Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6367af9f-db6d-492d-93f1-4398e064ad67",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PETG/petg_basic"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "chamber_temp_c": {
+      "max": 50,
+      "min": 35
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "refill"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "87879f9c-2caa-4fad-87ef-62e7aa348f79"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-petg-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8fd5912-cb98-4a6b-9391-8f3546217f0b"
+          },
+          "gtin": {
+            "refill": "6937285509888",
+            "spool": "6937285509710"
+          },
+          "net_weight_g": 1000,
+          "sku": "30105",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ecef815c-8b68-46f7-9e87-9bf9e3c9b325"
+      },
+      "hex": "#DBC8B6",
+      "id": "bambu-lab-petg-basic-dark-beige",
+      "name": "Dark Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6e92b3c-6a4b-492c-a3ad-23744e5037b9"
+          },
+          "net_weight_g": 1000,
+          "sku": "30403",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3a75b33-874d-49f8-9c0d-c07938c373ce"
+      },
+      "hex": "#502C1E",
+      "id": "bambu-lab-petg-basic-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45a17df5-f8c0-463c-985e-1772c033d699"
+          },
+          "gtin": {
+            "refill": "6937285510181",
+            "spool": "6937285510044"
+          },
+          "net_weight_g": 1000,
+          "sku": "30800",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b5eeb0e-bea9-43a2-8d76-71c9c1305d23"
+      },
+      "hex": "#7F7E83",
+      "id": "bambu-lab-petg-basic-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e01d827-c103-42fc-99a4-35e17d7b8258"
+          },
+          "gtin": {
+            "refill": "6937285509901",
+            "spool": "6937285509734"
+          },
+          "net_weight_g": 1000,
+          "sku": "30107",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78d5f11b-5812-490b-8736-152725e659e1"
+      },
+      "hex": "#009639",
+      "id": "bambu-lab-petg-basic-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "185ff007-691f-40da-84b1-e29ff0d3100f"
+          },
+          "net_weight_g": 1000,
+          "sku": "30502",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "8099a95f-dfbe-4bb5-824c-65c394241d2a"
+      },
+      "hex": "#62AF41",
+      "id": "bambu-lab-petg-basic-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "99c9e60b-1db5-45aa-9d5e-763f53e4c763"
+          },
+          "gtin": {
+            "spool": "6975337032847"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce2b3463-95bf-4b11-a4fa-8451370e4020"
+      },
+      "hex": "#688197",
+      "id": "bambu-lab-petg-basic-misty-blue",
+      "name": "Misty Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6bef8b4-b516-43db-8976-fb0a9f11ff41"
+          },
+          "net_weight_g": 1000,
+          "sku": "30108",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f4e9da1-0d07-4594-a051-4a941d08ec6b"
+      },
+      "hex": "#0086D6",
+      "id": "bambu-lab-petg-basic-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e9eafe4-c157-4d56-ae6e-0845a8f5f914"
+          },
+          "net_weight_g": 1000,
+          "sku": "30604",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb77ebda-7f85-49d3-8b20-2a483f6a1504"
+      },
+      "hex": "#FF671F",
+      "id": "bambu-lab-petg-basic-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e65464b-622f-4c9d-801a-dfad12d7f5d4"
+          },
+          "net_weight_g": 1000,
+          "sku": "30301",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c0026da-e31c-474d-9ddf-8d4e03a13bd9"
+      },
+      "hex": "#034638",
+      "id": "bambu-lab-petg-basic-pine-green",
+      "name": "Pine Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40c90248-04d0-4ce5-87e3-f994f8d03142"
+          },
+          "net_weight_g": 1000,
+          "sku": "30503",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "3df81480-1dea-4348-ac28-d83e71f2710b"
+      },
+      "hex": "#990E95",
+      "id": "bambu-lab-petg-basic-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdce3259-2361-44b8-b5c0-17f20c5718f7"
+          },
+          "gtin": {
+            "spool": "6975337032830"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fc25abb7-5858-438a-a1be-6c350df3e77f"
+      },
+      "hex": "#D6001C",
+      "id": "bambu-lab-petg-basic-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5508a6a-38fe-441c-9d0f-8f08cb3c09cb"
+          },
+          "gtin": {
+            "refill": "6937285510143",
+            "spool": "6937285509741"
+          },
+          "net_weight_g": 1000,
+          "sku": "30201",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3bb3702-65cd-4e24-a7ab-b5fb7c9fe9df"
+      },
+      "hex": "#001489",
+      "id": "bambu-lab-petg-basic-reflex-blue",
+      "name": "Reflex Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e373cc8e-758e-4ef9-825b-de5a001a386e"
+          },
+          "gtin": {
+            "refill": "6937285510167",
+            "spool": "6937285509765"
+          },
+          "net_weight_g": 1000,
+          "sku": "30603",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "472d33bf-1bae-4668-bebd-83803fd42fa5"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-petg-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "980150da-0437-4958-87da-0ddbc50cd0c5"
+          },
+          "gtin": {
+            "refill": "6937285509895",
+            "spool": "6937285509727"
+          },
+          "net_weight_g": 1000,
+          "sku": "30106",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b57fc8cb-082f-4831-8147-ca370eb5b276"
+      },
+      "hex": "#FCE300",
+      "id": "bambu-lab-petg-basic-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1325c255-c6d2-444c-bdaa-73569c772bd9"
+          },
+          "gtin": {
+            "refill": "6937285510150",
+            "spool": "6937285509758"
+          },
+          "net_weight_g": 1000,
+          "sku": "30402",
+          "spool_type": "refill",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

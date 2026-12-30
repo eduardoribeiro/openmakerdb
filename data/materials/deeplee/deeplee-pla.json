@@ -1,0 +1,533 @@
+{
+  "brand_id": "deeplee",
+  "external_ids": {
+    "ofd_path": "deeplee/PLA/pla",
+    "ofd_uuid": "8b568eab-20f0-4208-9be1-a9850aaa9991",
+    "spoolmandb_id": "deeplee/pla/pla"
+  },
+  "id": "deeplee-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8b568eab-20f0-4208-9be1-a9850aaa9991",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/deeplee/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "deeplee/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/deeplee.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/beige"
+      },
+      "hex": "#DDCDAC",
+      "id": "deeplee-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "025447cb-9bad-4409-98bc-beb882bd36bd",
+        "spoolmandb_id": "deeplee/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "deeplee-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db713254-7534-42c4-900c-610991502f8a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/blue"
+      },
+      "hex": "#1017B3",
+      "id": "deeplee-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/brown"
+      },
+      "hex": "#9C7860",
+      "id": "deeplee-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/clear"
+      },
+      "id": "deeplee-pla-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/gray"
+      },
+      "hex": "#B4B0AD",
+      "id": "deeplee-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/light-green"
+      },
+      "hex": "#6EDC85",
+      "id": "deeplee-pla-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-beige"
+      },
+      "hex": "#EFD8BE",
+      "id": "deeplee-pla-matte-beige",
+      "name": "Matte Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-black"
+      },
+      "hex": "#000000",
+      "id": "deeplee-pla-matte-black",
+      "name": "Matte Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-blue-grey"
+      },
+      "hex": "#6699CC",
+      "id": "deeplee-pla-matte-blue-grey",
+      "name": "Matte Blue Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-gris-ardoise"
+      },
+      "hex": "#989898",
+      "id": "deeplee-pla-matte-gris-ardoise",
+      "name": "Matte Gris ardoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-ice-blue"
+      },
+      "hex": "#84BDF5",
+      "id": "deeplee-pla-matte-ice-blue",
+      "name": "Matte Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-mint-green"
+      },
+      "hex": "#ADEBB3",
+      "id": "deeplee-pla-matte-mint-green",
+      "name": "Matte Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-navy-blue"
+      },
+      "hex": "#000080",
+      "id": "deeplee-pla-matte-navy-blue",
+      "name": "Matte Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-ruby-red"
+      },
+      "hex": "#E60000",
+      "id": "deeplee-pla-matte-ruby-red",
+      "name": "Matte Ruby Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-sakura-pink"
+      },
+      "hex": "#FFB7C5",
+      "id": "deeplee-pla-matte-sakura-pink",
+      "name": "Matte Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-slate-grey"
+      },
+      "hex": "#B0B0B2",
+      "id": "deeplee-pla-matte-slate-grey",
+      "name": "Matte Slate Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-sunshine-yellow"
+      },
+      "hex": "#EBCA49",
+      "id": "deeplee-pla-matte-sunshine-yellow",
+      "name": "Matte Sunshine Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-teal-green"
+      },
+      "hex": "#00D2D0",
+      "id": "deeplee-pla-matte-teal-green",
+      "name": "Matte Teal Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/matte-white"
+      },
+      "hex": "#F4F4F4",
+      "id": "deeplee-pla-matte-white",
+      "name": "Matte White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bfbed08b-2e62-4c41-b295-33a222c4503e",
+        "spoolmandb_id": "deeplee/pla/pla/orange"
+      },
+      "hex": "#E87220",
+      "id": "deeplee-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78d93023-53f0-4808-a9b7-851dcee87be0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/pink"
+      },
+      "hex": "#E5A6B7",
+      "id": "deeplee-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/purple"
+      },
+      "hex": "#8B6BAA",
+      "id": "deeplee-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/red"
+      },
+      "hex": "#D15B51",
+      "id": "deeplee-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/see-green"
+      },
+      "hex": "#01A988",
+      "id": "deeplee-pla-see-green",
+      "name": "See Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/sky-blue"
+      },
+      "hex": "#67CAE9",
+      "id": "deeplee-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/space-gray"
+      },
+      "hex": "#989795",
+      "id": "deeplee-pla-space-gray",
+      "name": "Space Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "134d37bc-f8e1-4b3a-ad6f-01a3f4356957",
+        "spoolmandb_id": "deeplee/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "deeplee-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d0a3e61-5f2d-4f8b-873e-c1cbac8a1ad7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfacf399-3754-48c3-bedf-1b3ed6284975"
+          },
+          "net_weight_g": 4000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "deeplee/pla/pla/yellow"
+      },
+      "hex": "#F5E868",
+      "id": "deeplee-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

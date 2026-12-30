@@ -1,0 +1,57 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PC/pc_abs",
+    "ofd_uuid": "09a27ac0-7618-43ac-a1aa-7733ffc32d8e"
+  },
+  "id": "inslogic-pc-abs",
+  "material_class": "PC",
+  "name": "PC-ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "09a27ac0-7618-43ac-a1aa-7733ffc32d8e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PC/pc_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 12,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "15abf119-5b2f-4d1b-bcd3-f065297db456"
+      },
+      "hex": "#101820",
+      "id": "inslogic-pc-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c8a0f8f-981f-4fae-b0b3-e301837c099a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

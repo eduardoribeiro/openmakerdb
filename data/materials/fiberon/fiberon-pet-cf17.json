@@ -1,0 +1,87 @@
+{
+  "brand_id": "fiberon",
+  "external_ids": {
+    "ofd_path": "fiberon/PET/pet_cf17",
+    "ofd_uuid": "d49edead-37d9-46bd-9cab-3e7d41209e5a"
+  },
+  "id": "fiberon-pet-cf17",
+  "material_class": "PET",
+  "name": "PET-CF17",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d49edead-37d9-46bd-9cab-3e7d41209e5a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberon/PET/pet_cf17"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.34,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 10,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "41318e34-d333-457d-be86-fd0f12f7780f"
+      },
+      "hex": "#000000",
+      "id": "fiberon-pet-cf17-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22cb2e7f-e70f-45be-ab0e-c84b7fbea286"
+          },
+          "gtin": {
+            "spool": "6938936714590"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36022b35-84fd-42fc-af97-9d6c80ec7b18"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65e040c6-dd99-4348-8328-9edad503343b"
+          },
+          "gtin": {
+            "spool": "6938936718352"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87e5dba2-2dde-424b-b0b1-651e7e6b578c"
+          },
+          "gtin": {
+            "spool": "6938936716136"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

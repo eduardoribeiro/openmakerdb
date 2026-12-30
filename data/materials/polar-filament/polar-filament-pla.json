@@ -1,0 +1,795 @@
+{
+  "brand_id": "polar-filament",
+  "external_ids": {
+    "ofd_path": "polar_filament/PLA/pla",
+    "ofd_uuid": "3e163f5b-18a7-4e21-83cc-679a69ce5f67",
+    "spoolmandb_id": "polar-filament/pla/pla"
+  },
+  "id": "polar-filament-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3e163f5b-18a7-4e21-83cc-679a69ce5f67",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polar_filament/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "polar-filament/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/polarfilament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 190,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e0f3a7b6-7340-4cbe-a39a-70c64caa8d94",
+        "spoolmandb_id": "polar-filament/pla/pla/alien-green"
+      },
+      "hex": "#26A648",
+      "id": "polar-filament-pla-alien-green",
+      "name": "Alien Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fb6c346-1ce1-4c85-a4db-fa3163fc8f15"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3ca15a9-cae6-4a0d-a828-5e8315ae704a",
+        "spoolmandb_id": "polar-filament/pla/pla/banana-split"
+      },
+      "hex": "#EEEA44",
+      "id": "polar-filament-pla-banana-split",
+      "name": "Banana Split",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd097839-2794-4e2c-8caa-66a15ed3da98"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3c477a6-73df-44ee-b5ec-af86fa663619",
+        "spoolmandb_id": "polar-filament/pla/pla/blaze-orange"
+      },
+      "hex": "#E03F26",
+      "id": "polar-filament-pla-blaze-orange",
+      "name": "Blaze Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b7da91b-312a-4b59-adf1-f96922a1cbca"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f88bca3-caef-44d5-b780-24063e57e829",
+        "spoolmandb_id": "polar-filament/pla/pla/bloopiter"
+      },
+      "hex": "#584E6A",
+      "id": "polar-filament-pla-bloopiter",
+      "name": "Bloopiter",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2cd169c5-f9b4-4e90-89d4-3cb32ecb9fc6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "95f6e27f-f23f-46e7-aeed-b0aaf9fd0920",
+        "spoolmandb_id": "polar-filament/pla/pla/bubblegum"
+      },
+      "hex": "#F300EA",
+      "id": "polar-filament-pla-bubblegum",
+      "name": "Bubblegum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4857db93-ebf6-4f72-94ec-0aa165c5fcd9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac695790-0ce0-4b4d-894e-2db130033142",
+        "spoolmandb_id": "polar-filament/pla/pla/candy-red"
+      },
+      "hex": "#AA0101",
+      "id": "polar-filament-pla-candy-red",
+      "name": "Candy Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c66f462-d52d-4082-bddb-92e1930d00eb"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4fcc6be0-d138-490c-be00-e7ec4e8be543",
+        "spoolmandb_id": "polar-filament/pla/pla/chestnut"
+      },
+      "hex": "#98282F",
+      "id": "polar-filament-pla-chestnut",
+      "name": "Chestnut",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d73fc610-36f0-4dcc-8766-c750fce1eebc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19347b89-ca8f-4852-852f-602e5d13274e",
+        "spoolmandb_id": "polar-filament/pla/pla/classic-black"
+      },
+      "hex": "#000000",
+      "id": "polar-filament-pla-classic-black",
+      "name": "Classic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "998449c0-dc11-4e9d-afce-820d82950a75"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07122a85-e426-45cb-ab97-4035874eac11"
+      },
+      "id": "polar-filament-pla-color-changing-blue",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#F0EBE5"
+      ],
+      "name": "Color Changing Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b9c3c69-814e-4316-8efe-98556c69248a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0f8fc399-22ae-4270-a94c-950a1794e1d1",
+        "spoolmandb_id": "polar-filament/pla/pla/coral"
+      },
+      "hex": "#FB637E",
+      "id": "polar-filament-pla-coral",
+      "name": "Coral",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8360638f-17c8-46c4-aabc-7bc7e5844bbd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "401d5967-89f7-45a9-8525-04887880e5c4",
+        "spoolmandb_id": "polar-filament/pla/pla/cornflower-blue"
+      },
+      "hex": "#4F7BBB",
+      "id": "polar-filament-pla-cornflower-blue",
+      "name": "Cornflower Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1082a05e-975d-4abd-b2fb-b0885da79a5b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89372ae9-29d8-4ae1-bedb-7cd0ba749472",
+        "spoolmandb_id": "polar-filament/pla/pla/creamsicle"
+      },
+      "hex": "#FF8B47",
+      "id": "polar-filament-pla-creamsicle",
+      "name": "Creamsicle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3f28cd3-867f-402a-9116-9310113bda05"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a0a9f4c-cc70-44e7-8f6e-0ed467694a7b",
+        "spoolmandb_id": "polar-filament/pla/pla/deep-space"
+      },
+      "hex": "#253F56",
+      "id": "polar-filament-pla-deep-space",
+      "name": "Deep Space",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8b4f370-3536-4b11-820b-d52cb29943a5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d62b721-8845-43aa-97fb-ade4db6ae37e"
+      },
+      "hex": "#FFD342",
+      "id": "polar-filament-pla-dijon-yellow",
+      "name": "Dijon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9575d75c-c160-42de-be33-0377a1d19428"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1555e7cd-9055-470a-9c30-6254abca1218"
+      },
+      "hex": "#B894E2",
+      "id": "polar-filament-pla-lavender",
+      "name": "Lavender",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3436cc04-df8b-4802-a75b-024101e49c5a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9c33cf99-b25c-49a1-894d-ddfd40377d21",
+        "spoolmandb_id": "polar-filament/pla/pla/lemon-drop"
+      },
+      "hex": "#EEEA44",
+      "id": "polar-filament-pla-lemon-drop",
+      "name": "Lemon Drop",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb825dce-220f-4aa2-bded-8c23dbed28c9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25e454f4-e869-40d2-bc20-1e6a7a361cc0",
+        "spoolmandb_id": "polar-filament/pla/pla/light-blue"
+      },
+      "hex": "#0099E6",
+      "id": "polar-filament-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6c52df3-245a-4704-b0ad-9af58afecfd0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df1be91b-5811-4a80-bf63-e3ca3db2c66a",
+        "spoolmandb_id": "polar-filament/pla/pla/magenta"
+      },
+      "hex": "#F2306E",
+      "id": "polar-filament-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee16eb4d-a8aa-4ecf-9c1d-18e185ddc1d0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6f4c085-1d46-4a42-968f-557ef380ae15",
+        "spoolmandb_id": "polar-filament/pla/pla/marine-blue"
+      },
+      "hex": "#0353BA",
+      "id": "polar-filament-pla-marine-blue",
+      "name": "Marine Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d8c00e8-d0b2-4c61-85d9-0cdd6b0d31dd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "03c5518d-59b6-4338-8db6-e2ed9a80d84d",
+        "spoolmandb_id": "polar-filament/pla/pla/merlot"
+      },
+      "hex": "#915672",
+      "id": "polar-filament-pla-merlot",
+      "name": "Merlot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "237f2d92-37f7-4dac-95a6-7cd79943ac56"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f535b9cc-e453-42e8-bc1e-5844e08f4423",
+        "spoolmandb_id": "polar-filament/pla/pla/mocha"
+      },
+      "hex": "#724E3D",
+      "id": "polar-filament-pla-mocha",
+      "name": "Mocha",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c1019261-c8d7-435e-93b5-95f31c410244"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2881b9cc-2bbe-48d3-a33f-f7bb6e16c0d1",
+        "spoolmandb_id": "polar-filament/pla/pla/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "polar-filament-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65abfc7d-3db4-4cd3-9b44-4be8f5e39d53"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd3b9992-58d6-47dc-9b05-2e554f42f5cd"
+      },
+      "hex": "#3D9441",
+      "id": "polar-filament-pla-nuclear-green",
+      "name": "Nuclear Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd033698-a045-4e83-a969-8d1c6b3a0b3f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "polar-filament/pla/pla/opulent-gold"
+      },
+      "hex": "#D6AD46",
+      "id": "polar-filament-pla-opulent-gold",
+      "name": "Opulent Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f137fed3-28b7-4cf4-a52f-be4cd287218f",
+        "spoolmandb_id": "polar-filament/pla/pla/pink"
+      },
+      "hex": "#F4A0B1",
+      "id": "polar-filament-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc97eee2-dac7-4d98-bfa1-7652d557de36"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3fb44641-1186-4bf6-aac9-646142c0018b",
+        "spoolmandb_id": "polar-filament/pla/pla/polar-white"
+      },
+      "hex": "#E3E0D3",
+      "id": "polar-filament-pla-polar-white",
+      "name": "Polar White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07ee4198-67c5-4d49-9250-79c6463c9770"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14d736e2-047a-46fa-824f-eff514295382",
+        "spoolmandb_id": "polar-filament/pla/pla/purplex"
+      },
+      "hex": "#6C47B2",
+      "id": "polar-filament-pla-purplex",
+      "name": "Purplex",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c124b9a0-492b-491c-901c-a7382964c7c4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fdccca9f-d14d-42ae-9110-a0bed60cef4d",
+        "spoolmandb_id": "polar-filament/pla/pla/regulation-gray"
+      },
+      "hex": "#949A9E",
+      "id": "polar-filament-pla-regulation-gray",
+      "name": "Regulation Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a4ffa56-b1e6-4a34-b418-212f2b434763"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3cf7e1df-c965-4560-a714-e48ee733c61a",
+        "spoolmandb_id": "polar-filament/pla/pla/rocket-red"
+      },
+      "hex": "#E60000",
+      "id": "polar-filament-pla-rocket-red",
+      "name": "Rocket Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f1dd3d1-9d8c-4084-81ca-71cee7b125d8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0bebcce7-5620-45e1-ae1d-7f30a8005ed6",
+        "spoolmandb_id": "polar-filament/pla/pla/royal-blue"
+      },
+      "hex": "#0353BA",
+      "id": "polar-filament-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00979757-4256-48f5-a0df-8913cbd2faf9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44e20332-5e49-462b-9a84-09ea656e437e",
+        "spoolmandb_id": "polar-filament/pla/pla/sapphire"
+      },
+      "hex": "#0353BA",
+      "id": "polar-filament-pla-sapphire",
+      "name": "Sapphire",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98272f21-aa9d-4cfb-ade4-00fed0e4b0e5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16edeb4f-2c1a-4a69-801e-d02bb9f4b07c",
+        "spoolmandb_id": "polar-filament/pla/pla/seafoam"
+      },
+      "hex": "#00B4BC",
+      "id": "polar-filament-pla-seafoam",
+      "name": "Seafoam",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6232b17-a081-423c-b7d2-300d8a5cd41c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "577cef8a-9601-4654-bf5d-fb117ddb946b",
+        "spoolmandb_id": "polar-filament/pla/pla/shamrock"
+      },
+      "hex": "#018E63",
+      "id": "polar-filament-pla-shamrock",
+      "name": "Shamrock",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e7629095-f9df-4961-8059-d898902110e3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "polar-filament/pla/pla/spaceship"
+      },
+      "hex": "#636363",
+      "id": "polar-filament-pla-spaceship",
+      "name": "Spaceship",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66c51eb8-9f3d-4b26-bcf9-ae780d1d2da3"
+      },
+      "hex": "#9F9F9F",
+      "id": "polar-filament-pla-spaceship-steel",
+      "name": "Spaceship Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "675e4664-2755-4042-a770-274f7ab3927f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "937ea23f-cbb9-4c65-8794-b844ce5116a2",
+        "spoolmandb_id": "polar-filament/pla/pla/squid"
+      },
+      "hex": "#00B4BC",
+      "id": "polar-filament-pla-squid",
+      "name": "Squid",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b98b0a9a-2381-48c1-a309-7d35381d8e65"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2f56b94-cf95-4528-9884-0f42452046e0",
+        "spoolmandb_id": "polar-filament/pla/pla/sunshine-yellow"
+      },
+      "hex": "#EFDC4C",
+      "id": "polar-filament-pla-sunshine-yellow",
+      "name": "Sunshine Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4302307-313a-46de-a481-e7b0bf1fb623"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dfe10ddb-e079-402a-b32a-f27abf73d4fd",
+        "spoolmandb_id": "polar-filament/pla/pla/vivid-orange"
+      },
+      "hex": "#FF5F2E",
+      "id": "polar-filament-pla-vivid-orange",
+      "name": "Vivid Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63bb4e14-5b33-4e20-bc2e-847df8c5f85a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        }
+      ]
+    }
+  ]
+}

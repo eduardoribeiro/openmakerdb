@@ -1,0 +1,70 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/ASA/asa",
+    "ofd_uuid": "22f671f2-480c-467c-9982-d62b3fa087be"
+  },
+  "id": "eryone-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "22f671f2-480c-467c-9982-d62b3fa087be",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2fbd5b5a-c3e5-4823-971d-6ff7ae085f0d"
+      },
+      "hex": "#111111",
+      "id": "eryone-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68446ab4-3ed1-460d-8a35-2b03db2cb32b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43aecb6d-7fe1-4f1a-891f-fa767a8fab3c"
+      },
+      "hex": "#F5F5F2",
+      "id": "eryone-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8332f0ac-de7c-49bd-a573-eb7254d3598f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

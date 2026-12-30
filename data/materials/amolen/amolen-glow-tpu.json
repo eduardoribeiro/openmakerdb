@@ -1,0 +1,126 @@
+{
+  "brand_id": "amolen",
+  "external_ids": {
+    "ofd_path": "amolen/TPU/glow_tpu",
+    "ofd_uuid": "9669fff7-b75b-4340-9656-f8b7cbad2441"
+  },
+  "id": "amolen-glow-tpu",
+  "material_class": "TPU",
+  "name": "Glow TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9669fff7-b75b-4340-9656-f8b7cbad2441",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/amolen/TPU/glow_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 30
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "517852fd-ad47-46d9-a676-41d22f90f2a6"
+      },
+      "glow": true,
+      "hex": "#0095FF",
+      "id": "amolen-glow-tpu-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86dcd309-7fea-4425-b6e4-9d4be4757ec7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f3e39625-53bd-4217-9fe9-77995c9f86f9"
+      },
+      "glow": true,
+      "hex": "#00CC00",
+      "id": "amolen-glow-tpu-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc32c56b-8963-4bd4-86d9-e46d3c9c9364"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29c0490c-8de6-4fb1-b546-9934ba55edc0"
+      },
+      "glow": true,
+      "hex": "#FF9100",
+      "id": "amolen-glow-tpu-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f711a25b-de0f-4393-9f9b-79bf2871616a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cbdafd74-97d5-45cc-ae89-c0abc6b0e5ef"
+      },
+      "glow": true,
+      "hex": "#ED2602",
+      "id": "amolen-glow-tpu-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8199b28c-a442-47d6-b5cd-70144981cc61"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "61c4990e-cd85-46b8-aa7f-045b8120535e"
+      },
+      "glow": true,
+      "hex": "#FFFB00",
+      "id": "amolen-glow-tpu-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4b22c2d-f9e0-4ad0-b5d9-66db20511db1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

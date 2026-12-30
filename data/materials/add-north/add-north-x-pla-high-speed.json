@@ -1,0 +1,89 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/x_pla_high_speed",
+    "ofd_uuid": "85f64fd8-1f75-4363-9ae5-f5aecea58246",
+    "spoolmandb_id": "add-north/x-high-speed/pla"
+  },
+  "id": "add-north-x-pla-high-speed",
+  "material_class": "PLA",
+  "name": "X-PLA High Speed",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "85f64fd8-1f75-4363-9ae5-f5aecea58246",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/x_pla_high_speed"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/x-high-speed/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "59db0ba4-80de-4140-8a41-d0a0ab491c4e",
+        "spoolmandb_id": "add-north/x-high-speed/pla/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-x-pla-high-speed-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b59f944e-c25a-47c9-989c-ae8dd199d9df"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8b269d2-7eb9-4c81-9255-0f11c63bd24a",
+        "spoolmandb_id": "add-north/x-high-speed/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-x-pla-high-speed-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be067f42-a61c-42ff-bcde-9b6c6a518729"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        }
+      ]
+    }
+  ]
+}

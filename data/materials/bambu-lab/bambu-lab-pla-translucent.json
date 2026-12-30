@@ -1,0 +1,298 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/translucent",
+    "ofd_uuid": "17816713-d79c-459d-b524-e908ee4ddc4b",
+    "spoolmandb_id": "bambu-lab/translucent/pla"
+  },
+  "id": "bambu-lab-pla-translucent",
+  "material_class": "PLA",
+  "name": "PLA Translucent",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "17816713-d79c-459d-b524-e908ee4ddc4b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/translucent"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/translucent/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "caa3d2e5-0cd9-43dd-ace2-ac4de72c8776",
+        "spoolmandb_id": "bambu-lab/translucent/pla/blue"
+      },
+      "hex": "#0047BB",
+      "id": "bambu-lab-pla-translucent-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c19241fc-f81a-4f6f-a006-f518fc27cd03"
+          },
+          "gtin": {
+            "spool": "6977252428453"
+          },
+          "net_weight_g": 1000,
+          "sku": "13611",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5c36869-475d-4458-a31f-9d0f092c9b2d",
+        "spoolmandb_id": "bambu-lab/translucent/pla/cherry-pink"
+      },
+      "hex": "#F5B6CD",
+      "id": "bambu-lab-pla-translucent-cherry-pink",
+      "name": "Cherry Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bfd67cbe-3728-475f-bdeb-730b60d979c2"
+          },
+          "gtin": {
+            "spool": "6977252428484"
+          },
+          "net_weight_g": 1000,
+          "sku": "13211",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17226a1e-2b58-43e3-8a42-c42bae270ff4",
+        "spoolmandb_id": "bambu-lab/translucent/pla/ice-blue"
+      },
+      "hex": "#B8CDE9",
+      "id": "bambu-lab-pla-translucent-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "118986f3-943a-4854-a4ca-2fcdcc1c5d37"
+          },
+          "gtin": {
+            "spool": "6977252428460"
+          },
+          "net_weight_g": 1000,
+          "sku": "13610",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d32be87-655d-43eb-97b7-222584b37339",
+        "spoolmandb_id": "bambu-lab/translucent/pla/lavender"
+      },
+      "hex": "#B8ACD6",
+      "id": "bambu-lab-pla-translucent-lavender",
+      "name": "Lavender",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce8ad9f5-2368-444c-bcb9-af36b3214c30"
+          },
+          "gtin": {
+            "spool": "6977252428422"
+          },
+          "net_weight_g": 1000,
+          "sku": "13711",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b415aa4-0f43-4733-90ad-55bb7189b351",
+        "spoolmandb_id": "bambu-lab/translucent/pla/light-jade"
+      },
+      "hex": "#96D8AF",
+      "id": "bambu-lab-pla-translucent-light-jade",
+      "name": "Light Jade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28859c81-d211-4a74-b0d5-cbe44e113606"
+          },
+          "gtin": {
+            "spool": "6977252428415"
+          },
+          "net_weight_g": 1000,
+          "sku": "13510",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6160ad10-d1c0-4cca-ba0d-e2f198b8bfbe",
+        "spoolmandb_id": "bambu-lab/translucent/pla/mellow-yellow"
+      },
+      "hex": "#F5DBAB",
+      "id": "bambu-lab-pla-translucent-mellow-yellow",
+      "name": "Mellow Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e510399e-75a7-4f39-a5e1-c4390fe1fb55"
+          },
+          "gtin": {
+            "spool": "6977252428491"
+          },
+          "net_weight_g": 1000,
+          "sku": "13410",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e5be93c-8013-47bd-827d-f4e0112e9c12",
+        "spoolmandb_id": "bambu-lab/translucent/pla/orange"
+      },
+      "hex": "#F74E02",
+      "id": "bambu-lab-pla-translucent-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdc85291-e1db-4503-b7df-7cfc7208f833"
+          },
+          "gtin": {
+            "spool": "6977252428569"
+          },
+          "net_weight_g": 1000,
+          "sku": "13301",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c719c6e6-6bef-4a7c-8663-2d5c0b8983f2",
+        "spoolmandb_id": "bambu-lab/translucent/pla/purple"
+      },
+      "hex": "#8344B0",
+      "id": "bambu-lab-pla-translucent-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d01e0cba-8912-4a72-96d2-d1ecde125094"
+          },
+          "gtin": {
+            "spool": "6977252428477"
+          },
+          "net_weight_g": 1000,
+          "sku": "13710",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d09cff91-4ac4-4246-82c2-8307ecc44462",
+        "spoolmandb_id": "bambu-lab/translucent/pla/red"
+      },
+      "hex": "#B50011",
+      "id": "bambu-lab-pla-translucent-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfcc499a-b1ce-4a1b-a98d-7a43f49039e0"
+          },
+          "gtin": {
+            "spool": "6977252428446"
+          },
+          "net_weight_g": 1000,
+          "sku": "13210",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e293004b-a6db-4394-a836-331d74af5df9",
+        "spoolmandb_id": "bambu-lab/translucent/pla/teal"
+      },
+      "hex": "#009FA1",
+      "id": "bambu-lab-pla-translucent-teal",
+      "name": "Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84fc2e6c-5d40-4d97-9dfe-512e36d965f5"
+          },
+          "gtin": {
+            "spool": "6977252428439"
+          },
+          "net_weight_g": 1000,
+          "sku": "13612",
+          "tare_weight_g": 250
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

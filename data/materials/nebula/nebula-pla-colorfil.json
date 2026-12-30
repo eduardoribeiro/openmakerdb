@@ -1,0 +1,1665 @@
+{
+  "brand_id": "nebula",
+  "external_ids": {
+    "ofd_path": "nebula/PLA/pla_colorfil",
+    "ofd_uuid": "6e3c98ea-bf9d-45c5-be5f-2016c47501b1"
+  },
+  "id": "nebula-pla-colorfil",
+  "material_class": "PLA",
+  "name": "PLA Colorfil",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6e3c98ea-bf9d-45c5-be5f-2016c47501b1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/nebula/PLA/pla_colorfil"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cc60bdd4-1e15-4cbd-986a-41d69d58e27d"
+      },
+      "hex": "#000000",
+      "id": "nebula-pla-colorfil-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7284aba2-cf16-4dd9-a0b3-8fd8fa4aed44"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "74b191b4-28f7-46e4-8de4-118bc6bba9c5"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60f900db-836b-478f-8d21-eff296c9084d"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "15d69dc8-8b21-48ef-a3c1-88fe73500798"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a13317dc-bc93-4d7d-aa56-83a123398648"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "204892ba-2b1c-438d-9d2b-8ac97ed8b467"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c6f1744-2bab-4f22-a1de-fdf41fb7b1ff"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ce0f1fea-ab21-4cc5-8468-5580a18c88d6"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f2eba7c-c397-45e9-b0f4-7fbfe130c258"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e94e12d7-4f33-4849-af1e-e3274009b46e"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c9f5d46-56c1-45ea-b669-9f90d4da9661"
+      },
+      "hex": "#0000FF",
+      "id": "nebula-pla-colorfil-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8616aa2-3b38-4784-80c4-512eede75208"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "803bb262-54e3-41f3-9824-0814964de695"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a731c01-12db-4782-ad7c-1113e175d91d"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4cd14e5f-8740-42be-8122-06dead8e7ec3"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4797cbf9-1abb-428f-835d-5d99dd7aa436"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e7eaa502-47e7-4e6b-92d7-5ebe4d942a6d"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "726fa14b-9afc-41ba-898e-f22acc7e21ec"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "38b0365c-b70a-4e30-ac0f-1997636c2872"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "728db368-386e-436d-841a-00be538bfc04"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7613a97e-0f63-4e06-a694-1e44d97f532b"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "15cb8924-df15-4143-91fa-e1c39d59da2d"
+      },
+      "hex": "#800020",
+      "id": "nebula-pla-colorfil-bordeux",
+      "name": "Bordeux",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "247bb0d5-c4a8-4cc6-957d-e0371b836f62"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "639b398a-89d2-4ed9-acba-4ee29b3d2899"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36a35d5a-9b6a-4eb7-96df-bdfa340b2358"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "18ab06c2-78b5-4bb3-9fad-2ac83e10a05a"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "673d5a61-b5d2-4d66-a6be-e2c45e5efd83"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "742d5665-70c6-4e9f-86ec-84d14061834f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53f1466d-391b-419a-9c02-24f9740f9c27"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d5cbbf0f-b3da-4235-bc0a-41a2de1879e2"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "712bc270-ca63-479b-8082-11e2dcab0008"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "90a6c1e9-7558-4afb-bd15-698a81bb4441"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7034f6c9-39d3-403e-a911-3abb8a7784aa"
+      },
+      "hex": "#A52A2A",
+      "id": "nebula-pla-colorfil-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92e2fef2-0c1d-4631-b3ea-d1682bfc0039"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "911f1c8e-e9b7-4cd3-963a-cc636c14f12d"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "896488c6-7db8-4044-9137-f788df084784"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dbd6227f-d39d-4626-bc26-719f6281c8f7"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc4749c2-b671-4a5e-825d-e4a38a77a844"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bc6eb1fc-cfef-4c0d-a32d-bc4014bf9099"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab39215e-bed2-499d-aa7a-2f47de391a06"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cb0cc0ef-cb2c-4a12-a502-0f52b03a4928"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7fbca351-8599-481c-914f-78505a5a29d2"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "09f9cfa9-ab64-486a-a7da-d07a4f252667"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "926ca401-4141-4b3c-83fd-345a71a854ad"
+      },
+      "hex": "#006400",
+      "id": "nebula-pla-colorfil-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92987018-426f-4900-94e5-ae45e13499cd"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a7e18c1e-b852-4ae8-8435-195f4ede9427"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28c55d4e-c292-4201-8130-c2e28edcf5df"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c9ef02e0-6698-4b53-9ef2-32c8fe774f65"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2eb74b3a-6843-4dca-9c22-1da74d4bf15a"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dc410e3f-5da3-435c-9584-7ffc9e10e3e4"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6eb16a4-115f-41ff-8e5f-a595f79c3159"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "63049aca-d5e0-43b3-af1c-ff23fcac9757"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c1065dc-a7d5-4373-9474-4f2de172f329"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4a3e4b67-b5cc-4de1-9286-f35cb986b17b"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "98825929-b33e-4b83-9be5-7001a94a1460"
+      },
+      "hex": "#808080",
+      "id": "nebula-pla-colorfil-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ad26cb8-2f1d-42a7-98aa-24bdd49cfd60"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6068bbdf-9e86-4d1a-98b9-68fe5bf9318f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32142ce8-7535-4ff3-9309-4fd4e595c4b6"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9a5cd138-a1e8-4633-b1c7-eb5ff94526a9"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b407b6bf-80b5-4227-be34-5b5fd6f0c07d"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e2e530d2-0672-4870-bc70-98ba447c68aa"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7272ac18-be74-435f-9a14-555424d40ad7"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7ecf06e7-433c-4dca-ad67-1a77cdc858e8"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7aca469b-5074-4ec5-af78-26ed3a7c8d5d"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6a0c4647-c0de-4b01-a871-fcee9b45d24d"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de3f5b56-0450-4e9b-905f-148490ae3af0"
+      },
+      "hex": "#008000",
+      "id": "nebula-pla-colorfil-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc0bcf9c-989e-44ca-a8e6-d603a0f8b6fa"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9121eb95-11c0-4689-a5fc-39d48a6c68b6"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2835072e-cb70-45b7-8f41-52e7ce563f92"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ec286ab3-ac93-4792-b17a-0f4c679ee078"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd270603-5d7b-438c-beee-a93bf34b5eb4"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "489a3ccd-abe6-4c28-a940-b47811b0b351"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "364bf20f-e701-47b0-ad46-319928714380"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "40387821-ce5c-45fb-ab30-1d827d30a711"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dfff269-f224-45a1-9041-db3f79bd8ccf"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "596a4583-b311-4612-93e0-bbb989f413b4"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b0dad79-befc-4966-ac3d-913b7320d968"
+      },
+      "hex": "#06CCFB",
+      "id": "nebula-pla-colorfil-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3574785c-50f5-4cd6-a845-37c2392e157e"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1d52f049-afa0-4ff3-bf9f-4c34df15cc05"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66207994-c494-46c1-bbb9-3f0f6ca5c9b8"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "85d0c563-d08a-42c9-bcb4-0645d729f689"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82729190-e87d-4f56-b011-d9e05e90ad3f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "73ac5296-eab3-4471-bf69-93aeb836dc2b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b966313-39e0-48f7-83c7-ed226d687e91"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "08e9c636-92fd-4446-a736-cb0d7144e4c6"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de9767e9-cc36-4391-bbdb-bcf809969787"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b39d48ba-fc90-415c-85b1-7c8ba0c8f7ef"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "836d369a-131e-4f92-92d7-f4abbcf5141c"
+      },
+      "hex": "#90EE90",
+      "id": "nebula-pla-colorfil-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f3da3d3-d83a-48a3-9f7f-1b9b06116dfc"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5736666c-5e0f-4153-9fdd-7132c0bda5ad"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "19d868a5-a85f-4a1c-a2b7-1cb5c479141e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1105fb56-e686-4db1-86a6-e69e6f04f696"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "300ca9e4-d55b-49d4-a8e1-a55da413ddeb"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a3353220-e5fe-4b58-8196-9482156e17e5"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26647158-4429-4267-80ba-b42021267cd6"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8e491e8e-fffb-49e8-944f-16f9b2d1b3cf"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d98ff1fa-fafc-408d-85b5-06c53407ad02"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "799ea611-b1df-4095-bf65-a65a3972d1b8"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f45012c0-af8b-41b2-9569-3b92a9fac5aa"
+      },
+      "hex": "#B5B35C",
+      "id": "nebula-pla-colorfil-light-olive",
+      "name": "Light Olive",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1440c733-e2f0-4074-8d59-2103e6d4eef4"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3772af86-5de2-4788-b93c-294ecaa2cfde"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "729b13f5-b799-43eb-a7f2-f17b73075b1d"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0baa24da-36de-480f-b341-509954662c03"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17169c91-3628-46c7-9e7a-7343c595e5fb"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f4ee98a0-f10b-43c2-8ced-9f49b86dc8b5"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07741ea2-44f6-4519-ade8-ca67f19da263"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "642c4cc2-b022-45e5-9ea7-3ac04af31a41"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0eaf72c4-193e-435e-87c0-697963dedaf0"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6b2e000f-146b-4828-a76a-37cc78fbd7d7"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8c3fb3a-c4c2-4d5c-899e-0810e2af2d8b"
+      },
+      "hex": "#EAE0C8",
+      "id": "nebula-pla-colorfil-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7cbf536-090a-40bd-95e3-f496739ac645"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c71d25a6-e542-45eb-92c9-9bdeefe829f0"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5787a6f-64cb-43af-878d-4a0d05f3a843"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4d3fc7e9-ac3e-4198-859c-01f66c4ffc75"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6b9cf29-46c5-44d9-ade0-996093881e1f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "020f3637-8fd4-4ced-b734-d23f4532d2e6"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "651521ce-61d8-4b40-a786-e029109d6ced"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5fe855d7-c3df-4ba9-a8f5-c729a8ac695a"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c67ef6d-01e8-42e1-8a23-7d36f96aea10"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "fa073e4a-5a65-4f04-9473-e866c86e8510"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d53f9d9-7286-4a14-93d2-811450c02c95"
+      },
+      "hex": "#808000",
+      "id": "nebula-pla-colorfil-olive",
+      "name": "Olive",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6de6f151-700c-42a9-9173-439cb186a08a"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b9dccb06-5cc1-4980-b424-4d7ac6663255"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02124bbe-b636-4058-a9cc-28e668c3b7e8"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d5997399-1206-458b-9bfa-70189fb49afb"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7681e9c-a842-4e47-98ab-f58df190f45a"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cc646a74-8b5b-4413-9ccb-a9a350ff2250"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41ee586d-99df-4c0b-9451-cdeaff4b1b1e"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e211e83f-6da1-471b-90f3-c0119bc0467f"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43370d86-e669-4d4b-8bd8-b9becd545031"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "22d336f5-57d0-4c97-acc7-9adb01c2758a"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd01eab3-6fed-4c1a-b673-abaee7a085a1"
+      },
+      "hex": "#FFA500",
+      "id": "nebula-pla-colorfil-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "385b4a51-da59-4aea-a940-24758b5851c2"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "26848e66-46fa-4d60-b173-b7b3cfab2760"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5c55145-1ea2-45cd-9505-ab71a1a3ac51"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6dc0e731-6193-4b57-8633-27dad7cc46f3"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d33ce8ad-fe51-4ed9-807c-8a8c7f9ee936"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ddfe110c-2407-4205-8b25-9147cdc977ed"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d976a49-5817-4cdd-9840-0f3d0c31edbb"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dca84720-c133-4b89-9a26-8fa3761c11da"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f9e9eef-23ac-44bc-ad12-789090261d3f"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d1462be9-77cf-4d31-b9f4-c972ccc77320"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ffeb8642-8625-495c-87e2-c6debfe50695"
+      },
+      "hex": "#FFC0CB",
+      "id": "nebula-pla-colorfil-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43639c4e-4ac9-4876-931c-ac2d1e987a78"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e155e976-0d38-41b2-b2cb-f7e48fd8ab5f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66bc4a26-441e-4682-9c67-71e955bc35d3"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "69d4c0d6-fd3d-4959-9f3a-ee9d30857e25"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b529e727-47cd-447c-a20e-1c1bcda3a120"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "49f2fb46-a68d-4e95-b283-e8425153916b"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3742d10-e2ac-4889-be75-107df694b4cc"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b8949952-9db2-4a29-a84c-b8b6ed640d37"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e488dad-f49e-4d1f-b444-105bca52328c"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a568b6ee-da57-489e-b983-b28482c7c413"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90f13da0-ea65-40e2-8285-c98390d5be95"
+      },
+      "hex": "#800080",
+      "id": "nebula-pla-colorfil-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff91cde2-086c-4294-8186-6b9d0c0a4bf0"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cb8522d8-6aa3-46ba-9723-61b2f3fc5ae9"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0ffcb7e-d8a2-4a6b-af3c-98edb072947c"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "87c8e249-6362-4bd0-a331-9b32c37da2b7"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e6ba729-0f12-458e-acba-c6ea2af1f6f0"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "85b0f57b-e77b-4765-a702-009afc5e55c3"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebaa718b-3599-4018-990e-5295e5066d33"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5ceb99c6-9d10-4d3e-af76-1d1036dc3571"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5733f0ee-86e2-49f6-8407-cd77b7c8a9cf"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a66582bc-839f-4fa0-a01f-20106374032c"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44189fea-6400-4b56-b128-163f2a3153f4"
+      },
+      "hex": "#FF0000",
+      "id": "nebula-pla-colorfil-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58ddf164-b9f5-474b-b1bb-d8e18d69bb1d"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b993133c-5717-4c19-8f73-ed55d80e51b9"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8056f9a-9e8b-492c-a296-13b7fd2e36b0"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "77b25779-3c00-4b00-a7cb-c31fdfc1e4db"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74229cb4-a47f-4304-a76a-d7ce7dd5ac2a"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "191cca26-18cf-4aa0-80d1-05795dd26301"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bec6947e-687f-4939-94e7-403a50cf0207"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "61066e36-bd1f-4944-a92b-db9495bb65ea"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4b26aac-e07f-42fc-96fb-6ccff4b052fe"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "78969e33-3272-4f95-afdb-be51dd277e44"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "690a49f1-d308-488b-9903-55f486c2a04d"
+      },
+      "hex": "#C0C0C0",
+      "id": "nebula-pla-colorfil-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "617bf7c2-362d-4a95-8f9f-8d1d9a24ab67"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ef395a5f-e23f-4305-8e30-5bd1e8c79450"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac0693f6-3598-4011-8c03-6798cc6b9bd8"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b2d4bdee-2c6b-42b2-81ed-7fb4391a7b8d"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e006826-76f6-4423-a1b6-77308a953b9f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2bcb1b3e-9d3c-415d-ab6e-8f81c3fdccc6"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d612bc3a-bd15-4f66-b1c8-33579e4f08a4"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "51d12de5-bba1-4790-9714-21db12aa44bd"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "308126a6-64e1-49a9-84ec-4ea4d782bc20"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2a4f6e87-8762-42cd-825a-9e8e0e1d3cca"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "854d5f7c-43c4-4e6b-8612-c6062097c828"
+      },
+      "hex": "#28A99E",
+      "id": "nebula-pla-colorfil-teal",
+      "name": "Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e055c2b-2db3-4abb-a911-e5e8b2cce22a"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "63b0e573-e67e-422c-9492-b8fdd6b228c0"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f38e4465-bdcc-440b-9c9c-cf68c8a6d051"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c12cde31-64c7-45ce-9508-0fe07566d640"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c06f3f8e-ebf1-49d3-9600-748abe0e93e0"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1c264d1d-e356-4e73-8ec6-eaa9acd32f86"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "528dc564-1e5b-443d-891a-6bd959ea4f9e"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7ec26535-76be-46c3-a46d-5b8e129ccb34"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0b1d1097-a662-428a-abb5-99d89195125f"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cfd2f5e3-eb66-42a6-8fc5-5b2c616e5f68"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ebb41e7-43c1-4a7b-9bfc-4036f1b52768"
+      },
+      "hex": "#7D7036",
+      "id": "nebula-pla-colorfil-transition",
+      "name": "Transition",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d881fb33-a738-4acb-a473-870f02290f75"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "53700990-5b7e-4f23-ab12-01b0d8c0d2cd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1c0019f-c28e-41ff-8990-0b4e078f2508"
+      },
+      "hex": "#FFFFFF",
+      "id": "nebula-pla-colorfil-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c319472b-617b-4e28-831f-4ee332b087d9"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a2e7ba54-a07d-4186-b2e0-f74f80f53c6d"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7199ae2-9e88-443d-a07e-23b8a7defdd4"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dffe7a26-1266-4811-9a27-2101b58ecf37"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c24dcaf3-99ae-495b-b19c-852f68b91178"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "aa931de7-df20-447b-a1eb-6caac439c4ff"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b1634e43-b2a8-4afb-906f-6be8979c27bc"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5c87c39f-6199-43e2-bf7c-8e7aade15322"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94322ac8-fdca-420a-8f84-2408f587fcc0"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2dc072c4-a192-4d1d-b397-bb4ad4312420"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f49aadb4-6d44-43d0-a2e0-ea3272acf783"
+      },
+      "hex": "#FFFF00",
+      "id": "nebula-pla-colorfil-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9fd5ac87-84ab-43d1-9994-4759c16ae095"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "db91e458-279d-4dc0-bad4-c26b5a0a304b"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d843b93d-5488-4418-be36-10074b4e1a1e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b2143843-ac8d-4f1f-aa15-6cc200baa95c"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3580d2e-06a3-4ad4-adcd-8644bc37c816"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1d3636f9-b479-4df7-943e-0a24c162001f"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3c3609d-d7d3-45bf-8ed7-1c938067d318"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0754e89a-eb67-4195-9538-6e03bfde48c7"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6651f562-5f11-4e8c-bbb4-49b067247cbe"
+          },
+          "net_weight_g": 9000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "93e95049-733d-40dd-a427-68f2fb2ae675"
+          },
+          "net_weight_g": 9000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PLA/rapid_pla",
+    "ofd_uuid": "30020292-ed15-4c21-968c-7cb4be698e5d"
+  },
+  "id": "flashforge-rapid-pla",
+  "material_class": "PLA",
+  "name": "Rapid PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "30020292-ed15-4c21-968c-7cb4be698e5d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PLA/rapid_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a9f20c15-a4d6-4247-a34d-0096f4887f2d"
+      },
+      "hex": "#751A39",
+      "id": "flashforge-rapid-pla-abyssal-red",
+      "name": "Abyssal Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31a8bd87-6852-472e-a8f8-4cce5584fc37"
+          },
+          "gtin": {
+            "spool": "6937120319184"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eeba3e53-7ad2-41ec-8d16-8951a1794439"
+      },
+      "hex": "#2E56F1",
+      "id": "flashforge-rapid-pla-aurora-blue",
+      "name": "Aurora Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "728e1bc0-dd9e-4e74-b0f1-a5acd5b787bc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aba2dfa7-8d53-4a7b-8b0e-b1c54cb3b7d7"
+      },
+      "hex": "#1D7C6A",
+      "id": "flashforge-rapid-pla-aurora-green",
+      "name": "Aurora Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9e82fff3-3f15-4b7b-8788-c7ee3bb07eaa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8bbb8b3-6c6f-4280-aded-30d3960014c4"
+      },
+      "hex": "#8846AE",
+      "id": "flashforge-rapid-pla-aurora-purple",
+      "name": "Aurora Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "815d422f-296e-4b17-bdcc-691bf5da4981"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e360eed2-bf36-45dd-890d-af38b93d25b8"
+      },
+      "hex": "#98282F",
+      "id": "flashforge-rapid-pla-aurora-red",
+      "name": "Aurora Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55275b71-f5a0-4c03-980b-cce3b9cca049"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ad15e1a-6bb6-43ea-9ba2-a621f0e1d17c"
+      },
+      "hex": "#000000",
+      "id": "flashforge-rapid-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07c6a2e5-cbe4-48c5-8d50-21b5e1f5cbc1"
+          },
+          "gtin": {
+            "spool": "6937120318330"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6841ef44-84e7-4f48-970a-fedfcd4773a6"
+      },
+      "id": "flashforge-rapid-pla-blue-to-pink-gradient",
+      "multi_color_hexes": [
+        "#CC52CF",
+        "#0078BF"
+      ],
+      "name": "Blue To Pink Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e42147b-d463-4058-b928-e5d40a332f53"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c24d743c-455d-401d-85fc-38e688ceeca6"
+      },
+      "id": "flashforge-rapid-pla-burnt-titanium",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#492972",
+        "#1E2F5A"
+      ],
+      "name": "Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e570adf-908e-430d-99b6-2c969bfc59c3"
+          },
+          "gtin": {
+            "spool": "6937120316503"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1aa26ec4-b0b2-4dd0-bc65-cd50b63e1134"
+      },
+      "id": "flashforge-rapid-pla-burnt-titanium-to-abyssal-red-gradient",
+      "multi_color_hexes": [
+        "#1E2F5A",
+        "#835476"
+      ],
+      "name": "Burnt Titanium To Abyssal Red Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6486722-26b1-4d48-bf55-904c04009b53"
+          },
+          "gtin": {
+            "spool": "6937120324713"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4d3e6da-f7c2-4d73-8406-22e4e69d9798"
+      },
+      "hex": "#503529",
+      "id": "flashforge-rapid-pla-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "779a53b6-4c70-4e62-956f-b375cf6b28df"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eafd2a63-4b79-4cbf-8542-c6cb81f6bb3e"
+      },
+      "id": "flashforge-rapid-pla-gradient-rainbow-candy",
+      "multi_color_hexes": [
+        "#F3B400",
+        "#6C47B2",
+        "#00A594",
+        "#F87FB5"
+      ],
+      "name": "Gradient Rainbow Candy",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13143edf-d706-4825-810a-dc807a89e546"
+          },
+          "gtin": {
+            "spool": "6937120324881"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91e0cab5-33bd-4ce2-8257-c19166e1ef72"
+      },
+      "id": "flashforge-rapid-pla-gradient-rainbow-corals",
+      "multi_color_hexes": [
+        "#C6F666",
+        "#FCE575",
+        "#F67405"
+      ],
+      "name": "Gradient Rainbow Corals",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bb7a937-146b-4197-a2b8-36ef2c93580a"
+          },
+          "gtin": {
+            "spool": "6937120324904"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb6e0a0d-5b00-4c7b-8673-7518db5e1b3a"
+      },
+      "id": "flashforge-rapid-pla-gradient-summer-reverie",
+      "multi_color_hexes": [
+        "#F297DA",
+        "#F67405",
+        "#FBE200",
+        "#9CBF60",
+        "#8ED9F9"
+      ],
+      "name": "Gradient Summer Reverie",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "029476f6-8d6e-4c46-b412-c06d95a6119f"
+          },
+          "gtin": {
+            "spool": "6937120324898"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbbdbd8f-22df-4b08-b82a-db9e1d2b150e"
+      },
+      "id": "flashforge-rapid-pla-gradient-thistle-purple-ethereal-blue",
+      "multi_color_hexes": [
+        "#8A68B5",
+        "#6299DF"
+      ],
+      "name": "Gradient Thistle Purple Ethereal Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dfc4eed0-36aa-4e35-ac5e-0f0137ea9f27"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba85cf8b-39d2-4b28-9d7e-0bd1fde581ce"
+      },
+      "id": "flashforge-rapid-pla-gradient-yellow-blue",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#E4E46D"
+      ],
+      "name": "Gradient Yellow Blue",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f814bbc0-cbf0-4285-bd0c-9735eeeeb3d5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a73800c-8367-4316-8cb0-7f4df5e5cbb1"
+      },
+      "hex": "#5FBCDD",
+      "id": "flashforge-rapid-pla-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57eadc03-17fb-49fc-b0cd-bd30542818b3"
+          },
+          "gtin": {
+            "spool": "6937120324867"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4b43d2a9-d35c-4844-9a3b-8a806602ef9b"
+      },
+      "hex": "#94A7B7",
+      "id": "flashforge-rapid-pla-iron-grey",
+      "name": "Iron Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31103e2e-cef9-4198-b345-0add50a560db"
+          },
+          "gtin": {
+            "spool": "6937120316121"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "580193d5-8110-4aa9-af87-4e05d0a99686"
+      },
+      "hex": "#C37C4F",
+      "id": "flashforge-rapid-pla-light-brown",
+      "name": "Light Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4c6d0b5-2510-4eaf-88e3-dffbd48b9aea"
+          },
+          "gtin": {
+            "spool": "6937120316770"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ef28d99-5cb8-433d-9689-3c3140c8dbd7"
+      },
+      "hex": "#41A840",
+      "id": "flashforge-rapid-pla-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a73fffca-29fc-47db-a852-473b930002d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "145c87c5-a173-49d7-b711-28424e208fd1"
+      },
+      "hex": "#727376",
+      "id": "flashforge-rapid-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54962120-fa17-45e9-bb59-c2e55befd06f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "51b01df2-2a32-4832-b756-32acc51c5bba"
+      },
+      "hex": "#D6D7D8",
+      "id": "flashforge-rapid-pla-marble-black",
+      "name": "Marble Black",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "170d248b-6de5-41fc-bbe6-76a581a67387"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c6c9115-3abb-4647-8411-f1effe25bf46"
+      },
+      "hex": "#BFDFEF",
+      "id": "flashforge-rapid-pla-marble-blue",
+      "name": "Marble Blue",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6993a2d2-1979-46df-8c15-5fac114c70d0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "333a87a9-8b62-4832-9491-53f77680b20f"
+      },
+      "hex": "#ECE0EA",
+      "id": "flashforge-rapid-pla-marble-red",
+      "name": "Marble Red",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ccb170a-1234-431e-84c1-c18183f544cb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ad2bac1-d309-42d9-8e09-bf5aa6b47137"
+      },
+      "hex": "#F2EFE9",
+      "id": "flashforge-rapid-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "934cc805-37ff-4f1d-88d3-f791f50c0245"
+          },
+          "gtin": {
+            "spool": "6937120318354"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8ed8dcc-0eef-4493-bba7-92feedec796d"
+      },
+      "hex": "#FFFB00",
+      "id": "flashforge-rapid-pla-nero-yellow",
+      "name": "Nero Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03b05c9c-ddde-4ada-b9b5-973603cf970c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d667bd6-5b69-4d50-900d-85aee0f95905"
+      },
+      "hex": "#E03F26",
+      "id": "flashforge-rapid-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fab2ca6d-6dce-4f0c-90e3-5010361885c8"
+          },
+          "gtin": {
+            "spool": "6937120316817"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fa0c398-0f63-4409-a586-925a01bc42b1"
+      },
+      "hex": "#0078BF",
+      "id": "flashforge-rapid-pla-pearl-gentian-blue",
+      "name": "Pearl Gentian Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c06754b9-e525-4852-9f46-300787a69649"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20ddd2de-d366-4f7a-9570-e8d599ab9d49"
+      },
+      "id": "flashforge-rapid-pla-pink-white-gradient",
+      "multi_color_hexes": [
+        "#FF67F5",
+        "#FFFFFF"
+      ],
+      "name": "Pink White Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "695ac77f-0098-4c51-9a4b-7db8f060e8ea"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "119ffc44-f787-48e1-b69a-19d7e1478665"
+      },
+      "hex": "#6000B0",
+      "id": "flashforge-rapid-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e9f3f71-66e7-42cc-a478-e0e4bdb060b9"
+          },
+          "gtin": {
+            "spool": "6937120316831"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "caaa2bca-d193-411e-a723-a8b82bf6a2b3"
+      },
+      "id": "flashforge-rapid-pla-rainbow-candy",
+      "multi_color_hexes": [
+        "#FCE575",
+        "#FF9C66",
+        "#6299DF",
+        "#6C5BB1",
+        "#41A840"
+      ],
+      "name": "Rainbow Candy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "212e4d46-885b-4ba4-bf75-247494b80983"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3ec753e-783b-40af-b2cf-f0d1ed4cf11a"
+      },
+      "hex": "#98282F",
+      "id": "flashforge-rapid-pla-ruby-red",
+      "name": "Ruby Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59600036-4a16-4e52-9056-1b30a837a5a8"
+          },
+          "gtin": {
+            "spool": "6937120316206"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "770fd1d4-b62b-4529-8f1e-70ffee63ca78"
+      },
+      "hex": "#FFFFFF",
+      "id": "flashforge-rapid-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "574a3345-030f-46b8-89ee-17ae0a39d89e"
+          },
+          "gtin": {
+            "spool": "6937120318347"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3db6b17-f4bc-4d94-83b5-a8f0c6980813"
+      },
+      "hex": "#F3C102",
+      "id": "flashforge-rapid-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a08c204-c186-4811-b7f6-01738247123d"
+          },
+          "gtin": {
+            "spool": "6937120316725"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de052f60-bf55-4d28-88d4-0333f6d0a256"
+      },
+      "id": "flashforge-rapid-pla-yellow-to-pink-gradient",
+      "multi_color_hexes": [
+        "#E6B535",
+        "#FB6066"
+      ],
+      "name": "Yellow To Pink Gradient",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7c34f75-3f24-4c14-abc7-0debef81024b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

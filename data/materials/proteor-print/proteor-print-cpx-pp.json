@@ -1,0 +1,63 @@
+{
+  "brand_id": "proteor-print",
+  "external_ids": {
+    "ofd_path": "proteor_print/PP/cpx_pp",
+    "ofd_uuid": "84073303-a28b-4761-a861-1fee87761b1e"
+  },
+  "id": "proteor-print-cpx-pp",
+  "material_class": "PP",
+  "name": "CPX-PP",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "84073303-a28b-4761-a861-1fee87761b1e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/proteor_print/PP/cpx_pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 50
+    },
+    "density_g_cm3": 0.89,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.1,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 810,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ce48c427-bffa-49c7-b94b-f73bbf400b60"
+      },
+      "hex": "#E6E9DD",
+      "id": "proteor-print-cpx-pp-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0ba4d66a-e614-4bee-b6f9-3786b3052cc5"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    }
+  ]
+}

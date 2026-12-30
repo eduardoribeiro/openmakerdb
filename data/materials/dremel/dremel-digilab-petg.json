@@ -1,0 +1,54 @@
+{
+  "brand_id": "dremel",
+  "external_ids": {
+    "ofd_path": "dremel/PETG/digilab_petg",
+    "ofd_uuid": "f854e7ac-d2c6-4e7c-be24-ef2afeb0bbdf"
+  },
+  "id": "dremel-digilab-petg",
+  "material_class": "PETG",
+  "name": "Digilab PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f854e7ac-d2c6-4e7c-be24-ef2afeb0bbdf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/dremel/PETG/digilab_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2fdcd828-aeab-4721-afcf-3f1045d24118"
+      },
+      "hex": "#FFFFFF",
+      "id": "dremel-digilab-petg-translucent",
+      "name": "Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb59db28-888e-4cc9-93ca-17dddf1e86ea"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

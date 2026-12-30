@@ -1,0 +1,102 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/ABS/abs",
+    "ofd_uuid": "2d24d762-da51-406a-8c5c-d4604f883c7c",
+    "spoolmandb_id": "professional-lab/abs/abs"
+  },
+  "id": "professional-lab-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2d24d762-da51-406a-8c5c-d4604f883c7c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/ABS/abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/abs/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 80
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "46ee0a22-be92-4b54-a368-e8bcca18ca61",
+        "spoolmandb_id": "professional-lab/abs/abs/black"
+      },
+      "hex": "#000000",
+      "id": "professional-lab-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60e71ee2-7837-4c41-911a-c78a851f16e4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f48fdadc-d330-41b6-b4da-d0396dfe34a1",
+        "spoolmandb_id": "professional-lab/abs/abs/blue"
+      },
+      "hex": "#0056D6",
+      "id": "professional-lab-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5eb6a55c-b044-4971-9fcb-064ce46d3a84"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "193be530-a0db-4591-a959-3d358c9e05b4",
+        "spoolmandb_id": "professional-lab/abs/abs/brown"
+      },
+      "hex": "#7C2A00",
+      "id": "professional-lab-abs-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5b2da41-7775-4b82-ab23-00ff4cc6cb14"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

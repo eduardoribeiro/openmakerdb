@@ -1,0 +1,90 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PETG/petg_neon",
+    "ofd_uuid": "acbca8b4-9901-404c-8707-a4afdb6d5f4b"
+  },
+  "id": "bavaria-filaments-petg-neon",
+  "material_class": "PETG",
+  "name": "PETG Neon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "acbca8b4-9901-404c-8707-a4afdb6d5f4b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PETG/petg_neon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.29,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1d4edb01-c286-4e3a-bbbe-1eea2fb68bbb"
+      },
+      "hex": "#00B72C",
+      "id": "bavaria-filaments-petg-neon-grun",
+      "name": "Grün",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6032125-1438-4157-994d-25b1a812db28"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2be0a229-3d9b-49a6-9ee6-2cc33db37180"
+      },
+      "hex": "#C9559B",
+      "id": "bavaria-filaments-petg-neon-rosa",
+      "name": "Rosa",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae914e54-f26a-4d56-afee-154c3c13220e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c54a34c0-13a6-49d8-90fb-4139a0e10647"
+      },
+      "hex": "#FF4D00",
+      "id": "bavaria-filaments-petg-neon-rot",
+      "name": "Rot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8c16f99-9d43-4b86-a7b4-652cc0fb77b3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

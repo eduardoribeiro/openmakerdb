@@ -1,0 +1,122 @@
+{
+  "brand_id": "primacreator",
+  "external_ids": {
+    "ofd_path": "primacreator/TPU/tpu",
+    "ofd_uuid": "fd0fa78d-b07e-49ca-b8c5-37cfd121b679"
+  },
+  "id": "primacreator-tpu",
+  "material_class": "TPU",
+  "name": "TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fd0fa78d-b07e-49ca-b8c5-37cfd121b679",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primacreator/TPU/tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c275b273-de21-4046-a029-915193fc183f"
+      },
+      "hex": "#E4E7E5",
+      "id": "primacreator-tpu-95a",
+      "name": "95A",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52298c36-6561-4f6b-a321-35561a809e4e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a91d914-66cc-40c9-9abc-57984c02c13f"
+      },
+      "hex": "#000000",
+      "id": "primacreator-tpu-95a-black",
+      "name": "95A Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "153a0d8a-0395-4f35-bcf1-3fe1661992d6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca80da19-7864-46a9-8356-477e14101e22"
+      },
+      "hex": "#808080",
+      "id": "primacreator-tpu-95a-grey",
+      "name": "95A Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9955d2d5-15f3-409b-938d-50efd368e3ec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a4c60b00-9f41-44bc-9d07-3479b0c468f2"
+      },
+      "hex": "#FFFFFF",
+      "id": "primacreator-tpu-95a-white",
+      "name": "95A White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4427a43-04ae-44a5-97b1-2444920cef85"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1a3537c-99a4-4643-89ff-dbdb069467b8"
+      },
+      "hex": "#E6B535",
+      "id": "primacreator-tpu-95a-yellow",
+      "name": "95A Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ce07f17-e253-4628-9edd-66e222bda57d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

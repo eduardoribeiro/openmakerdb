@@ -1,0 +1,70 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PVA/pva",
+    "ofd_uuid": "45187c65-06f1-4d73-a487-c6f49f7393e2"
+  },
+  "id": "formfutura-pva",
+  "material_class": "PVA",
+  "name": "PVA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "45187c65-06f1-4d73-a487-c6f49f7393e2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PVA/pva"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 205,
+      "min": 180
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1cccdcc0-6674-4485-813a-23ea00dc7b7b"
+      },
+      "hex": "#F2EFE9",
+      "id": "formfutura-pva-aquasolve-natural",
+      "name": "AquaSolve – Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "caa360a2-8818-4f3b-9366-931db247ddef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a852754d-0f84-49ea-aa5c-a48ec18efe0a"
+      },
+      "hex": "#EC0000",
+      "id": "formfutura-pva-atlas-support-red",
+      "name": "Atlas Support Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d82dac2-e6aa-4d37-82fe-3cceab7bed39"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

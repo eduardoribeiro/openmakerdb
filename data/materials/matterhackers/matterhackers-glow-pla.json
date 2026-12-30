@@ -1,0 +1,90 @@
+{
+  "brand_id": "matterhackers",
+  "external_ids": {
+    "ofd_path": "matterhackers/PLA/glow_pla",
+    "ofd_uuid": "8ee411a8-5a45-4842-817c-43b70198c785"
+  },
+  "id": "matterhackers-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8ee411a8-5a45-4842-817c-43b70198c785",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/matterhackers/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d49bcf9f-64fe-4789-bed4-65a6f6cf96b3"
+      },
+      "glow": true,
+      "hex": "#82E3EC",
+      "id": "matterhackers-glow-pla-blue-glow-in-the-dark-mh-build-series",
+      "name": "Blue Glow in the Dark MH Build Series",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d639e132-6818-4e7c-8d6c-5ab29bfcb0e9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "195d0a07-b7b1-4cdf-b353-42a29b0148b8"
+      },
+      "glow": true,
+      "hex": "#9AED51",
+      "id": "matterhackers-glow-pla-mh-build-series",
+      "name": "MH Build Series",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4900c954-fe65-4a6e-87b0-940bcecfb478"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4912e17-ed42-4f76-af12-6d29d9dfbcfd"
+      },
+      "glow": true,
+      "hex": "#F2EFE9",
+      "id": "matterhackers-glow-pla-series",
+      "name": "Series",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22c88489-493f-4007-ab45-b44cb2ce01ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

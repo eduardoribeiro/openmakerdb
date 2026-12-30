@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PEKK/cf_pekk",
+    "ofd_uuid": "82f86e58-7f33-4684-9bb1-76cd6d213ca3"
+  },
+  "id": "3dxtech-pekk-cf",
+  "material_class": "PEKK",
+  "name": "PEKK CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "82f86e58-7f33-4684-9bb1-76cd6d213ca3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PEKK/cf_pekk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 140,
+      "min": 120
+    },
+    "density_g_cm3": 1.33,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 390,
+      "min": 360
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "99db90b1-b3e2-43f9-97a5-b5afe556972b"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-pekk-cf-carbonx-a-plus-cf15-black",
+      "name": "CARBONX -A+CF15 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "adbd7fcd-bf31-4b97-862c-92dec50fde7b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

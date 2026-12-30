@@ -1,0 +1,123 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/ht_pla_pro_matte",
+    "ofd_uuid": "2d351b56-8d36-4b60-8c75-6e6a3a85679f",
+    "spoolmandb_id": "add-north/ht-pro-matte/pla"
+  },
+  "id": "add-north-ht-pla-pro-matte",
+  "material_class": "PLA",
+  "name": "HT-PLA Pro Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2d351b56-8d36-4b60-8c75-6e6a3a85679f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/ht_pla_pro_matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/ht-pro-matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 70
+    },
+    "density_g_cm3": 1.4,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "60af9ef5-1d7f-45c0-a063-8943f6391129",
+        "spoolmandb_id": "add-north/ht-pro-matte/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "add-north-ht-pla-pro-matte-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86737240-8138-446d-9ee3-07bab7f41b53"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d00f0a03-35e8-4303-80e3-306f072c2656",
+        "spoolmandb_id": "add-north/ht-pro-matte/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "add-north-ht-pla-pro-matte-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3ac11a15-30f2-4efd-ac17-39fe3d01905a"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1becb33c-0def-4b4b-893b-e2760bcd0a8f"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    }
+  ]
+}

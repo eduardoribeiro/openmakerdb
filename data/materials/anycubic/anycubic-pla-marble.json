@@ -1,0 +1,70 @@
+{
+  "brand_id": "anycubic",
+  "external_ids": {
+    "ofd_path": "anycubic/PLA/pla_marble",
+    "ofd_uuid": "66321b62-9532-4d94-8e13-626695147481"
+  },
+  "id": "anycubic-pla-marble",
+  "material_class": "PLA",
+  "name": "PLA Marble",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "66321b62-9532-4d94-8e13-626695147481",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/anycubic/PLA/pla_marble"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.37,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "074a3ddc-711c-41e9-a786-f8661215bfea"
+      },
+      "hex": "#9D4815",
+      "id": "anycubic-pla-marble-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b363832-2d34-4a8f-bc7b-916516acd348"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bec08ca4-e725-4e72-85f3-02a49dbbbb86"
+      },
+      "hex": "#EFF0F1",
+      "id": "anycubic-pla-marble-marble-white",
+      "name": "Marble White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4cad55f0-15e1-47a0-a352-fe0c731528fc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

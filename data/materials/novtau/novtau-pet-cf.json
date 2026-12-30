@@ -1,0 +1,56 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PET/pet_cf",
+    "ofd_uuid": "87339c45-2b40-40b3-bd23-e35e2eefa0d1"
+  },
+  "id": "novtau-pet-cf",
+  "material_class": "PET",
+  "name": "PET-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "87339c45-2b40-40b3-bd23-e35e2eefa0d1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PET/pet_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "88d89049-0e29-4e0e-b1f6-e1c78de2f074"
+      },
+      "hex": "#2D2D2D",
+      "id": "novtau-pet-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee079c8a-d7bf-4072-ace8-6507f25376e9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

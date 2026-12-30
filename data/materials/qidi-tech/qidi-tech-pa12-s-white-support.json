@@ -1,0 +1,69 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PA12/s_white_support",
+    "ofd_uuid": "18f01eba-0d76-49fc-959a-a638245252f4",
+    "spoolmandb_id": "qidi-tech/s-white-support/pa12"
+  },
+  "id": "qidi-tech-pa12-s-white-support",
+  "material_class": "PA12",
+  "name": "PA12 S-White Support",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "18f01eba-0d76-49fc-959a-a638245252f4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PA12/s_white_support"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/s-white-support/pa12",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.16,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "773c6e52-f9ee-43e1-9b60-7a5762ebee58",
+        "spoolmandb_id": "qidi-tech/s-white-support/pa12/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "qidi-tech-pa12-s-white-support-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb0a4b31-dc94-48e6-801a-fa2bb4d046c2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

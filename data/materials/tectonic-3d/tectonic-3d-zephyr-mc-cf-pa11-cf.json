@@ -1,0 +1,51 @@
+{
+  "brand_id": "tectonic-3d",
+  "external_ids": {
+    "spoolmandb_id": "tectonic-3d/zephyr-mc-cf/pa11-cf"
+  },
+  "id": "tectonic-3d-zephyr-mc-cf-pa11-cf",
+  "material_class": "PA11-CF",
+  "name": "Zephyr MC CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tectonic-3d/zephyr-mc-cf/pa11-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tectonic3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.03,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "tectonic-3d/zephyr-mc-cf/pa11-cf/black"
+      },
+      "hex": "#000000",
+      "id": "tectonic-3d-zephyr-mc-cf-pa11-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

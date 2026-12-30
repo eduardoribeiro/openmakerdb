@@ -1,0 +1,53 @@
+{
+  "brand_id": "fiberthree",
+  "external_ids": {
+    "ofd_path": "fiberthree/PA6/f3_pa_pure",
+    "ofd_uuid": "9aa1a9f3-0d5b-485a-81b1-29db11eb44d3"
+  },
+  "id": "fiberthree-f3-pa-pure-pa6",
+  "material_class": "PA6",
+  "name": "F3 PA Pure",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9aa1a9f3-0d5b-485a-81b1-29db11eb44d3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberthree/PA6/f3_pa_pure"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 0
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "95551128-4cef-4096-808a-471fd00a527c"
+      },
+      "hex": "#E3E0D3",
+      "id": "fiberthree-f3-pa-pure-pa6-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1a2dfca-971a-4cb1-8ae7-068a6b323af0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

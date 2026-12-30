@@ -1,0 +1,100 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PETG/petg_glow_in_the_dark",
+    "ofd_uuid": "1896285f-e2e4-4ae6-9de9-3d4e38e189c3"
+  },
+  "id": "spectrum-petg-glow-in-the-dark",
+  "material_class": "PETG",
+  "name": "PETG Glow in the Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1896285f-e2e4-4ae6-9de9-3d4e38e189c3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PETG/petg_glow_in_the_dark"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "44471c0d-2ae4-4bc2-a5ba-f34eb83d7210"
+      },
+      "hex": "#01DDDD",
+      "id": "spectrum-petg-glow-in-the-dark-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4fdf9345-9747-42c1-8a00-6d821568388d"
+          },
+          "gtin": {
+            "spool": "5903175652973"
+          },
+          "net_weight_g": 500,
+          "sku": "80535"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69a438c4-4a75-4548-aba8-eeef26e95cae"
+          },
+          "gtin": {
+            "spool": "5903175652997"
+          },
+          "net_weight_g": 1000,
+          "sku": "80537"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce23d0a4-471c-40b7-8d5e-b71635285f44"
+      },
+      "hex": "#45D832",
+      "id": "spectrum-petg-glow-in-the-dark-yellow-green",
+      "name": "Yellow-green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4619fe1d-8b92-4389-bedb-b99efc5fc1de"
+          },
+          "gtin": {
+            "spool": "5903175652966"
+          },
+          "net_weight_g": 500,
+          "sku": "80536"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "768c7f11-c8c8-40c9-b644-2f5a2954062b"
+          },
+          "gtin": {
+            "spool": "5903175652980"
+          },
+          "net_weight_g": 1000,
+          "sku": "80538"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "brand_id": "alchemakes",
+  "external_ids": {
+    "spoolmandb_id": "alchemakes/ht/pla"
+  },
+  "id": "alchemakes-ht-pla",
+  "material_class": "PLA",
+  "name": "HT",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "alchemakes/ht/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/alchemakes.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 45
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 216,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "alchemakes/ht/pla/dark-grey"
+      },
+      "hex": "#48474C",
+      "id": "alchemakes-ht-pla-dark-grey",
+      "name": "Dark grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 216
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "brand_id": "anycubic",
+  "external_ids": {
+    "ofd_path": "anycubic/PETG/petg",
+    "ofd_uuid": "613d8bb1-50ec-4ecd-bf8f-227c0cb34193",
+    "spoolmandb_id": "anycubic/petg/petg"
+  },
+  "id": "anycubic-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "613d8bb1-50ec-4ecd-bf8f-227c0cb34193",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/anycubic/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "anycubic/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/anycubic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 127,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 127,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "58277dc2-d4bf-42b4-b3e6-2b21a9288720"
+      },
+      "hex": "#D4B996",
+      "id": "anycubic-petg-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4e0514b-1cec-4812-a7e0-c295eab90e30"
+          },
+          "gtin": {
+            "spool": "6974662352989"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76014b87-6798-459d-a73d-18bfffcd2e06",
+        "spoolmandb_id": "anycubic/petg/petg/black"
+      },
+      "hex": "#212721",
+      "id": "anycubic-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b290bbdc-d94c-4fa5-8833-59664374131c"
+          },
+          "gtin": {
+            "spool": "6974662352750"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70e818ca-79ab-441b-9373-4d8a455d6a16",
+        "spoolmandb_id": "anycubic/petg/petg/blue"
+      },
+      "hex": "#003594",
+      "id": "anycubic-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43a20af4-e109-40d0-8d44-a96d2e715968"
+          },
+          "gtin": {
+            "spool": "6974662352804"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b50c37eb-fec6-408e-89a3-e73a1c024bf2"
+      },
+      "hex": "#927968",
+      "id": "anycubic-petg-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8011797e-4dd1-4064-9555-f8aff75fc5b0"
+          },
+          "gtin": {
+            "spool": "6974662352972"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6841c043-27f5-44df-9a2b-743458a4eee1",
+        "spoolmandb_id": "anycubic/petg/petg/clear"
+      },
+      "hex": "#FFFFFF",
+      "id": "anycubic-petg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba4ce2f5-7783-4469-9485-6e2abc6e13a2"
+          },
+          "gtin": {
+            "spool": "6974662352859"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ee36c3b6-9fa7-4903-9dc6-4ab2a953fded"
+      },
+      "hex": "#F9DFB9",
+      "id": "anycubic-petg-cream",
+      "name": "Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b855580c-5dd1-4b3e-ac80-193de86ea662"
+          },
+          "gtin": {
+            "spool": "6974662353009"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a8d8f5f-35b7-49cc-9508-8e9d63cf2baf"
+      },
+      "hex": "#7E868A",
+      "id": "anycubic-petg-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30c3b9a2-7391-4f53-9407-df71e2ba88ef"
+          },
+          "gtin": {
+            "spool": "6974662352965"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81f34cf6-0f90-4ee4-b007-2642f6e433ec"
+      },
+      "hex": "#43523B",
+      "id": "anycubic-petg-forest-green",
+      "name": "Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f296748-62c8-48f5-99a7-e74165ac6904"
+          },
+          "gtin": {
+            "spool": "6974662353023"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "80371fff-3b67-4c32-b2c9-40c27f2c3756",
+        "spoolmandb_id": "anycubic/petg/petg/green"
+      },
+      "hex": "#009639",
+      "id": "anycubic-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29c26961-99ed-4d55-8a7d-0461177c49ed"
+          },
+          "gtin": {
+            "spool": "6974662352811"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8067604-84ad-436c-82b9-9b6a2c155262",
+        "spoolmandb_id": "anycubic/petg/petg/grey"
+      },
+      "hex": "#97999B",
+      "id": "anycubic-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "288d8002-95d0-4591-910e-99844f59a583"
+          },
+          "gtin": {
+            "spool": "6974662352774"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "366ee305-6cdb-4389-b8ac-d778079a71f3"
+      },
+      "hex": "#0084D4",
+      "id": "anycubic-petg-lake-blue",
+      "name": "Lake Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dc1138d4-a90d-4a7c-a384-b6d4f60c9dae"
+          },
+          "gtin": {
+            "spool": "6974662353016"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "959c39ec-d57d-448e-b12a-9c93c6eef242"
+      },
+      "hex": "#78D64B",
+      "id": "anycubic-petg-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db9e65db-1b97-4176-a1b3-5c30710064da"
+          },
+          "gtin": {
+            "spool": "6974662353030"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2922b309-97ed-4d73-8a6c-ee0ed8687d4b",
+        "spoolmandb_id": "anycubic/petg/petg/orange"
+      },
+      "hex": "#FF7F32",
+      "id": "anycubic-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "87d8df0b-980d-4990-9871-2931e826c662"
+          },
+          "gtin": {
+            "spool": "6974662352835"
+          },
+          "net_weight_g": 1000,
+          "sku": "ahpev0-101",
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ce6e4eea-2851-45ac-b2f0-89ed609ea360"
+      },
+      "hex": "#A9754F",
+      "id": "anycubic-petg-peanut-brown",
+      "name": "Peanut Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ad49467-ef91-45ba-bd0f-9bf1fbd0dc9a"
+          },
+          "gtin": {
+            "spool": "6974662352996"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cabc3f47-8a55-424f-843b-eb583f40d0b3"
+      },
+      "hex": "#FB637E",
+      "id": "anycubic-petg-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a884f85-38ea-409f-9aef-0fe6679f0a98"
+          },
+          "gtin": {
+            "spool": "6974662352842"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0be595af-c97d-49c3-a075-d86af7bb177b",
+        "spoolmandb_id": "anycubic/petg/petg/purple"
+      },
+      "hex": "#6A6DCD",
+      "id": "anycubic-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31b3eebb-07f6-4e47-b166-242d27fc43c6"
+          },
+          "gtin": {
+            "spool": "6974662352828"
+          },
+          "net_weight_g": 1000,
+          "sku": "ahpepo-101",
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5596db1f-bc55-44c4-a41b-e7db19f49c22"
+      },
+      "hex": "#C8102E",
+      "id": "anycubic-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf28c5fc-7636-46c3-8f9b-3fbeb3acc0ee"
+          },
+          "gtin": {
+            "spool": "6974662352781"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d56ca35-49c7-4c49-98c9-f4ad41c953d9"
+      },
+      "hex": "#75787B",
+      "id": "anycubic-petg-texture-grey",
+      "name": "Texture Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f34e6064-5ecc-407b-81a5-1b60247d5dc8"
+          },
+          "gtin": {
+            "spool": "6974662352941"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ede4afdb-e37b-4db6-84b7-d6d840c7ff1a"
+      },
+      "hex": "#8A8D8F",
+      "id": "anycubic-petg-texture-silver",
+      "name": "Texture Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93f1eef6-ee67-4979-aee0-d3ba428a7411"
+          },
+          "gtin": {
+            "spool": "6974662352958"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9d592ed-83a7-4b13-a361-1f78114b3ec6",
+        "spoolmandb_id": "anycubic/petg/petg/white"
+      },
+      "hex": "#EFF0F1",
+      "id": "anycubic-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ae0d413-5c85-4b89-a7da-502e8ea327ab"
+          },
+          "gtin": {
+            "spool": "6974662352767"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a1474eb1-b1e0-4468-a2d4-6555bd67ce71",
+        "spoolmandb_id": "anycubic/petg/petg/yellow"
+      },
+      "hex": "#F3E500",
+      "id": "anycubic-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c97016cf-01b2-4ac8-a5d9-09f12fc6e44a"
+          },
+          "gtin": {
+            "spool": "6974662352798"
+          },
+          "net_weight_g": 1000,
+          "sku": "ahpepo-101",
+          "spool_type": "plastic",
+          "tare_weight_g": 127
+        }
+      ]
+    }
+  ]
+}

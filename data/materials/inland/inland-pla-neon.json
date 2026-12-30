@@ -1,0 +1,121 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/PLA/pla_neon",
+    "ofd_uuid": "5adbe5a3-cebe-4036-88fd-b2dbc3efc0c2"
+  },
+  "id": "inland-pla-neon",
+  "material_class": "PLA",
+  "name": "PLA Neon",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5adbe5a3-cebe-4036-88fd-b2dbc3efc0c2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/PLA/pla_neon"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b97b28dd-d569-4d7e-8d14-b16859cc3d7c"
+      },
+      "hex": "#00FF00",
+      "id": "inland-pla-neon-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c9f05cd8-e5c2-4423-913d-fd0124ddb0a2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "210b237b-acd2-4ee3-be0d-6e639b05fab6"
+      },
+      "hex": "#FF8000",
+      "id": "inland-pla-neon-neon-orange",
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a5506f85-89b6-4170-8f1c-aed2adb263c6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7240c98a-f308-480a-abea-e3dc6a301545"
+      },
+      "hex": "#FF00FF",
+      "id": "inland-pla-neon-neon-pink",
+      "name": "Neon Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0bcb581f-f654-46c7-b48d-3dc5906fa1e4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a94ef275-6552-4ae4-a15f-e35ab795ea07"
+      },
+      "hex": "#FFFF00",
+      "id": "inland-pla-neon-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "279ab412-1777-4c9c-b46a-11e26d38d63f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

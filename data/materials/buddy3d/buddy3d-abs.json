@@ -1,0 +1,136 @@
+{
+  "brand_id": "buddy3d",
+  "external_ids": {
+    "ofd_path": "buddy3d/ABS/abs",
+    "ofd_uuid": "31e44b84-add5-4a45-9c8c-a5c8d0351fe9"
+  },
+  "id": "buddy3d-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "31e44b84-add5-4a45-9c8c-a5c8d0351fe9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/buddy3d/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.04,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 255
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "69a7bd34-4658-4267-a36c-c7dacdcb11cb"
+      },
+      "hex": "#000000",
+      "id": "buddy3d-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a153fcb6-8425-4330-afe4-6df10f7179fc"
+          },
+          "gtin": {
+            "spool": "8594173673212"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f8adc1b-20aa-40fd-af2d-569c64396124"
+      },
+      "hex": "#000000",
+      "id": "buddy3d-abs-esd-black",
+      "name": "ESD Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "953d0d7c-d407-4e28-82ce-117de5f06610"
+          },
+          "gtin": {
+            "spool": "8594173673328"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5363c5f8-7503-4816-827d-fb51e2bfe7d2"
+      },
+      "hex": "#089A45",
+      "id": "buddy3d-abs-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94b84277-b890-4285-b481-a383faf27fe1"
+          },
+          "gtin": {
+            "spool": "8594173673243"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3136dda6-f570-4d8d-8fcc-03ba80d2e327"
+      },
+      "hex": "#DFDFD3",
+      "id": "buddy3d-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5850de5c-80d4-442c-99fa-82aa0030fe1e"
+          },
+          "gtin": {
+            "spool": "8594173673229"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4b861b8-f332-4012-9785-4980035a3e91"
+      },
+      "hex": "#FFFFFF",
+      "id": "buddy3d-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9a53cf5-b77d-430b-96c4-a35d4dd13917"
+          },
+          "gtin": {
+            "spool": "8594173673236"
+          },
+          "net_weight_g": 750
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "brand_id": "printedsolid",
+  "external_ids": {
+    "ofd_path": "printedsolid/TPU/elixir_jessie_premium_silk_tpu",
+    "ofd_uuid": "0b407402-cf64-4696-a737-5bfd1f1e3c4c"
+  },
+  "id": "printedsolid-elixir-jessie-premium-silk-tpu",
+  "material_class": "TPU",
+  "name": "Elixir Jessie Premium Silk TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0b407402-cf64-4696-a737-5bfd1f1e3c4c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/printedsolid/TPU/elixir_jessie_premium_silk_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3abc4553-8e94-450e-a92e-ce6384f783aa"
+      },
+      "finish": "silk",
+      "hex": "#6B5F37",
+      "id": "printedsolid-elixir-jessie-premium-silk-tpu-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a876d71-78d4-497f-b872-aa7da3fae9ed"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be0e4129-511a-4239-9061-4e5afadc27ba"
+      },
+      "finish": "silk",
+      "hex": "#1F2761",
+      "id": "printedsolid-elixir-jessie-premium-silk-tpu-nightshade",
+      "name": "Nightshade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14d68cef-3279-496c-953a-5ce543196b1f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d356649-4ec2-4739-bc6a-88ce9ce7f4a7"
+      },
+      "finish": "silk",
+      "hex": "#C00000",
+      "id": "printedsolid-elixir-jessie-premium-silk-tpu-royal-ruby",
+      "name": "Royal Ruby",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67ac8d7d-d741-4a3c-b5e3-1c41202a649b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

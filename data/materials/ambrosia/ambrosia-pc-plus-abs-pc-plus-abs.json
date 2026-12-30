@@ -1,0 +1,90 @@
+{
+  "brand_id": "ambrosia",
+  "external_ids": {
+    "spoolmandb_id": "ambrosia/pc-plus-abs/pc-plus-abs"
+  },
+  "id": "ambrosia-pc-plus-abs-pc-plus-abs",
+  "material_class": "PC+ABS",
+  "name": "PC+ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "ambrosia/pc-plus-abs/pc-plus-abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/ambrosia.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 100
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 130,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/pc-plus-abs/pc-plus-abs/black"
+      },
+      "hex": "#000000",
+      "id": "ambrosia-pc-plus-abs-pc-plus-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/pc-plus-abs/pc-plus-abs/galactic-black"
+      },
+      "hex": "#000002",
+      "id": "ambrosia-pc-plus-abs-pc-plus-abs-galactic-black",
+      "name": "Galactic Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "ambrosia/pc-plus-abs/pc-plus-abs/galactic-grey"
+      },
+      "hex": "#79797B",
+      "id": "ambrosia-pc-plus-abs-pc-plus-abs-galactic-grey",
+      "name": "Galactic Grey",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 130
+        }
+      ]
+    }
+  ]
+}

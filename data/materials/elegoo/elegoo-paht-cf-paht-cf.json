@@ -1,0 +1,59 @@
+{
+  "brand_id": "elegoo",
+  "external_ids": {
+    "spoolmandb_id": "elegoo/paht-cf/paht-cf"
+  },
+  "id": "elegoo-paht-cf-paht-cf",
+  "material_class": "PAHT-CF",
+  "name": "PAHT-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "elegoo/paht-cf/paht-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/elegoo.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.08,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 169,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "elegoo/paht-cf/paht-cf/black"
+      },
+      "hex": "#000000",
+      "id": "elegoo-paht-cf-paht-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 169
+        }
+      ]
+    }
+  ]
+}

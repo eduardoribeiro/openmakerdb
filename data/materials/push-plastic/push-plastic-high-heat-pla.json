@@ -1,0 +1,138 @@
+{
+  "brand_id": "push-plastic",
+  "external_ids": {
+    "ofd_path": "push_plastic/PLA/high_heat_pla",
+    "ofd_uuid": "ded2f827-b68d-43b6-b2a5-6ff80b8297ce"
+  },
+  "id": "push-plastic-high-heat-pla",
+  "material_class": "PLA",
+  "name": "High Heat PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ded2f827-b68d-43b6-b2a5-6ff80b8297ce",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/push_plastic/PLA/high_heat_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "75bbcb78-b7ec-4764-9bf7-2addc255930b"
+      },
+      "hex": "#000000",
+      "id": "push-plastic-high-heat-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f21b7c59-06f5-41bb-8b12-52dcdfecb07c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6cb0ace-447b-4fbb-b15e-e51aed961b61"
+      },
+      "hex": "#DFDFD3",
+      "id": "push-plastic-high-heat-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "282284f9-172d-4f43-b030-cf6edbe7f6e9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c85c8383-13d0-4901-a4fa-eddd8850d061"
+      },
+      "hex": "#E60000",
+      "id": "push-plastic-high-heat-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03dce76e-d012-4cd6-886d-90fd63ae4d78"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cce5f20-f815-4747-93a0-2f2ac788d843"
+      },
+      "hex": "#6A6C6E",
+      "id": "push-plastic-high-heat-pla-silver-metallic",
+      "name": "Silver Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f9819b1-a4d7-44f3-9c5b-4c36580b31f7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0946aed0-6417-4494-b6ad-4294d769e7ef"
+      },
+      "hex": "#0022FF",
+      "id": "push-plastic-high-heat-pla-ultra-blue",
+      "name": "Ultra Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6551d3f0-f547-428b-aa20-cf34242d0712"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07d2604a-ad52-40e8-abb9-be5328113048"
+      },
+      "hex": "#FFFFFF",
+      "id": "push-plastic-high-heat-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f6483c5-a1c9-4e5e-8282-8ae38981eeda"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

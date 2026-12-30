@@ -1,0 +1,88 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/ASA/aero",
+    "ofd_uuid": "c1649e21-a96b-4fa0-913a-97be4a6a3c96",
+    "spoolmandb_id": "qidi-tech/aero/asa"
+  },
+  "id": "qidi-tech-asa-aero",
+  "material_class": "ASA",
+  "name": "ASA-Aero",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c1649e21-a96b-4fa0-913a-97be4a6a3c96",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/ASA/aero"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/aero/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 80
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b6aeeb9c-4bdc-4622-8555-f0764f2e8446",
+        "spoolmandb_id": "qidi-tech/aero/asa/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-asa-aero-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c71fe7ff-42e2-4429-9e8a-f93dfbc2f556"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f337fce6-1d50-4bb3-950f-37f25a022814",
+        "spoolmandb_id": "qidi-tech/aero/asa/natural"
+      },
+      "hex": "#E5E9E3",
+      "id": "qidi-tech-asa-aero-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "131109a0-b174-4d67-96d0-0b7897f6fa78"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

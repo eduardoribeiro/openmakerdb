@@ -1,0 +1,424 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/PETG/petg",
+    "ofd_uuid": "2af33bc6-99db-4eff-aa4c-7d1fa6a3c818",
+    "spoolmandb_id": "geeetech/petg/petg"
+  },
+  "id": "geeetech-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2af33bc6-99db-4eff-aa4c-7d1fa6a3c818",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "geeetech/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/geeetech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 80
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/petg/petg/apple"
+      },
+      "finish": "glossy",
+      "hex": "#DAEB2E",
+      "id": "geeetech-petg-apple",
+      "name": "Apple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "039e7543-26c4-41d7-a1aa-00c8bff9d2ec",
+        "spoolmandb_id": "geeetech/petg/petg/black"
+      },
+      "finish": "glossy",
+      "hex": "#000000",
+      "id": "geeetech-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6a3404e-99db-41c7-b133-cc51543dd17f"
+          },
+          "gtin": {
+            "spool": "6974994170244"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1309",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f3470428-13de-4085-b4ef-ec31a51792d4",
+        "spoolmandb_id": "geeetech/petg/petg/blue"
+      },
+      "finish": "glossy",
+      "hex": "#0E21AE",
+      "id": "geeetech-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51df2e4e-3335-4852-86aa-66bedbc4f106"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e71562e4-687f-423d-9499-3701b0713d1b",
+        "spoolmandb_id": "geeetech/petg/petg/brown"
+      },
+      "finish": "glossy",
+      "hex": "#A54830",
+      "id": "geeetech-petg-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b2778f2-3dde-4d6d-ab4d-71927055f361"
+          },
+          "gtin": {
+            "spool": "6974994175126"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1726",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/petg/petg/dark-gray"
+      },
+      "finish": "glossy",
+      "hex": "#484848",
+      "id": "geeetech-petg-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc6b3474-3521-4743-abc7-94a377c2b07b"
+      },
+      "hex": "#B2B8B8",
+      "id": "geeetech-petg-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "237406f3-638d-4b8d-9643-9d29943de077"
+          },
+          "gtin": {
+            "spool": "6974994170534"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1320"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4ed73585-ca26-4cf7-8e39-b8c530f9bff2",
+        "spoolmandb_id": "geeetech/petg/petg/green"
+      },
+      "finish": "glossy",
+      "hex": "#089A45",
+      "id": "geeetech-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4c15881-8049-437d-a583-c1454a2d4e29"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a1d91f6d-e2ef-4fda-bdb0-0f3dce701b5f",
+        "spoolmandb_id": "geeetech/petg/petg/orange"
+      },
+      "finish": "glossy",
+      "hex": "#F55928",
+      "id": "geeetech-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c025dc4-8262-4c8c-bd19-f812e4053e5a"
+          },
+          "gtin": {
+            "spool": "6974994170732"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1313",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "adbb01dd-4d41-4505-9474-393623f95532",
+        "spoolmandb_id": "geeetech/petg/petg/pink"
+      },
+      "finish": "glossy",
+      "hex": "#B645A9",
+      "id": "geeetech-petg-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e0ce642-7703-4084-a8e7-e7b62e77ef1c"
+          },
+          "gtin": {
+            "spool": "6974994175164"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1728",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5313800-9a6a-4621-88fa-67d443e6fc3c",
+        "spoolmandb_id": "geeetech/petg/petg/purple"
+      },
+      "finish": "glossy",
+      "hex": "#6C47B2",
+      "id": "geeetech-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fba455b-c637-4219-a54a-bb6369fc2b3b"
+          },
+          "gtin": {
+            "spool": "6974994175133"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1727",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/petg/petg/red"
+      },
+      "finish": "glossy",
+      "hex": "#E31F2B",
+      "id": "geeetech-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e026c4e1-b484-449f-af0a-beb1f6c36cd1",
+        "spoolmandb_id": "geeetech/petg/petg/silver"
+      },
+      "finish": "glossy",
+      "hex": "#A8B0BD",
+      "id": "geeetech-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b808fab0-ca2b-4b39-9a6a-7ce000ebbed7"
+          },
+          "gtin": {
+            "spool": "6974994170541"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1321",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/petg/petg/skin"
+      },
+      "finish": "glossy",
+      "hex": "#FFC8A9",
+      "id": "geeetech-petg-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ce70298-b49a-41aa-a2ba-3d87ed78b703",
+        "spoolmandb_id": "geeetech/petg/petg/transparent"
+      },
+      "finish": "glossy",
+      "hex": "#E4E7E5",
+      "id": "geeetech-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00e59f86-2372-40d2-96ec-d972cfb0b092"
+          },
+          "gtin": {
+            "spool": "6974994170268"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1311",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "geeetech/petg/petg/water-blue"
+      },
+      "finish": "glossy",
+      "hex": "#02B4F2",
+      "id": "geeetech-petg-water-blue",
+      "name": "Water Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cda3c55c-98c5-4ad2-854d-fdc2cbb0009e",
+        "spoolmandb_id": "geeetech/petg/petg/white"
+      },
+      "finish": "glossy",
+      "hex": "#FFFFFF",
+      "id": "geeetech-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "764d54f4-9576-4928-a50c-0aad71fc54a2"
+          },
+          "gtin": {
+            "spool": "6974994170756"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1310",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "522c1303-7fec-40c5-a4e6-5541e9693a62",
+        "spoolmandb_id": "geeetech/petg/petg/yellow"
+      },
+      "finish": "glossy",
+      "hex": "#FFFB00",
+      "id": "geeetech-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b4b6c45-58a2-4e29-a381-36f179e9d933"
+          },
+          "gtin": {
+            "spool": "6974994170275"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1314",
+          "spool_type": "plastic",
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

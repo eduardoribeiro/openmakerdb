@@ -1,0 +1,193 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PETG/petg",
+    "ofd_uuid": "2db2033b-0aec-46cf-b798-071654612de7"
+  },
+  "id": "flashforge-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2db2033b-0aec-46cf-b798-071654612de7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PETG/petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9d9c7b0e-8b8b-45fa-8653-280885cebcc5"
+      },
+      "hex": "#000000",
+      "id": "flashforge-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f5b561e-e76f-4a94-9eac-fdefdc6bb3d9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1203261-e472-4c68-a6e1-1c173df376f2"
+      },
+      "id": "flashforge-petg-burnt-titanium",
+      "multi_color_hexes": [
+        "#663D7E",
+        "#003287"
+      ],
+      "name": "Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "26eb61e6-f703-43eb-91d9-2219dab9b09b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "08450f26-7bf0-44e5-a174-e0e76992a679"
+      },
+      "hex": "#E4E7E5",
+      "id": "flashforge-petg-clear-natural",
+      "name": "Clear/Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e547933-f592-4272-9cb6-4e8265af1a70"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aaa8c825-130d-4e36-9d18-27d174d3d78a"
+      },
+      "hex": "#7AB352",
+      "id": "flashforge-petg-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "870b3819-e84b-4ea4-aa02-002e3c7c293c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9f7cd1e-5cb8-460c-9d42-be2236047055"
+      },
+      "hex": "#82959B",
+      "id": "flashforge-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "42b542c5-cea8-49bf-babe-a5d886ebd21e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b7ace35e-6e11-4b5c-82d7-e27c93bd4148"
+      },
+      "hex": "#F2EFE9",
+      "id": "flashforge-petg-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f82cdaa-9fd5-4f71-be35-244159c7f978"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "62f43718-493a-4c23-aaf4-78866936a3a8"
+      },
+      "hex": "#663D7E",
+      "id": "flashforge-petg-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f89d7ccb-033c-4273-adc7-81bbb9287b72"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a37598c-8977-40c7-9ee9-e0a7f4e74996"
+      },
+      "hex": "#E72F1D",
+      "id": "flashforge-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "578fc004-2b9b-46c7-b352-31356f05fd29"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "36890d93-d383-45d0-b15f-6e00acab8473"
+      },
+      "hex": "#FFC946",
+      "id": "flashforge-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51ab1050-fdf1-452e-98e5-50f4f62274b5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

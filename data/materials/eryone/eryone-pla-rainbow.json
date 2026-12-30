@@ -1,0 +1,87 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PLA/pla_rainbow",
+    "ofd_uuid": "7f215860-8313-4a2c-bf07-7ea5c7cd57e4"
+  },
+  "id": "eryone-pla-rainbow",
+  "material_class": "PLA",
+  "name": "PLA Rainbow",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7f215860-8313-4a2c-bf07-7ea5c7cd57e4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PLA/pla_rainbow"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 55
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "86c7aeb0-9d5a-494d-b4f3-98061fd8733e"
+      },
+      "hex": "#97826C",
+      "id": "eryone-pla-rainbow-classical",
+      "name": "Classical",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8e3a45a-f337-45e8-aadc-2c27672fc650"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e21f842-17f1-4cfa-bdec-b1b1e38fccd8"
+      },
+      "hex": "#6F4558",
+      "id": "eryone-pla-rainbow-lagoon",
+      "name": "Lagoon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ede392f-cc96-41e0-a899-38396aacd032"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c7df1d49-835d-4e3c-8fad-3b2f8e194747"
+      },
+      "hex": "#944E5A",
+      "id": "eryone-pla-rainbow-steampunk",
+      "name": "Steampunk",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6aeb2683-55a6-4f5a-bd44-2ec24bce8f42"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "spoolmandb_id": "prusament/space-grade-nfc/pc-cf"
+  },
+  "id": "prusament-space-grade-nfc-pc-cf",
+  "material_class": "PC-CF",
+  "name": "Space Grade (NFC)",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "prusament/space-grade-nfc/pc-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/prusament.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 110
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 280
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 278,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "prusament/space-grade-nfc/pc-cf/black"
+      },
+      "hex": "#000000",
+      "id": "prusament-space-grade-nfc-pc-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 850,
+          "spool_type": "plastic",
+          "tare_weight_g": 278
+        }
+      ]
+    }
+  ]
+}

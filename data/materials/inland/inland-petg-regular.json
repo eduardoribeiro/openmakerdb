@@ -1,0 +1,137 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/PETG/petg_regular",
+    "ofd_uuid": "01125429-7c16-466f-81ba-73c4e0cf76fa"
+  },
+  "id": "inland-petg-regular",
+  "material_class": "PETG",
+  "name": "PETG Regular",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "01125429-7c16-466f-81ba-73c4e0cf76fa",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/PETG/petg_regular"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 225
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "484ebbae-d284-4b2f-ad2e-fc69c84dcedb"
+      },
+      "hex": "#000000",
+      "id": "inland-petg-regular-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "332eadac-68a8-4460-9062-e070ea3dbeb1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "016e778a-1bbe-4367-b582-bb3a0cc52526"
+      },
+      "hex": "#0000FF",
+      "id": "inland-petg-regular-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "28352bd6-2d4b-4ee6-b121-8c67def41f1d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f168cf9e-dbf4-4bed-a284-0a37848154b6"
+      },
+      "hex": "#C0C0C0",
+      "id": "inland-petg-regular-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d08e9bca-1a04-4423-a413-c66fe9622c8e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20d26e36-f433-4501-9b49-6fab3c0e3172"
+      },
+      "hex": "#FF0000",
+      "id": "inland-petg-regular-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fdff1c6f-1c26-4ece-b050-c9b1c3bae94b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "89b2c8cd-4d15-4539-a1d6-36f26686ca12"
+      },
+      "hex": "#FFFF00",
+      "id": "inland-petg-regular-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bbf22a0-db9a-4c7f-95e6-6b4b1e277066"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "brand_id": "zyltech",
+  "external_ids": {
+    "ofd_path": "zyltech/ASA/asa",
+    "ofd_uuid": "72af5f3d-eb0c-40b4-b94f-85b3e75d4e19",
+    "spoolmandb_id": "zyltech/asa/asa"
+  },
+  "id": "zyltech-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "72af5f3d-eb0c-40b4-b94f-85b3e75d4e19",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/zyltech/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "zyltech/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/zyltech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0b6791b4-3732-4a15-b185-ccf325a043c9",
+        "spoolmandb_id": "zyltech/asa/asa/black"
+      },
+      "hex": "#000000",
+      "id": "zyltech-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1dc87a4a-683b-4415-b10a-5aa57ee36476"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69736e70-9806-42b3-9424-a874cee4c7ef",
+        "spoolmandb_id": "zyltech/asa/asa/gray"
+      },
+      "hex": "#3B3E3F",
+      "id": "zyltech-asa-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9db2f81-efad-414f-a1bc-c5e68b2c6ff0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PETG/pet_g_glitter_petg",
+    "ofd_uuid": "e8bb20fb-8725-4291-8c28-1388700a00a3"
+  },
+  "id": "spectrum-pet-g-glitter-petg",
+  "material_class": "PETG",
+  "name": "PET-G Glitter PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e8bb20fb-8725-4291-8c28-1388700a00a3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PETG/pet_g_glitter_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1115493c-f93f-466e-afe0-2267d0cf2dbc"
+      },
+      "hex": "#686751",
+      "id": "spectrum-pet-g-glitter-petg-aurora-gold",
+      "name": "Aurora Gold",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef6f7d98-8485-44a0-abbd-5641c20b44d8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20593774-eb98-458c-8597-65026699a828"
+      },
+      "hex": "#436176",
+      "id": "spectrum-pet-g-glitter-petg-stardust-blue",
+      "name": "Stardust Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96232ade-d6d4-4be9-b80e-6530dceae0e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

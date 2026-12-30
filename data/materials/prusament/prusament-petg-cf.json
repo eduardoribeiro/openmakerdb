@@ -1,0 +1,56 @@
+{
+  "brand_id": "prusament",
+  "external_ids": {
+    "ofd_path": "prusament/PETG/cf_petg",
+    "ofd_uuid": "8855ea4b-397e-4108-b0e2-b31254a8baf3"
+  },
+  "id": "prusament-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8855ea4b-397e-4108-b0e2-b31254a8baf3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prusament/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 255
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f3e577d9-df6e-45d0-a93a-86201be6e0c9"
+      },
+      "hex": "#3B353A",
+      "id": "prusament-petg-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6ca1e64-770b-4d0c-b2d3-8e4fb25180cf"
+          },
+          "gtin": {
+            "spool": "8594173675865"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

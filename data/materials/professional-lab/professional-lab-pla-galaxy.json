@@ -1,0 +1,83 @@
+{
+  "brand_id": "professional-lab",
+  "external_ids": {
+    "ofd_path": "professional_lab/PLA/pla_galaxy",
+    "ofd_uuid": "74ca8af4-b4d8-4227-91e9-82fee8822f5f",
+    "spoolmandb_id": "professional-lab/galaxy/pla"
+  },
+  "id": "professional-lab-pla-galaxy",
+  "material_class": "PLA",
+  "name": "PLA Galaxy",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "74ca8af4-b4d8-4227-91e9-82fee8822f5f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/professional_lab/PLA/pla_galaxy"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "professional-lab/galaxy/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/professionallab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 180,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "177dcc65-504d-4374-98d3-f403baffc1cb",
+        "spoolmandb_id": "professional-lab/galaxy/pla/black"
+      },
+      "hex": "#000000",
+      "id": "professional-lab-pla-galaxy-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bcf3b44a-3115-48a7-8ac7-f9519163a624"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "747a2da8-1cae-43b9-97e0-a4c08648649b",
+        "spoolmandb_id": "professional-lab/galaxy/pla/blue"
+      },
+      "hex": "#0056D6",
+      "id": "professional-lab-pla-galaxy-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7fefe852-d8da-4391-9778-a8b25e0d14b9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 180
+        }
+      ]
+    }
+  ]
+}

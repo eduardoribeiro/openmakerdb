@@ -1,0 +1,69 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PPA/ultrapa",
+    "ofd_uuid": "3f4804a6-4d46-4576-a70b-5c01037e8414",
+    "spoolmandb_id": "qidi-tech/ultrapa/ppa"
+  },
+  "id": "qidi-tech-ultrapa-ppa",
+  "material_class": "PPA",
+  "name": "UltraPA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3f4804a6-4d46-4576-a70b-5c01037e8414",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PPA/ultrapa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/ultrapa/ppa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 70
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9b319813-875b-489d-ae6b-f9c888f319e1",
+        "spoolmandb_id": "qidi-tech/ultrapa/ppa/natural"
+      },
+      "hex": "#F5F5DC",
+      "id": "qidi-tech-ultrapa-ppa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f142e99-1acd-4764-ad95-5ab815e9ad1b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

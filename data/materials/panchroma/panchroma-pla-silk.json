@@ -1,0 +1,637 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/silk",
+    "ofd_uuid": "ffff9a5f-7fde-4a85-9fb2-5c4aabc6e937"
+  },
+  "id": "panchroma-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ffff9a5f-7fde-4a85-9fb2-5c4aabc6e937",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "84d8718b-1b2e-4cbf-9d5f-1ac718f16842"
+      },
+      "finish": "silk",
+      "hex": "#000203",
+      "id": "panchroma-pla-silk-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db94d41e-db4a-4241-b86a-cd6dc1afe079"
+          },
+          "gtin": {
+            "spool": "6938936707653"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03001",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f9cbbb9c-173a-44df-8040-8e1553921f61"
+      },
+      "finish": "silk",
+      "hex": "#0151BA",
+      "id": "panchroma-pla-silk-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c7df837-507e-4fe3-8970-8d2c3e4c216d"
+          },
+          "gtin": {
+            "spool": "6938936709855"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03002",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dbb0f4ed-779f-4b4e-abf9-e788ef3fd2b4"
+      },
+      "finish": "silk",
+      "hex": "#89713C",
+      "id": "panchroma-pla-silk-brass",
+      "name": "Brass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5696256-6f65-4c52-972a-04ff0cd38d8a"
+          },
+          "gtin": {
+            "spool": "6938936709114"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03003",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fc6331d-60a8-4490-b904-c1280ab82b6b"
+      },
+      "finish": "silk",
+      "hex": "#641501",
+      "id": "panchroma-pla-silk-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49009ada-d5d5-446b-bd91-2851c23ec87e"
+          },
+          "gtin": {
+            "spool": "6938936709831"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03004",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "132166c1-5652-495e-a98d-e330ab0cc5ee"
+      },
+      "finish": "silk",
+      "hex": "#384657",
+      "id": "panchroma-pla-silk-chrome",
+      "name": "Chrome",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0e2552d-90c3-4ecb-b43c-f054a62598b2"
+          },
+          "gtin": {
+            "spool": "6938936715511"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03005",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a542fb70-f429-4b89-9c89-f060b89ccb3b"
+      },
+      "finish": "silk",
+      "hex": "#CB0100",
+      "id": "panchroma-pla-silk-creatrix-silk-red",
+      "name": "Creatrix Silk Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8110171a-f2da-4a1c-9fdf-7aaa8cb64d03"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4402b3e9-55ce-4dcc-ac60-b7d819d20c80"
+      },
+      "finish": "silk",
+      "hex": "#1633EE",
+      "id": "panchroma-pla-silk-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c28dbf8f-c9d4-4045-a298-1275f20c48d2"
+          },
+          "gtin": {
+            "spool": "6938936713876"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03031",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58e47778-fb1d-4974-9ad6-fa0fcad4c376"
+      },
+      "finish": "silk",
+      "hex": "#C49449",
+      "id": "panchroma-pla-silk-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f64fa85b-6e70-419a-8fa6-2c36f4107829"
+          },
+          "gtin": {
+            "spool": "6938936709817"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03006",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "153eceb1-5a3d-4a44-96ae-2a4b85890862"
+      },
+      "finish": "silk",
+      "hex": "#008C63",
+      "id": "panchroma-pla-silk-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c591bc9-2fd7-4777-a926-99c9a5ba9d5c"
+          },
+          "gtin": {
+            "spool": "6938936707127"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03007",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86febe9d-409a-41bb-be63-1ca2a13da73f"
+      },
+      "finish": "silk",
+      "hex": "#676B6A",
+      "id": "panchroma-pla-silk-gunmetal-grey",
+      "name": "Gunmetal Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22099f91-cd8a-4498-a91e-3888978147b1"
+          },
+          "gtin": {
+            "spool": "6938936713906"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03032",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "82f715c8-945a-4561-808b-ae0ccd228c32"
+      },
+      "finish": "silk",
+      "hex": "#00A0B7",
+      "id": "panchroma-pla-silk-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e43833c1-5b49-42fe-b731-1df75a33aff6"
+          },
+          "gtin": {
+            "spool": "6938936707691"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03008",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a9e0314-db68-4b89-b75d-e0ee940eb3b4"
+      },
+      "finish": "silk",
+      "hex": "#91C500",
+      "id": "panchroma-pla-silk-lime",
+      "name": "Lime",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5372db6e-89e6-495c-80c4-4fc4b4b8f641"
+          },
+          "gtin": {
+            "spool": "6938936709862"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03009",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa21c8ab-06d6-4b21-ad23-e480f628e0e0"
+      },
+      "finish": "silk",
+      "hex": "#990050",
+      "id": "panchroma-pla-silk-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8df15bc-adeb-4c02-b2e6-39a7a2b76cdb"
+          },
+          "gtin": {
+            "spool": "6938936709848"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03010",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0b95ce3-0ccd-48f7-a4f3-2f63566bc2a6"
+      },
+      "finish": "silk",
+      "hex": "#F14700",
+      "id": "panchroma-pla-silk-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca22af3d-8156-4616-a889-b6980b73ab1d"
+          },
+          "gtin": {
+            "spool": "6938936707493"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03011",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7dda6630-2c65-43dc-9e26-faa59c2c16e9"
+      },
+      "finish": "silk",
+      "hex": "#687151",
+      "id": "panchroma-pla-silk-peridot-green",
+      "name": "Peridot Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ebe635a-90f7-455d-af1a-bcc18fcfda31"
+          },
+          "gtin": {
+            "spool": "6938936709121"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03012",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be4af634-b6c6-4e08-acca-e92155610526"
+      },
+      "finish": "silk",
+      "hex": "#7E67FE",
+      "id": "panchroma-pla-silk-periwinkle",
+      "name": "Periwinkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "901adba3-f9ae-48ea-8400-b1092f572dcc"
+          },
+          "gtin": {
+            "spool": "6938936713890"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9bd9767-97be-4d76-9792-c47f36746ee1"
+      },
+      "finish": "silk",
+      "hex": "#009FA8",
+      "id": "panchroma-pla-silk-polymaker-teal",
+      "name": "Polymaker Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78717f17-fb28-471a-8fc3-3ba0e4ee9ef7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fa046dcf-badf-4e18-b2b9-f0732232295d"
+      },
+      "finish": "silk",
+      "hex": "#150074",
+      "id": "panchroma-pla-silk-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "adf24482-d949-498a-8e4a-4ed8f3f75ee0"
+          },
+          "gtin": {
+            "spool": "6938936709879"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03014",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e81ee69-1e67-4b3a-b6ed-2fbea86a10e2"
+      },
+      "finish": "silk",
+      "hex": "#E8A498",
+      "id": "panchroma-pla-silk-quartz-pink",
+      "name": "Quartz Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a40dcd4a-b02c-4876-85e1-c5cb3a2d95fc"
+          },
+          "gtin": {
+            "spool": "6938936715627"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03013",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f3e452d6-36c9-4a20-bd04-00c7ded75a3e"
+      },
+      "finish": "silk",
+      "hex": "#C5000A",
+      "id": "panchroma-pla-silk-rose",
+      "name": "Rose",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55a7d85d-186f-4e97-a74f-57ae04159c73"
+          },
+          "gtin": {
+            "spool": "6938936707134"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03016",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e83858c-ae78-47f6-bb23-279d05c913ba"
+      },
+      "finish": "silk",
+      "hex": "#A56F6B",
+      "id": "panchroma-pla-silk-rose-gold",
+      "name": "Rose Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9f5e755-d87b-43b8-a2f2-d32d658e2760"
+          },
+          "gtin": {
+            "spool": "6938936707684"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03017",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0cc09dd3-d0b6-46e2-998d-ed624ddc37e2"
+      },
+      "finish": "silk",
+      "hex": "#818C9F",
+      "id": "panchroma-pla-silk-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2fe96caf-26a8-427d-a9ee-af04f0bd24a7"
+          },
+          "gtin": {
+            "spool": "6938936709824"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03018",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2150fa4c-a2a7-41ac-964c-d40bff48defd"
+      },
+      "finish": "silk",
+      "hex": "#D9D8D7",
+      "id": "panchroma-pla-silk-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7dd00a66-9717-4504-8689-8cf63a6286a4"
+          },
+          "gtin": {
+            "spool": "6938936707110"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03020",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 4.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2fdf6681-32d0-44ef-bd1e-b2807f7d2daf"
+      },
+      "finish": "silk",
+      "hex": "#E9C200",
+      "id": "panchroma-pla-silk-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a700081-cf09-4465-b1b2-92e54cb4670c"
+          },
+          "gtin": {
+            "spool": "6938936707561"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA03021",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3.6
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PETG/petg_fr_v0",
+    "ofd_uuid": "78f82aee-0af2-4bf4-bc1e-9c8d851fbbb6"
+  },
+  "id": "spectrum-petg-fr-v0",
+  "material_class": "PETG",
+  "name": "PETG FR V0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "78f82aee-0af2-4bf4-bc1e-9c8d851fbbb6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PETG/petg_fr_v0"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f625a03c-8d4f-4549-a4c2-2f403b8e0e72"
+      },
+      "hex": "#514B3F",
+      "id": "spectrum-petg-fr-v0-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79a2fc86-194f-4d62-ab92-6968b475b9d7"
+          },
+          "gtin": {
+            "spool": "5903175653338"
+          },
+          "net_weight_g": 750,
+          "sku": "80552"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "99c67d75-45d3-44b8-b4bf-7fe8b7f342f4"
+          },
+          "gtin": {
+            "spool": "5903175653659"
+          },
+          "net_weight_g": 750,
+          "sku": "80606"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "648731d6-8c2a-46c9-931e-2c6853a0be3e"
+      },
+      "hex": "#F1EBDD",
+      "id": "spectrum-petg-fr-v0-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17b13a2d-3575-4229-beb2-3ff9b3e5d0d6"
+          },
+          "gtin": {
+            "spool": "5903175653345"
+          },
+          "net_weight_g": 750,
+          "sku": "80553"
+        }
+      ]
+    }
+  ]
+}

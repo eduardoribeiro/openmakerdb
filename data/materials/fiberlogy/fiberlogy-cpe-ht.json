@@ -1,0 +1,59 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/CPE/cpe_ht",
+    "ofd_uuid": "085862e6-90a6-4366-bb7e-b9cb0aaa6a32"
+  },
+  "id": "fiberlogy-cpe-ht",
+  "material_class": "CPE",
+  "name": "CPE HT",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "085862e6-90a6-4366-bb7e-b9cb0aaa6a32",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/CPE/cpe_ht"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 320,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0073fe7b-e7ae-495b-ab20-67121bb7a56c"
+      },
+      "hex": "#F2F2F2",
+      "id": "fiberlogy-cpe-ht-pure-transparent",
+      "name": "Pure Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b3265154-9883-45f5-b062-433a8f646e90"
+          },
+          "gtin": {
+            "spool": "5902560996708"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 320
+        }
+      ]
+    }
+  ]
+}

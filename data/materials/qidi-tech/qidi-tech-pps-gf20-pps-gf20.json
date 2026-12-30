@@ -1,0 +1,58 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "spoolmandb_id": "qidi-tech/pps-gf20/pps-gf20"
+  },
+  "id": "qidi-tech-pps-gf20-pps-gf20",
+  "material_class": "PPS-GF20",
+  "name": "PPS-GF20",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/pps-gf20/pps-gf20",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.36,
+    "diameter_mm": 1.75,
+    "flags": [
+      "glass-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 350,
+      "min": 300
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "qidi-tech/pps-gf20/pps-gf20/gray"
+      },
+      "hex": "#75787B",
+      "id": "qidi-tech-pps-gf20-pps-gf20-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

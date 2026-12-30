@@ -1,0 +1,108 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/HIPS/matte_hips",
+    "ofd_uuid": "31f30e1a-0fba-4cbf-bbfe-811a265163dd"
+  },
+  "id": "fiberlogy-matte-hips",
+  "material_class": "HIPS",
+  "name": "Matte HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "31f30e1a-0fba-4cbf-bbfe-811a265163dd",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/HIPS/matte_hips"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "74a0406c-7374-4fec-b93f-915bd18a0299"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "fiberlogy-matte-hips-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "857dc84c-14e0-428a-8e1d-e088683ec664"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c4b2b14e-1e70-4d48-b713-db88aed902a4"
+      },
+      "finish": "matte",
+      "hex": "#55555E",
+      "id": "fiberlogy-matte-hips-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1251505-d2ed-437a-9c7c-fd13a490e3ec"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f4ec728-0a6f-43ff-99f2-5b58e8cfd416"
+      },
+      "finish": "matte",
+      "hex": "#E4E7E5",
+      "id": "fiberlogy-matte-hips-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0148b488-321f-42e4-8c32-c64352d013fa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9635491-2f51-4cfe-96fb-426a4bd2547e"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "fiberlogy-matte-hips-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ccdc0c86-e026-49a5-b65d-24691c64e9e5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

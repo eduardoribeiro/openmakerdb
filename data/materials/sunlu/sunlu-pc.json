@@ -1,0 +1,153 @@
+{
+  "brand_id": "sunlu",
+  "external_ids": {
+    "ofd_path": "sunlu/PC/pc",
+    "ofd_uuid": "5c1964df-138e-4cb3-8195-be4a96043609",
+    "spoolmandb_id": "sunlu/pc/pc"
+  },
+  "id": "sunlu-pc",
+  "material_class": "PC",
+  "name": "PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5c1964df-138e-4cb3-8195-be4a96043609",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sunlu/PC/pc"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "sunlu/pc/pc",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/sunlu.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.15,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 189,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "sunlu/pc/pc/natural"
+      },
+      "hex": "#FEFEFF",
+      "id": "sunlu-pc-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 189
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "975b4bf0-067d-4117-aeab-e7d79ef4b4c7"
+      },
+      "hex": "#FFFFFF",
+      "id": "sunlu-pc-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49a95fa6-cfec-4314-a718-adcd8477573a"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a581805e-7630-4bce-93e3-be41aaf8fac9"
+          },
+          "net_weight_g": 250
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a748b126-3646-4c92-9cf6-498622bc1513"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e5362989-972f-457e-bc12-7c17317a00af"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62b780ea-bf8c-4d46-b4dc-7a56a520063f"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d04c516e-ee8d-47d3-ad0f-5da2c656981e"
+          },
+          "net_weight_g": 1000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9812634b-fe9f-45fc-b4bb-258daf4955ae"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "aa11c039-566c-43e1-b6f2-63fa19167b07"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "075214a5-9f9f-47b8-8527-4ae44228acdf"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6e1a2cb3-0769-4506-a022-0523d520f883"
+          },
+          "net_weight_g": 3000
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4c207dec-9a03-4037-babb-f58730a2d068"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    }
+  ]
+}

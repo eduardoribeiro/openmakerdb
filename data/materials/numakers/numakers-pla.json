@@ -1,0 +1,655 @@
+{
+  "brand_id": "numakers",
+  "external_ids": {
+    "spoolmandb_id": "numakers/pla/pla"
+  },
+  "id": "numakers-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "numakers/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/Numakers.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/apricot"
+      },
+      "hex": "#E6BAA8",
+      "id": "numakers-pla-apricot",
+      "name": "Apricot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/army-green"
+      },
+      "hex": "#50533C",
+      "id": "numakers-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/atomic-pink"
+      },
+      "hex": "#D8A0A6",
+      "id": "numakers-pla-atomic-pink",
+      "name": "Atomic Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/bahama-yellow"
+      },
+      "hex": "#FFCC33",
+      "id": "numakers-pla-bahama-yellow",
+      "name": "Bahama Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/beige-brown"
+      },
+      "hex": "#986E52",
+      "id": "numakers-pla-beige-brown",
+      "name": "Beige Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/bone-white"
+      },
+      "hex": "#ACA79D",
+      "id": "numakers-pla-bone-white",
+      "name": "Bone White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/chocolate-brown"
+      },
+      "hex": "#4C2B20",
+      "id": "numakers-pla-chocolate-brown",
+      "name": "Chocolate Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/cobalt-blue"
+      },
+      "hex": "#041732",
+      "id": "numakers-pla-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/cool-white"
+      },
+      "hex": "#EEF3F8",
+      "id": "numakers-pla-cool-white",
+      "name": "Cool White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/cotton-candy-pink"
+      },
+      "hex": "#F2B3C0",
+      "id": "numakers-pla-cotton-candy-pink",
+      "name": "Cotton Candy Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/dark-gray"
+      },
+      "hex": "#52595D",
+      "id": "numakers-pla-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/fluorescent-green"
+      },
+      "hex": "#00B51B",
+      "id": "numakers-pla-fluorescent-green",
+      "name": "Fluorescent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/fluorescent-orange"
+      },
+      "hex": "#FF4D08",
+      "id": "numakers-pla-fluorescent-orange",
+      "name": "Fluorescent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/fluorescent-yellow"
+      },
+      "hex": "#FFF600",
+      "id": "numakers-pla-fluorescent-yellow",
+      "name": "Fluorescent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/forest-green"
+      },
+      "hex": "#008351",
+      "id": "numakers-pla-forest-green",
+      "name": "Forest Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/grass-green"
+      },
+      "hex": "#61993B",
+      "id": "numakers-pla-grass-green",
+      "name": "Grass Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/imperial-red"
+      },
+      "hex": "#6E0B05",
+      "id": "numakers-pla-imperial-red",
+      "name": "Imperial Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/ivory-white"
+      },
+      "hex": "#E6D2B5",
+      "id": "numakers-pla-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/lagoon-blue"
+      },
+      "hex": "#048B8C",
+      "id": "numakers-pla-lagoon-blue",
+      "name": "Lagoon Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/lavender-violet"
+      },
+      "hex": "#76689A",
+      "id": "numakers-pla-lavender-violet",
+      "name": "Lavender Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/lemon-yellow"
+      },
+      "hex": "#F9A800",
+      "id": "numakers-pla-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/light-beige"
+      },
+      "hex": "#D7CAAB",
+      "id": "numakers-pla-light-beige",
+      "name": "Light Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/light-blue"
+      },
+      "hex": "#007CB0",
+      "id": "numakers-pla-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/light-gray"
+      },
+      "hex": "#8C969D",
+      "id": "numakers-pla-light-gray",
+      "name": "Light Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/magenta"
+      },
+      "hex": "#CC3366",
+      "id": "numakers-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/mauve-purple"
+      },
+      "hex": "#844C82",
+      "id": "numakers-pla-mauve-purple",
+      "name": "Mauve Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/midnight-gray"
+      },
+      "hex": "#383F44",
+      "id": "numakers-pla-midnight-gray",
+      "name": "Midnight Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/military-khaki"
+      },
+      "hex": "#755F3E",
+      "id": "numakers-pla-military-khaki",
+      "name": "Military Khaki",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/nuclear-red"
+      },
+      "hex": "#BB1E10",
+      "id": "numakers-pla-nuclear-red",
+      "name": "Nuclear Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/outrageous-orange"
+      },
+      "hex": "#E25303",
+      "id": "numakers-pla-outrageous-orange",
+      "name": "Outrageous Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/pitch-black"
+      },
+      "hex": "#0E0E10",
+      "id": "numakers-pla-pitch-black",
+      "name": "Pitch Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/pure-white"
+      },
+      "hex": "#F1ECE1",
+      "id": "numakers-pla-pure-white",
+      "name": "Pure White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/royal-blue"
+      },
+      "hex": "#00387B",
+      "id": "numakers-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/rust-copper"
+      },
+      "hex": "#8D4931",
+      "id": "numakers-pla-rust-copper",
+      "name": "Rust Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/ryobix-green"
+      },
+      "hex": "#CCDA46",
+      "id": "numakers-pla-ryobix-green",
+      "name": "Ryobix Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/simply-silver"
+      },
+      "hex": "#8B97A3",
+      "id": "numakers-pla-simply-silver",
+      "name": "Simply Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/teal-blue"
+      },
+      "hex": "#7EBAB5",
+      "id": "numakers-pla-teal-blue",
+      "name": "Teal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/terracotta-orange"
+      },
+      "hex": "#D67842",
+      "id": "numakers-pla-terracotta-orange",
+      "name": "Terracotta Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/thanos-purple"
+      },
+      "hex": "#6843B4",
+      "id": "numakers-pla-thanos-purple",
+      "name": "Thanos Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/transparent"
+      },
+      "hex": "#F5F5F5",
+      "id": "numakers-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "numakers/pla/pla/water-blue"
+      },
+      "hex": "#1A7585",
+      "id": "numakers-pla-water-blue",
+      "name": "Water Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

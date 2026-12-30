@@ -1,0 +1,134 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/PA12/durapro_pa12",
+    "ofd_uuid": "d30ab432-12bf-4c8d-8e82-d1d413023592",
+    "spoolmandb_id": "extrudr/durapro/pa12"
+  },
+  "id": "extrudr-durapro-pa12",
+  "material_class": "PA12",
+  "name": "DuraPro PA12",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d30ab432-12bf-4c8d-8e82-d1d413023592",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/PA12/durapro_pa12"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "extrudr/durapro/pa12",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/extrudr.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 110
+    },
+    "density_g_cm3": 1.01,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a60d462d-f160-42c3-81f2-4bee7c016b82",
+        "spoolmandb_id": "extrudr/durapro/pa12/black"
+      },
+      "hex": "#000000",
+      "id": "extrudr-durapro-pa12-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "507ec385-a1e1-4037-9397-49d2abc46d67"
+          },
+          "gtin": {
+            "spool": "9010241542024"
+          },
+          "net_weight_g": 700
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0c63e89-a403-4975-b19e-05609dea897a"
+          },
+          "gtin": {
+            "spool": "9010241541027"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e579939-967e-4c64-921e-150b5b6a950f"
+      },
+      "hex": "#E4E7E5",
+      "id": "extrudr-durapro-pa12-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "22e2133d-71ac-4ba9-8072-98f05188865e"
+          },
+          "gtin": {
+            "spool": "9010241542000"
+          },
+          "net_weight_g": 700
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c6fd5316-0569-40a7-8797-96df3e511796"
+      },
+      "hex": "#FFFFFF",
+      "id": "extrudr-durapro-pa12-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b7bb1bb-6f02-4039-9076-4932634dd229"
+          },
+          "gtin": {
+            "spool": "9010241542017"
+          },
+          "net_weight_g": 700
+        }
+      ]
+    }
+  ]
+}

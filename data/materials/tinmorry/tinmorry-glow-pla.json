@@ -1,0 +1,67 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/PLA/glow_pla",
+    "ofd_uuid": "0d0d9d6f-ee07-4da9-9323-ac5496ca825c",
+    "spoolmandb_id": "tinmorry/glow/pla"
+  },
+  "id": "tinmorry-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0d0d9d6f-ee07-4da9-9323-ac5496ca825c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/PLA/glow_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/glow/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2d6324d3-827c-4808-9d62-e91e9b18b75c",
+        "spoolmandb_id": "tinmorry/glow/pla/green-in-the-dark"
+      },
+      "glow": true,
+      "hex": "#83E665",
+      "id": "tinmorry-glow-pla-green-in-the-dark",
+      "multi_color_hexes": [
+        "#83E665",
+        "#EFEADF"
+      ],
+      "name": "Green in the Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d397f103-69b8-4bec-aee8-89a03f023267"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,987 @@
+{
+  "brand_id": "siddament",
+  "external_ids": {
+    "ofd_path": "siddament/PLA/matte_pla",
+    "ofd_uuid": "c7db18e1-312e-442d-9627-5bb5ff075802"
+  },
+  "id": "siddament-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c7db18e1-312e-442d-9627-5bb5ff075802",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5d27df8a-0481-4730-83c4-d5724c1435d6"
+      },
+      "finish": "matte",
+      "hex": "#0A0C10",
+      "id": "siddament-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1516f7f8-9504-4fd7-8cd0-e438fb778cc0"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.001",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6715e162-da5e-4636-b70f-25b52c2ba67a"
+      },
+      "finish": "matte",
+      "hex": "#00FEDE",
+      "id": "siddament-matte-pla-bright-teal",
+      "name": "Bright Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96541115-3ec7-4e60-a3d7-ecd9031680d6"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.045",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21be7207-a066-4701-b3be-2e9d4e7895f0"
+      },
+      "finish": "matte",
+      "hex": "#EDFE00",
+      "id": "siddament-matte-pla-bright-yellow",
+      "name": "Bright Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c213bd37-c160-4dd7-b82a-eae050204871"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.063",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37ab84a9-a352-4ac2-9a02-dbf482dbb819"
+      },
+      "finish": "matte",
+      "hex": "#0179FF",
+      "id": "siddament-matte-pla-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94b4ba05-4eda-4203-aae3-255306b132d6"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.040",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85af3e1d-e6ba-4668-81cc-e9100f4611e7"
+      },
+      "finish": "matte",
+      "hex": "#01A3FF",
+      "id": "siddament-matte-pla-cool-blue",
+      "name": "Cool Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd83d504-6be6-4678-a1cb-d8520573f8af"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.041",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "cd5b3fdb-a9c4-4a2a-9e10-f1e5ef9086c4"
+      },
+      "finish": "matte",
+      "hex": "#00FE74",
+      "id": "siddament-matte-pla-cool-green",
+      "name": "Cool Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "discontinued": true,
+          "external_ids": {
+            "ofd_uuid": "029adea7-d4ba-42c3-be29-0ef34eb99621"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.047",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6285823-48ad-4c18-8292-b026135a204b"
+      },
+      "finish": "matte",
+      "hex": "#E6DDDB",
+      "id": "siddament-matte-pla-cotton-white",
+      "name": "Cotton White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21902855-7187-494c-bcb2-47e0da268a5e"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.046",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e177ef7-fa4a-4528-9bc0-f6befe758022"
+      },
+      "finish": "matte",
+      "hex": "#0086D6",
+      "id": "siddament-matte-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf87027b-682c-4755-9553-14f6d80210ed"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.013",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd6078f3-26c8-4dfd-9d3c-c820d198b338"
+      },
+      "finish": "matte",
+      "hex": "#01C7FF",
+      "id": "siddament-matte-pla-cyan-blue",
+      "name": "Cyan Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0e669a5-74cd-4ef6-abe1-b1a88ad055b9"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.042",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a8570c1-7a46-4c8d-9608-8c311fcb2d8c"
+      },
+      "finish": "matte",
+      "hex": "#A1A1A0",
+      "id": "siddament-matte-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c425ca68-5d91-4bbc-8c62-25a7335335ec"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.007",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90147ade-c9c4-4fb4-9c4f-e9c6df3bff3a"
+      },
+      "finish": "matte",
+      "hex": "#0000FF",
+      "id": "siddament-matte-pla-deep-blue",
+      "name": "Deep Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "54cbf8a0-9036-4284-9118-c2c4de6f6672"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.038",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fac95f96-9d77-479a-aed3-799e678f74e0"
+      },
+      "finish": "matte",
+      "hex": "#9901FA",
+      "id": "siddament-matte-pla-deep-violet",
+      "name": "Deep Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82f0e9c8-b544-470c-8b3a-8b128f13d0d1"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.077",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90b41b4c-071e-4492-aee9-74c9eae00374"
+      },
+      "finish": "matte",
+      "hex": "#01E5FE",
+      "id": "siddament-matte-pla-electric-cyan",
+      "name": "Electric Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86013d3a-21d0-4fe7-94bd-c529700f16f4"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.043",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fee3a396-4634-4a4f-9c86-c0df8f58cd4c"
+      },
+      "finish": "matte",
+      "hex": "#01FF01",
+      "id": "siddament-matte-pla-electric-green",
+      "name": "Electric Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8940101-aef3-436d-93aa-e1554f12c87b"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.048",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "abc0da7f-74f3-4c01-b277-c50432d136e6"
+      },
+      "finish": "matte",
+      "hex": "#FE8401",
+      "id": "siddament-matte-pla-fire-orange",
+      "name": "Fire Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ab3f0fc7-9762-41d3-b836-4c24eb92ac66"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.067",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1b11794e-9e0e-42d7-9740-51211e63483c"
+      },
+      "finish": "matte",
+      "hex": "#FFDD00",
+      "id": "siddament-matte-pla-golden-yellow",
+      "name": "Golden Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7403388-fbea-46c5-ac2a-a1c3c9c3659c"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.065",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "39e15929-90c9-4725-ab2e-bd1ee7f44e73"
+      },
+      "finish": "matte",
+      "hex": "#81B36D",
+      "id": "siddament-matte-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95c9ef19-8777-4198-93d4-e53374ff9588"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.016",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3bf58b57-e43a-4129-8de0-c5dfcc68f7a3"
+      },
+      "finish": "matte",
+      "hex": "#FE2B02",
+      "id": "siddament-matte-pla-hot-red",
+      "name": "Hot Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fbda21e-e3b0-4960-a174-feab1ca8421c"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.069",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "35eefbec-f375-45a3-90b5-4af02cbde75f"
+      },
+      "finish": "matte",
+      "hex": "#FF01FE",
+      "id": "siddament-matte-pla-hot-violet",
+      "name": "Hot Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be1dcda4-4ab0-49b1-9925-ec190f6ab60b"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.075",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4404cc1e-2c4a-43df-823e-ee14cbd1210b"
+      },
+      "finish": "matte",
+      "hex": "#9AFF00",
+      "id": "siddament-matte-pla-hyper-lime-green",
+      "name": "Hyper Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4be25734-1737-40fa-b2c3-5a6596184d8a"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.062",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6c6ce90-58e8-4120-b09d-a507dc593226"
+      },
+      "finish": "matte",
+      "hex": "#FE016D",
+      "id": "siddament-matte-pla-hyper-pink",
+      "name": "Hyper Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "680d5006-4140-4d7c-a80b-bba04094496c"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.071",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b956074-6d1b-4755-bfe1-63d7f9ba27fd"
+      },
+      "finish": "matte",
+      "hex": "#00F3F6",
+      "id": "siddament-matte-pla-ice-blue",
+      "name": "Ice Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c475e810-6a70-4b3a-adec-968782e62165"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.044",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8f06b7f-59c1-4bc8-95cb-4aaeb3e8db57"
+      },
+      "finish": "matte",
+      "hex": "#6001FE",
+      "id": "siddament-matte-pla-indigo-blue",
+      "name": "Indigo Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ab77594-d4b8-4c82-855c-462d2156ff39"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.079",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a7c1759-0c3a-408d-bb5e-041119e5ee68"
+      },
+      "finish": "matte",
+      "hex": "#FF0006",
+      "id": "siddament-matte-pla-inferno-red",
+      "name": "Inferno Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97bc89f6-5913-406e-ae46-5e5c5aa356eb"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.070",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c70d22d7-55e7-4c4c-a6c3-b66fbf3e37a4"
+      },
+      "finish": "matte",
+      "hex": "#C5C7C4",
+      "id": "siddament-matte-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "131f7888-9926-49db-b078-76e61c54c6fe"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.006",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f52fc7be-2b89-45b9-be16-55554e6beb31"
+      },
+      "finish": "matte",
+      "hex": "#EC008C",
+      "id": "siddament-matte-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9de5c3df-145b-4e17-aeef-b30fc488df27"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.020",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "314867d6-0f97-469a-863f-94babc8b96a4"
+      },
+      "finish": "matte",
+      "hex": "#5EFF00",
+      "id": "siddament-matte-pla-neon-green",
+      "name": "Neon Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70456b30-0370-4085-a034-2b959bd0f6ef"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.049",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b993bf3b-e884-4236-883d-c5b442b4377b"
+      },
+      "finish": "matte",
+      "hex": "#FF4D06",
+      "id": "siddament-matte-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91f7d248-ecbe-473a-9de7-f0ba400abec9"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.010",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d830f86e-7b1a-42d7-89e3-3780de7949b8"
+      },
+      "finish": "matte",
+      "hex": "#FE5B00",
+      "id": "siddament-matte-pla-orange-fire-red",
+      "name": "Orange Fire Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ea66352-d748-46e9-92a6-62a07e473042"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.068",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8e4981f-43ae-43c5-850a-fe094c561bed"
+      },
+      "finish": "matte",
+      "hex": "#BAE1FF",
+      "id": "siddament-matte-pla-pastel-blue",
+      "name": "Pastel Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0d5f8df-8754-4ad9-99e9-9ea2758622a4"
+          },
+          "net_weight_g": 1000,
+          "sku": "9.038",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "faec7158-ed3e-4601-91d0-630d7c870396"
+      },
+      "finish": "matte",
+      "hex": "#BAFFC9",
+      "id": "siddament-matte-pla-pastel-green",
+      "name": "Pastel Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58fe154b-ae60-4e30-8db3-ac98841ffcd1"
+          },
+          "net_weight_g": 1000,
+          "sku": "9.039",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2511214-9c93-4b3f-a2ae-696069867620"
+      },
+      "finish": "matte",
+      "hex": "#FFDFBA",
+      "id": "siddament-matte-pla-pastel-orange",
+      "name": "Pastel Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cec56a96-12e5-469f-bfba-0a630941e4e6"
+          },
+          "net_weight_g": 1000,
+          "sku": "9.041",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a71d2bd-4a92-4f13-ae1d-96eb515f4797"
+      },
+      "finish": "matte",
+      "hex": "#E0BAFF",
+      "id": "siddament-matte-pla-pastel-purple",
+      "name": "Pastel Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3bac1b0b-9983-4df2-979f-d99ed838b415"
+          },
+          "net_weight_g": 1000,
+          "sku": "9.037",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e00a71e1-b176-4ba8-95eb-bea425fbca07"
+      },
+      "finish": "matte",
+      "hex": "#FFFFBA",
+      "id": "siddament-matte-pla-pastel-yellow",
+      "name": "Pastel Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "55048577-f878-412f-9d48-cccd318c3d47"
+          },
+          "net_weight_g": 1000,
+          "sku": "9.040",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3fe2a183-1643-4179-a6b6-b39d937a5f73"
+      },
+      "finish": "matte",
+      "hex": "#D99CA4",
+      "id": "siddament-matte-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d57b27f-bcc5-4a0a-ae04-140835515842"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.017",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69bba04a-0c90-4230-afe4-08aa3d915c11"
+      },
+      "finish": "matte",
+      "hex": "#FF00D3",
+      "id": "siddament-matte-pla-pure-violet",
+      "name": "Pure Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2b00376-92d8-474b-ab5d-b40c051ae990"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.074",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7bf5fcad-5c09-4260-9447-433584f965c4"
+      },
+      "finish": "matte",
+      "hex": "#FFFF00",
+      "id": "siddament-matte-pla-pure-yellow",
+      "name": "Pure Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "accbca95-b4ab-4795-9e02-996c7d8db8ee"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.064",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7d7933a-8664-41a5-abfa-23854df02621"
+      },
+      "finish": "matte",
+      "hex": "#694482",
+      "id": "siddament-matte-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80485971-c1f5-425c-801e-e14c29c425ac"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.015",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "86ad5cf4-a01c-446c-b173-53ba1f15233b"
+      },
+      "finish": "matte",
+      "hex": "#7C00FF",
+      "id": "siddament-matte-pla-radiant-violet",
+      "name": "Radiant Violet",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a85e609e-a417-4aa5-95db-593b724bfc02"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.078",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c76b6ec-903a-47a4-8b1f-90c1e6ba3ce0"
+      },
+      "finish": "matte",
+      "hex": "#004CFF",
+      "id": "siddament-matte-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73250552-60a4-44f9-8713-2abc92fcd629"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.039",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0099c3b-34b5-42f3-84b5-72615e8c5bf6"
+      },
+      "finish": "matte",
+      "hex": "#FE00AF",
+      "id": "siddament-matte-pla-shock-magenta",
+      "name": "Shock Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f0573de-9bab-4022-92f1-b5b612ac45dc"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.073",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "66bead7a-4433-459c-917b-f30a2598a218"
+      },
+      "finish": "matte",
+      "hex": "#01FEB2",
+      "id": "siddament-matte-pla-soft-green",
+      "name": "Soft Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "352bd440-7f4d-4f38-a571-65d24c4f6b6b"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.046",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "08c533a0-d738-4971-b752-875934be4899"
+      },
+      "finish": "matte",
+      "hex": "#FFB100",
+      "id": "siddament-matte-pla-solar-orange",
+      "name": "Solar Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5fb5bb69-7e4a-4ab6-b41a-10815950b72b"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.066",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed3879e2-f83c-48bd-a993-bae35cec3617"
+      },
+      "finish": "matte",
+      "hex": "#D200FE",
+      "id": "siddament-matte-pla-ultra-purple",
+      "name": "Ultra Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ffec89f0-8580-48c2-9794-db2538298019"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.076",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9db9b172-29dc-40fe-9c62-be88e1e30e60"
+      },
+      "finish": "matte",
+      "hex": "#FE0194",
+      "id": "siddament-matte-pla-vivid-magenta",
+      "name": "Vivid Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29741c99-f2f8-4d4d-ba04-0a7076d12b48"
+          },
+          "net_weight_g": 1000,
+          "sku": "5.072",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ab102fdc-2aa0-4f43-9b71-ac5bf30ef181"
+      },
+      "finish": "matte",
+      "hex": "#F1F0EA",
+      "id": "siddament-matte-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0972303f-330a-4354-b3b3-325e3e64f60c"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.005",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "552481c9-eee4-4747-9e3a-855d9eb438b8"
+      },
+      "finish": "matte",
+      "hex": "#FFFF00",
+      "id": "siddament-matte-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92d90783-3c16-4b4d-9ae2-7453dfbd3d35"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.011",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

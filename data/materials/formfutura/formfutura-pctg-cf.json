@@ -1,0 +1,53 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PCTG/cf_pctg",
+    "ofd_uuid": "592ac342-bdef-418c-a48b-038479b7df88"
+  },
+  "id": "formfutura-pctg-cf",
+  "material_class": "PCTG",
+  "name": "PCTG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "592ac342-bdef-418c-a48b-038479b7df88",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PCTG/cf_pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f95eca95-fa4a-4cf1-a055-9e44ba103175"
+      },
+      "hex": "#000000",
+      "id": "formfutura-pctg-cf-athenax-cf10-black",
+      "name": "AthenaX CF10 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c07a460-b566-4639-b542-119036a26ffe"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

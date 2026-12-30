@@ -1,0 +1,145 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/PLA/matte_pla",
+    "ofd_uuid": "941be1a4-e1ce-47ad-9456-fe5d0a02f7a9"
+  },
+  "id": "flashforge-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "941be1a4-e1ce-47ad-9456-fe5d0a02f7a9",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "745301b1-e490-4607-88db-124667bacaef"
+      },
+      "finish": "matte",
+      "hex": "#0E21AE",
+      "id": "flashforge-matte-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8c83cf1-1731-4245-9128-9263c895f4c3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2667e6de-9b4f-4baa-85e0-9fd2dfe4a0ce"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "flashforge-matte-pla-galaxy-black",
+      "name": "Galaxy Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3199c8da-1688-455e-af47-a9523b956e10"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e48d9ac9-7f69-4730-96a9-8e7461df89fd"
+      },
+      "finish": "matte",
+      "hex": "#739549",
+      "id": "flashforge-matte-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b42ffc6e-e89f-43ca-ac03-5d3819719824"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "066b74d4-74b6-46f8-ad4f-c0ccf142fb5a"
+      },
+      "finish": "matte",
+      "hex": "#CAC2DA",
+      "id": "flashforge-matte-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb10acf9-66ea-438b-bc8e-1f317c8cc236"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44b2acd2-7be1-491d-a40d-572225634f8a"
+      },
+      "finish": "matte",
+      "hex": "#E03F26",
+      "id": "flashforge-matte-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "735823fb-4793-4510-a0db-7280751fd96f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e629b0e9-f320-465d-a984-d8a72e1dc709"
+      },
+      "finish": "matte",
+      "hex": "#F3C102",
+      "id": "flashforge-matte-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08b430ac-a17e-4637-9b40-cf1af2208df0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

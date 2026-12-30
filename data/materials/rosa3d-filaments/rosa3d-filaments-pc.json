@@ -1,0 +1,86 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PC/pc",
+    "ofd_uuid": "e4cf8ce2-e403-4e62-bf45-66827fa60d86"
+  },
+  "id": "rosa3d-filaments-pc",
+  "material_class": "PC",
+  "name": "PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e4cf8ce2-e403-4e62-bf45-66827fa60d86",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PC/pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3f2bdace-2de4-4b6b-990b-a27bdca5b30b"
+      },
+      "hex": "#292824",
+      "id": "rosa3d-filaments-pc-pbt-ht-uv-impact-black",
+      "name": "PBT(HT-UV-IMPACT) Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db2a3e8f-c3a5-4893-93b8-fa930bc11824"
+          },
+          "gtin": {
+            "spool": "5907753132147"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd57f4d8-833e-4c64-b458-09b71f57d6a3"
+          },
+          "gtin": {
+            "spool": "5907753132130"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4e22ddc2-aa98-4e92-a965-3e4a85844310"
+      },
+      "hex": "#F5F5F5",
+      "id": "rosa3d-filaments-pc-ptfe-white",
+      "name": "PTFE White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fedda350-bf4c-4e06-b444-0e0ea17181ff"
+          },
+          "gtin": {
+            "spool": "5907753131256"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    }
+  ]
+}

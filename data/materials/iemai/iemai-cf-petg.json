@@ -1,0 +1,53 @@
+{
+  "brand_id": "iemai",
+  "external_ids": {
+    "ofd_path": "iemai/PETG/cf_petg",
+    "ofd_uuid": "681585a9-e20f-4058-8fea-c966d4720ff1"
+  },
+  "id": "iemai-cf-petg",
+  "material_class": "PETG",
+  "name": "CF-PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "681585a9-e20f-4058-8fea-c966d4720ff1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/iemai/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d614ba07-27de-49c3-bae4-3dcff735727b"
+      },
+      "hex": "#000000",
+      "id": "iemai-cf-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0246e1db-8d44-4835-80e8-fdc7f4d7d3ed"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

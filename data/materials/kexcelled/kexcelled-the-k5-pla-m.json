@@ -1,0 +1,83 @@
+{
+  "brand_id": "kexcelled",
+  "external_ids": {
+    "ofd_path": "kexcelled/PLA/the_k5_pla_m",
+    "ofd_uuid": "33577e0f-c480-4146-8125-6b2b96ebe94c"
+  },
+  "id": "kexcelled-the-k5-pla-m",
+  "material_class": "PLA",
+  "name": "THE K5 PLA M",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "33577e0f-c480-4146-8125-6b2b96ebe94c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kexcelled/PLA/the_k5_pla_m"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 240
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 204,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 240,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "665b6101-cf53-45c1-9f03-2892877522c3"
+      },
+      "hex": "#8E2727",
+      "id": "kexcelled-the-k5-pla-m-chelsea-red",
+      "name": "Chelsea Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f962b5c-4b4a-4697-9843-11d229221ba6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 240
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c6c9d3d-ec0f-4566-89fc-f1157b421bea"
+      },
+      "hex": "#C8B380",
+      "id": "kexcelled-the-k5-pla-m-matte-kraft",
+      "name": "Matte Kraft",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "973ce885-9008-4e2a-a469-5a69c86e5773"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 204
+        }
+      ]
+    }
+  ]
+}

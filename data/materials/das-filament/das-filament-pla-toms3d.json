@@ -1,0 +1,53 @@
+{
+  "brand_id": "das-filament",
+  "external_ids": {
+    "ofd_path": "das_filament/PLA/toms3d",
+    "ofd_uuid": "373689ed-f386-4717-9408-f34dd6a0778e"
+  },
+  "id": "das-filament-pla-toms3d",
+  "material_class": "PLA",
+  "name": "PLA Toms3D",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "373689ed-f386-4717-9408-f34dd6a0778e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/das_filament/PLA/toms3d"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 205
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a87005b9-e20f-437b-95eb-fe13c9af0b1f"
+      },
+      "hex": "#0099E6",
+      "id": "das-filament-pla-toms3d-infinity-blue",
+      "name": "Infinity Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3bfa96f9-5269-4db1-91e1-cd2029d78889"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PA12/epaht_cf",
+    "ofd_uuid": "2a9448f1-cdca-4804-ba57-fa5c67a63fc2"
+  },
+  "id": "esun-3d-epaht-cf-pa12",
+  "material_class": "PA12",
+  "name": "ePAHT-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2a9448f1-cdca-4804-ba57-fa5c67a63fc2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PA12/epaht_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.4,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 260
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d8db71ec-04dd-40e5-89dd-94798bfe1ddd"
+      },
+      "hex": "#2F2E36",
+      "id": "esun-3d-epaht-cf-pa12-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12b24d00-71b3-4d64-aad1-791abf71168a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

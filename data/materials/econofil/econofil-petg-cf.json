@@ -1,0 +1,53 @@
+{
+  "brand_id": "econofil",
+  "external_ids": {
+    "ofd_path": "econofil/PETG/cf_petg",
+    "ofd_uuid": "751ea6ef-902b-4e08-a697-3a42dbc454dc"
+  },
+  "id": "econofil-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "751ea6ef-902b-4e08-a697-3a42dbc454dc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/econofil/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "99e5ca47-d73e-4d2f-9798-b3ae3db399c3"
+      },
+      "hex": "#545252",
+      "id": "econofil-petg-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6b07f99-b6f2-403e-9f53-436430c7ded8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

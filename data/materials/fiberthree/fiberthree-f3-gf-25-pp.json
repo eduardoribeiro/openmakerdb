@@ -1,0 +1,53 @@
+{
+  "brand_id": "fiberthree",
+  "external_ids": {
+    "ofd_path": "fiberthree/PP/f3_gf_25",
+    "ofd_uuid": "57ab7f37-f679-49d1-a6b3-0b29dde365ee"
+  },
+  "id": "fiberthree-f3-gf-25-pp",
+  "material_class": "PP",
+  "name": "F3 GF 25",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "57ab7f37-f679-49d1-a6b3-0b29dde365ee",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberthree/PP/f3_gf_25"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.09,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fa0c9850-a012-40ee-b265-a0e54ab5ff1a"
+      },
+      "hex": "#000000",
+      "id": "fiberthree-f3-gf-25-pp-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f982a81-59d3-41da-addb-a52df077feb4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

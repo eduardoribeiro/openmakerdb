@@ -1,0 +1,784 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PLA/polymaker_pla_pro",
+    "ofd_uuid": "70c09a57-3fa6-4c44-ae1c-5921a4075142"
+  },
+  "id": "polymaker-polymaker-pla-pro",
+  "material_class": "PLA",
+  "name": "Polymaker™ PLA Pro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "70c09a57-3fa6-4c44-ae1c-5921a4075142",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PLA/polymaker_pla_pro"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.237,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0c23a8aa-8a31-4fd3-94a1-9fb56a548412"
+      },
+      "hex": "#D0B082",
+      "id": "polymaker-polymaker-pla-pro-army-beige",
+      "name": "Army Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ead84305-8c6d-4690-b33c-5245c209f7f3"
+          },
+          "gtin": {
+            "spool": "6938936717997"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13011",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "248083a6-8ed8-4c7d-b1ec-c16071216661"
+      },
+      "hex": "#757330",
+      "id": "polymaker-polymaker-pla-pro-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6f4d6c4-a700-4153-9af8-ff980fbc0a16"
+          },
+          "gtin": {
+            "spool": "6938936718000"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13012",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c208a0e2-de5a-445c-a317-cec812db2e38"
+      },
+      "hex": "#0A0A0A",
+      "id": "polymaker-polymaker-pla-pro-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74b10467-9681-45d6-8775-2ce39e52da40"
+          },
+          "gtin": {
+            "spool": "6938936714019"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13002",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f4119447-e961-4481-88cd-bf165cf90bbb"
+      },
+      "hex": "#3145AD",
+      "id": "polymaker-polymaker-pla-pro-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "400e9907-8209-4012-8e77-12e256ab9cbd"
+          },
+          "gtin": {
+            "spool": "6938936714064"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13004",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d4eaac7-b1e3-4dfb-9d94-c01790887ce6"
+      },
+      "hex": "#113B41",
+      "id": "polymaker-polymaker-pla-pro-blue-green",
+      "name": "Blue-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e7e58471-0ebb-47e8-8c43-3e837abf8f29"
+          },
+          "gtin": {
+            "spool": "6938936718017"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13013",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb51ab29-c4f6-47c2-bab8-0d6d83c4a2c5"
+      },
+      "hex": "#7E5B45",
+      "id": "polymaker-polymaker-pla-pro-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "228621a6-1cfb-4845-8554-283ab4d80dbb"
+          },
+          "gtin": {
+            "spool": "6938936718024"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13014",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc4032a8-2f55-4263-b9a2-c4ca683baa4e"
+      },
+      "hex": "#D9DAE0",
+      "id": "polymaker-polymaker-pla-pro-cold-white",
+      "name": "Cold White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ee1eb5e-4d22-4046-8127-c77c3d4e7d84"
+          },
+          "gtin": {
+            "spool": "6938936718031"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13015",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "92289af3-fd9d-4d25-80ef-1cc2b1828dd7"
+      },
+      "hex": "#707674",
+      "id": "polymaker-polymaker-pla-pro-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6098725-c966-40c2-8d74-7d47df499cb4"
+          },
+          "gtin": {
+            "spool": "6938936718048"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13016",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5bd5c50-3fcf-4376-8517-198c28b0d6a0"
+      },
+      "hex": "#564C6D",
+      "id": "polymaker-polymaker-pla-pro-dark-purple",
+      "name": "Dark Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8df9e967-8ac9-4d42-a284-75c9f386a1be"
+          },
+          "gtin": {
+            "spool": "6938936718055"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13017",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8387c538-3d7c-4233-944d-1f0f42b79744"
+      },
+      "hex": "#5EC482",
+      "id": "polymaker-polymaker-pla-pro-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbdb629f-1b82-421b-b768-835bd7e271a9"
+          },
+          "gtin": {
+            "spool": "6938936714361"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13010",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76255d26-8b50-4e95-a485-f44dfe4cd378"
+      },
+      "hex": "#CCD3DE",
+      "id": "polymaker-polymaker-pla-pro-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "034cd3c1-0bf3-4551-9004-0e5666ed7d2d"
+          },
+          "gtin": {
+            "spool": "6938936707318"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13003",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b3e2676-ef51-45f2-ab0d-cd5554a35304"
+      },
+      "hex": "#B2DEEF",
+      "id": "polymaker-polymaker-pla-pro-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "148b66a1-9286-4be1-9a31-65b898de1a6a"
+          },
+          "gtin": {
+            "spool": "6938936718062"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13018",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19fca916-2665-40d1-8ee4-fc537aa18af5"
+      },
+      "hex": "#AEDE9C",
+      "id": "polymaker-polymaker-pla-pro-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "154434b8-f0ef-4b37-a3c2-da06c74025a1"
+          },
+          "gtin": {
+            "spool": "6938936718079"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13019",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49a0f612-9bf8-4700-b1aa-896519a3e824"
+      },
+      "hex": "#EF6063",
+      "id": "polymaker-polymaker-pla-pro-light-red",
+      "name": "Light Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e1f5e142-37e5-4b47-a9b0-65766bbf67b3"
+          },
+          "gtin": {
+            "spool": "6938936718086"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13020",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e3c917e-627d-4704-8cb4-62d63a856c42"
+      },
+      "hex": "#EEE96F",
+      "id": "polymaker-polymaker-pla-pro-light-yellow",
+      "name": "Light Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e03b9672-5490-4e51-b2e1-c4751e73ecdf"
+          },
+          "gtin": {
+            "spool": "6938936718093"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13021",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25f4de69-0424-4b36-8118-0c210b0d1952"
+      },
+      "hex": "#FB3D7C",
+      "id": "polymaker-polymaker-pla-pro-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dcec57ca-09a8-45e0-ab7a-043359d3c39b"
+          },
+          "gtin": {
+            "spool": "6938936718109"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13022",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "055bf051-9a16-4d44-88d2-a79410876f86"
+      },
+      "hex": "#000000",
+      "id": "polymaker-polymaker-pla-pro-metallic-black",
+      "name": "Metallic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7a136fb-0a21-4c2a-bb92-7c8f574f98e3"
+          },
+          "gtin": {
+            "spool": "6938936718154"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13027",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42cbe337-ff62-4390-9148-d2163e1c7142"
+      },
+      "hex": "#2C3449",
+      "id": "polymaker-polymaker-pla-pro-metallic-blue",
+      "name": "Metallic Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b21f924-ab8c-40b9-ad09-4aa13d11b209"
+          },
+          "gtin": {
+            "spool": "6938936718161"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13028",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "db801d90-5f36-4e2d-a998-dc0b0040446a"
+      },
+      "hex": "#926043",
+      "id": "polymaker-polymaker-pla-pro-metallic-bronze",
+      "name": "Metallic Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b16bad98-970f-4c93-95ea-a0404a4af1d6"
+          },
+          "gtin": {
+            "spool": "6938936718123"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13024",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a57ace8e-79a4-43fd-a479-77023b07857b"
+      },
+      "hex": "#505A5D",
+      "id": "polymaker-polymaker-pla-pro-metallic-chrome",
+      "name": "Metallic Chrome",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aeecfe56-9910-4894-a199-54549c2689c0"
+          },
+          "gtin": {
+            "spool": "6938936718178"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13029",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b02d4593-f598-47a0-a11e-ec7bff2a7dce"
+      },
+      "hex": "#A10C0C",
+      "id": "polymaker-polymaker-pla-pro-metallic-dark-red",
+      "name": "Metallic Dark Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c691d3bf-bef0-4c15-9f28-4b584305b36f"
+          },
+          "gtin": {
+            "spool": "6938936718208"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13032",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cc48574e-441a-447b-8642-51cb7d78f922"
+      },
+      "hex": "#DA9F1D",
+      "id": "polymaker-polymaker-pla-pro-metallic-gold",
+      "name": "Metallic Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e8df3c4-ca4b-4ed9-a472-05948689d445"
+          },
+          "gtin": {
+            "spool": "6938936718130"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13025",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0b84946e-2113-4086-9c27-ff7fc1f9fa08"
+      },
+      "hex": "#434D43",
+      "id": "polymaker-polymaker-pla-pro-metallic-green",
+      "name": "Metallic Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aee06721-4217-4f01-8f61-f04882fbd3d7"
+          },
+          "gtin": {
+            "spool": "6938936718185"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13030",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2fc0130-462e-488b-9af6-9aca8c3ffba0"
+      },
+      "hex": "#81417E",
+      "id": "polymaker-polymaker-pla-pro-metallic-plum",
+      "name": "Metallic Plum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2ec338de-87a7-4857-8223-d2eb59af767f"
+          },
+          "gtin": {
+            "spool": "6938936718192"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13031",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec29b69a-685d-4de4-a265-37e890017cca"
+      },
+      "hex": "#7A838E",
+      "id": "polymaker-polymaker-pla-pro-metallic-silver",
+      "name": "Metallic Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "582a2ab4-fe86-497a-8f94-2b360777862e"
+          },
+          "gtin": {
+            "spool": "6938936718147"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13026",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c93450ba-97de-4dbf-b6b0-38a04c2d5780"
+      },
+      "hex": "#FF9757",
+      "id": "polymaker-polymaker-pla-pro-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "114016e7-4891-4cea-aaae-716302516310"
+          },
+          "gtin": {
+            "spool": "6938936714316"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13007",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "26ba76b6-c1aa-49ba-9cf3-85090ec7653a"
+      },
+      "hex": "#F2BDD0",
+      "id": "polymaker-polymaker-pla-pro-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11a58e15-6397-446f-99c0-fe8ea81a9181"
+          },
+          "gtin": {
+            "spool": "6938936718116"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13023",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7582c38e-6373-417e-9d4c-b1a5229a815a"
+      },
+      "hex": "#94F1F2",
+      "id": "polymaker-polymaker-pla-pro-polymaker-teal",
+      "name": "Polymaker Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e8f8ea9-633d-43ea-94c9-efced946a2a6"
+          },
+          "gtin": {
+            "spool": "6938936714330"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13009",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c880673-e78e-457a-91b1-1d1f7f587921"
+      },
+      "hex": "#9381E6",
+      "id": "polymaker-polymaker-pla-pro-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71788d48-dac3-4b35-b2a8-6c973832bcc1"
+          },
+          "gtin": {
+            "spool": "6938936714323"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13008",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a1cffb44-cdab-4244-a685-f8dc8f139324"
+      },
+      "hex": "#FF4747",
+      "id": "polymaker-polymaker-pla-pro-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44ab926e-01ad-44f4-84b5-392f474ccfd8"
+          },
+          "gtin": {
+            "spool": "6938936714071"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13005",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "01f88c67-8766-435d-bff6-3e499946ea92"
+      },
+      "hex": "#FAFAFA",
+      "id": "polymaker-polymaker-pla-pro-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3af572c4-ed4f-43d5-983f-9142ec806f0d"
+          },
+          "gtin": {
+            "spool": "6938936714002"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13001",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7add4448-b3eb-450b-b89e-776f008dc361"
+      },
+      "hex": "#FFEA4D",
+      "id": "polymaker-polymaker-pla-pro-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fc7f890-e858-43a9-b9e1-ef6730d0b32f"
+          },
+          "gtin": {
+            "spool": "6938936714309"
+          },
+          "net_weight_g": 1000,
+          "sku": "PA13006",
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "spoolmandb_id": "extrudr/wood/wood"
+  },
+  "id": "extrudr-wood",
+  "material_class": "WOOD",
+  "name": "WOOD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "extrudr/wood/wood",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/extrudr.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.23,
+    "spool_types": [
+      {
+        "tare_weight_g": 1020,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 260,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/wood/wood/dark-wood"
+      },
+      "hex": "#59351F",
+      "id": "extrudr-wood-dark-wood",
+      "name": "Dark Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "extrudr/wood/wood/nature"
+      },
+      "hex": "#EAE6CA",
+      "id": "extrudr-wood-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 800,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/ASA/x_gf10_gf_asa",
+    "ofd_uuid": "fad0dddd-6a88-4afd-bd66-b9f6776f9219"
+  },
+  "id": "spectrum-x-gf10-gf-asa",
+  "material_class": "ASA",
+  "name": "X Gf10 GF ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fad0dddd-6a88-4afd-bd66-b9f6776f9219",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/ASA/x_gf10_gf_asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ed793bb1-ef5d-4251-9653-99e9a5e69689"
+      },
+      "hex": "#000000",
+      "id": "spectrum-x-gf10-gf-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "354c1727-34df-48e8-b039-24ff5ce3415a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b2b92500-7e4d-4ba8-9b2c-6580e1681e6a"
+      },
+      "hex": "#DFDFD3",
+      "id": "spectrum-x-gf10-gf-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a64637d5-e31f-4b9f-8c76-c81bcdbd289d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

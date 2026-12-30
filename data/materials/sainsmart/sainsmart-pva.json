@@ -1,0 +1,53 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/PVA/pva",
+    "ofd_uuid": "a8f307d3-5eef-4407-b388-4fcc49138c1e"
+  },
+  "id": "sainsmart-pva",
+  "material_class": "PVA",
+  "name": "PVA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a8f307d3-5eef-4407-b388-4fcc49138c1e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/PVA/pva"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dbf86281-9c84-4144-95d0-6d9791ccdd9b"
+      },
+      "hex": "#E8EBCE",
+      "id": "sainsmart-pva-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "162031e1-f76e-49a0-afd0-98181cc64da6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

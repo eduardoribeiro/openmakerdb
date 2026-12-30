@@ -1,0 +1,70 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "spoolmandb_id": "qidi-tech/hf/tpu-95a"
+  },
+  "id": "qidi-tech-hf-tpu-95a",
+  "material_class": "TPU-95A",
+  "name": "HF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/hf/tpu-95a",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "qidi-tech/hf/tpu-95a/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-hf-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "qidi-tech/hf/tpu-95a/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "qidi-tech-hf-tpu-95a-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "spoolmandb_id": "snapmaker/hf/tpu-95a"
+  },
+  "id": "snapmaker-hf-tpu-95a",
+  "material_class": "TPU-95A",
+  "name": "HF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/hf/tpu-95a",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.216,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "snapmaker/hf/tpu-95a/black"
+      },
+      "hex": "#000000",
+      "id": "snapmaker-hf-tpu-95a-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    }
+  ]
+}

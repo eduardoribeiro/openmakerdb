@@ -1,0 +1,341 @@
+{
+  "brand_id": "3djake",
+  "external_ids": {
+    "ofd_path": "3djake/PETG/petg",
+    "ofd_uuid": "b60dcb49-057b-4210-8cad-3e33a21f8128",
+    "spoolmandb_id": "3djake/petg/petg"
+  },
+  "id": "3djake-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b60dcb49-057b-4210-8cad-3e33a21f8128",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3djake/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3djake/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3djake.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 231,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/black"
+      },
+      "hex": "#000000",
+      "id": "3djake-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/blue-transparent"
+      },
+      "hex": "#0039BF",
+      "id": "3djake-petg-blue-transparent",
+      "name": "Blue Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/bronze"
+      },
+      "hex": "#A69059",
+      "id": "3djake-petg-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/dark-blue"
+      },
+      "hex": "#002351",
+      "id": "3djake-petg-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/dark-gray"
+      },
+      "hex": "#484848",
+      "id": "3djake-petg-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de0d40c7-6ebd-46b2-9036-80c5f4c9df86"
+      },
+      "hex": "#88899D",
+      "id": "3djake-petg-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a6c5572-3e18-40a9-a2c3-a4ee8f16fd9d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/green-transparent"
+      },
+      "hex": "#00B01D",
+      "id": "3djake-petg-green-transparent",
+      "name": "Green Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/light-green"
+      },
+      "hex": "#65C525",
+      "id": "3djake-petg-light-green",
+      "name": "Light Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/neon-orange"
+      },
+      "hex": "#FF6600",
+      "id": "3djake-petg-neon-orange",
+      "name": "Neon Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/neon-yellow"
+      },
+      "hex": "#C4FF03",
+      "id": "3djake-petg-neon-yellow",
+      "name": "Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/pastel-blue"
+      },
+      "hex": "#7AB4F3",
+      "id": "3djake-petg-pastel-blue",
+      "name": "Pastel blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/pastell-pink"
+      },
+      "hex": "#D89D9D",
+      "id": "3djake-petg-pastell-pink",
+      "name": "Pastell pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/red"
+      },
+      "hex": "#D80000",
+      "id": "3djake-petg-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/red-transparent"
+      },
+      "hex": "#C50000",
+      "id": "3djake-petg-red-transparent",
+      "name": "Red Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/silver"
+      },
+      "hex": "#CECECE",
+      "id": "3djake-petg-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/sky-blue"
+      },
+      "hex": "#017CFF",
+      "id": "3djake-petg-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/transparent"
+      },
+      "hex": "#FFFFFF",
+      "id": "3djake-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "3djake-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "3djake/petg/petg/yellow-transparent"
+      },
+      "hex": "#DEAE00",
+      "id": "3djake-petg-yellow-transparent",
+      "name": "Yellow Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 231
+        }
+      ],
+      "translucent": true
+    }
+  ]
+}

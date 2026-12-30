@@ -1,0 +1,656 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/snapspeed_pla",
+    "ofd_uuid": "90f0f8d9-024f-4ad8-b67d-9f71db15888d",
+    "spoolmandb_id": "snapmaker/snapspeed/pla"
+  },
+  "id": "snapmaker-snapspeed-pla",
+  "material_class": "PLA",
+  "name": "SnapSpeed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "90f0f8d9-024f-4ad8-b67d-9f71db15888d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/snapspeed_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "snapmaker/snapspeed/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/snapmaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 65
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 154,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dd3790be-21cb-4179-888c-b0131e8e7d31",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/army-green"
+      },
+      "hex": "#31532E",
+      "id": "snapmaker-snapspeed-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d36f8562-1770-4d72-bdee-4c1068ef8498"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28ef32a8-3da0-4dbd-bf7d-393c6f0684fa",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/azure-blue"
+      },
+      "hex": "#0066D9",
+      "id": "snapmaker-snapspeed-pla-azure-blue",
+      "name": "Azure Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a4dc3b9-3fdf-4a13-a2d8-20193b517cac"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2462580d-1a95-49e6-b725-2574640f3741",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/black"
+      },
+      "hex": "#080A0D",
+      "id": "snapmaker-snapspeed-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "becbb7e8-eccb-4aa1-9341-4ac564050d8f"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "25c94444-761d-4206-b67d-701653088702"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5a7f481b-17c3-4b88-b899-9fe3b4187d93",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/blue"
+      },
+      "hex": "#003776",
+      "id": "snapmaker-snapspeed-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65f7bc4f-30c6-4dea-a572-adf86ff926e0"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c30280eb-ab8d-40c6-8729-cb7dffee9b0a",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/blue-gray"
+      },
+      "hex": "#94B7C9",
+      "id": "snapmaker-snapspeed-pla-blue-gray",
+      "name": "Blue Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "968a2378-029b-4065-b2eb-f9c695fc80af"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4de92ca-6afb-44ec-b43f-c691d2be83f3",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/bright-yellow"
+      },
+      "hex": "#F8F81C",
+      "id": "snapmaker-snapspeed-pla-bright-yellow",
+      "name": "Bright Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96ca3e53-f8d5-4c36-b42b-728dd953b380"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f03d3ea-43f9-4e6e-9a80-2265b38ccea4",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/brown"
+      },
+      "hex": "#6F4C2F",
+      "id": "snapmaker-snapspeed-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "387b5f83-b7be-4cb5-bd51-7923ee137f51"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a217511c-7a4f-462b-b717-ecb898d8c9e3",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/burgundy-red"
+      },
+      "hex": "#911821",
+      "id": "snapmaker-snapspeed-pla-burgundy-red",
+      "name": "Burgundy Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb9b7514-629b-4fda-aa53-25eb92b56d9a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e592aca1-3c2b-4b04-a0db-e35c38176101",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/caramel-brown"
+      },
+      "hex": "#CB8748",
+      "id": "snapmaker-snapspeed-pla-caramel-brown",
+      "name": "Caramel Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a06ab977-a4cd-4af9-9bae-a7ae6c4a8299"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4824be9-6281-4324-b929-2a1d368f60a3",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/charcoal-gray"
+      },
+      "hex": "#485259",
+      "id": "snapmaker-snapspeed-pla-charcoal-gray",
+      "name": "Charcoal Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71096085-24b9-466f-8800-239886f3c386"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4d88238c-0c7f-4923-a6d0-1b7427740c85",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/cocoa-brown"
+      },
+      "hex": "#674B47",
+      "id": "snapmaker-snapspeed-pla-cocoa-brown",
+      "name": "Cocoa Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1eccdd9b-63e7-489d-a4c3-1fcdfe510537"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2897a08-f9c8-475b-863b-fd20c64d3e6d",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/cool-white"
+      },
+      "hex": "#D9DFE5",
+      "id": "snapmaker-snapspeed-pla-cool-white",
+      "name": "Cool White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32dddfde-b833-49f0-8e9c-add67cd02782"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a6bbdb22-5e2c-405d-944d-d70866eb3e63",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/cream"
+      },
+      "hex": "#FFF5E0",
+      "id": "snapmaker-snapspeed-pla-cream",
+      "name": "Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "799b654d-902e-4a6d-8beb-ece1230767b5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58df258e-ca86-4dbc-aac5-f297150e6c99",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/green"
+      },
+      "hex": "#2D9E59",
+      "id": "snapmaker-snapspeed-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "000c668d-d9bf-4335-99e0-f72461326cf6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d4ebb1d-08ed-40f5-87c1-b19936ab34fe",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/grey"
+      },
+      "hex": "#8C9099",
+      "id": "snapmaker-snapspeed-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e179ae6a-e6c1-4026-bb5c-6ebcac4427a8"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64acd4d4-a495-433f-a311-c88a151af5e3",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/light-purple"
+      },
+      "hex": "#D3D0EB",
+      "id": "snapmaker-snapspeed-pla-light-purple",
+      "name": "Light Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "878ba693-d26e-4ff2-a5c8-4e97e5c4fbfc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "53d339b5-04ce-4ca3-baff-f28ae2f7d383",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/magenta"
+      },
+      "hex": "#F24574",
+      "id": "snapmaker-snapspeed-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "072542e2-4bfc-437b-89af-bbaaec97b9f4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c3b55c45-658a-4e7b-9545-3fd48fbf9c36",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/mint-green"
+      },
+      "hex": "#AFD6C1",
+      "id": "snapmaker-snapspeed-pla-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6749c07d-e952-4eab-b876-8a4260603780"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e387f586-488f-445a-b844-50be2d87a4b0",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/olive-green"
+      },
+      "hex": "#AFC33C",
+      "id": "snapmaker-snapspeed-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd1298e6-35f1-4a5b-a2cc-d933d49d38a5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "827ba492-bc03-452f-a3fa-807116857cce",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/orange"
+      },
+      "hex": "#F97429",
+      "id": "snapmaker-snapspeed-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d093f56-dffb-417f-815b-58156e7faa04"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7cd33b3e-f0bd-4a90-8ebc-069191988e5e",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/peach-beige"
+      },
+      "hex": "#EEDDD2",
+      "id": "snapmaker-snapspeed-pla-peach-beige",
+      "name": "Peach Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9f1750ae-4fe9-4c6f-97d9-11a77c3a889e"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49837faf-8d0b-4762-abee-78d71134bd2a",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/pearl-white"
+      },
+      "hex": "#E2DEDB",
+      "id": "snapmaker-snapspeed-pla-pearl-white",
+      "name": "Pearl White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7aed11bb-3d49-4350-a533-39d25790bf00"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e475934d-d93d-4c7a-b8f6-2aaf9f05d4f3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "10a9eb34-9d54-4ed2-8209-bc32be6fdf5e",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/pink"
+      },
+      "hex": "#FFC0CB",
+      "id": "snapmaker-snapspeed-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91577ca6-a60d-4ccd-8a0c-58d08878b021"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1eaa0e53-3365-4842-a1ba-72a5266aa0fa",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/plum-purple"
+      },
+      "hex": "#660066",
+      "id": "snapmaker-snapspeed-pla-plum-purple",
+      "name": "Plum Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d1fdb5b-812f-4847-b90e-e0a9153a8b6c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91ea1891-82e9-4b06-818c-e929d2e8d341",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/purple"
+      },
+      "hex": "#6C5BB1",
+      "id": "snapmaker-snapspeed-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a958acd5-10ea-461d-b8b4-4e3a927d415a"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "327db610-1781-4798-a6b2-4ee2231b00bd",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/red"
+      },
+      "hex": "#E72F1D",
+      "id": "snapmaker-snapspeed-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f5590ab9-e1e2-47aa-805b-70a9c099e151"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74645f89-4a15-4615-9e57-7ce908429064"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b16131e-bf59-4bea-828d-53747ba63005",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/sky-blue"
+      },
+      "hex": "#5EBDDB",
+      "id": "snapmaker-snapspeed-pla-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92d6c484-e3e2-4be3-a172-1c8160ab4b46"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0f21ed95-fbfa-4ea4-afa5-e5289dec72a3",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/turquoise-blue"
+      },
+      "hex": "#53D6D0",
+      "id": "snapmaker-snapspeed-pla-turquoise-blue",
+      "name": "Turquoise Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7ab7b72-b282-458a-b2c6-d5c11a9bbefe"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "84160af2-8ed5-4998-8d36-2a26cd3caaf8",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/warm-beige"
+      },
+      "hex": "#C19E86",
+      "id": "snapmaker-snapspeed-pla-warm-beige",
+      "name": "Warm Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84b79a74-7c17-40ff-93b1-574322b79c2f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b85b5a84-8a04-4aa2-8bf2-533fba57a134",
+        "spoolmandb_id": "snapmaker/snapspeed/pla/yellow"
+      },
+      "hex": "#F4C032",
+      "id": "snapmaker-snapspeed-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f19b4f50-e193-44db-bcb0-ef75e9daa796"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc824a85-da62-41e6-bc5a-031c127a5652"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 154
+        }
+      ]
+    }
+  ]
+}

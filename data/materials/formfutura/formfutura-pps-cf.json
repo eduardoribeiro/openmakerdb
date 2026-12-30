@@ -1,0 +1,53 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PPS/cf_pps",
+    "ofd_uuid": "a5dc4213-5ec5-4c5c-8a86-2e79297688b8"
+  },
+  "id": "formfutura-pps-cf",
+  "material_class": "PPS",
+  "name": "PPS CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a5dc4213-5ec5-4c5c-8a86-2e79297688b8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PPS/cf_pps"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.51,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 345,
+      "min": 295
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ce219d9a-9f88-4b2f-8edb-af9b55304aa7"
+      },
+      "hex": "#373737",
+      "id": "formfutura-pps-cf-luvocom-3f-cf-9938-black",
+      "name": "LUVOCOM 3F CF 9938 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71cb8e51-18f7-43d4-bf9a-421d2bf51556"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

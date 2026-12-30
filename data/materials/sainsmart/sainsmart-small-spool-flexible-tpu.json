@@ -1,0 +1,70 @@
+{
+  "brand_id": "sainsmart",
+  "external_ids": {
+    "ofd_path": "sainsmart/TPU/small_spool_flexible_tpu",
+    "ofd_uuid": "858aac2c-13da-44a2-890e-6ba105e0c314"
+  },
+  "id": "sainsmart-small-spool-flexible-tpu",
+  "material_class": "TPU",
+  "name": "Small Spool Flexible TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "858aac2c-13da-44a2-890e-6ba105e0c314",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sainsmart/TPU/small_spool_flexible_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 195
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5516baaa-fa97-4ac5-8258-4699f6b62b2f"
+      },
+      "hex": "#0E21AE",
+      "id": "sainsmart-small-spool-flexible-tpu-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e7459b1-8061-4a86-a951-961ae752146f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9c15bb6-f841-48c9-90a1-a139d363c819"
+      },
+      "hex": "#4DFF64",
+      "id": "sainsmart-small-spool-flexible-tpu-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2dfe532c-cef6-49ab-a743-3b5f7d972059"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

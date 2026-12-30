@@ -1,0 +1,87 @@
+{
+  "brand_id": "kingroon",
+  "external_ids": {
+    "ofd_path": "kingroon/PLA/high_speed_pla",
+    "ofd_uuid": "8e5888b0-58a1-4ce3-88e5-2740c8df8228"
+  },
+  "id": "kingroon-high-speed-pla",
+  "material_class": "PLA",
+  "name": "High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8e5888b0-58a1-4ce3-88e5-2740c8df8228",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/kingroon/PLA/high_speed_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7fa768f8-ab68-4a65-982f-cfdfbe1824d4"
+      },
+      "hex": "#292824",
+      "id": "kingroon-high-speed-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "363c93b2-1f67-4b0c-af55-06d47b07aa7a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bed1eb3b-2d98-4b05-817b-a85fc7bd16bd"
+      },
+      "hex": "#9F9F9F",
+      "id": "kingroon-high-speed-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1f98dd2-330a-4821-9730-18a8fecc1bb0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "56ec0996-e642-4e1f-8e26-48160c9cab35"
+      },
+      "hex": "#F5F5F5",
+      "id": "kingroon-high-speed-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9716607c-563a-4c8c-b6f1-4ec9f87a9e37"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

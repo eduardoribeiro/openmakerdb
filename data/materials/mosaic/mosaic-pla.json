@@ -1,0 +1,57 @@
+{
+  "brand_id": "mosaic",
+  "external_ids": {
+    "ofd_path": "mosaic/PLA/pla",
+    "ofd_uuid": "959a633e-79aa-4464-8eb2-5d33dce02249"
+  },
+  "id": "mosaic-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "959a633e-79aa-4464-8eb2-5d33dce02249",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/mosaic/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 215,
+      "min": 215
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "129dca7a-19e3-4e1c-839b-e2570ee2c80a"
+      },
+      "hex": "#2941BD",
+      "id": "mosaic-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea961688-bbf4-474c-8776-9931955977b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

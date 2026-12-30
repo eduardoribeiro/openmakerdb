@@ -1,0 +1,67 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/pla_starter_neon_green_glow_in_the_dark",
+    "ofd_uuid": "10cacf10-2801-471e-9e04-0dc46a3a16ad"
+  },
+  "id": "rosa3d-filaments-pla-starter-neon-green-glow-in-the-dark",
+  "material_class": "PLA",
+  "name": "PLA Starter Neon Green Glow in the Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "10cacf10-2801-471e-9e04-0dc46a3a16ad",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/pla_starter_neon_green_glow_in_the_dark"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b8d72fc2-6ea0-4215-b901-d82b9b4bacb1"
+      },
+      "glow": true,
+      "hex": "#70FA00",
+      "id": "rosa3d-filaments-pla-starter-neon-green-glow-in-the-dark-uv-glow",
+      "name": "UV Glow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb31427f-be63-4155-958e-a0c21ed3ca9b"
+          },
+          "gtin": {
+            "spool": "5907753137104"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4c06440-3f7a-495a-80a7-d457d896857f"
+          },
+          "gtin": {
+            "spool": "5907753137791"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

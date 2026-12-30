@@ -1,0 +1,74 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PA6/paht_cf",
+    "ofd_uuid": "d9fa5e54-955f-4dbf-81d7-0242e1e203e8"
+  },
+  "id": "bambu-lab-paht-cf-pa6",
+  "material_class": "PA6",
+  "name": "PAHT-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d9fa5e54-955f-4dbf-81d7-0242e1e203e8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PA6/paht_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "chamber_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 80
+    },
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 260
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4547ffb2-2c25-46b1-985e-54ac7764d464"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-paht-cf-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9711787-2e1a-4a89-a808-7a4bf8138255"
+          },
+          "gtin": {
+            "spool": "6975337031833"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "212be5ae-70b7-4074-afff-fe4df1938257"
+          },
+          "gtin": {
+            "spool": "6975337031840"
+          },
+          "net_weight_g": 1000,
+          "sku": "70100"
+        }
+      ]
+    }
+  ]
+}

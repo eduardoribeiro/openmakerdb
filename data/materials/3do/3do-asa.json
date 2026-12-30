@@ -1,0 +1,99 @@
+{
+  "brand_id": "3do",
+  "external_ids": {
+    "ofd_path": "3do/ASA/asa",
+    "ofd_uuid": "d81ff387-e886-4374-922e-237ca2da2e2a",
+    "spoolmandb_id": "3do/asa/asa"
+  },
+  "id": "3do-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d81ff387-e886-4374-922e-237ca2da2e2a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3do/ASA/asa"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3do/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3do.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9ec17d1f-0f98-424d-86b5-e30fd6df014e",
+        "spoolmandb_id": "3do/asa/asa/black"
+      },
+      "hex": "#0A0A0A",
+      "id": "3do-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "935531b2-1c07-421b-b702-dce4be1f8f21"
+          },
+          "gtin": {
+            "spool": "571203012010"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f3201cc-7bc9-4560-a385-47c8e18f67cf",
+        "spoolmandb_id": "3do/asa/asa/red"
+      },
+      "hex": "#A02128",
+      "id": "3do-asa-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d39df51-b537-461a-b94a-69f60fdf9d89"
+          },
+          "gtin": {
+            "spool": "571203012012"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a9a1955e-07e2-4c2b-9548-f86c979e1f66",
+        "spoolmandb_id": "3do/asa/asa/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "3do-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8c520cf8-3eb5-49e3-bfc0-ae4b1a19653b"
+          },
+          "gtin": {
+            "spool": "571203012011"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

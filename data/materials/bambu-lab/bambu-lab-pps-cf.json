@@ -1,0 +1,70 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PPS/pps_cf",
+    "ofd_uuid": "29e04ad2-6df7-47fb-9b31-4364d77d025a"
+  },
+  "id": "bambu-lab-pps-cf",
+  "material_class": "PPS",
+  "name": "PPS-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "29e04ad2-6df7-47fb-9b31-4364d77d025a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PPS/pps_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "chamber_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 340,
+      "min": 310
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "52c021b8-619c-43dd-bed9-0d711f29f518"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-pps-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "66be8b24-498b-41c9-b8ed-d6360bcde8c5"
+          },
+          "gtin": {
+            "spool": "6975337038283"
+          },
+          "net_weight_g": 750,
+          "sku": "76100",
+          "spool_type": "cardboard"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2572f116-7ca7-4167-8912-a792a7fa3797"
+          },
+          "net_weight_g": 1000,
+          "sku": "76100"
+        }
+      ]
+    }
+  ]
+}

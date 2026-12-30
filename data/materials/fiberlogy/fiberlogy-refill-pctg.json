@@ -1,0 +1,120 @@
+{
+  "brand_id": "fiberlogy",
+  "external_ids": {
+    "ofd_path": "fiberlogy/PCTG/refill_pctg",
+    "ofd_uuid": "652040b2-0da7-4764-b9ed-19b0ad1f044e"
+  },
+  "id": "fiberlogy-refill-pctg",
+  "material_class": "PCTG",
+  "name": "Refill PCTG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "652040b2-0da7-4764-b9ed-19b0ad1f044e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberlogy/PCTG/refill_pctg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6c28fa2a-b7aa-431f-83b2-3f990af47976"
+      },
+      "hex": "#000000",
+      "id": "fiberlogy-refill-pctg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1df02168-6d6c-4db8-8049-f3de7cac3075"
+          },
+          "gtin": {
+            "spool": "5902560997620"
+          },
+          "net_weight_g": 750,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d9be751-42ad-4eff-ab9b-9092326637c5"
+      },
+      "hex": "#53565A",
+      "id": "fiberlogy-refill-pctg-graphite",
+      "name": "Graphite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88e8c1c3-80fa-4e5b-b042-3d6c31bd8dff"
+          },
+          "gtin": {
+            "spool": "5902560997637"
+          },
+          "net_weight_g": 750,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d8861bd-4ba6-4789-8a78-61ad823844bb"
+      },
+      "hex": "#F2F2F2",
+      "id": "fiberlogy-refill-pctg-pure-transparent",
+      "name": "Pure Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7fe88c2-40a1-4a65-9623-6747b43c7b23"
+          },
+          "gtin": {
+            "spool": "5902560997606"
+          },
+          "net_weight_g": 750,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77ef1071-48fc-42a9-a631-ea9910b04a3f"
+      },
+      "hex": "#FFFFFF",
+      "id": "fiberlogy-refill-pctg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63d468c2-98a7-43d3-9f58-457e3aa44297"
+          },
+          "gtin": {
+            "spool": "5902560997613"
+          },
+          "net_weight_g": 750,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PLA/pla_cf",
+    "ofd_uuid": "c70e6b7f-fb66-4d79-81b8-b7f202c101a7"
+  },
+  "id": "eryone-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c70e6b7f-fb66-4d79-81b8-b7f202c101a7",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PLA/pla_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "737acc21-a94f-4f2f-a2cb-81f9217f6327"
+      },
+      "hex": "#14181B",
+      "id": "eryone-pla-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "265c601f-94bb-439f-a305-0e372d3c252c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

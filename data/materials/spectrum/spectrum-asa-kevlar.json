@@ -1,0 +1,78 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/ASA/asa_kevlar",
+    "ofd_uuid": "0248eb14-0d18-499d-b395-ec60da376d96"
+  },
+  "id": "spectrum-asa-kevlar",
+  "material_class": "ASA",
+  "name": "ASA Kevlar",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0248eb14-0d18-499d-b395-ec60da376d96",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/ASA/asa_kevlar"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "99444261-43ca-4908-a714-c6afde9d6c8b"
+      },
+      "hex": "#161A1D",
+      "id": "spectrum-asa-kevlar-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc224fc9-b689-4596-b317-2c428beaa83f"
+          },
+          "gtin": {
+            "spool": "5903175654939"
+          },
+          "net_weight_g": 750,
+          "sku": "80713"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "beb4410e-370f-4b38-9bb9-d79f35ecfa7f"
+      },
+      "hex": "#CEC1AE",
+      "id": "spectrum-asa-kevlar-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b76a3d63-704c-46f9-b040-1d07473580bc"
+          },
+          "gtin": {
+            "spool": "5903175654946"
+          },
+          "net_weight_g": 750,
+          "sku": "80714"
+        }
+      ]
+    }
+  ]
+}

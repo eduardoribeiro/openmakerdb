@@ -1,0 +1,66 @@
+{
+  "brand_id": "filacraft",
+  "external_ids": {
+    "ofd_path": "filacraft/PLA/pla_wood",
+    "ofd_uuid": "198eff51-99a4-409d-911c-957d4fcffbec"
+  },
+  "id": "filacraft-pla-wood",
+  "material_class": "PLA",
+  "name": "PLA Wood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "198eff51-99a4-409d-911c-957d4fcffbec",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filacraft/PLA/pla_wood"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 65
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 225,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "12ea23c2-3714-4b06-8c81-8111a71ea2b5"
+      },
+      "hex": "#B98B5E",
+      "id": "filacraft-pla-wood-wood",
+      "name": "Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e54a19fc-a24a-439e-8106-957cdb981b4c"
+          },
+          "net_weight_g": 850,
+          "sku": "PLA-175-850G-WOOD",
+          "spool_type": "plastic",
+          "tare_weight_g": 225
+        }
+      ]
+    }
+  ]
+}

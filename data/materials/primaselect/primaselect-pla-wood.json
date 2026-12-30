@@ -1,0 +1,88 @@
+{
+  "brand_id": "primaselect",
+  "external_ids": {
+    "ofd_path": "primaselect/PLA/wood",
+    "ofd_uuid": "f0b77442-239a-401e-8a22-84a6a67fc3ab"
+  },
+  "id": "primaselect-pla-wood",
+  "material_class": "PLA",
+  "name": "PLA Wood",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f0b77442-239a-401e-8a22-84a6a67fc3ab",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/primaselect/PLA/wood"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c687de00-a2a2-4cf6-a801-1a5ab3020136"
+      },
+      "hex": "#533621",
+      "id": "primaselect-pla-wood-dark-brown",
+      "name": "Dark Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1292f57e-545c-4af2-a1e8-decf569f5dd6"
+          },
+          "gtin": {
+            "spool": "7340002101545"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7686ec32-53f8-4ce6-93ba-778403815f57"
+      },
+      "hex": "#4CAF50",
+      "id": "primaselect-pla-wood-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1d09ead-3c9f-4525-b820-1b048e6c3308"
+          },
+          "gtin": {
+            "spool": "7340002101552"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d68bae89-0f1b-4ec1-8be1-804713346d26"
+      },
+      "hex": "#C89D7C",
+      "id": "primaselect-pla-wood-light-brown",
+      "name": "Light Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a906c57e-c74b-420e-b1da-6a7521d1cbed"
+          },
+          "gtin": {
+            "spool": "7340002101569"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    }
+  ]
+}

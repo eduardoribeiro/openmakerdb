@@ -1,0 +1,723 @@
+{
+  "brand_id": "eryone",
+  "external_ids": {
+    "ofd_path": "eryone/PLA/pla",
+    "ofd_uuid": "6e9277fd-1580-4ba4-8237-6f67ccea2aff",
+    "spoolmandb_id": "eryone/pla/pla"
+  },
+  "id": "eryone-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6e9277fd-1580-4ba4-8237-6f67ccea2aff",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eryone/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "eryone/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/eryone.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 75
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 187,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "11c9b2a5-7c5d-4227-825f-dd840014e8b4"
+      },
+      "hex": "#878787",
+      "id": "eryone-pla-agate-gray",
+      "name": "Agate Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4f803c25-cf4b-43f2-b7ea-de6e984031b7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bff07c89-2f9c-4b8e-9244-02e2c551b21d"
+      },
+      "hex": "#8BCC60",
+      "id": "eryone-pla-apple-green",
+      "name": "Apple Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c2a1817-3cd5-47bd-90e8-34fa9c65fb44"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b40bd76-56d7-4285-ab79-aabc27516e61",
+        "spoolmandb_id": "eryone/pla/pla/black"
+      },
+      "hex": "#141414",
+      "id": "eryone-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7183b6a-2f24-4ae0-b563-d8e98eb581cf"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "177d9a73-2058-46af-a71e-b334cc7b1953"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c46e4d76-f178-4014-a024-bf21f6bf2b8b"
+      },
+      "hex": "#00A0EE",
+      "id": "eryone-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5056a55d-3134-4b9e-81fc-0aa4828d2abd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d77a7cb0-b0a3-437c-a26b-7cdf30fb297b"
+      },
+      "id": "eryone-pla-burnt-titanium-constellation",
+      "multi_color_hexes": [
+        "#87366B",
+        "#40382D"
+      ],
+      "name": "Burnt Titanium Constellation",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "515b7c06-7d5e-44f1-8313-3bae4d99dccc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "19a369d8-ac8d-48ae-a16e-b2a7e9ad29b7"
+      },
+      "id": "eryone-pla-burnt-titanium-galaxy",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#005DA4",
+        "#34695A",
+        "#BB264D"
+      ],
+      "name": "Burnt Titanium Galaxy",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "902e1fa5-2cff-400a-ab79-fcf1cdf68e16"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96ae65ff-49a3-4f60-808a-ac4d84c1fdc6"
+      },
+      "id": "eryone-pla-burnt-titanium-interstellar",
+      "multi_color_hexes": [
+        "#09048E",
+        "#373737"
+      ],
+      "name": "Burnt Titanium Interstellar",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ad9c9cc-ccc3-46ab-91ec-4d8a70611c46"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b804050-523b-4b8a-bdb6-0bad86484ec5"
+      },
+      "id": "eryone-pla-burnt-titanium-nebula",
+      "multi_color_hexes": [
+        "#008059",
+        "#AF7D00",
+        "#003B80"
+      ],
+      "name": "Burnt Titanium Nebula",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61fa5ad4-6e68-4065-8b0f-5b92208d4211"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9e67407-d8d0-471b-8a21-0748d09d141a"
+      },
+      "id": "eryone-pla-burnt-titanium-wormhole",
+      "multi_color_hexes": [
+        "#008059",
+        "#40382D"
+      ],
+      "name": "Burnt Titanium Wormhole",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bccd4cf0-3a45-45cd-818d-ae1ecdd1da15"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "31a1a7d0-5e0c-4ef8-9291-ec5e03827b61"
+      },
+      "hex": "#2C2C2C",
+      "id": "eryone-pla-carbon-black",
+      "name": "Carbon Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a9891a7-9301-468e-b46d-a2f5b4aaea07"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "35aadd16-bddb-45d9-b51d-4e5eaa08950a"
+      },
+      "hex": "#1D1D1D",
+      "id": "eryone-pla-carbon-fibre-black",
+      "name": "Carbon fibre - black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de366008-73a0-4d2f-9cb8-7bfd89a053ef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eddad56f-fe7c-4414-9b44-1b12c335ef07"
+      },
+      "hex": "#DA1628",
+      "id": "eryone-pla-chinese-red",
+      "name": "Chinese Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "946ef678-71c3-4794-b968-0cc3334eca0a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f03d897-2149-4d69-a546-ac8aa6d47881"
+      },
+      "hex": "#E3E3E5",
+      "id": "eryone-pla-cool-white",
+      "name": "Cool White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f9c917f7-2db3-4957-ba1a-d32671df31c5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f576404-2142-4b06-9aa2-c00280e83cc6"
+      },
+      "hex": "#7E4CC8",
+      "id": "eryone-pla-dark-purple",
+      "name": "Dark purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b099cf26-76d6-43ba-94b9-ea1198f9a9af"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "eryone/pla/pla/dusty-blue-and-mustard-yellow"
+      },
+      "id": "eryone-pla-dusty-blue-and-mustard-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#36454F",
+        "#E1AD01"
+      ],
+      "name": "Dusty Blue & Mustard Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b011754e-1295-4688-be3c-22bdc51a1196"
+      },
+      "hex": "#252525",
+      "id": "eryone-pla-glossy-black",
+      "name": "Glossy black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b57c219-70bc-45a3-8432-e84cfcbff519"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5c2e848-7998-4f3a-bba1-bc85bc4bccf3"
+      },
+      "hex": "#585858",
+      "id": "eryone-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "287f4fae-cd9d-4f99-ae1c-3dafd61d6e00"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "211f828c-2242-4add-9c30-049236602abc"
+      },
+      "hex": "#00AF6B",
+      "id": "eryone-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d2305405-2149-4529-96c9-52d6631b0618"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "31575902-9d2b-4512-a088-1d192f9b04c1"
+      },
+      "hex": "#DCDCD5",
+      "id": "eryone-pla-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2cf87978-ce99-45a4-85ae-9c03a4c27f98"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9b5fb29d-e3b9-4d97-8d85-b8d95362a2e6"
+      },
+      "hex": "#242529",
+      "id": "eryone-pla-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bba478af-cab7-4f2c-941c-09a34830cdc6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81e5eab0-54a0-4147-9808-7a6146492c8b"
+      },
+      "hex": "#B3A2E3",
+      "id": "eryone-pla-lavender-purple",
+      "name": "Lavender Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13f46a76-042e-491c-b5ce-7035d0e7b84e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c335a131-798a-47bd-afb7-5eb39da3606d"
+      },
+      "hex": "#DCA324",
+      "id": "eryone-pla-mango-yellow",
+      "name": "Mango Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91c28093-e3c5-4a6a-aa00-7297987ea883"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c01c8d31-df31-4d13-ab9e-a8e802552919"
+      },
+      "hex": "#596E45",
+      "id": "eryone-pla-military-green",
+      "name": "Military green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4279c689-ad8e-4e1a-82c3-c628d8085f90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "59349b81-aab0-4c76-94d9-8c68a50ba943"
+      },
+      "hex": "#C5C4C0",
+      "id": "eryone-pla-milky-white",
+      "name": "Milky White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69ae4451-b1a6-4188-9d69-3f5e7163e050"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a4a722b-c015-43fa-9dfd-8e0292390d17"
+      },
+      "hex": "#485C7C",
+      "id": "eryone-pla-navy-blue",
+      "name": "Navy blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85be408a-7406-4074-b139-942e295ccde8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "68965543-f0d5-408b-bfbc-4ca884addc67"
+      },
+      "hex": "#F45D0C",
+      "id": "eryone-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a06d240-b517-40ec-abb1-08ce83bac156"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd78ec4e-1fd5-4afa-8a2a-3bc5c5388b72"
+      },
+      "hex": "#DFDBD8",
+      "id": "eryone-pla-pearl-white",
+      "name": "Pearl white",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c83b4c5-4df0-49ce-821d-dbfcf7508ae9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "eryone/pla/pla/pink-and-blue"
+      },
+      "id": "eryone-pla-pink-and-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FC0FC0",
+        "#0000FF"
+      ],
+      "name": "Pink & Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3fd7728-b7af-4c1f-8d50-e837ff4e65c5"
+      },
+      "hex": "#F12F23",
+      "id": "eryone-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89df0b8e-ba1c-4d7d-93c3-39031984902f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88cf159e-cfe7-4884-93c8-57a12f017234"
+      },
+      "hex": "#921423",
+      "id": "eryone-pla-rose-red",
+      "name": "Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e226ca9f-35c0-41c3-87ca-e4a21e8130b0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "96b090f2-7624-4b73-b059-bc3b573b812b"
+      },
+      "hex": "#B9B3AE",
+      "id": "eryone-pla-signal-gray",
+      "name": "Signal Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5ba6f54-b032-4202-a723-42c54c70ffe5"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d1c3194-6784-49f7-8fa4-f8af4a976bbc"
+      },
+      "hex": "#595B5F",
+      "id": "eryone-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4313e297-eb7d-43f2-8f77-6952f34724e4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fe53cc7c-fca3-40dd-ba7c-ca440efd1cb0"
+      },
+      "hex": "#EDC09D",
+      "id": "eryone-pla-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "deca6367-95b7-4329-aaba-ee21ee95f70c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5d2af72-2c53-4112-876c-ba9e4b8979a8"
+      },
+      "hex": "#E0DED3",
+      "id": "eryone-pla-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6149906b-dc0f-4fe2-b37f-a04396663f3a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "213824be-73c9-4bce-a93f-3ffcbfcbdeb8",
+        "spoolmandb_id": "eryone/pla/pla/white"
+      },
+      "hex": "#E9E9E9",
+      "id": "eryone-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b377967c-5a8e-4b32-bf55-3c71a02de020"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 187
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "614711f1-bce5-4db6-bc1c-b31044890f09"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44fd2962-1eac-43cb-b13b-04f6dcd3c864"
+      },
+      "hex": "#E9E9E7",
+      "id": "eryone-pla-white-jade",
+      "name": "White Jade",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2dd8e62a-d06b-48fd-a2ee-1365ab6492e6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eac4cbae-00bd-4169-ba1e-d85c5fbee9f8"
+      },
+      "hex": "#FFDF0D",
+      "id": "eryone-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44d32925-6567-4ddf-a1b5-20098fd92164"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

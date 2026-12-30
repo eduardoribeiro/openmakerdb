@@ -1,0 +1,57 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/glow_pla",
+    "ofd_uuid": "4acdf295-0c60-4b35-b3e4-2e5c4e9caa8e"
+  },
+  "id": "add-north-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4acdf295-0c60-4b35-b3e4-2e5c4e9caa8e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ea3669e7-0131-4120-93bf-83eb4224dccf"
+      },
+      "glow": true,
+      "id": "add-north-glow-pla-e-glow-in-the-dark-green",
+      "multi_color_hexes": [
+        "#F1E6B2",
+        "#41A840"
+      ],
+      "name": "E- Glow in the Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "208b7d80-fba2-4006-95a6-14c9909f0948"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

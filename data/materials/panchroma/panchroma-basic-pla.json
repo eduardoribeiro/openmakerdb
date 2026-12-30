@@ -1,0 +1,661 @@
+{
+  "brand_id": "panchroma",
+  "external_ids": {
+    "ofd_path": "panchroma/PLA/basic_pla",
+    "ofd_uuid": "76c204b5-3d3c-4325-bee3-8ce8ece89a95"
+  },
+  "id": "panchroma-basic-pla",
+  "material_class": "PLA",
+  "name": "Basic PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "76c204b5-3d3c-4325-bee3-8ce8ece89a95",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/panchroma/PLA/basic_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.32,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 55,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "cardboard",
+        "width_mm": 66
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ba5b5058-53df-48ca-bc12-acd70aabbbe1"
+      },
+      "hex": "#5EBDDB",
+      "id": "panchroma-basic-pla-aqua-blue",
+      "name": "Aqua Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "044e3262-b9e7-4461-9059-c94331295643"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19016",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d0886e13-fac8-47b1-832e-e85d84d242c7"
+      },
+      "hex": "#0066D9",
+      "id": "panchroma-basic-pla-azure-blue",
+      "name": "Azure Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d98386ac-cac0-4817-ac46-9e0ffddcac3e"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19024",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbdfb2e4-09a7-467e-adb6-e1ae9de4b702"
+      },
+      "hex": "#C2AB72",
+      "id": "panchroma-basic-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32873809-33de-4748-ae83-3f464ea08b27"
+          },
+          "gtin": {
+            "spool": "6938936716921"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19015",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0656de43-3b28-41ac-ab0f-ac853248f779"
+      },
+      "hex": "#080A0D",
+      "id": "panchroma-basic-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8359cbaa-1815-4863-9107-8094e9a760b6"
+          },
+          "gtin": {
+            "spool": "6938936716839"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19006",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11394856-c999-44c0-ab2f-9e087e2c3b4d"
+      },
+      "hex": "#003776",
+      "id": "panchroma-basic-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b8cf18b-829b-4e4f-b2a3-edbf4d38ff56"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19005",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78bbd290-4d25-4fbb-82d2-9301b934735c"
+      },
+      "hex": "#55331A",
+      "id": "panchroma-basic-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4dbca75e-e7d4-4f2d-b76b-0360752de9f4"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19018",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c216a80c-71cf-4d3c-9162-2d3eb53c0bc1"
+      },
+      "hex": "#D9DFE5",
+      "id": "panchroma-basic-pla-cold-white",
+      "name": "Cold White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c1b3b54-191b-4bcc-8d9e-28092ebcf339"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19027",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ffa8483-62c3-4438-a7b2-1b4745793f78"
+      },
+      "hex": "#EED1A8",
+      "id": "panchroma-basic-pla-cream",
+      "name": "Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1767e95c-b7ff-49ec-8407-a39cfa553195"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19021",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.5
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "abbbbfed-a853-4200-a523-622a7d0b06b8"
+      },
+      "hex": "#485259",
+      "id": "panchroma-basic-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec96a6f6-18f9-4a3e-9155-83541f5df718"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19028",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fff0af50-f1ea-4a6b-a430-25f37726295c"
+      },
+      "hex": "#575B54",
+      "id": "panchroma-basic-pla-dark-olive-drab",
+      "name": "Dark Olive Drab",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61346034-3e5c-4807-9979-0c5cae7c26d8"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19026",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d929680-45d8-4111-9926-61d9130875fc"
+      },
+      "hex": "#06924D",
+      "id": "panchroma-basic-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c08ca354-03cd-4b5a-b5c0-1154e2d4f32b"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19007",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2aecf330-d240-4c6c-b286-4299ad7c6123"
+      },
+      "hex": "#8C9099",
+      "id": "panchroma-basic-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b7db85b-3561-4555-abb3-0b664ff65d3f"
+          },
+          "gtin": {
+            "spool": "6938936716792"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19002",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cb434a4d-16bb-43d8-a978-67a4af4986d9"
+      },
+      "hex": "#4E742D",
+      "id": "panchroma-basic-pla-jungle-green",
+      "name": "Jungle Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e217608-ca71-43af-b197-7980d2026a9c"
+          },
+          "gtin": {
+            "spool": "6938936716907"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19013",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6694d962-0601-428f-b452-d1492de71c7d"
+      },
+      "hex": "#EED230",
+      "id": "panchroma-basic-pla-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6249b4ec-bf59-445d-be43-59a0d294ce25"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19019",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a893efca-c9e2-4da1-b1cb-2e06fe338b66"
+      },
+      "hex": "#D5D701",
+      "id": "panchroma-basic-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6da631b-036a-4599-92f8-0bb325c6fc2c"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19022",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 2.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2d76cb70-474f-4176-9ee1-6350c1e8b3ce"
+      },
+      "hex": "#F24574",
+      "id": "panchroma-basic-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d363d02-dd90-443f-a4b2-c5308feb803b"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19023",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5463ad4-22af-4a9b-ba9b-bf5b3d8ba21c"
+      },
+      "hex": "#948902",
+      "id": "panchroma-basic-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f01f6119-f59d-4fed-9f16-c675a40a996b"
+          },
+          "gtin": {
+            "spool": "6938936716914"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19014",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c9fc129d-2ebe-48c9-808e-f207fc9bed1c"
+      },
+      "hex": "#F67405",
+      "id": "panchroma-basic-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4b8509c-b31e-4825-8dbb-4bf1a56bd1a2"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19008",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eadd9138-057a-4672-942f-f871e0090a3a"
+      },
+      "hex": "#F1A1AF",
+      "id": "panchroma-basic-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33b2a266-4777-4424-8bdf-52230b66a0b0"
+          },
+          "gtin": {
+            "spool": "6938936716860"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19009",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.8
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22544e12-a406-4bcf-9f36-1554e0b95145"
+      },
+      "hex": "#4CC0C7",
+      "id": "panchroma-basic-pla-polymaker-teal",
+      "name": "Polymaker Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef17c269-6805-4e91-b4dd-5d8e4cf6613a"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19020",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.6
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3fe8351a-511f-4e0d-b666-1fea9ce1dae6"
+      },
+      "hex": "#6C47B2",
+      "id": "panchroma-basic-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79448105-4ae2-4e84-94db-aa612619f56e"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19010",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0317fc8d-21b9-479b-9428-e17c74330c57"
+      },
+      "hex": "#E72F1D",
+      "id": "panchroma-basic-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f8fe90d-6d18-422f-9c80-e36baa5b4597"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19004",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1.9
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a5305877-e421-4941-858c-f020a2756dfb"
+      },
+      "hex": "#616469",
+      "id": "panchroma-basic-pla-steel-grey",
+      "name": "Steel Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d5f135f-7e60-47a9-a1b7-fbb66e10c21a"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19003",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.4
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b21a8c2a-3d94-4fd2-8bd1-002dde02bb3e"
+      },
+      "hex": "#487BA2",
+      "id": "panchroma-basic-pla-stone-blue",
+      "name": "Stone Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64ad3501-de25-419a-8094-8f6d6e10f936"
+          },
+          "gtin": {
+            "spool": "6938936716945"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19017",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.3
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3de79a56-116a-4df0-9337-7645b0a59acd"
+      },
+      "hex": "#A79E82",
+      "id": "panchroma-basic-pla-tan",
+      "name": "Tan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e50bc5c-b7cb-46fe-a9cd-56e5d4be2721"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19025",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 0.7
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ba7373a-7645-4bc5-b796-87a658f3ffc1"
+      },
+      "hex": "#EBF7FF",
+      "id": "panchroma-basic-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0aa07f2a-0d7a-43b5-8f46-3fb8e105b9b5"
+          },
+          "gtin": {
+            "spool": "6938936716785"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19001",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 3.2
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "83f4e931-89f2-45ce-81c9-16c028d0b77e"
+      },
+      "hex": "#D60212",
+      "id": "panchroma-basic-pla-wine-red",
+      "name": "Wine Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "89a59b3c-603d-44ed-8623-d82bfc7fe657"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19012",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 1
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e844fca7-9974-49eb-b94f-ba7e7854549e"
+      },
+      "hex": "#FFE800",
+      "id": "panchroma-basic-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58b1bce3-c299-4a59-a1c1-ddde21b4b2c2"
+          },
+          "net_weight_g": 1000,
+          "sku": "CA19011",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ],
+      "transmission_distance_mm": 4.3
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "brand_id": "giantarm",
+  "external_ids": {
+    "ofd_path": "giantarm/PLA/giantarm",
+    "ofd_uuid": "83d0532b-ab2c-45a4-abce-fbc99192a9e1"
+  },
+  "id": "giantarm-pla-silk",
+  "material_class": "PLA",
+  "name": "PLA Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "83d0532b-ab2c-45a4-abce-fbc99192a9e1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/giantarm/PLA/giantarm"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 195
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9fb78cf3-570f-4fd1-af1b-6ecfc7de2805"
+      },
+      "finish": "silk",
+      "id": "giantarm-pla-silk-blue-plus-purale-plus-black",
+      "multi_color_hexes": [
+        "#0000FF",
+        "#800080",
+        "#000000"
+      ],
+      "name": "Blue + Purale + Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "222dced8-666a-4b14-8400-531154183272"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

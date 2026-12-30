@@ -1,0 +1,53 @@
+{
+  "brand_id": "prografen",
+  "external_ids": {
+    "ofd_path": "prografen/PLA/graphene_strong",
+    "ofd_uuid": "c3a89120-978b-4dbe-91bb-a3881d33b513"
+  },
+  "id": "prografen-pla-graphene-strong",
+  "material_class": "PLA",
+  "name": "PLA Graphene Strong",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c3a89120-978b-4dbe-91bb-a3881d33b513",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/prografen/PLA/graphene_strong"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b996212e-ec60-4583-af7d-ee3047014b30"
+      },
+      "hex": "#0C0C0E",
+      "id": "prografen-pla-graphene-strong-jet-black",
+      "name": "Jet Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7e2b7c87-60dc-4525-8960-0729caead400"
+          },
+          "gtin": {
+            "spool": "5904433780117"
+          },
+          "net_weight_g": 1000,
+          "sku": "PG_5003"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "brand_id": "spectrum",
+  "external_ids": {
+    "ofd_path": "spectrum/PLA/pla_glow_in_the_dark",
+    "ofd_uuid": "7975500f-42c1-4240-a7a0-61dd685b7d34"
+  },
+  "id": "spectrum-pla-glow-in-the-dark",
+  "material_class": "PLA",
+  "name": "PLA Glow in the Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7975500f-42c1-4240-a7a0-61dd685b7d34",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/spectrum/PLA/pla_glow_in_the_dark"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 185
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d290b083-b231-4a88-9f7b-ad9d96d57322"
+      },
+      "hex": "#02BFC1",
+      "id": "spectrum-pla-glow-in-the-dark-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0962e7ca-6839-46d7-9ad4-2124a260b97d"
+          },
+          "gtin": {
+            "spool": "5903175652942"
+          },
+          "net_weight_g": 500,
+          "sku": "80531"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cb252005-c269-43e4-880c-ca5c99529223"
+          },
+          "gtin": {
+            "spool": "5903175652959"
+          },
+          "net_weight_g": 1000,
+          "sku": "80534"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ddaccdee-7a78-46ae-a81c-a2e059005e0c"
+      },
+      "hex": "#4FDD3B",
+      "id": "spectrum-pla-glow-in-the-dark-yellow-green",
+      "name": "Yellow-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0b617da-5c8f-4bd8-be67-3ec2c3aa742d"
+          },
+          "gtin": {
+            "spool": "5903175651334"
+          },
+          "net_weight_g": 500,
+          "sku": "80168"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a52051c-1c7a-4276-b5a7-557b94a95391"
+          },
+          "gtin": {
+            "spool": "5903175658005"
+          },
+          "net_weight_g": 1000,
+          "sku": "80072"
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "cb5e81f0-5159-4fed-b788-98aebe9e8d17"
+          },
+          "gtin": {
+            "spool": "5903175658104"
+          },
+          "net_weight_g": 1000,
+          "sku": "80080"
+        }
+      ]
+    }
+  ]
+}

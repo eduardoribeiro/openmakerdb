@@ -1,0 +1,55 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "spoolmandb_id": "qidi-tech/pps-cf/pps-cf"
+  },
+  "id": "qidi-tech-pps-cf-pps-cf",
+  "material_class": "PPS-CF",
+  "name": "PPS-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/pps-cf/pps-cf",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.3,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 350,
+      "min": 310
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "qidi-tech/pps-cf/pps-cf/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-pps-cf-pps-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

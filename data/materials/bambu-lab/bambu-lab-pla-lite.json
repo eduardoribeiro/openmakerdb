@@ -1,0 +1,164 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/pla_lite",
+    "ofd_uuid": "9c292b3a-bdeb-4aeb-9e2f-55c453dba327",
+    "spoolmandb_id": "bambu-lab/lite/pla"
+  },
+  "id": "bambu-lab-pla-lite",
+  "material_class": "PLA",
+  "name": "PLA Lite",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9c292b3a-bdeb-4aeb-9e2f-55c453dba327",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/pla_lite"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "bambu-lab/lite/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/bambulab.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.4,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 65
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 220,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/lite/pla/black"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-pla-lite-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/lite/pla/blue"
+      },
+      "hex": "#004EA8",
+      "id": "bambu-lab-pla-lite-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/lite/pla/cyan"
+      },
+      "hex": "#4DAFDA",
+      "id": "bambu-lab-pla-lite-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/lite/pla/gray"
+      },
+      "hex": "#999D9D",
+      "id": "bambu-lab-pla-lite-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bad1cddd-5f2d-476c-9919-fa6a7f86a16c",
+        "spoolmandb_id": "bambu-lab/lite/pla/red"
+      },
+      "hex": "#C6001A",
+      "id": "bambu-lab-pla-lite-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3547d916-5ad7-4445-8cce-3d47fa52ab51"
+          },
+          "net_weight_g": 1000,
+          "sku": "16200",
+          "tare_weight_g": 220
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "68acadb3-740d-4d0d-b1d4-ecf41164f705",
+        "spoolmandb_id": "bambu-lab/lite/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "bambu-lab-pla-lite-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52ea15ba-e12d-4435-9696-c9bee731f7cd"
+          },
+          "net_weight_g": 1000,
+          "sku": "16103",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "bambu-lab/lite/pla/yellow"
+      },
+      "hex": "#EFE255",
+      "id": "bambu-lab-pla-lite-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

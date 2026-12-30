@@ -1,0 +1,101 @@
+{
+  "brand_id": "hatchbox",
+  "external_ids": {
+    "ofd_path": "hatchbox/PLA/max",
+    "ofd_uuid": "77aae722-e328-4c21-8a98-ae2f6d331870"
+  },
+  "id": "hatchbox-pla-max",
+  "material_class": "PLA",
+  "name": "PLA Max",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "77aae722-e328-4c21-8a98-ae2f6d331870",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hatchbox/PLA/max"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 282,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1183faa1-5281-4004-9abe-289cf105b98e"
+      },
+      "hex": "#313B51",
+      "id": "hatchbox-pla-max-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "513f75b3-87fc-49a9-ae40-cf53046feb88"
+          },
+          "gtin": {
+            "spool": "191314044603"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 282
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "761a3b50-9d2d-4fcd-98fa-7f4b28bb8492"
+      },
+      "hex": "#007B39",
+      "id": "hatchbox-pla-max-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90ddc4b9-7e78-48d2-9905-77022039c3b8"
+          },
+          "gtin": {
+            "spool": "191314044528"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 282
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1517b740-ac37-48de-9db2-0b827385f1d8"
+      },
+      "hex": "#C9A460",
+      "id": "hatchbox-pla-max-mustard",
+      "name": "Mustard",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bd7d503-dfcc-4cee-94bd-e4567bef0e94"
+          },
+          "gtin": {
+            "spool": "191314044658"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 282
+        }
+      ]
+    }
+  ]
+}

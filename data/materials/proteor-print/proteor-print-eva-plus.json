@@ -1,0 +1,117 @@
+{
+  "brand_id": "proteor-print",
+  "external_ids": {
+    "ofd_path": "proteor_print/EVA/eva+",
+    "ofd_uuid": "d171c4b4-feaa-4d66-a7b0-ce7f97794122"
+  },
+  "id": "proteor-print-eva-plus",
+  "material_class": "EVA",
+  "name": "EVA+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d171c4b4-feaa-4d66-a7b0-ce7f97794122",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/proteor_print/EVA/eva+"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 50
+    },
+    "density_g_cm3": 0.923,
+    "diameter_mm": 2.85,
+    "diameter_tolerance_mm": 0.1,
+    "drying": {
+      "temp_c": 60
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 810,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bca1c85b-8870-4a17-96ca-1be12989ce4c"
+      },
+      "hex": "#0D0D0D",
+      "id": "proteor-print-eva-plus-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "708f2a5a-6cbc-464a-a409-60e35ade797a"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11bcdf99-2db4-434d-b25b-c5c178c35d06"
+      },
+      "hex": "#00AAFF",
+      "id": "proteor-print-eva-plus-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "14a2a01e-6e2f-41c1-93b9-bebd1285646b"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88218fb4-f0f2-4bf4-86f9-7a05d7620802"
+      },
+      "hex": "#FF57E9",
+      "id": "proteor-print-eva-plus-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "18393fec-f209-45dd-81fa-ea8cb7deb1fd"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1226202d-0f9f-448d-a15a-552f5b68e87b"
+      },
+      "hex": "#E8E2D3",
+      "id": "proteor-print-eva-plus-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c898e652-83ac-40bc-a27a-1a363304dc39"
+          },
+          "net_weight_g": 4310,
+          "tare_weight_g": 810
+        }
+      ]
+    }
+  ]
+}

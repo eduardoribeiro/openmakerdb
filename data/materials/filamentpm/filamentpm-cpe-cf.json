@@ -1,0 +1,53 @@
+{
+  "brand_id": "filamentpm",
+  "external_ids": {
+    "ofd_path": "filamentpm/CPE/cf_cpe",
+    "ofd_uuid": "44c611ed-09fd-4a19-9903-1d5e303f5842"
+  },
+  "id": "filamentpm-cpe-cf",
+  "material_class": "CPE",
+  "name": "CPE CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "44c611ed-09fd-4a19-9903-1d5e303f5842",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/filamentpm/CPE/cf_cpe"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e2cc034d-215d-4459-8f67-92f05cad0610"
+      },
+      "hex": "#4C4E56",
+      "id": "filamentpm-cpe-cf-cf112-carbon",
+      "name": "CF112 Carbon",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4fa6028-357f-40f6-8148-fac4174f2e40"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

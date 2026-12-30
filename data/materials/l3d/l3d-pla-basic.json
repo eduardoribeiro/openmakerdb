@@ -1,0 +1,274 @@
+{
+  "brand_id": "l3d",
+  "external_ids": {
+    "ofd_path": "l3d/PLA/pla_basic",
+    "ofd_uuid": "3a36dda6-f3b6-4d33-a0cc-9eba66bc5098",
+    "spoolmandb_id": "l3d/basic/pla"
+  },
+  "id": "l3d-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3a36dda6-f3b6-4d33-a0cc-9eba66bc5098",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/l3d/PLA/pla_basic"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "l3d/basic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/l3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 210,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d75bdfe3-396d-4085-a4de-f4bcb25779c1",
+        "spoolmandb_id": "l3d/basic/pla/blue"
+      },
+      "hex": "#3224FF",
+      "id": "l3d-pla-basic-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "312d1bbc-1d55-4442-a8c7-86e4475eafe5"
+          },
+          "gtin": {
+            "spool": "5744006030313"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-BLUE-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09225c32-f33f-4f03-a341-88589ae52386"
+      },
+      "hex": "#631212",
+      "id": "l3d-pla-basic-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e3d2238-dd87-4ebe-9e77-a9eb320e54b1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "26f080d4-2147-4b6b-b6cf-2dd70d2c4a42",
+        "spoolmandb_id": "l3d/basic/pla/cyan"
+      },
+      "hex": "#52AEFF",
+      "id": "l3d-pla-basic-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17fc0a92-1514-4dad-9c8d-a888c2b3b44e"
+          },
+          "gtin": {
+            "spool": "5744006030276"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-CYAN-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f00b632a-e289-45b8-ab9d-867ceb0d7a8a",
+        "spoolmandb_id": "l3d/basic/pla/dark-gray"
+      },
+      "hex": "#616161",
+      "id": "l3d-pla-basic-dark-gray",
+      "name": "Dark Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c568825-3a71-46c1-b871-0d7bfafd4068"
+          },
+          "gtin": {
+            "spool": "5744006030351"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-DARK-GRAY-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2eca81d-51ff-4874-aa91-010756a7b76c",
+        "spoolmandb_id": "l3d/basic/pla/gold"
+      },
+      "hex": "#EEA11B",
+      "id": "l3d-pla-basic-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0ec66f03-2f84-42ef-b878-bd53ef1c039d"
+          },
+          "gtin": {
+            "spool": "5744006030290"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-Gold-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2c8927f-55a2-4090-9c3b-b4a3037a1a9f",
+        "spoolmandb_id": "l3d/basic/pla/green"
+      },
+      "hex": "#2C8901",
+      "id": "l3d-pla-basic-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f3aa5206-f78a-48d3-82e1-0f06410df9bd"
+          },
+          "gtin": {
+            "spool": "5744006030283"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-GREEN-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "46cdb41d-98aa-4f01-b45d-66a09f08eb77",
+        "spoolmandb_id": "l3d/basic/pla/magenta"
+      },
+      "hex": "#F73B86",
+      "id": "l3d-pla-basic-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "429dc834-9592-42be-99d2-4de4cb64d10f"
+          },
+          "gtin": {
+            "spool": "5744006030252"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-Magenta-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f8cd713-487b-43ac-8db1-f2c2b3e9858a",
+        "spoolmandb_id": "l3d/basic/pla/red"
+      },
+      "hex": "#FF0000",
+      "id": "l3d-pla-basic-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95a4da4f-6daa-480d-b0d6-f373f597acdd"
+          },
+          "gtin": {
+            "spool": "5744006030269"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-RED-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "643d15f3-9326-47a7-8243-25f5836cab39",
+        "spoolmandb_id": "l3d/basic/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "l3d-pla-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8e911899-b115-45ac-9950-cb82c9367749"
+          },
+          "gtin": {
+            "spool": "5744006030368"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-WHITE-01",
+          "tare_weight_g": 210
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f0a6714b-adda-4962-865e-7bce57f4ac2f",
+        "spoolmandb_id": "l3d/basic/pla/yellow"
+      },
+      "hex": "#FFDD00",
+      "id": "l3d-pla-basic-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec84896c-17b5-4feb-b693-a631200c847f"
+          },
+          "gtin": {
+            "spool": "5744006030337"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-YELLOW-01",
+          "tare_weight_g": 210
+        }
+      ]
+    }
+  ]
+}

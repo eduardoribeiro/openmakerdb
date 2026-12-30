@@ -1,0 +1,53 @@
+{
+  "brand_id": "azurefilm",
+  "external_ids": {
+    "ofd_path": "azurefilm/PET/carbonfiber_pet",
+    "ofd_uuid": "fc8e0cb8-436f-490c-a389-425178bbea2d"
+  },
+  "id": "azurefilm-carbonfiber-pet",
+  "material_class": "PET",
+  "name": "Carbonfiber PET",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fc8e0cb8-436f-490c-a389-425178bbea2d",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/azurefilm/PET/carbonfiber_pet"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 80
+    },
+    "density_g_cm3": 1.4,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 245
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3fedd234-b868-4f72-8e18-d7ae6322ff9a"
+      },
+      "hex": "#000000",
+      "id": "azurefilm-carbonfiber-pet-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cea11c28-04ee-4d20-a874-3a59ed2e7922"
+          },
+          "net_weight_g": 500
+        }
+      ]
+    }
+  ]
+}

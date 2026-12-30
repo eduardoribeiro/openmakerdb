@@ -1,0 +1,70 @@
+{
+  "brand_id": "snapmaker",
+  "external_ids": {
+    "ofd_path": "snapmaker/PLA/basic_pla",
+    "ofd_uuid": "beddcab8-9099-4d43-abdf-018b9069b4f6"
+  },
+  "id": "snapmaker-basic-pla",
+  "material_class": "PLA",
+  "name": "Basic PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "beddcab8-9099-4d43-abdf-018b9069b4f6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/snapmaker/PLA/basic_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3a36247b-5423-48a7-91ab-eebea79a2a43"
+      },
+      "hex": "#000000",
+      "id": "snapmaker-basic-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf19b38e-a099-472b-863f-530f24f27800"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e2e4c04-5f65-4b82-8ddf-081108d91eef"
+      },
+      "hex": "#FFFFFF",
+      "id": "snapmaker-basic-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63cb8182-476a-4509-9182-bbe8b96ff996"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

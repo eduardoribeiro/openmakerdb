@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PEEK/gf_peek",
+    "ofd_uuid": "8123caa8-3574-45e5-9580-9a8eaf664ed3"
+  },
+  "id": "3dxtech-peek-gf",
+  "material_class": "PEEK",
+  "name": "PEEK GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8123caa8-3574-45e5-9580-9a8eaf664ed3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PEEK/gf_peek"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 145,
+      "min": 130
+    },
+    "density_g_cm3": 1.44,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 410,
+      "min": 375
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a1619126-ae99-47c5-96e7-f9ff7f34ca0e"
+      },
+      "hex": "#F1E6B2",
+      "id": "3dxtech-peek-gf-fibrex-plus-gf20-natural",
+      "name": "FibreX +GF20 Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c7c2229-6fc8-4c95-82a3-c7ad2a3dd792"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

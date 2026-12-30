@@ -1,0 +1,60 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PPS/gf20",
+    "ofd_uuid": "7e2365f5-c2ad-44bf-aa88-9e2851a576e3"
+  },
+  "id": "qidi-tech-pps-gf20",
+  "material_class": "PPS",
+  "name": "PPS-GF20",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7e2365f5-c2ad-44bf-aa88-9e2851a576e3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PPS/gf20"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.36,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 350,
+      "min": 300
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e6dc6983-f05b-41be-8b14-9bb9b0e21eaa"
+      },
+      "hex": "#75787B",
+      "id": "qidi-tech-pps-gf20-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2ae85c6-f284-4ab3-968a-05ffe1cae56c"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

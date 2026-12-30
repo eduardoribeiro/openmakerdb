@@ -1,0 +1,330 @@
+{
+  "brand_id": "flashforge",
+  "external_ids": {
+    "ofd_path": "flashforge/ASA/asa",
+    "ofd_uuid": "bb30b5d3-c874-4bbb-9b38-ea2ff40e644f"
+  },
+  "id": "flashforge-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bb30b5d3-c874-4bbb-9b38-ea2ff40e644f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/flashforge/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1bb59579-fbd6-4bdd-b4b1-a6db59c7f948"
+      },
+      "hex": "#000000",
+      "id": "flashforge-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "71dd7723-314c-4857-a5ae-ec606f92a113"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05b25ef7-0453-4056-8796-501a93d6e5c8"
+      },
+      "hex": "#09048E",
+      "id": "flashforge-asa-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d629cf7-d24f-41cf-b2e8-66dfd19213d0"
+          },
+          "gtin": {
+            "spool": "6937120318767"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11005cd7-4d00-4a0c-ac86-fe12abc08178"
+      },
+      "id": "flashforge-asa-burnt-titanium",
+      "multi_color_hexes": [
+        "#003287",
+        "#663D7E"
+      ],
+      "name": "Burnt Titanium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75c144e2-cb38-40d7-8b22-30ceac38843e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e7a95d2-28d3-44ed-8f6b-3745756a5bda"
+      },
+      "hex": "#089A45",
+      "id": "flashforge-asa-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd21411f-6f39-4498-b1da-09db0cb80249"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be6b29c1-0110-4bb3-a339-3a164f163d9f"
+      },
+      "hex": "#7A838E",
+      "id": "flashforge-asa-iron-grey",
+      "name": "Iron Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "929bee0c-eabc-4a5a-9e4c-15320e01a5d4"
+          },
+          "gtin": {
+            "spool": "6937120320913"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0dd92a25-d5d1-4346-9bf7-de5f52360663"
+      },
+      "hex": "#F2EFE9",
+      "id": "flashforge-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "093044a6-9dd3-419d-a7bf-a88f77a4e890"
+          },
+          "gtin": {
+            "spool": "6937120316381"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2048949d-e049-4cb4-9856-902e7716c017"
+      },
+      "hex": "#0378D0",
+      "id": "flashforge-asa-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92ae9343-dbb2-412e-9ba0-0c27a56922e3"
+          },
+          "gtin": {
+            "spool": "6937120325031"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c27d5a6-0361-49b5-b589-25d93ebf548f"
+      },
+      "hex": "#000000",
+      "id": "flashforge-asa-sparkle-black",
+      "name": "Sparkle Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a5fc860-f59d-43e3-bb8d-cf3a80e99c32"
+          },
+          "gtin": {
+            "spool": "6937120325048"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c981f80-61ae-43f5-9e24-fbf6e1557cc6"
+      },
+      "hex": "#144F3B",
+      "id": "flashforge-asa-sparkle-black-green",
+      "name": "Sparkle Black Green",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41e347d7-946c-468a-b11b-b2b2f4f4e91e"
+          },
+          "gtin": {
+            "spool": "6937120319238"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8668b4e4-24bd-4f59-aa74-1489acfefc36"
+      },
+      "hex": "#0E21AE",
+      "id": "flashforge-asa-sparkle-blue",
+      "name": "Sparkle Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "53ea4c7f-bca3-4993-b295-ed15a5e7d7bc"
+          },
+          "gtin": {
+            "spool": "6937120319221"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5356ba1f-8526-4b05-a3b9-73c22187e649"
+      },
+      "hex": "#C01616",
+      "id": "flashforge-asa-sparkle-red",
+      "name": "Sparkle Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa1da59c-66d8-46fa-a472-1b87194bc978"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0760232d-acab-40c9-ab84-38a3d3d60221"
+      },
+      "hex": "#40B6E4",
+      "id": "flashforge-asa-sparkle-sky-blue",
+      "name": "Sparkle Sky Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72402982-c279-4604-aabc-93fbeadedf3b"
+          },
+          "gtin": {
+            "spool": "6937120316114"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "97640c8d-1681-4e91-9ae1-e82abb577fc7"
+      },
+      "hex": "#FFFFFF",
+      "id": "flashforge-asa-sparkle-white",
+      "name": "Sparkle White",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e926ec9e-8090-48f0-bb7d-12dff609e241"
+          },
+          "gtin": {
+            "spool": "6937120325055"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5776197c-dd05-4756-a129-411f29f633a0"
+      },
+      "hex": "#E20010",
+      "id": "flashforge-asa-traffic-red",
+      "name": "Traffic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ddca8e76-e31a-4469-86e4-139e3903f414"
+          },
+          "gtin": {
+            "spool": "6937120316992"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21f7d2d2-c303-4b43-a06b-aab33e3ddbf9"
+      },
+      "hex": "#FFFFFF",
+      "id": "flashforge-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "932816d5-585b-4a9f-b1e6-1b13cc8553c8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

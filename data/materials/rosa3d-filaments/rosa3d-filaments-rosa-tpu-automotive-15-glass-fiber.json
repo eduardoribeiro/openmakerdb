@@ -1,0 +1,90 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/TPU/rosa_tpu_automotive_15_glass_fiber",
+    "ofd_uuid": "3fa12892-905e-4d75-bd6a-acc7bbd5fc60"
+  },
+  "id": "rosa3d-filaments-rosa-tpu-automotive-15-glass-fiber",
+  "material_class": "TPU",
+  "name": "Rosa Tpu Automotive 15 Glass Fiber",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3fa12892-905e-4d75-bd6a-acc7bbd5fc60",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/TPU/rosa_tpu_automotive_15_glass_fiber"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.31,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0569c9a1-875d-4da0-a62a-0edc6ec9d37a"
+      },
+      "hex": "#1A1A1A",
+      "id": "rosa3d-filaments-rosa-tpu-automotive-15-glass-fiber-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a9f16c5-6b9b-43ca-a241-0e29a37d9e93"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef274e6e-720d-4e31-8970-b85b936afd07"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3a28c6a-a985-46c1-8775-d31bc000844f"
+      },
+      "hex": "#292B2B",
+      "id": "rosa3d-filaments-rosa-tpu-automotive-15-glass-fiber-ht",
+      "name": "HT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "adbf588d-0f79-4e2d-906e-7b9c7c4f501c"
+          },
+          "gtin": {
+            "spool": "5907753137135"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f6ef957-105e-4a7a-b291-7562b248fcf8"
+          },
+          "gtin": {
+            "spool": "5907753137142"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

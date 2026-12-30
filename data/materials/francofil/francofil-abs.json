@@ -1,0 +1,104 @@
+{
+  "brand_id": "francofil",
+  "external_ids": {
+    "ofd_path": "francofil/ABS/abs",
+    "ofd_uuid": "249b0f69-4974-4469-9384-a8f2b4f31c2c"
+  },
+  "id": "francofil-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "249b0f69-4974-4469-9384-a8f2b4f31c2c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/francofil/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "79e98687-a449-4106-be17-e1c8b9e3636b"
+      },
+      "hex": "#000000",
+      "id": "francofil-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82592f8c-7721-44f0-879d-b76a5e94a8fb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8da9a8e9-40fd-4455-81e3-4b94339b5009"
+      },
+      "hex": "#FF00A2",
+      "id": "francofil-abs-rose-fme-pmuc",
+      "name": "Rose FME PMUC",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "000ffb55-ca48-41f3-97f0-6785e490178c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b28311bf-c6ed-4b4e-a6d8-62d5f316ae79"
+      },
+      "hex": "#EFEADF",
+      "id": "francofil-abs-virgin",
+      "name": "Virgin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce636d7a-97a8-4164-b9d8-257379c6835c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3cd25aa-c99b-475b-b7b4-17bc4c1b0b6a"
+      },
+      "hex": "#F5F5F5",
+      "id": "francofil-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef25e146-e872-4210-80ed-4e9ef057ef66"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

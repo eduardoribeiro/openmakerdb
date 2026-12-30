@@ -1,0 +1,564 @@
+{
+  "brand_id": "geeetech",
+  "external_ids": {
+    "ofd_path": "geeetech/PLA/silk_pla",
+    "ofd_uuid": "e442d70a-8aaf-499a-b1a2-084c6a784c6a"
+  },
+  "id": "geeetech-silk-pla",
+  "material_class": "PLA",
+  "name": "Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e442d70a-8aaf-499a-b1a2-084c6a784c6a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/geeetech/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dbdfc7ad-026f-4b0f-b0bf-2acd0649cc59"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-black-plus-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#FF0000"
+      ],
+      "name": "Black + Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da2ce744-bd2d-477d-a470-775701ee7317"
+          },
+          "gtin": {
+            "spool": "6974994171258"
+          },
+          "net_weight_g": 1000,
+          "sku": "700-001-1570"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3519207e-4139-4c04-8cf8-db42d8a286e1"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-dual-color-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#2E56F1",
+        "#089A45"
+      ],
+      "name": "Dual Color Blue Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4cfc20b9-c3ae-4630-868d-3137477e2dd7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d2db5242-292b-4664-823a-cf30a0fed6e3"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-dual-color-gold-copper",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D4A017",
+        "#B87333"
+      ],
+      "name": "Dual Color Gold Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6bf84923-28af-42d0-8f78-30e752f2fd90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3101307-9f9d-4d98-ad4a-7cee978cce24"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-dual-color-gold-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D4A017",
+        "#800080"
+      ],
+      "name": "Dual Color Gold Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b2175c9-e2f6-443d-9648-36d5f57f9c9c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "42799df7-df24-46ce-90be-f01be7c35d94"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-dual-color-gold-silver",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D4A017",
+        "#C0C0C0"
+      ],
+      "name": "Dual Color Gold Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2a93d287-9a39-4744-bf73-1634c26e555c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9d1c0f55-8ce9-4527-aaa9-7d05beaed859"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-dual-color-green-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#06924D",
+        "#861D2B"
+      ],
+      "name": "Dual Color Green Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "38e2b8bd-4b21-49fb-885a-11af0bd08080"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17a1d311-f3e8-4ca7-aac1-01ef57f099e1"
+      },
+      "finish": "silk",
+      "hex": "#E3B145",
+      "id": "geeetech-silk-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "080a84bb-1eee-4007-8e63-041f90da778f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e01833f-4948-456a-9e95-e0e05c42e9b6"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-gold-plus-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#F6C500",
+        "#000000"
+      ],
+      "name": "Gold + Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b343d1ad-6588-4650-95f5-b45608b07c27"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "590b2dc9-adf1-4901-8a21-1db139bdd238"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-gold-plus-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#D4A017",
+        "#FF0000"
+      ],
+      "name": "Gold + Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9805c38f-cb2c-4dda-8a5b-5051626a8db1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e8a487b-5e90-498a-a1ab-784c73d3f6fb"
+      },
+      "finish": "silk",
+      "hex": "#9AED51",
+      "id": "geeetech-silk-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e362e193-ce14-465a-8216-d3e4480b6bad"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf3c92c2-d0ec-4ea1-8ff7-ab84462463c8"
+      },
+      "finish": "silk",
+      "hex": "#000000",
+      "id": "geeetech-silk-pla-metallic-black",
+      "name": "Metallic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "65a10a51-b2a3-478c-8bc6-fd88f36f4262"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5622c2f6-3a23-4052-9354-ce548488cf14"
+      },
+      "finish": "silk",
+      "hex": "#C66547",
+      "id": "geeetech-silk-pla-metallic-copper",
+      "name": "Metallic Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b6c3b05c-0a37-45dc-bac0-5b91585990f9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eb95cb0a-60bb-40e5-b04c-739600a65c95"
+      },
+      "finish": "silk",
+      "hex": "#F2306E",
+      "id": "geeetech-silk-pla-metallic-pink-magenta",
+      "name": "Metallic Pink (Magenta)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4a2e23ab-c6bd-4734-8253-6be4579e56ed"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e9b7cb6-d85c-46ca-ab94-a4f8e2fe7389"
+      },
+      "finish": "silk",
+      "hex": "#8846AE",
+      "id": "geeetech-silk-pla-metallic-purple",
+      "name": "Metallic Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f08c9346-b51d-49cb-adbe-ad0402d3b250"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e761d4d-9323-4b2d-88d6-48de675c126b"
+      },
+      "finish": "silk",
+      "hex": "#0E21AE",
+      "id": "geeetech-silk-pla-metallic-royal-blue",
+      "name": "Metallic Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c0d2b819-a22a-4047-9796-46259ad8f732"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25811f57-63ef-492c-9f1b-e76a300d5c18"
+      },
+      "finish": "silk",
+      "hex": "#ABACB0",
+      "id": "geeetech-silk-pla-metallic-silver",
+      "name": "Metallic Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8a7d4cc8-ed87-459f-979d-6dbc387443b4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9bb7c6e6-8065-4ba0-ba39-3bc334f4a633"
+      },
+      "finish": "silk",
+      "hex": "#EFEFEF",
+      "id": "geeetech-silk-pla-metallic-white",
+      "name": "Metallic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c7467543-da74-43ab-bfd6-d6bb2aa44e3b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bf811377-040f-43dc-af46-3e14cc777d96"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-rainbow",
+      "multi_color_hexes": [
+        "#FFC946",
+        "#9761B5",
+        "#41A840",
+        "#FB6066",
+        "#0099E6"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "04e5bb6e-597b-4b81-9b1d-463ccdb1705d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0407b307-eea7-4e71-9487-16f170de668a"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-tri-color-blue-purple-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#8846AE",
+        "#0353BA"
+      ],
+      "name": "Tri Color Blue Purple Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c7f02df-da63-4fd0-9e05-fbaed17fe5ef"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b924e771-d0be-406d-bb5b-9f125ee24a3f"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-tri-color-gold-silver-copper",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#ABACB0",
+        "#E3B145",
+        "#C9774B"
+      ],
+      "name": "Tri-Color Gold Silver Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4e20298-de95-4660-8617-4997855e6dc0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6dd6fc0-a13f-4549-8216-0be5d3cb7cdd"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-tri-color-orange-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#7AB352",
+        "#2E56F1",
+        "#F67405"
+      ],
+      "name": "Tri-Color Orange Blue Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "764bf2bb-59c6-4852-9f43-1e158793d4bd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c80d0ad7-a11b-4081-a70f-86b8b3c550c4"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-tri-color-purple-gold-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#6C47B2",
+        "#F9E352",
+        "#000000"
+      ],
+      "name": "Tri Color Purple Gold Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ffb0eb5-4ac7-4a42-8e9a-89b8787122b6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2d67a15-248c-4f74-af3c-bacfee6c5b63"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-tri-color-red-gold-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#CC0000",
+        "#D4A017",
+        "#000000"
+      ],
+      "name": "Tri Color Red Gold Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf702741-99be-479a-8939-e53205c9c144"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4463c0b1-bc19-4e70-9c29-24c2819bc5b9"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-tri-color-red-gold-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#CC0000",
+        "#D4A017",
+        "#800080"
+      ],
+      "name": "Tri Color Red Gold Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d73fd755-8382-4214-87b1-625160ba0dca"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b456260-8caf-44fa-ae24-65800604392b"
+      },
+      "finish": "silk",
+      "id": "geeetech-silk-pla-tri-color-red-yellow-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E03F26",
+        "#FBE200",
+        "#0E21AE"
+      ],
+      "name": "Tri-Color Red Yellow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ce3519e-9731-4cd6-ac5e-94fa3105b474"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

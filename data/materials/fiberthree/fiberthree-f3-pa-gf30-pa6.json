@@ -1,0 +1,87 @@
+{
+  "brand_id": "fiberthree",
+  "external_ids": {
+    "ofd_path": "fiberthree/PA6/f3_pa_gf30",
+    "ofd_uuid": "ff1853e7-b6ef-4537-94f4-3b485298df34"
+  },
+  "id": "fiberthree-f3-pa-gf30-pa6",
+  "material_class": "PA6",
+  "name": "F3 PA-GF30",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ff1853e7-b6ef-4537-94f4-3b485298df34",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberthree/PA6/f3_pa_gf30"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 0
+    },
+    "density_g_cm3": 1.35,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 285,
+      "min": 270
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "820be363-b953-48a4-8835-d55f5b5c3646"
+      },
+      "hex": "#000000",
+      "id": "fiberthree-f3-pa-gf30-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fd273db-03c5-431e-a046-4849973e28fb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "037b6fe4-6902-455d-b926-82bb40404808"
+      },
+      "hex": "#AC1A17",
+      "id": "fiberthree-f3-pa-gf30-pa6-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd2b05b8-713a-48b5-ac5e-442032f27970"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bcb0d45b-912b-4738-8403-6f010b01d1f7"
+      },
+      "hex": "#EA9E3F",
+      "id": "fiberthree-f3-pa-gf30-pa6-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11e5ea58-ed5d-4e34-8b1c-f1a477841823"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

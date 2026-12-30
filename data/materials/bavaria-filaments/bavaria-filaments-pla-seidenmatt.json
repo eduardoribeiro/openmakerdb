@@ -1,0 +1,70 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PLA/pla_seidenmatt",
+    "ofd_uuid": "22b4887b-138b-487f-8ff1-ed15c37d1969"
+  },
+  "id": "bavaria-filaments-pla-seidenmatt",
+  "material_class": "PLA",
+  "name": "PLA Seidenmatt",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "22b4887b-138b-487f-8ff1-ed15c37d1969",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PLA/pla_seidenmatt"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bb4321a4-5d5d-4241-9876-1207fa324acf"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "bavaria-filaments-pla-seidenmatt-schwarz",
+      "name": "Schwarz",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3f42aa55-9279-4c55-9d78-97faec8b8f55"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f5c42fd-2fca-468f-9748-fb950f41baed"
+      },
+      "finish": "matte",
+      "hex": "#FAFAFA",
+      "id": "bavaria-filaments-pla-seidenmatt-wei",
+      "name": "Weiß",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30a2bcee-ed13-4c73-9e95-7be5e7a81eb9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

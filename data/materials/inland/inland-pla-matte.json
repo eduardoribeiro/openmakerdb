@@ -1,0 +1,603 @@
+{
+  "brand_id": "inland",
+  "external_ids": {
+    "ofd_path": "inland/PLA/pla_matte",
+    "ofd_uuid": "2b427fa2-0546-427f-b6a6-dd72f8bd2c0c",
+    "spoolmandb_id": "inland/matte/pla"
+  },
+  "id": "inland-pla-matte",
+  "material_class": "PLA",
+  "name": "PLA Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2b427fa2-0546-427f-b6a6-dd72f8bd2c0c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inland/PLA/pla_matte"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "inland/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/inland.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 144,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 150,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "31cf067e-1b64-4239-ae63-db58a5404bb4",
+        "spoolmandb_id": "inland/matte/pla/army-beige"
+      },
+      "finish": "matte",
+      "hex": "#E6CCB1",
+      "id": "inland-pla-matte-army-beige",
+      "name": "Army Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5320df38-461c-445f-b14b-1c8b78d4834f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/army-purple"
+      },
+      "hex": "#2C002B",
+      "id": "inland-pla-matte-army-purple",
+      "name": "Army Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/ash-grey"
+      },
+      "hex": "#3B4045",
+      "id": "inland-pla-matte-ash-grey",
+      "name": "Ash Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/banana"
+      },
+      "hex": "#CECC88",
+      "id": "inland-pla-matte-banana",
+      "name": "Banana",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a7664556-5f5f-4c4a-8308-445c4ac1ca67",
+        "spoolmandb_id": "inland/matte/pla/black"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "inland-pla-matte-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "35b54e3f-d623-4e59-8ca1-7b085fc2d2bb"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/black-lrv-3"
+      },
+      "hex": "#2D2F2E",
+      "id": "inland-pla-matte-black-lrv-3",
+      "name": "Black (LRV 3)",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/black-orange"
+      },
+      "hex": "#775C3E",
+      "id": "inland-pla-matte-black-orange",
+      "name": "Black-Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/black-red"
+      },
+      "hex": "#390F00",
+      "id": "inland-pla-matte-black-red",
+      "name": "Black-Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/blue"
+      },
+      "hex": "#6CBEF9",
+      "id": "inland-pla-matte-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/blue-red"
+      },
+      "hex": "#633B45",
+      "id": "inland-pla-matte-blue-red",
+      "name": "Blue-Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/brick-red"
+      },
+      "hex": "#800000",
+      "id": "inland-pla-matte-brick-red",
+      "name": "Brick Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/brown"
+      },
+      "hex": "#303030",
+      "id": "inland-pla-matte-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/chocolate"
+      },
+      "hex": "#785646",
+      "id": "inland-pla-matte-chocolate",
+      "name": "Chocolate",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "323f07b8-af6c-43ab-ba08-b60f589cd23d",
+        "spoolmandb_id": "inland/matte/pla/clay-rainbow"
+      },
+      "hex": "#A37138",
+      "id": "inland-pla-matte-clay-rainbow",
+      "name": "Clay Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2506ecc8-a555-487c-aff1-204b865ae891"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/denim"
+      },
+      "hex": "#4F88B0",
+      "id": "inland-pla-matte-denim",
+      "name": "Denim",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/frosty-amethyst"
+      },
+      "hex": "#C48CF3",
+      "id": "inland-pla-matte-frosty-amethyst",
+      "name": "Frosty Amethyst",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/green"
+      },
+      "hex": "#03FC86",
+      "id": "inland-pla-matte-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/grey"
+      },
+      "hex": "#C0C0C0",
+      "id": "inland-pla-matte-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/inland-blue"
+      },
+      "hex": "#1C81F0",
+      "id": "inland-pla-matte-inland-blue",
+      "name": "Inland Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c114dc67-aa24-43d7-bc2d-a1254ee6a940",
+        "spoolmandb_id": "inland/matte/pla/light-blue"
+      },
+      "finish": "matte",
+      "hex": "#B4E7F9",
+      "id": "inland-pla-matte-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "086aa23f-791f-47f8-b9d6-52625ff3d6f8"
+          },
+          "gtin": {
+            "spool": "618996745302"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f54f1402-ec7a-48c7-9611-eaaca2e77269",
+        "spoolmandb_id": "inland/matte/pla/light-pink"
+      },
+      "finish": "matte",
+      "hex": "#DBC2B0",
+      "id": "inland-pla-matte-light-pink",
+      "name": "Light Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83184355-20db-441f-aa07-6124d26dceb2"
+          },
+          "gtin": {
+            "spool": "618996754243"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/mint-green"
+      },
+      "hex": "#BDFFCD",
+      "id": "inland-pla-matte-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d683c568-7ac3-479b-ade4-78056a2e6efa",
+        "spoolmandb_id": "inland/matte/pla/orange"
+      },
+      "finish": "matte",
+      "hex": "#FF9D5C",
+      "id": "inland-pla-matte-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45363658-ecb5-4eb9-be18-8889ba4c850a"
+          },
+          "gtin": {
+            "spool": "618996745203"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/pastel-pink"
+      },
+      "hex": "#FFA8A8",
+      "id": "inland-pla-matte-pastel-pink",
+      "name": "Pastel Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/peach"
+      },
+      "hex": "#F2B67A",
+      "id": "inland-pla-matte-peach",
+      "name": "Peach",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/pink"
+      },
+      "hex": "#F291A5",
+      "id": "inland-pla-matte-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/purple"
+      },
+      "hex": "#AA89C4",
+      "id": "inland-pla-matte-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5992704-9ee8-4abe-b532-fb8bd89ed969",
+        "spoolmandb_id": "inland/matte/pla/red"
+      },
+      "finish": "matte",
+      "hex": "#C43221",
+      "id": "inland-pla-matte-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "048a1fb0-e2e9-49a5-a2d1-810188ad04e2"
+          },
+          "gtin": {
+            "spool": "618996745265"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/red-heather"
+      },
+      "hex": "#D95D5D",
+      "id": "inland-pla-matte-red-heather",
+      "name": "Red Heather",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/turquoise"
+      },
+      "hex": "#53D5FD",
+      "id": "inland-pla-matte-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/white"
+      },
+      "hex": "#E0E3E5",
+      "id": "inland-pla-matte-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d58096b1-0f6c-4e6c-9b1d-45e5bb31c440",
+        "spoolmandb_id": "inland/matte/pla/wood-brown"
+      },
+      "hex": "#B38460",
+      "id": "inland-pla-matte-wood-brown",
+      "name": "Wood Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "221d6485-1b4a-4b69-96cd-abca387e5bbf"
+          },
+          "gtin": {
+            "spool": "618996754236"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 144
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "inland/matte/pla/yellow"
+      },
+      "hex": "#F8D00D",
+      "id": "inland-pla-matte-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 150
+        }
+      ]
+    }
+  ]
+}

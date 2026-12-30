@@ -1,0 +1,104 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla_st",
+    "ofd_uuid": "0733c9eb-7e9c-406c-8c64-5efc38a714b5"
+  },
+  "id": "esun-3d-pla-st",
+  "material_class": "PLA",
+  "name": "PLA-ST",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0733c9eb-7e9c-406c-8c64-5efc38a714b5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla_st"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1cc3a4ff-3d63-41d1-a8c1-e44ba58be730"
+      },
+      "hex": "#060808",
+      "id": "esun-3d-pla-st-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "126599e1-a4a4-48fe-b5fb-8230d0fe964a"
+          },
+          "gtin": {
+            "spool": "6922572200746"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-ST175B1P1",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f7cc5c1-ba25-4007-b662-dd8a97342633"
+      },
+      "hex": "#626D7E",
+      "id": "esun-3d-pla-st-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d6a001d-577a-4d6e-a7fe-7b7db1086567"
+          },
+          "gtin": {
+            "spool": "6922572200753"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-ST175H1P1",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cacc5aa5-29a9-41fd-a91a-2e8a038c75d8"
+      },
+      "hex": "#E6E3DE",
+      "id": "esun-3d-pla-st-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c5420c3-34e9-4484-81ef-35cb300b1941"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

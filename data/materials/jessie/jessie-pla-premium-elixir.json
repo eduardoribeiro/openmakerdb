@@ -1,0 +1,81 @@
+{
+  "brand_id": "jessie",
+  "external_ids": {
+    "ofd_path": "jessie/PLA/premium_elixir",
+    "ofd_uuid": "e9f172c7-3b2c-46e0-822d-173f82bd514c"
+  },
+  "id": "jessie-pla-premium-elixir",
+  "material_class": "PLA",
+  "name": "PLA Premium Elixir",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e9f172c7-3b2c-46e0-822d-173f82bd514c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/jessie/PLA/premium_elixir"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 55
+    },
+    "density_g_cm3": 1.19,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 215
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 182,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "18b732d5-5074-4bdc-ab42-025676833cd0"
+      },
+      "hex": "#CD9C47",
+      "id": "jessie-pla-premium-elixir-gold-rush",
+      "name": "Gold Rush",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93ecdca8-9d36-4074-8027-6eea5a20189d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 182
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "82be371f-f56b-4bd7-9c5d-f2b11a4074d7"
+      },
+      "hex": "#A8393A",
+      "id": "jessie-pla-premium-elixir-royal-ruby",
+      "name": "Royal Ruby",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1df1a81e-5843-46ee-8d34-2748d9923eb4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 182
+        }
+      ]
+    }
+  ]
+}

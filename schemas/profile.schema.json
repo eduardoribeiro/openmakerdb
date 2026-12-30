@@ -2,14 +2,17 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://openmakerdb.org/schemas/profile.schema.json",
   "title": "Profile",
+  "description": "Settings for a material on either one machine (machine_id) or every machine matching a capability filter (machine_match), under given environment conditions.",
   "type": "object",
-  "required": ["schema_version", "id", "name", "material_id", "settings"],
+  "required": ["schema_version", "id", "name", "tech_type", "material_id", "settings", "trust", "provenance"],
   "additionalProperties": false,
   "properties": {
     "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
     "id": { "$ref": "common.schema.json#/$defs/id" },
     "name": { "type": "string", "minLength": 1 },
+    "tech_type": { "$ref": "common.schema.json#/$defs/techType" },
     "material_id": { "$ref": "common.schema.json#/$defs/id" },
+    "variant_id": { "$ref": "common.schema.json#/$defs/id" },
     "machine_id": { "$ref": "common.schema.json#/$defs/id" },
     "machine_match": {
       "type": "object",
@@ -34,29 +37,65 @@
       "additionalProperties": false,
       "properties": {
         "ambient_temp_c": { "$ref": "common.schema.json#/$defs/tempRangeC" },
-        "humidity_pct": { "$ref": "common.schema.json#/$defs/range" },
-        "enclosure_closed": { "type": "boolean" }
+        "relative_humidity_pct": { "$ref": "common.schema.json#/$defs/range" },
+        "enclosure_state": { "enum": ["open", "closed"] },
+        "fep_type": { "enum": ["fep", "nfep", "pfa", "acf"] },
+        "notes": { "type": "string" }
       }
     },
-    "settings": {
-      "type": "object",
-      "minProperties": 1,
-      "properties": {
-        "nozzle_temp_c": { "type": "number" },
-        "first_layer_nozzle_temp_c": { "type": "number" },
-        "bed_temp_c": { "type": "number" },
-        "chamber_temp_c": { "type": "number" },
-        "part_fan_pct": { "type": "number", "minimum": 0, "maximum": 100 },
-        "max_volumetric_speed_mm3_s": { "type": "number", "exclusiveMinimum": 0 },
-        "print_speed_mm_s": { "type": "number", "exclusiveMinimum": 0 },
-        "retraction_mm": { "type": "number", "minimum": 0 },
-        "flow_ratio": { "type": "number", "exclusiveMinimum": 0 }
-      }
-    },
-    "notes": { "type": "string" }
+    "settings": { "type": "object", "minProperties": 1 },
+    "trust": { "$ref": "common.schema.json#/$defs/trust" },
+    "notes": { "type": "string" },
+    "locked_fields": { "$ref": "common.schema.json#/$defs/lockedFields" },
+    "provenance": { "$ref": "common.schema.json#/$defs/provenance" }
   },
   "oneOf": [
     { "required": ["machine_id"] },
     { "required": ["machine_match"] }
-  ]
+  ],
+  "allOf": [
+    { "if": { "properties": { "tech_type": { "const": "fdm" } } }, "then": { "properties": { "settings": { "$ref": "#/$defs/fdmSettings" } } } },
+    { "if": { "properties": { "tech_type": { "const": "sla" } } }, "then": { "properties": { "settings": { "$ref": "#/$defs/slaSettings" } } } }
+  ],
+  "$defs": {
+    "fdmSettings": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "nozzle_temp_c": { "type": "number", "minimum": 0, "maximum": 600 },
+        "first_layer_nozzle_temp_c": { "type": "number", "minimum": 0, "maximum": 600 },
+        "bed_temp_c": { "type": "number", "minimum": 0, "maximum": 200 },
+        "first_layer_bed_temp_c": { "type": "number", "minimum": 0, "maximum": 200 },
+        "chamber_temp_c": { "type": "number", "minimum": 0, "maximum": 200 },
+        "part_fan_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "max_volumetric_speed_mm3_s": { "type": "number", "exclusiveMinimum": 0 },
+        "print_speed_mm_s": { "type": "number", "exclusiveMinimum": 0 },
+        "max_accel_mm_s2": { "type": "number", "exclusiveMinimum": 0 },
+        "retraction_mm": { "type": "number", "minimum": 0 },
+        "retraction_speed_mm_s": { "type": "number", "exclusiveMinimum": 0 },
+        "flow_ratio": { "type": "number", "exclusiveMinimum": 0, "maximum": 2 },
+        "pressure_advance": { "type": "number", "minimum": 0, "maximum": 2 }
+      }
+    },
+    "slaSettings": {
+      "type": "object",
+      "description": "Canonical units only: microns for layer height, mm/s for Z speeds, seconds for times.",
+      "required": ["layer_height_um", "normal_exposure_s", "bottom_exposure_s"],
+      "additionalProperties": false,
+      "properties": {
+        "layer_height_um": { "type": "integer", "minimum": 10, "maximum": 200 },
+        "normal_exposure_s": { "type": "number", "exclusiveMinimum": 0, "maximum": 60 },
+        "bottom_exposure_s": { "type": "number", "exclusiveMinimum": 0, "maximum": 300 },
+        "bottom_layers": { "type": "integer", "minimum": 0, "maximum": 50 },
+        "transition_layers": { "type": "integer", "minimum": 0, "maximum": 50 },
+        "light_off_delay_s": { "type": "number", "minimum": 0, "maximum": 60 },
+        "z_lift_distance_mm": { "type": "number", "minimum": 0, "maximum": 50 },
+        "z_lift_speed_mm_s": { "type": "number", "minimum": 0.1, "maximum": 25 },
+        "z_retract_speed_mm_s": { "type": "number", "minimum": 0.1, "maximum": 25 },
+        "uv_power_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "anti_aliasing_level": { "type": ["integer", "null"], "minimum": 0, "maximum": 16 },
+        "two_stage_motion": { "type": "boolean" }
+      }
+    }
+  }
 }

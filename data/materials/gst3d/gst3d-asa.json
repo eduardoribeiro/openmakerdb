@@ -1,0 +1,64 @@
+{
+  "brand_id": "gst3d",
+  "external_ids": {
+    "spoolmandb_id": "gst3d/asa/asa"
+  },
+  "id": "gst3d-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "gst3d/asa/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/gst3d.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/asa/asa/black"
+      },
+      "hex": "#000000",
+      "id": "gst3d-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 900,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "gst3d/asa/asa/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "gst3d-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 900,
+          "spool_type": "plastic",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

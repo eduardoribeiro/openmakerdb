@@ -1,0 +1,82 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/rpla_re_add",
+    "ofd_uuid": "e314c1be-c27f-4394-95d8-343feb5f1816",
+    "spoolmandb_id": "add-north/rpla-re-add/pla"
+  },
+  "id": "add-north-rpla-re-add-pla",
+  "material_class": "PLA",
+  "name": "rPLA RE-ADD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e314c1be-c27f-4394-95d8-343feb5f1816",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/rpla_re_add"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/rpla-re-add/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 215
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 238,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 238,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3570dec4-8c77-4db6-99e0-3794789eb2c0",
+        "spoolmandb_id": "add-north/rpla-re-add/pla/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-rpla-re-add-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdd2da7e-bdc5-4315-bc93-6b5f44192cdf"
+          },
+          "gtin": {
+            "spool": "7340182903588"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANRPL11BLA",
+          "spool_type": "plastic",
+          "tare_weight_g": 238
+        }
+      ]
+    }
+  ]
+}

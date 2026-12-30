@@ -1,0 +1,825 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla_matte",
+    "ofd_uuid": "b92930ca-d4f6-4a62-82ea-1c520bac7d7e"
+  },
+  "id": "esun-3d-pla-matte",
+  "material_class": "PLA",
+  "name": "PLA-Matte",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b92930ca-d4f6-4a62-82ea-1c520bac7d7e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla_matte"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.329,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "ba955fc2-b933-4eab-993f-5df5cd7c4543"
+      },
+      "hex": "#F8F1D0",
+      "id": "esun-3d-pla-matte-almond-yellow",
+      "name": "Almond Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a953db3f-5db3-4f19-a4be-e150e94d5313"
+          },
+          "gtin": {
+            "spool": "6922572208902"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-AY1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fea9077c-6e20-4211-ad37-4c6fd6959f9b"
+      },
+      "hex": "#403C3C",
+      "id": "esun-3d-pla-matte-black-white",
+      "name": "Black White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5eb41c57-82cb-4309-9505-2f8e79fdbb1d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc9897b0-6058-4ad9-8455-0cb1fe0fae0a"
+      },
+      "hex": "#3F4964",
+      "id": "esun-3d-pla-matte-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "de9061ad-dada-4f59-9e67-7dd260211c20"
+          },
+          "gtin": {
+            "spool": "6922572208230"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175D-H1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d4848edf-38e8-4b6e-9800-b73cef553537"
+      },
+      "hex": "#202022",
+      "id": "esun-3d-pla-matte-deep-black",
+      "name": "Deep Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "95828f81-e081-4e1b-810b-28d3873099c6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a8b76cf9-8a90-4add-ba4b-ea7a89f91411"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-black-white",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "name": "Dual Color Black White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ff09a2d-867d-4e96-b7f0-be96a9906caa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "99844ebe-c5fa-4544-9855-fc8b36b3134b"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-green-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#008059",
+        "#005DA4"
+      ],
+      "name": "Dual Color Green Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c319dc8b-0473-4c9c-8514-1126f3ea9876"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e7c2eac-38f4-4a38-8448-8088e044f94f"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-green-pink",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#62E480",
+        "#F87FB5"
+      ],
+      "name": "Dual Color Green Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "caf51257-187b-42b7-a154-ff0a23352aa9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a75e6de6-1581-4c6f-b32b-476f8aa65ee2"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-green-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#8846AE",
+        "#62E480"
+      ],
+      "name": "Dual Color Green Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "783e7934-829c-4d63-9be6-de4e90cf7c51"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32d592fc-6174-4e5b-825a-12133b5401c8"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-purple-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#9761B5",
+        "#2E56F1"
+      ],
+      "name": "Dual Color Purple Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86e7ee27-4e92-4398-9e3d-de155a043db4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "633e2991-58f5-40a8-9a64-78fe6024254b"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-purple-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#8846AE",
+        "#F3C102"
+      ],
+      "name": "Dual Color Purple Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2b096f6-387f-4e87-b8eb-11f96492c83d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b7814150-dc8f-4acb-b1b8-8e619b39cd71"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-red-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E20010",
+        "#000000"
+      ],
+      "name": "Dual Color Red Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3315eec9-6bec-4e6f-810f-8d68680a9b06"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0eed3050-233e-45c9-a5a1-54ec54db3b96"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-red-blue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#2E56F1",
+        "#E20010"
+      ],
+      "name": "Dual Color Red Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a748275-808f-43fa-884e-6092d2864088"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5686cdce-a551-49d4-912b-5d049dbfa9b3"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-dual-color-red-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#E03F26",
+        "#FCE575"
+      ],
+      "name": "Dual Color Red Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f6afbf44-5c75-4417-aacb-dc0029bc747f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c574d888-da70-42bc-85bb-5bf681abd4c5"
+      },
+      "hex": "#69B09C",
+      "id": "esun-3d-pla-matte-green-blue",
+      "name": "Green Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2d8e5c3-9e7a-4af6-9f16-5030ce7dc386"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dced4aec-0245-425b-b82f-f078a627d3fb"
+      },
+      "hex": "#BB989A",
+      "id": "esun-3d-pla-matte-green-pink",
+      "name": "Green Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "83c6525e-66a9-4691-8d89-9ee4e4337ee2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0ad00b2e-8eb8-4371-affa-e3463c4c5c14"
+      },
+      "hex": "#9CA89A",
+      "id": "esun-3d-pla-matte-green-purple",
+      "name": "Green Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e7316ad-5a2d-49d0-8fae-285a0107cfd3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "76a4dabc-0ae0-4759-948c-62e58574cf65"
+      },
+      "hex": "#A1D5E8",
+      "id": "esun-3d-pla-matte-lake-blue",
+      "name": "Lake Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75893adf-2140-4b28-a426-1581f85627e0"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "77ba158f-9343-4298-b55e-442e9fdb184f"
+      },
+      "finish": "matte",
+      "hex": "#82E3EC",
+      "id": "esun-3d-pla-matte-light-blue",
+      "name": "Light Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0c67e458-bc62-4de0-8ce1-3cb8fa4783fb"
+          },
+          "gtin": {
+            "spool": "6922572208803"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175Q-U1R1",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cfde2f9e-86ab-48a3-a594-e0b60136be41"
+      },
+      "hex": "#F2F1E1",
+      "id": "esun-3d-pla-matte-light-khaki",
+      "name": "Light Khaki",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e2dd0880-66a8-4c68-afd4-36f89d6e61b4"
+          },
+          "gtin": {
+            "spool": "6922572208865"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175Q-K1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d53bbd8-ea70-4af7-8f0a-2693fd56a448"
+      },
+      "hex": "#D3A5CC",
+      "id": "esun-3d-pla-matte-lilac",
+      "name": "Lilac",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49084b6c-63ff-4a5d-aec1-969c67f3893e"
+          },
+          "gtin": {
+            "spool": "6922572208780"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-ZA1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "63c0a391-7c39-4f7e-b701-d79213053625"
+      },
+      "hex": "#BCBF8B",
+      "id": "esun-3d-pla-matte-matcha-green",
+      "name": "Matcha Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf728096-d5a4-4198-ab2c-de047db727fb"
+          },
+          "gtin": {
+            "spool": "6922572208834"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-MC1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a836bed-7c00-4eec-865f-4eb9929179d7"
+      },
+      "finish": "matte",
+      "hex": "#EFEFEF",
+      "id": "esun-3d-pla-matte-milk-white",
+      "name": "Milk White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14355781-5fb1-4964-a15f-493e17383c99"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "94d7563b-7fca-4d8c-a407-36666d82af06"
+      },
+      "hex": "#FBFBF9",
+      "id": "esun-3d-pla-matte-milky-white",
+      "name": "Milky White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d610318-277b-47f2-ba26-7fc243a7ac71"
+          },
+          "gtin": {
+            "spool": "6922572208223"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-MW1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "018929f2-e141-4237-bb8a-dae41e5eab11"
+      },
+      "hex": "#76A98B",
+      "id": "esun-3d-pla-matte-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1ab5fe44-20a2-457c-8fe8-2612dee27d45"
+          },
+          "gtin": {
+            "spool": "6922572208254"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-MG1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "58373006-6af1-4b55-aaf8-48e68d90dbf7"
+      },
+      "hex": "#33586C",
+      "id": "esun-3d-pla-matte-morandi-green",
+      "name": "Morandi Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97f369ac-7473-4e12-aa0b-3e615804fdfd"
+          },
+          "gtin": {
+            "spool": "6922572203389"
+          },
+          "net_weight_g": 1000,
+          "sku": "ESUNCN-PLA-MT175MO-G1P1",
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "44428ddc-92fe-4a54-aa4c-05154ff7cff7"
+      },
+      "hex": "#BD7480",
+      "id": "esun-3d-pla-matte-morandi-purple",
+      "name": "Morandi Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f780d89-1742-424d-a6fa-32aac463346c"
+          },
+          "gtin": {
+            "spool": "6922572208841"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175MO-Z1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "071b1404-88e6-4504-9d4e-ca91d6b7bce6"
+      },
+      "hex": "#FCF4F6",
+      "id": "esun-3d-pla-matte-peach-pink",
+      "name": "Peach Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3bf13956-6d76-47a4-be01-a0ff1d41ba08"
+          },
+          "gtin": {
+            "spool": "6922572208889"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-PF1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df90ecf6-42a5-4c24-9cb7-6ba6466fc7a0"
+      },
+      "hex": "#727FEA",
+      "id": "esun-3d-pla-matte-purple-blue",
+      "name": "Purple Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac9cf06f-c750-4243-9479-77a9f05f046c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8f6a22e4-d718-4473-a288-82f25e210750"
+      },
+      "hex": "#976DA1",
+      "id": "esun-3d-pla-matte-purple-yellow",
+      "name": "Purple Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c186590c-6dfb-4c7a-882a-594b88ee3411"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1079fc7-6636-484f-a1ab-070eb48fae8b"
+      },
+      "hex": "#DDE5BE",
+      "id": "esun-3d-pla-matte-rainbow",
+      "name": "Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb58a8a7-bc3c-4cf3-b42a-56a0370b16bb"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17dbe994-d331-454a-a978-ff57128a8559"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-rainbow-paddy-field",
+      "multi_color_hexes": [
+        "#FCE575",
+        "#62E480"
+      ],
+      "name": "Rainbow Paddy Field",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91ee8896-ba93-48a3-b17d-5c0f7bff9642"
+          },
+          "gtin": {
+            "spool": "6922572215368"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MTRB175O-PD1P1"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "85cc3962-f228-428c-bafe-0188999d1581"
+      },
+      "finish": "matte",
+      "id": "esun-3d-pla-matte-rainbow-sunrise",
+      "multi_color_hexes": [
+        "#FCE575",
+        "#F67405",
+        "#E03F26"
+      ],
+      "name": "Rainbow Sunrise",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f8223119-2f89-4522-9f4c-4f373463787b"
+          },
+          "gtin": {
+            "spool": "6922572215344"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MTRB175O-SE1P1"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "70c57eaa-710b-4605-af5e-cd27210627fc"
+      },
+      "hex": "#B95E5D",
+      "id": "esun-3d-pla-matte-red-black",
+      "name": "Red Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "597b07a4-cc30-4d50-a4c5-12ad539b434c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aa8ffed8-6dd8-4168-89c5-fb619a781b92"
+      },
+      "hex": "#8E5B6D",
+      "id": "esun-3d-pla-matte-red-blue",
+      "name": "Red Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67fa211a-c03a-413d-ab7a-8d60fcb16a29"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "483c7966-adfc-4388-b058-4e6fe0eb53c9"
+      },
+      "hex": "#FE7083",
+      "id": "esun-3d-pla-matte-strawberry-red",
+      "name": "Strawberry Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59c3ebb5-b138-4fec-9e60-11e34878a638"
+          },
+          "gtin": {
+            "spool": "6922572208773"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-CR1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b812a166-c8d7-437b-bf36-807e5b33639f"
+      },
+      "hex": "#E86B4A",
+      "id": "esun-3d-pla-matte-tangerine",
+      "name": "Tangerine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31e2d2ca-b8b3-4457-be3b-796d95ec3cb6"
+          },
+          "gtin": {
+            "spool": "6922572208827"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA-MT175O-TA1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

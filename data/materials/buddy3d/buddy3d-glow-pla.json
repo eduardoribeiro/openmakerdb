@@ -1,0 +1,64 @@
+{
+  "brand_id": "buddy3d",
+  "external_ids": {
+    "ofd_path": "buddy3d/PLA/glow_pla",
+    "ofd_uuid": "79fc605a-6cdf-454b-9e1b-cd50e1c9f288"
+  },
+  "id": "buddy3d-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "79fc605a-6cdf-454b-9e1b-cd50e1c9f288",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/buddy3d/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "chamber_temp_c": {
+      "max": 40,
+      "min": 18
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 205
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9568d3a6-eb38-4a35-9022-b23277500c9b"
+      },
+      "glow": true,
+      "id": "buddy3d-glow-pla-in-the-dark",
+      "multi_color_hexes": [
+        "#DFDFD3",
+        "#70FA00"
+      ],
+      "name": "In the dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c80536c-286c-4629-a936-8062c75950c7"
+          },
+          "gtin": {
+            "spool": "8594173673984"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "brand_id": "easyprint",
+  "external_ids": {
+    "ofd_path": "easyprint/PVB/pvb",
+    "ofd_uuid": "99088e5f-2069-49ef-9d54-cc6ea0097af1"
+  },
+  "id": "easyprint-pvb",
+  "material_class": "PVB",
+  "name": "PVB",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "99088e5f-2069-49ef-9d54-cc6ea0097af1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/easyprint/PVB/pvb"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b22d897d-1d34-4ebb-bcb1-70621457df19"
+      },
+      "hex": "#F8F3E8",
+      "id": "easyprint-pvb-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b014de8f-53d4-45e6-bb43-18c4ccebbbba"
+          },
+          "gtin": {
+            "spool": "7340002117959"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "brand_id": "xzn",
+  "external_ids": {
+    "ofd_path": "xzn/PLA/gradient_pla",
+    "ofd_uuid": "ce168ae4-edd1-448f-af6e-4edeea90dbc2",
+    "spoolmandb_id": "xzn/gradient/pla"
+  },
+  "id": "xzn-gradient-pla",
+  "material_class": "PLA",
+  "name": "Gradient PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ce168ae4-edd1-448f-af6e-4edeea90dbc2",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/xzn/PLA/gradient_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "xzn/gradient/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/xzn.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c18ac97a-e421-4d55-acf9-78941102b641",
+        "spoolmandb_id": "xzn/gradient/pla/rainbow"
+      },
+      "hex": "#FF0000",
+      "id": "xzn-gradient-pla-rainbow",
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b439f697-4579-441c-b1e6-55e6f4f28d80"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

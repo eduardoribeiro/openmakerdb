@@ -1,0 +1,57 @@
+{
+  "brand_id": "coex-3d",
+  "external_ids": {
+    "ofd_path": "coex_3d/PLA/glow_pla",
+    "ofd_uuid": "c6a9b2bb-b908-43b1-9511-33d79e493096"
+  },
+  "id": "coex-3d-glow-pla",
+  "material_class": "PLA",
+  "name": "Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c6a9b2bb-b908-43b1-9511-33d79e493096",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/coex_3d/PLA/glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "8b13df43-68b1-4c65-b564-653b64e073f0"
+      },
+      "glow": true,
+      "id": "coex-3d-glow-pla-green",
+      "multi_color_hexes": [
+        "#06B100",
+        "#F0EBE5"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4d175c0a-ecc4-4655-ad59-b9912560f8e1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

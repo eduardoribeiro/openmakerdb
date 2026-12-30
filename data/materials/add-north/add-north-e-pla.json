@@ -1,0 +1,967 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PLA/e_pla",
+    "ofd_uuid": "b09a4d02-af55-4a10-8826-7aaf42581d20",
+    "spoolmandb_id": "add-north/e/pla"
+  },
+  "id": "add-north-e-pla",
+  "material_class": "PLA",
+  "name": "E PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "b09a4d02-af55-4a10-8826-7aaf42581d20",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PLA/e_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "add-north/e/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/addnorth.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 4,
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 205
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 207,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 207,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6b37c975-2418-4871-bb73-3b9fed8c68fc",
+        "spoolmandb_id": "add-north/e/pla/army-green"
+      },
+      "hex": "#4B5320",
+      "id": "add-north-e-pla-army-green",
+      "name": "Army Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbc0a9cb-68bb-4f96-8990-8b0af57e7e8e"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2874774a-1f86-438b-82de-24e9399b459a"
+          },
+          "gtin": {
+            "spool": "7340182901997"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14ARG"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac830f18-39ee-4959-a8e2-d511aa1d5687",
+        "spoolmandb_id": "add-north/e/pla/aurora-green"
+      },
+      "hex": "#6ADC99",
+      "id": "add-north-e-pla-aurora-green",
+      "name": "Aurora Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79d96976-2c5d-4135-a994-514d21f89dc3"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d9fbfa8-eaee-489c-9b5d-03fa03cddb9f"
+          },
+          "gtin": {
+            "spool": "7340182902017"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14AUB"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fbe4dca2-cb1a-4ded-b001-9118f45f7e90",
+        "spoolmandb_id": "add-north/e/pla/black"
+      },
+      "hex": "#000000",
+      "id": "add-north-e-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67427d86-44ed-4882-9ccc-4c62b7e70071"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44daea6c-f27b-4aac-9f48-869ba6ab78c4"
+          },
+          "gtin": {
+            "spool": "7340182902024"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14BLA"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "85fb6fd3-ca77-4c80-8ad1-6ed0fbafcc5f"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9f37d107-e677-40c6-b7e6-5c07ee23c06f",
+        "spoolmandb_id": "add-north/e/pla/cold-white"
+      },
+      "hex": "#E3E4ED",
+      "id": "add-north-e-pla-cold-white",
+      "name": "Cold White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bc5bb7c-694e-4115-b82b-a48f5e8ddbe6"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88769333-5958-4486-b443-1c1499d24ccc"
+          },
+          "gtin": {
+            "spool": "7340182902031"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14COW"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e81d05bd-1ae1-442b-85c5-a3b5c310b017",
+        "spoolmandb_id": "add-north/e/pla/glitz-black"
+      },
+      "hex": "#161409",
+      "id": "add-north-e-pla-glitz-black",
+      "name": "Glitz Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2419fa57-94e9-4f34-82ae-81c5208c1693"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b82975e-0e19-41b0-ba6a-de3bea419adc"
+          },
+          "gtin": {
+            "spool": "7340182902048"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GLB"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a626d05-1ddf-482f-aad9-4505c22a3dd5",
+        "spoolmandb_id": "add-north/e/pla/glitz-grey"
+      },
+      "hex": "#C2C5CC",
+      "id": "add-north-e-pla-glitz-grey",
+      "name": "Glitz Grey",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ece814c6-2cc3-45b6-8930-c2817d7226da"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa4519fe-6839-44bf-9ad7-9ea19c0eb40e"
+          },
+          "gtin": {
+            "spool": "7340182902079"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GLG"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0e888d52-86a3-4c42-8955-ebafd88602fe",
+        "spoolmandb_id": "add-north/e/pla/glitz-purple"
+      },
+      "hex": "#8E3FE2",
+      "id": "add-north-e-pla-glitz-purple",
+      "name": "Glitz Purple",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75bf67bc-0fbb-4b50-8f57-b97725e58b43"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebd0a157-4ab2-493e-bcb2-b203c6373702"
+          },
+          "gtin": {
+            "spool": "7340182902086"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GPU"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2323dddf-a28f-42e5-80c3-bf3b5a2a2d69",
+        "spoolmandb_id": "add-north/e/pla/glitz-sapphire"
+      },
+      "hex": "#0933C2",
+      "id": "add-north-e-pla-glitz-sapphire",
+      "name": "Glitz Sapphire",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "796dee8a-9687-4702-ac01-12ba0b2ba2a1"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d43650e8-6322-42c5-ade6-aecebd503bc8"
+          },
+          "gtin": {
+            "spool": "7340182902185"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GSP"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f133dd56-3066-4b23-9be9-8b9f0fc012b6",
+        "spoolmandb_id": "add-north/e/pla/glitz-silver"
+      },
+      "hex": "#CECFD2",
+      "id": "add-north-e-pla-glitz-silver",
+      "name": "Glitz Silver",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "faab40b0-115e-42d3-9c48-4dc04e1078dc"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b9ab0ce-bcd8-46ca-9734-44d9f72dee56"
+          },
+          "gtin": {
+            "spool": "7340182902192"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GLS"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "172ce211-f0bc-4bec-8a0d-ca23cfcd6fe7",
+        "spoolmandb_id": "add-north/e/pla/glow-in-the-dark-green"
+      },
+      "glow": true,
+      "hex": "#51FF0D",
+      "id": "add-north-e-pla-glow-in-the-dark-green",
+      "name": "Glow in the Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2c11385-b2d8-498f-aaac-0adacbdce778"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4d7ea162-e732-4868-8822-46ffb08488df"
+          },
+          "gtin": {
+            "spool": "7340182902208"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GDG"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "810089a5-001e-4243-9d49-2af88df74d72",
+        "spoolmandb_id": "add-north/e/pla/gold"
+      },
+      "hex": "#D4AF37",
+      "id": "add-north-e-pla-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15aa5da1-8bc8-41b5-b27f-c044906f32b6"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c4d1a65-f5f1-426e-8736-bf31a675177c"
+          },
+          "gtin": {
+            "spool": "7340182902222"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GLD"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8eb0d671-98c6-49d2-bf9b-5d2c913b1d47",
+        "spoolmandb_id": "add-north/e/pla/green"
+      },
+      "hex": "#008000",
+      "id": "add-north-e-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23a54909-2b4c-456c-9c17-18fcd60b2ad3"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ea3e786-a18d-4d8f-9760-404ce46b52f6"
+          },
+          "gtin": {
+            "spool": "7340182902277"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14GRN"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc7ed078-ff7c-415f-90a0-379872568169",
+        "spoolmandb_id": "add-north/e/pla/light-grey"
+      },
+      "hex": "#D3D3D3",
+      "id": "add-north-e-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5032e9f2-e6a3-46e8-80d2-e3f84641b848"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d1daf23-031f-4812-87dc-2865b6b2d4ff"
+          },
+          "gtin": {
+            "spool": "7340182902284"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14LGR"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c3fc37fa-c4b1-459a-b719-3f3ca96012f2",
+        "spoolmandb_id": "add-north/e/pla/lucent-orange"
+      },
+      "hex": "#FFDBBB",
+      "id": "add-north-e-pla-lucent-orange",
+      "name": "Lucent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78ee5793-86a6-4442-a64c-afb593281726"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e92965c5-2caf-4273-a3f8-91df24e959f9"
+          },
+          "gtin": {
+            "spool": "7340182902314"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14LOR"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "054106a1-32e8-4eb7-a64b-e0e4613dc769",
+        "spoolmandb_id": "add-north/e/pla/lucent-pink"
+      },
+      "hex": "#E6339B",
+      "id": "add-north-e-pla-lucent-pink",
+      "name": "Lucent Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c28fbd8a-87d6-422c-9ae2-a157614533da"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f699919-ccdc-4d2c-b97e-a55628adaf52"
+          },
+          "gtin": {
+            "spool": "7340182902345"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14PNK"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d85cd13-4d48-4924-8fa9-e833dd20d2ba",
+        "spoolmandb_id": "add-north/e/pla/marble"
+      },
+      "hex": "#E3E0CD",
+      "id": "add-north-e-pla-marble",
+      "name": "Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "574b7ce0-e85c-4fd8-bd50-36e125921a37"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49d21e89-1db4-42a3-8f4e-628f9e2ff2c9"
+          },
+          "gtin": {
+            "spool": "7340182902420"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14MAR"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e73506a-45e0-4d67-9926-88080666155e",
+        "spoolmandb_id": "add-north/e/pla/medium-blue"
+      },
+      "hex": "#0000CD",
+      "id": "add-north-e-pla-medium-blue",
+      "name": "Medium Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "240c8dad-0364-44e1-a24c-7a1938cb607f"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b25686b0-c77a-4611-8e7a-b42be4e26e3c"
+          },
+          "gtin": {
+            "spool": "7340182902468"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14MEB"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2cd0f4df-7013-4de2-9eca-40354bd4415d",
+        "spoolmandb_id": "add-north/e/pla/natural"
+      },
+      "hex": "#E5D3BF",
+      "id": "add-north-e-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca8c9d54-503a-48c5-aba8-132eeb278f33"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "afac66bf-3fe1-4def-9341-0b7e39fcc567"
+          },
+          "gtin": {
+            "spool": "7340182902529"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14NAT"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3b1755e-5203-4433-a050-155427610e33",
+        "spoolmandb_id": "add-north/e/pla/red"
+      },
+      "hex": "#FF0000",
+      "id": "add-north-e-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "72c6986b-62d9-4fbf-b504-a38c04a64a3e"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f50e1b05-63d7-43fe-8dac-68c9f488c6bd"
+          },
+          "gtin": {
+            "spool": "7340182902536"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14RED"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1ebdf54-161d-4aae-8f52-d4a0077ff16c",
+        "spoolmandb_id": "add-north/e/pla/stemfie-orange"
+      },
+      "hex": "#FF5800",
+      "id": "add-north-e-pla-stemfie-orange",
+      "name": "Stemfie Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4deab5b5-b362-4c8d-84a9-eb955290f4be"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fbac5d67-4e99-47d5-abb6-0d8523d8b16a"
+          },
+          "gtin": {
+            "spool": "7340182902581"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14SOR"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "810451bc-d0ee-4c54-aabd-9d3c3f39c6a6",
+        "spoolmandb_id": "add-north/e/pla/tropical-turquoise"
+      },
+      "hex": "#009EAB",
+      "id": "add-north-e-pla-tropical-turquoise",
+      "name": "Tropical Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a94b8538-563e-4835-a6b1-b506e9928495"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51a329a2-b7d2-4a8d-be04-c05c85e7ba4e"
+          },
+          "gtin": {
+            "spool": "7340182902598"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14TTB"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ba274a40-c189-4660-8aba-13e2ef41698a",
+        "spoolmandb_id": "add-north/e/pla/ultramarine-blue"
+      },
+      "hex": "#4166F5",
+      "id": "add-north-e-pla-ultramarine-blue",
+      "name": "Ultramarine Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ca5ddd2-d8f8-48ab-a237-4494e7af22ba"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47b70026-5fc3-469b-9331-1f48bca3e04d"
+          },
+          "gtin": {
+            "spool": "7340182902741"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14UMB"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "09b11a63-9f81-467b-93c3-a988f8bc78ca",
+        "spoolmandb_id": "add-north/e/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "add-north-e-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f44a1847-be90-4655-a356-25f20ec02c2c"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43c04c00-c5c3-4e79-addc-1b5f6d4f9608"
+          },
+          "gtin": {
+            "spool": "7340182902758"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14WHI"
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "948af100-870f-4f57-8550-1581b7e6d43a"
+          },
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6de7bda-3f96-4921-bb00-13df452dc5e7",
+        "spoolmandb_id": "add-north/e/pla/yellow"
+      },
+      "hex": "#FFFF00",
+      "id": "add-north-e-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0851fb1a-d396-4c54-b118-2c9a14bde42e"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 207
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e93b0110-6a9b-4f83-a17e-9c4d44fdd54b"
+          },
+          "gtin": {
+            "spool": "7340182902772"
+          },
+          "net_weight_g": 1000,
+          "sku": "ANEP14YEL"
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2300,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        }
+      ]
+    }
+  ]
+}

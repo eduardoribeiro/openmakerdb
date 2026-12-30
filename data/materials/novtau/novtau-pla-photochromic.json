@@ -1,0 +1,169 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_photochromic",
+    "ofd_uuid": "9cdfa40f-f6df-4443-99ec-8a3c14ff64a6",
+    "spoolmandb_id": "novtau/photochromic/pla"
+  },
+  "id": "novtau-pla-photochromic",
+  "material_class": "PLA",
+  "name": "PLA Photochromic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9cdfa40f-f6df-4443-99ec-8a3c14ff64a6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_photochromic"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/photochromic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "609203fb-0490-4e92-b7f6-7fae10a9652b",
+        "spoolmandb_id": "novtau/photochromic/pla/uv-blue"
+      },
+      "hex": "#75AFE7",
+      "id": "novtau-pla-photochromic-uv-blue",
+      "multi_color_hexes": [
+        "#DBE2E7",
+        "#6CABE5"
+      ],
+      "name": "UV Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e678fca6-599a-4c4f-ade6-25de62bd6662"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b884af85-b7c7-47ec-8a72-58b757230337",
+        "spoolmandb_id": "novtau/photochromic/pla/uv-purple-red"
+      },
+      "hex": "#E798BB",
+      "id": "novtau-pla-photochromic-uv-purple-red",
+      "multi_color_hexes": [
+        "#B468D4",
+        "#EA689E"
+      ],
+      "name": "UV Purple-Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e868d1b2-4b70-459a-8f64-bbe1474d84e9"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27d7e647-bbf6-47f1-91ca-4ef21d58695e",
+        "spoolmandb_id": "novtau/photochromic/pla/uv-red"
+      },
+      "hex": "#EF798C",
+      "id": "novtau-pla-photochromic-uv-red",
+      "multi_color_hexes": [
+        "#E9D5D4",
+        "#EC5E76"
+      ],
+      "name": "UV Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29fcf73b-240b-4f07-8930-b9b3abe2fd42"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4653d058-74f2-4c3f-9270-191eeff18763",
+        "spoolmandb_id": "novtau/photochromic/pla/uv-white-to-green"
+      },
+      "hex": "#87AB81",
+      "id": "novtau-pla-photochromic-uv-white-to-green",
+      "multi_color_hexes": [
+        "#D5DBCD",
+        "#6E9D6A"
+      ],
+      "name": "UV White to Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2e05957-3438-4a90-ae29-a4a9715523a5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb1f524a-859d-4763-9bfc-1f6ae86d296d",
+        "spoolmandb_id": "novtau/photochromic/pla/uv-white-to-yellow"
+      },
+      "hex": "#E0DDD9",
+      "id": "novtau-pla-photochromic-uv-white-to-yellow",
+      "multi_color_hexes": [
+        "#EDEBE6",
+        "#F2DC68"
+      ],
+      "name": "UV White to Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "406e03f5-f354-4a1d-b568-ccf772348797"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

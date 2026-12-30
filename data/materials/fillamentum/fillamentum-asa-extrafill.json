@@ -1,0 +1,816 @@
+{
+  "brand_id": "fillamentum",
+  "external_ids": {
+    "ofd_path": "fillamentum/ASA/extrafill",
+    "ofd_uuid": "f006dc57-2477-4848-bece-cfa780e56827",
+    "spoolmandb_id": "fillamentum/extrafill/asa"
+  },
+  "id": "fillamentum-asa-extrafill",
+  "material_class": "ASA",
+  "name": "ASA Extrafill",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f006dc57-2477-4848-bece-cfa780e56827",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fillamentum/ASA/extrafill"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "fillamentum/extrafill/asa",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/fillamentum.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 65
+    },
+    "density_g_cm3": 1.07,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 280,
+      "min": 245
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 230,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 590,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d71d9b9a-c8bc-44f7-b36d-50f347d7a8e8",
+        "spoolmandb_id": "fillamentum/extrafill/asa/anthracite-grey"
+      },
+      "hex": "#293133",
+      "id": "fillamentum-asa-extrafill-anthracite-grey",
+      "name": "Anthracite Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44cb9824-67db-4e09-a7ce-73ad2ddf3025"
+          },
+          "gtin": {
+            "spool": "8595632824107"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "52071ba8-562c-4026-8605-0f687c94ef9d"
+          },
+          "gtin": {
+            "spool": "8595632825104"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a5c39c5-b222-49c6-a66c-6aa9e9e3d757"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "89df5476-76b0-46af-8c03-81fb1d190a7b"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8055aa53-92f6-4acf-b062-5f38d37f1d81",
+        "spoolmandb_id": "fillamentum/extrafill/asa/dijon-mustard"
+      },
+      "hex": "#DDC934",
+      "id": "fillamentum-asa-extrafill-dijon-mustard",
+      "name": "Dijon Mustard",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0cf0688-dd1a-4976-b926-c477b18c93d0"
+          },
+          "gtin": {
+            "spool": "8595632824220"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5f64b5ac-fcc0-4d5d-b9da-f6b45aea39f0"
+          },
+          "gtin": {
+            "spool": "8595632825142"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3259d491-04ec-43c0-a9fa-215b00e77f3b"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "31abac4d-96db-4d39-92ed-5824cbc50f88"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd2cfc53-7aaf-4b6e-9e73-7bcfc272d12b",
+        "spoolmandb_id": "fillamentum/extrafill/asa/green-grass"
+      },
+      "hex": "#35682D",
+      "id": "fillamentum-asa-extrafill-green-grass",
+      "name": "Green Grass",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80eaca3a-7b5e-4f32-a564-4ea95cdf3705"
+          },
+          "gtin": {
+            "spool": "8595632824077"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bf8a038c-80c5-4dde-ad40-1ddc002993f3"
+          },
+          "gtin": {
+            "spool": "8595632825074"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a8104901-d5de-41cf-8c8e-ec0aa544be38"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "016efe38-96e9-43f4-aee1-a389b0a81a27"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "78131e67-9b32-4b6b-b22d-82bb7b5a6078",
+        "spoolmandb_id": "fillamentum/extrafill/asa/grey-blue"
+      },
+      "hex": "#495966",
+      "id": "fillamentum-asa-extrafill-grey-blue",
+      "name": "Grey Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d54aba9-9daa-4640-a286-d6aaa845ea58"
+          },
+          "gtin": {
+            "spool": "8595632824084"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "192a11e9-c286-49b4-944b-ed08cf319034"
+          },
+          "gtin": {
+            "spool": "8595632825081"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "faa68bee-b501-43bf-9c03-801269ecc783"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d07ecb02-e4ba-458f-a458-bb8f2199e1bd"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "959c8999-f05c-4363-8268-9bc101fff34a",
+        "spoolmandb_id": "fillamentum/extrafill/asa/metallic-grey"
+      },
+      "hex": "#878A8D",
+      "id": "fillamentum-asa-extrafill-metallic-grey",
+      "name": "Metallic Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "18bf0152-f2ef-483a-84cb-f1f826426dcc"
+          },
+          "gtin": {
+            "spool": "8595632824046"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7277592f-25ca-44e4-a222-f969d3b81ff4"
+          },
+          "gtin": {
+            "spool": "8595632825043"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "31838150-3499-41ff-916c-f26cb25ae24e"
+          },
+          "gtin": {
+            "spool": "8595632828174"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1ca1545e-aaf7-4e90-814e-48273673618d"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5195a38-a7e8-42f7-af4a-d785af7f680f",
+        "spoolmandb_id": "fillamentum/extrafill/asa/natural"
+      },
+      "hex": "#DCE4E1",
+      "id": "fillamentum-asa-extrafill-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b85dc9da-681c-45d8-b00f-852a15ab7a67"
+          },
+          "gtin": {
+            "spool": "8595632824008"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "48fa3a7e-c9ca-4844-ae83-3c93ce5380ab"
+          },
+          "gtin": {
+            "spool": "8595632825005"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4c7f3186-2ce2-431d-a9aa-b47ae35eb0e2"
+          },
+          "gtin": {
+            "spool": "8595632824213"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d30b75fc-1acf-424b-b2dc-774f249a7cfa"
+          },
+          "gtin": {
+            "spool": "8595632825135"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e69ae130-1e44-4670-9e92-a91391952368",
+        "spoolmandb_id": "fillamentum/extrafill/asa/sky-blue"
+      },
+      "hex": "#2271B3",
+      "id": "fillamentum-asa-extrafill-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c448520-5279-45e7-9f90-ff2a2200969a"
+          },
+          "gtin": {
+            "spool": "8595632824053"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "24e1364a-d708-4e21-ace9-250ac5cd2140"
+          },
+          "gtin": {
+            "spool": "8595632825050"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf10a9e5-ed65-44fd-9d37-a6a4afe9c14e"
+          },
+          "gtin": {
+            "spool": "8595632828167"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "158aed1b-13a3-47d1-9871-1617407ed63c"
+          },
+          "gtin": {
+            "spool": "8595632829140"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de9cefaa-5a03-4d73-bf96-da1ed90d96cd",
+        "spoolmandb_id": "fillamentum/extrafill/asa/show-white"
+      },
+      "hex": "#F3F3F1",
+      "id": "fillamentum-asa-extrafill-snow-white",
+      "name": "Snow White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "69d04b4c-ab28-46e2-878e-4958d62d7e5d"
+          },
+          "gtin": {
+            "spool": "8595632824244"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8283f630-0c02-4461-8908-de30c9c1a87f"
+          },
+          "gtin": {
+            "spool": "8595632825166"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "555696af-a671-4c52-ae21-b20298a39864"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "dd23501a-1e68-4ae8-a2dd-415fab9b00fb"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cd59ee2d-c628-419e-af2d-23ca92b44236",
+        "spoolmandb_id": "fillamentum/extrafill/asa/traffic-black"
+      },
+      "hex": "#1E1E1E",
+      "id": "fillamentum-asa-extrafill-traffic-black",
+      "name": "Traffic Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5049242c-71c1-4969-bb52-c166b624b400"
+          },
+          "gtin": {
+            "spool": "8595632824039"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9b1e84c1-3a43-4d84-b49f-85a59ffa1794"
+          },
+          "gtin": {
+            "spool": "8595632825036"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "822ac1fc-577f-4d41-ac2c-302b7433ebad"
+          },
+          "gtin": {
+            "spool": "8595632824114"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f2ee0cb5-b448-4518-b5ba-fdbbc5f5f91d"
+          },
+          "gtin": {
+            "spool": "8595632825111"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "35cbf8b1-ccd5-41c8-a48a-fabda5554b82",
+        "spoolmandb_id": "fillamentum/extrafill/asa/traffic-red"
+      },
+      "hex": "#CC0605",
+      "id": "fillamentum-asa-extrafill-traffic-red",
+      "name": "Traffic Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23261984-dfd9-4c7c-ba9e-6f201ff2ff3b"
+          },
+          "gtin": {
+            "spool": "8595632824060"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "90c3bd73-1e95-4d1d-8fa3-5584c1e1d51c"
+          },
+          "gtin": {
+            "spool": "8595632825067"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fcf25ab-86c2-46d5-aece-e8139d80466a"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6cb21129-1ef3-4606-a571-7f4a93ad96e1"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c45ee15-b5fe-4c7f-bf8d-90f147e17c34",
+        "spoolmandb_id": "fillamentum/extrafill/asa/traffic-white"
+      },
+      "hex": "#F6F6F6",
+      "id": "fillamentum-asa-extrafill-traffic-white",
+      "name": "Traffic White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e5e22af3-cc0e-4884-a666-dd70361784e7"
+          },
+          "gtin": {
+            "spool": "8595632824015"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f0e2697f-df4a-44d7-80b1-836829b76528"
+          },
+          "gtin": {
+            "spool": "8595632825029"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "285ce8d6-cec6-4d10-8cf8-3cfb81d9ab86"
+          },
+          "gtin": {
+            "spool": "8595632824121"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "76b73843-1ff7-4ebb-aa8a-09f1b595e06b"
+          },
+          "gtin": {
+            "spool": "8595632825128"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6940cc6e-2a3c-4f26-90ee-2906800a6950",
+        "spoolmandb_id": "fillamentum/extrafill/asa/traffic-yellow"
+      },
+      "hex": "#FAD201",
+      "id": "fillamentum-asa-extrafill-traffic-yellow",
+      "name": "Traffic Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01334b56-b532-4b8a-ae9e-46034d65535c"
+          },
+          "gtin": {
+            "spool": "8595632824022"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ca97590a-c0d3-4c40-9016-baf6486f5a73"
+          },
+          "gtin": {
+            "spool": "8595632825012"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b23f470-6374-4c26-8012-2f4685713a77"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3250ed08-9cfe-472e-93e4-c08c0ee04136"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e9a5dc89-f55f-4930-9a59-31c3b2339a2d",
+        "spoolmandb_id": "fillamentum/extrafill/asa/vertigo-grey"
+      },
+      "hex": "#5A5964",
+      "id": "fillamentum-asa-extrafill-vertigo-grey",
+      "name": "Vertigo Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15321a7f-80fd-4c02-9e37-a03c17459257"
+          },
+          "gtin": {
+            "spool": "8595632824251"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3bd10b34-3bc8-4b7b-bbb9-e0f249f4aa11"
+          },
+          "gtin": {
+            "spool": "8595632825173"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e330ec5c-3462-45f3-b93f-302cc1f73d88"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f9e4217e-dac0-4469-a1ae-9e6db69676d4"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "63856ba0-d9d9-49d4-a1e2-63a2986fbca1",
+        "spoolmandb_id": "fillamentum/extrafill/asa/vivid-pink"
+      },
+      "hex": "#D22D38",
+      "id": "fillamentum-asa-extrafill-vivid-pink",
+      "name": "Vivid Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f23887d2-ff68-4627-8197-42ac83173345"
+          },
+          "gtin": {
+            "spool": "8595632824237"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b598bfc7-dad2-4b0b-a252-3c4ddcef2938"
+          },
+          "gtin": {
+            "spool": "8595632825159"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6ede36fc-7d63-4f61-9712-87c6f41eadd2"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bd1add32-2af5-46e3-9941-70775549104c"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64e5cd82-2641-4eae-91fb-c069ac17122f",
+        "spoolmandb_id": "fillamentum/extrafill/asa/white-aluminium"
+      },
+      "hex": "#A5A5A5",
+      "id": "fillamentum-asa-extrafill-white-aluminium",
+      "name": "White Aluminium",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "474bbad0-fb51-438e-88d7-95542f8a2e1b"
+          },
+          "gtin": {
+            "spool": "8595632824091"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "49c9c444-68dd-418d-ad0a-3a7ced7b56cd"
+          },
+          "gtin": {
+            "spool": "8595632825098"
+          },
+          "net_weight_g": 750,
+          "tare_weight_g": 230
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5cddc75-a89e-4dc0-872f-917448ff9c78"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f5f5228a-bd55-4377-9aa4-a99bb58ec2e9"
+          },
+          "net_weight_g": 2500,
+          "tare_weight_g": 590
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "brand_id": "rosa3d-filaments",
+  "external_ids": {
+    "ofd_path": "rosa3d_filaments/PLA/refill_pla",
+    "ofd_uuid": "0c15d468-64cf-4315-a784-a8983b347e55"
+  },
+  "id": "rosa3d-filaments-refill-pla",
+  "material_class": "PLA",
+  "name": "ReFill PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0c15d468-64cf-4315-a784-a8983b347e55",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/rosa3d_filaments/PLA/refill_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "25d3d6da-e3e7-4807-8b2f-b93107d5ff90"
+      },
+      "id": "rosa3d-filaments-refill-pla-rainbow-army-forest",
+      "multi_color_hexes": [
+        "#674B42",
+        "#A45B27",
+        "#6E8451"
+      ],
+      "name": "Rainbow Army Forest",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a0bcfd9-b27a-4992-b358-4fb5b05de355"
+          },
+          "gtin": {
+            "spool": "5907753135568"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "82c5bc4f-6699-4b6a-9562-085b7b548142"
+      },
+      "hex": "#FF9B7D",
+      "id": "rosa3d-filaments-refill-pla-starter-coral-pastel",
+      "name": "Starter Coral Pastel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d7a6a9a-f4ec-45f6-8e56-cafc6dbec0e1"
+          },
+          "gtin": {
+            "spool": "5907753133175"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

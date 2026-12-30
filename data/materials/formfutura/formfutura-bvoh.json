@@ -1,0 +1,120 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/BVOH/bvoh",
+    "ofd_uuid": "a7318095-aecd-400f-bfcc-e193f7626fd6"
+  },
+  "id": "formfutura-bvoh",
+  "material_class": "BVOH",
+  "name": "BVOH",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a7318095-aecd-400f-bfcc-e193f7626fd6",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/BVOH/bvoh"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 125,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 165,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c4c142ad-e199-4ecf-a630-858c8e8a2dec"
+      },
+      "hex": "#EADAC2",
+      "id": "formfutura-bvoh-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4467c992-a40f-4864-b229-0567dd130a06"
+          },
+          "gtin": {
+            "spool": "8719956555299"
+          },
+          "net_weight_g": 300,
+          "sku": "BVOH-175NTRL-00300",
+          "tare_weight_g": 125
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c47d1592-e53e-4b77-bdce-c17f4fc57794"
+          },
+          "gtin": {
+            "spool": "8719956555305"
+          },
+          "net_weight_g": 300,
+          "sku": "BVOH-285NTRL-00300",
+          "tare_weight_g": 125
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a9d7b7e-1481-4d0b-bed0-afb629037591"
+          },
+          "gtin": {
+            "spool": "8719956555312"
+          },
+          "net_weight_g": 750,
+          "sku": "BVOH-175NTRL-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8cc8c315-3fd3-4690-9943-f5dfad6db0af"
+          },
+          "gtin": {
+            "spool": "8719956555329"
+          },
+          "net_weight_g": 750,
+          "sku": "BVOH-285NTRL-00750",
+          "tare_weight_g": 165
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "098cddb1-c050-4910-b688-5ad172cbe8d5"
+          },
+          "gtin": {
+            "spool": "8718924474945"
+          },
+          "net_weight_g": 2300,
+          "sku": "BVOH-175NTRL-02300",
+          "tare_weight_g": 625
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/PVDF/pvdf",
+    "ofd_uuid": "ecf1ec35-cf26-45d1-9ef3-3a592f577f57"
+  },
+  "id": "3dxtech-pvdf",
+  "material_class": "PVDF",
+  "name": "PVDF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ecf1ec35-cf26-45d1-9ef3-3a592f577f57",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/PVDF/pvdf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.71,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 265,
+      "min": 245
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d9eb2a0c-a5a8-4be5-a32c-450d76c7b238"
+      },
+      "hex": "#F2EFE9",
+      "id": "3dxtech-pvdf-fluorx-natural",
+      "name": "FluorX Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad0a8a7b-9634-4a95-9535-39b1607fc553"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

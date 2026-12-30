@@ -1,0 +1,54 @@
+{
+  "brand_id": "cc3d",
+  "external_ids": {
+    "ofd_path": "cc3d/HIPS/matte_hips",
+    "ofd_uuid": "c0a6d993-1ecd-4dea-a3ec-0a1fb91f1739"
+  },
+  "id": "cc3d-matte-hips",
+  "material_class": "HIPS",
+  "name": "Matte HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c0a6d993-1ecd-4dea-a3ec-0a1fb91f1739",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/cc3d/HIPS/matte_hips"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6733aa19-f7f9-475f-829c-69c84966b596"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "cc3d-matte-hips-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8076b15b-4746-4ec2-8d9b-877b2dab8d90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "brand_id": "overture",
+  "external_ids": {
+    "ofd_path": "overture/PLA/pla_rock",
+    "ofd_uuid": "e230113a-1d9e-4a43-9e06-80807b9b4f08",
+    "spoolmandb_id": "overture/rock/pla"
+  },
+  "id": "overture-pla-rock",
+  "material_class": "PLA",
+  "name": "PLA Rock",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e230113a-1d9e-4a43-9e06-80807b9b4f08",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/overture/PLA/pla_rock"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "overture/rock/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/overture.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.37,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 155,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d5ada987-c152-46da-b3a9-e0fe7e9c06a3"
+      },
+      "id": "overture-pla-rock-alpine-forest",
+      "multi_color_hexes": [
+        "#669C35",
+        "#9AA60E",
+        "#7A4A00"
+      ],
+      "name": "Alpine Forest",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3cf67284-f3fc-4b94-a75e-48ea6407a432"
+          },
+          "gtin": {
+            "spool": "840302816721"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d511f67f-cf7a-44bd-a257-88231529dcb2"
+      },
+      "hex": "#C2C0BA",
+      "id": "overture-pla-rock-barrier-reef",
+      "name": "Barrier Reef",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f82b5c00-f305-4a64-aa70-6c3aa6fd8da5"
+          },
+          "gtin": {
+            "spool": "840302816660"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7488c98b-d5dc-4565-a1f0-2d090980c9ad"
+      },
+      "hex": "#DA995F",
+      "id": "overture-pla-rock-cheesewood",
+      "name": "Cheesewood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "59992b26-8c6b-42c5-b4a5-09ccff4f9cd8"
+          },
+          "gtin": {
+            "spool": "840302822227"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e19673f8-d663-43e2-81a9-e13624959bfc",
+        "spoolmandb_id": "overture/rock/pla/fossil-rock"
+      },
+      "finish": "matte",
+      "hex": "#C2C0BA",
+      "id": "overture-pla-rock-fossil-rock",
+      "multi_color_hexes": [
+        "#C2C0BA",
+        "#503529",
+        "#EDD5A6"
+      ],
+      "name": "Fossil Rock",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "454b2556-6162-4035-9501-94ea9cd08f6b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "21154e06-ce0c-4dcf-b000-a9003f0b0eca",
+        "spoolmandb_id": "overture/rock/pla/glacier-blue"
+      },
+      "finish": "matte",
+      "id": "overture-pla-rock-glacier-blue",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#A3EAFF"
+      ],
+      "name": "Glacier Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5cb6e75f-33c7-492f-b4ab-e236b0de65fd"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2842a96d-dc6a-418b-b201-c969473560fb"
+      },
+      "hex": "#7591A4",
+      "id": "overture-pla-rock-haze-gray",
+      "name": "Haze Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "75fa0e3b-5d97-4ddd-9c76-5fd88ff7ecb5"
+          },
+          "gtin": {
+            "spool": "840302816066"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a1ede4ac-e807-48e6-8276-a2857e11f225"
+      },
+      "hex": "#B76E5D",
+      "id": "overture-pla-rock-jarrah",
+      "name": "Jarrah",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0fbbf021-853d-46d9-9dff-e4b54408ad06"
+          },
+          "gtin": {
+            "spool": "840302822289"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af9102b4-65d9-41cf-8017-003504c8b82f"
+      },
+      "hex": "#FFDA47",
+      "id": "overture-pla-rock-marigold-yellow",
+      "name": "Marigold Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fd10ff56-ef8b-42b6-9657-0ed1858df097"
+          },
+          "gtin": {
+            "spool": "840302816189"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e534d8ea-58f8-49ff-ba15-19d6b38fffeb",
+        "spoolmandb_id": "overture/rock/pla/mars-red"
+      },
+      "finish": "matte",
+      "hex": "#D76D3B",
+      "id": "overture-pla-rock-mars-red",
+      "name": "Mars Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6308a1cd-f162-4bf7-9d64-bc31d16446f7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43be573d-8327-40e7-8724-c9eb87d77059"
+      },
+      "hex": "#CACCCB",
+      "id": "overture-pla-rock-mist-gray",
+      "name": "Mist Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fb2d545c-9166-4de0-a412-5fed5b2ccbba"
+          },
+          "gtin": {
+            "spool": "840302815885"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "64ce42ee-cc42-4054-b570-6d2a1cb280b7"
+      },
+      "hex": "#BEC3CB",
+      "id": "overture-pla-rock-moonlight-gray",
+      "name": "Moonlight Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "659cd5a4-5015-4e1c-af60-b158182e2046"
+          },
+          "gtin": {
+            "spool": "840302815946"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "68ea9e9e-9a17-4793-8b95-24eb1e6376b7"
+      },
+      "hex": "#929292",
+      "id": "overture-pla-rock-muted-gray",
+      "name": "Muted Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be633208-4547-4090-97ef-d7f454a56fda"
+          },
+          "gtin": {
+            "spool": "840302816004"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "69734d25-5fde-410f-bf52-5b08ac811fc5"
+      },
+      "id": "overture-pla-rock-painted-hills",
+      "multi_color_hexes": [
+        "#FFA57D",
+        "#FF6251",
+        "#ED719E"
+      ],
+      "name": "Painted Hills",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d92717b-7345-4e21-b460-50d99baded08"
+          },
+          "gtin": {
+            "spool": "840302816547"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "overture/rock/pla/rainbow"
+      },
+      "finish": "matte",
+      "id": "overture-pla-rock-rainbow",
+      "multi_color_direction": "longitudinal",
+      "multi_color_hexes": [
+        "#FF0000",
+        "#FF7F00",
+        "#FFFF00",
+        "#00FF00",
+        "#0000FF",
+        "#4B0082",
+        "#8B00FF"
+      ],
+      "name": "Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f824c53f-7900-48c9-8bd9-45ee52216a9b"
+      },
+      "id": "overture-pla-rock-rock-rainbow",
+      "multi_color_hexes": [
+        "#1AB790",
+        "#AF121A"
+      ],
+      "name": "Rock Rainbow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd3d3d98-234b-45c9-9188-be83f4455ebe"
+          },
+          "gtin": {
+            "spool": "840302811993"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a811242b-4477-4bcf-909b-998762ba034f",
+        "spoolmandb_id": "overture/rock/pla/white"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "overture-pla-rock-rock-white",
+      "name": "Rock White",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3c5681d8-fe28-4703-875f-987c3899076c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23bc318e-51e7-4d9f-8e89-26e9dea28c4d",
+        "spoolmandb_id": "overture/rock/pla/sedimentary-rock"
+      },
+      "finish": "matte",
+      "hex": "#C4B199",
+      "id": "overture-pla-rock-sedimentary-rock",
+      "multi_color_hexes": [
+        "#765540",
+        "#AA876B",
+        "#AE967E"
+      ],
+      "name": "Sedimentary Rock",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd900c35-0cb1-4bea-98db-288be875b432"
+          },
+          "gtin": {
+            "spool": "840302806098"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 155
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f067d847-bde8-40ad-859c-88eb96872c3b"
+      },
+      "id": "overture-pla-rock-sedona-red",
+      "multi_color_hexes": [
+        "#E32400",
+        "#DDC343",
+        "#FFE4A8"
+      ],
+      "name": "Sedona Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79718ab2-aa8a-4ce4-bd05-ca4a7c516e96"
+          },
+          "gtin": {
+            "spool": "840302816424"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbafb3d5-b98a-469b-b37c-40831955a1e1"
+      },
+      "hex": "#638BA1",
+      "id": "overture-pla-rock-slate-gray",
+      "name": "Slate Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b16afa33-d07b-4b14-92c3-1dcbc67b47cb"
+          },
+          "gtin": {
+            "spool": "840302816127"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2414023-868f-4e84-ac74-51d60538d343"
+      },
+      "hex": "#976B62",
+      "id": "overture-pla-rock-walnut-wood",
+      "name": "Walnut Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "796029ee-2584-4fa2-bf28-38a1eaedf575"
+          },
+          "gtin": {
+            "spool": "840302822340"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7f2d2375-8e04-4df4-8d31-cdec71324e19"
+      },
+      "id": "overture-pla-rock-wetland-green",
+      "multi_color_hexes": [
+        "#669C35",
+        "#9AA60E",
+        "#D9EB37"
+      ],
+      "name": "Wetland Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "20905376-4325-43a2-8fd1-491524341449"
+          },
+          "gtin": {
+            "spool": "840302816301"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b76a9429-75c1-4477-95e5-68c5a5b56fbb"
+      },
+      "hex": "#ECD5AB",
+      "id": "overture-pla-rock-white-oak",
+      "name": "White Oak",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4023a3aa-3b48-449f-be60-321de2faa74f"
+          },
+          "gtin": {
+            "spool": "840302822166"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

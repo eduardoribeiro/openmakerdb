@@ -1,0 +1,53 @@
+{
+  "brand_id": "paramount-3d",
+  "external_ids": {
+    "ofd_path": "paramount_3d/PVA/pva",
+    "ofd_uuid": "66e217f9-3c43-4258-9ca0-6acf1f10ac1b"
+  },
+  "id": "paramount-3d-pva",
+  "material_class": "PVA",
+  "name": "PVA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "66e217f9-3c43-4258-9ca0-6acf1f10ac1b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/paramount_3d/PVA/pva"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 0,
+      "min": 0
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6f15fe6d-f70a-4d1e-9406-f33f62332072"
+      },
+      "hex": "#DFDFD3",
+      "id": "paramount-3d-pva-natural-dissolvable-filament",
+      "name": "(Natural) Dissolvable Filament",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5765bef0-a563-47b1-a3b0-e57d7dffe1b1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "brand_id": "tecbears",
+  "external_ids": {
+    "ofd_path": "tecbears/PETG/glow_petg",
+    "ofd_uuid": "f51e0ada-130f-4407-8058-9e99708ca4ea",
+    "spoolmandb_id": "tecbears/glow/petg"
+  },
+  "id": "tecbears-glow-petg",
+  "material_class": "PETG",
+  "name": "Glow PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f51e0ada-130f-4407-8058-9e99708ca4ea",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tecbears/PETG/glow_petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tecbears/glow/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tecbears.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 70
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "82409f7e-50dd-4e72-88c7-379c6e0c4ee6",
+        "spoolmandb_id": "tecbears/glow/petg/blue"
+      },
+      "glow": true,
+      "hex": "#1ADAFB",
+      "id": "tecbears-glow-petg-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2d24921-01dd-4f0c-9c50-05bd6cf29564"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3763c427-dbae-4632-9388-3539b444d506",
+        "spoolmandb_id": "tecbears/glow/petg/white-to-glow-blue"
+      },
+      "glow": true,
+      "hex": "#1ADAFB",
+      "id": "tecbears-glow-petg-white-to-glow-blue",
+      "multi_color_hexes": [
+        "#1ADAFB",
+        "#FFFFFF"
+      ],
+      "name": "White to Glow Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a60c171-a636-448a-ac0b-83352044c150"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "60c98a69-9e74-46ae-8c0f-d7968b6d463e",
+        "spoolmandb_id": "tecbears/glow/petg/yellow"
+      },
+      "glow": true,
+      "hex": "#EBFF57",
+      "id": "tecbears-glow-petg-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be3ed390-606b-43ec-84b9-0e5addc0914a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PA6/pa6",
+    "ofd_uuid": "a0be5d75-d013-4bc0-aa6f-d918bf203f20"
+  },
+  "id": "smart-materials-3d-pa6",
+  "material_class": "PA6",
+  "name": "PA6",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "a0be5d75-d013-4bc0-aa6f-d918bf203f20",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PA6/pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "26363819-a1f2-4172-9d20-6af10a40e096"
+      },
+      "hex": "#F2EFE9",
+      "id": "smart-materials-3d-pa6-nylstrong-natural",
+      "name": "Nylstrong Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07055951-5cc7-4689-a0aa-8a6a681fca6c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

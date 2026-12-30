@@ -1,0 +1,181 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PLA/green_glow_in_the_dark",
+    "ofd_uuid": "aab07f36-98b6-44f3-8f98-430da652b286",
+    "spoolmandb_id": "protopasta/green-glow-in-the-dark/pla"
+  },
+  "id": "protopasta-pla-green-glow-in-the-dark",
+  "material_class": "PLA",
+  "name": "PLA Green Glow-in-the-Dark",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aab07f36-98b6-44f3-8f98-430da652b286",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PLA/green_glow_in_the_dark"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/green-glow-in-the-dark/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 55,
+      "min": 55
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a6a86769-4a85-4164-bbd5-ee08707400bf"
+      },
+      "glow": true,
+      "id": "protopasta-pla-green-glow-in-the-dark-fluorescent-yellow",
+      "multi_color_hexes": [
+        "#E4E46D",
+        "#0CCF81"
+      ],
+      "name": "Fluorescent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0376c216-13de-449c-9335-b4445bcbe3e1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4597499b-324d-4072-9e60-42d1388d820c",
+        "spoolmandb_id": "protopasta/green-glow-in-the-dark/pla/natural"
+      },
+      "glow": true,
+      "hex": "#D1E1C7",
+      "id": "protopasta-pla-green-glow-in-the-dark-natural",
+      "multi_color_hexes": [
+        "#0CCF81",
+        "#E8EBCE"
+      ],
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68f5d60a-6bff-4519-85e6-612698c61a37"
+          },
+          "gtin": {
+            "spool": "810157980953"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "edeb695b-0e3e-428c-b514-22f1dcbe3d4f"
+          },
+          "gtin": {
+            "spool": "810157980960"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "265063ed-d64e-4cab-b4df-3d201715e0ad",
+        "spoolmandb_id": "protopasta/green-glow-in-the-dark/pla/white"
+      },
+      "glow": true,
+      "hex": "#F8F9F3",
+      "id": "protopasta-pla-green-glow-in-the-dark-white",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#0CCF81"
+      ],
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "abcc8702-187c-4542-97d6-e4d70acf05c7"
+          },
+          "gtin": {
+            "spool": "810157980984"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6097dee-317e-434a-b001-0fae2c2a73bc"
+          },
+          "gtin": {
+            "spool": "810157980991"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00dc21b6-426b-46e2-89ba-a5d44586d4f7",
+        "spoolmandb_id": "protopasta/green-glow-in-the-dark/pla/yellow"
+      },
+      "glow": true,
+      "hex": "#C5EC82",
+      "id": "protopasta-pla-green-glow-in-the-dark-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2a0bf5b-36c9-46b4-a974-7d5f8443ef20"
+          },
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aadef426-a3a0-498a-a0f3-ca62a41a8e79"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "ofd_path": "polymaker/PPS/cf_pps",
+    "ofd_uuid": "c2846e72-da54-4376-b04d-f77664463972"
+  },
+  "id": "polymaker-pps-cf",
+  "material_class": "PPS",
+  "name": "PPS CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c2846e72-da54-4376-b04d-f77664463972",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polymaker/PPS/cf_pps"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fc840405-d71e-4434-bc2f-a6c75fd84845"
+      },
+      "hex": "#000000",
+      "id": "polymaker-pps-cf-fiberon-cf10-black",
+      "name": "Fiberon™ -CF10 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cdb14a74-fc03-489f-9b1a-95df1b72344c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "brand_id": "lineboss-filament",
+  "external_ids": {
+    "ofd_path": "lineboss_filament/PLA/standard_pla",
+    "ofd_uuid": "78f3d4c2-ecfb-49ea-844f-35d0785be370"
+  },
+  "id": "lineboss-filament-standard-pla",
+  "material_class": "PLA",
+  "name": "Standard PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "78f3d4c2-ecfb-49ea-844f-35d0785be370",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/lineboss_filament/PLA/standard_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "62aa6752-6dc7-4b1f-95ef-6ccdaffeebdb"
+      },
+      "hex": "#1B1B1F",
+      "id": "lineboss-filament-standard-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91f625be-d820-434d-8577-e3600112d489"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "13a97674-c0e8-4f9a-b615-db7b27161d79"
+      },
+      "hex": "#0092E9",
+      "id": "lineboss-filament-standard-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da109b60-a971-4000-b81e-247316e509fa"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "112b2bc6-bec6-4621-9f8f-9ee1e9753b78"
+      },
+      "hex": "#5F4835",
+      "id": "lineboss-filament-standard-pla-bronze",
+      "name": "Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c4ee803-f10c-4e9e-a140-9d2b70f5f2ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de27647a-50a9-4ec3-838e-484873344b4b"
+      },
+      "hex": "#4E3631",
+      "id": "lineboss-filament-standard-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1901c106-9c23-4ff6-8dfc-7ab077095382"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aec3add2-ab66-4051-becf-133e00bac38d"
+      },
+      "hex": "#095B42",
+      "id": "lineboss-filament-standard-pla-christmas-green",
+      "name": "Christmas Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d8bfd6a-b25b-471c-ae74-0d7473dad516"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0f93dbdc-d0b6-4291-a3c1-79959393f0d0"
+      },
+      "hex": "#A8EADC",
+      "id": "lineboss-filament-standard-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c6782e80-189f-4b2a-9f2a-5edc535c8886"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5e31752e-afea-4e9a-8a5a-2be9f6f3e285"
+      },
+      "hex": "#1B439C",
+      "id": "lineboss-filament-standard-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6bbf58c-f8cd-486c-9368-13257791b91e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17258d4a-549e-43b9-88f5-69b8d7d34d45"
+      },
+      "hex": "#435C59",
+      "id": "lineboss-filament-standard-pla-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ebd4e8f0-6f2b-431b-9d39-a91868a35b94"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1f077b0-3936-4097-8fab-642e81c101db"
+      },
+      "hex": "#F5A519",
+      "id": "lineboss-filament-standard-pla-golden",
+      "name": "Golden",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a829c1e8-d27f-4c92-84c1-927767f15139"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b1538c59-e271-46cf-bcbd-e06586f19c32"
+      },
+      "hex": "#00BF77",
+      "id": "lineboss-filament-standard-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "badcb0d2-c95e-41e4-8fef-f3dc2e2eb7d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c27081d-f7ba-4eda-a7db-33d4f3c34b1d"
+      },
+      "hex": "#777B82",
+      "id": "lineboss-filament-standard-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a72ac43-0fcf-4fc6-9c13-06162ffbfced"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9919acbe-7cfa-4efb-9da5-e81f97f0ed65"
+      },
+      "hex": "#9B9A98",
+      "id": "lineboss-filament-standard-pla-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17ba2984-89ac-4156-853d-a60360a1fadb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e0d1060d-21d5-4f70-88bc-9ecc974ea779"
+      },
+      "hex": "#FF441E",
+      "id": "lineboss-filament-standard-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e4ac2c54-fb6a-4830-b2eb-8c5753e042ab"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e9f3661-bc14-4a09-999e-0b6b86c40456"
+      },
+      "hex": "#A24A10",
+      "id": "lineboss-filament-standard-pla-orange-brown",
+      "name": "Orange-Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac6c9399-8c90-4123-b44e-111a52b21edb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "82a6a428-0eaf-4879-8738-6dd1a923016a"
+      },
+      "hex": "#E04E5F",
+      "id": "lineboss-filament-standard-pla-peach-red",
+      "name": "Peach Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50c7c825-3ff8-48a3-b0c2-2aa77924b731"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ecde70d9-20cf-496a-808d-434663fe3b2e"
+      },
+      "hex": "#FF8FBD",
+      "id": "lineboss-filament-standard-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4075d027-604f-4c8f-8241-bd3eec1507c2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d9207100-10fe-4e11-8bcc-7c1a4c5e7184"
+      },
+      "hex": "#CC5B14",
+      "id": "lineboss-filament-standard-pla-pumpkin-orange",
+      "name": "Pumpkin Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6864683-391d-48e2-b7a4-02c16ccc1a86"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cf2958b5-df52-49dc-b73a-2acc30ab6003"
+      },
+      "hex": "#A44AC6",
+      "id": "lineboss-filament-standard-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7cd9c0c8-7ce2-404d-99c2-5ccc5b2a0451"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "373287fa-0ac2-4a8a-a6a8-4fd847f9ed01"
+      },
+      "hex": "#FF0220",
+      "id": "lineboss-filament-standard-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81d212a8-d523-4c63-908e-cb350e7f2d22"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4c808991-be95-4db5-89b4-15e3444f79c3"
+      },
+      "hex": "#C11C64",
+      "id": "lineboss-filament-standard-pla-rose-red",
+      "name": "Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b418cfd7-9fde-4923-ac53-115be92512fd"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3639210a-c599-4897-a3cd-cd2f78d5fc4f"
+      },
+      "hex": "#1556A0",
+      "id": "lineboss-filament-standard-pla-sapphire-blue",
+      "name": "Sapphire Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "376a9dbd-5356-446c-97bc-1bf92ea99a39"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d38d3a6-c8a6-494a-8846-56a00147525a"
+      },
+      "hex": "#B8BEC6",
+      "id": "lineboss-filament-standard-pla-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c4d9c8f8-b89e-4cc7-90d8-6d8dfc88ec0b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37399fb1-37d2-462a-8d81-a357980b47fb"
+      },
+      "hex": "#22AEC1",
+      "id": "lineboss-filament-standard-pla-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fcb6b12a-5017-44a4-b285-31b8c4ee80ff"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "511bb2cb-89f2-4e9f-a678-bb9b118fe866"
+      },
+      "hex": "#F4F2EA",
+      "id": "lineboss-filament-standard-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9d2fc8e5-b799-4236-9875-c59750f2279d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b67945c5-5664-409b-b1b5-fc03a8815192"
+      },
+      "hex": "#FFD930",
+      "id": "lineboss-filament-standard-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0370f91b-5fe1-46b2-98ff-3d7637030d12"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

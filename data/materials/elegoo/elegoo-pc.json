@@ -1,0 +1,130 @@
+{
+  "brand_id": "elegoo",
+  "external_ids": {
+    "ofd_path": "elegoo/PC/pc",
+    "ofd_uuid": "9b1bc0c8-d740-4f54-a27a-e3a339bdfb7e"
+  },
+  "id": "elegoo-pc",
+  "material_class": "PC",
+  "name": "PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9b1bc0c8-d740-4f54-a27a-e3a339bdfb7e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/elegoo/PC/pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 145,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "b6a7f10c-b962-4dd2-a3f1-70e16e468b3e"
+      },
+      "hex": "#000000",
+      "id": "elegoo-pc-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0990a58a-6bf6-4c23-ba40-535ff3249aed"
+          },
+          "gtin": {
+            "spool": "6932704921401"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0540",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "31123108-a481-487d-a8cf-36570698c11b"
+      },
+      "hex": "#343432",
+      "id": "elegoo-pc-clear-black",
+      "name": "Clear Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0660c2e9-42d1-4625-a65d-3a7b35e3c393"
+          },
+          "gtin": {
+            "spool": "6932704921425"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0542",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7e1d09e2-9cfd-47e2-aa31-212e26c8de4a"
+      },
+      "hex": "#F5F5F5",
+      "id": "elegoo-pc-translucent",
+      "name": "Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62c5a62c-2d28-4b7b-a6dd-ae4d9d55c650"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9a599a8a-b6ba-48df-b744-93db2e509802"
+      },
+      "hex": "#FFFFFF",
+      "id": "elegoo-pc-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47642c7f-d6f7-4f55-8a50-c07bf8185a1e"
+          },
+          "gtin": {
+            "spool": "6932704921418"
+          },
+          "net_weight_g": 1000,
+          "sku": "50.203.0541",
+          "spool_type": "cardboard",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

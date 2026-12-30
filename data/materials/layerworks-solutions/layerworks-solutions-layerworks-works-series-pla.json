@@ -1,0 +1,60 @@
+{
+  "brand_id": "layerworks-solutions",
+  "external_ids": {
+    "ofd_path": "layerworks_solutions/PLA/layerworks_works_series",
+    "ofd_uuid": "1475acc0-618e-46d3-8b67-3357cb9a14eb"
+  },
+  "id": "layerworks-solutions-layerworks-works-series-pla",
+  "material_class": "PLA",
+  "name": "LayerWorks WORKS series",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1475acc0-618e-46d3-8b67-3357cb9a14eb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/layerworks_solutions/PLA/layerworks_works_series"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 20
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2f041af0-18bf-428a-88da-57c328a8c4e1"
+      },
+      "hex": "#000000",
+      "id": "layerworks-solutions-layerworks-works-series-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ad7e0678-773a-4a9e-a0dc-237ac097c9e1"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

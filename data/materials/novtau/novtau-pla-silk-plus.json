@@ -1,0 +1,607 @@
+{
+  "brand_id": "novtau",
+  "external_ids": {
+    "ofd_path": "novtau/PLA/pla_silk_plus",
+    "ofd_uuid": "33fa3526-0fff-4188-acd4-5ca657097fb4",
+    "spoolmandb_id": "novtau/silk-plus/pla"
+  },
+  "id": "novtau-pla-silk-plus",
+  "material_class": "PLA",
+  "name": "PLA Silk+",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "33fa3526-0fff-4188-acd4-5ca657097fb4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau/PLA/pla_silk_plus"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "novtau/silk-plus/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/novtau.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "hub_diameter_mm": 54,
+        "outer_diameter_mm": 200,
+        "tare_weight_g": 145,
+        "type": "plastic",
+        "width_mm": 66
+      },
+      {
+        "tare_weight_g": 145,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "82b2396a-c7ae-4496-a7fc-da31bf7c5868",
+        "spoolmandb_id": "novtau/silk-plus/pla/baby-blue"
+      },
+      "finish": "silk",
+      "hex": "#0690EC",
+      "id": "novtau-pla-silk-plus-baby-blue",
+      "name": "Baby Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d76a2b83-1a1a-414d-9ace-9afa609d5bd1"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "429715d4-194d-44b3-849e-249f603f370f",
+        "spoolmandb_id": "novtau/silk-plus/pla/blue"
+      },
+      "finish": "silk",
+      "hex": "#0248CA",
+      "id": "novtau-pla-silk-plus-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62eab42c-58f5-46b9-8faf-319e287d39d8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "581eb799-7765-41f1-8be6-0d0e3e42d55b",
+        "spoolmandb_id": "novtau/silk-plus/pla/candy-green"
+      },
+      "finish": "silk",
+      "hex": "#099258",
+      "id": "novtau-pla-silk-plus-candy-green",
+      "name": "Candy Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "06e6cd06-3efa-41c8-8f76-6ce1809f2245"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "646b81cb-9972-4cc6-8c97-25f732fe9804",
+        "spoolmandb_id": "novtau/silk-plus/pla/candy-red"
+      },
+      "finish": "silk",
+      "hex": "#BD3138",
+      "id": "novtau-pla-silk-plus-candy-red",
+      "name": "Candy Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca550573-c3a6-434d-8247-441ccf907184"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "34081f22-2de4-4f0a-b2fb-7b0c67ba4e87",
+        "spoolmandb_id": "novtau/silk-plus/pla/champagne"
+      },
+      "finish": "silk",
+      "hex": "#C28934",
+      "id": "novtau-pla-silk-plus-champagne",
+      "name": "Champagne",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "34b71270-7f26-4e94-be1d-367c3c82915c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "123687fb-029c-4336-a907-2b1468f0e9e6",
+        "spoolmandb_id": "novtau/silk-plus/pla/christmas-green"
+      },
+      "finish": "silk",
+      "hex": "#077A48",
+      "id": "novtau-pla-silk-plus-christmas-green",
+      "name": "Christmas Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a570335a-5564-4278-a0e7-9b32f19164ea"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bd18ed73-2e59-4181-b16c-9d4f142dfe2b",
+        "spoolmandb_id": "novtau/silk-plus/pla/cyan-blue"
+      },
+      "finish": "silk",
+      "hex": "#349AE5",
+      "id": "novtau-pla-silk-plus-cyan-blue",
+      "name": "Cyan Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0b77691-4f16-4aff-8d21-2f2be9252977"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "137a91e1-1b5b-47b7-97f9-b11f7f767418",
+        "spoolmandb_id": "novtau/silk-plus/pla/dark-gold"
+      },
+      "finish": "silk",
+      "hex": "#65503A",
+      "id": "novtau-pla-silk-plus-dark-gold",
+      "name": "Dark Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db5bf760-5667-4370-be8c-922562445e8c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52f987c8-c203-41e1-8248-9531b0b8d9a2",
+        "spoolmandb_id": "novtau/silk-plus/pla/gold"
+      },
+      "finish": "silk",
+      "hex": "#E5AD14",
+      "id": "novtau-pla-silk-plus-gold",
+      "name": "Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a00bb15e-4556-4304-8dc8-1f962d1e48d4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8ea5d1a1-2bec-48ba-b291-1f72c75fd243",
+        "spoolmandb_id": "novtau/silk-plus/pla/light-pink"
+      },
+      "finish": "silk",
+      "hex": "#F4AAB8",
+      "id": "novtau-pla-silk-plus-light-pink",
+      "name": "Light Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be17af5c-bed1-441a-86db-4dba363c1790"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e083ecc8-43a9-4bb9-a9a4-21c9cfefe1c9",
+        "spoolmandb_id": "novtau/silk-plus/pla/light-silver"
+      },
+      "finish": "silk",
+      "hex": "#A2A1A0",
+      "id": "novtau-pla-silk-plus-light-silver",
+      "name": "Light Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0296b91e-5b7c-4ab5-a5fd-334b5c21cd1f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "7a8e2c07-fd5c-4d8c-8f1f-6a153cad2ed3"
+      },
+      "finish": "silk",
+      "hex": "#07955A",
+      "id": "novtau-pla-silk-plus-mint",
+      "name": "Mint",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c8efeb4-2ab1-4e97-9c0b-cad6de18514f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ac9cb083-29d3-44b2-a7b9-47e367606795",
+        "spoolmandb_id": "novtau/silk-plus/pla/ocean-blue"
+      },
+      "finish": "silk",
+      "hex": "#129DD8",
+      "id": "novtau-pla-silk-plus-ocean-blue",
+      "name": "Ocean Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "15167ead-cb59-4b68-ba5b-a61673bf4de5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a33d69d-9d9b-486a-8bae-a284b1f9b651",
+        "spoolmandb_id": "novtau/silk-plus/pla/orange"
+      },
+      "finish": "silk",
+      "hex": "#F88429",
+      "id": "novtau-pla-silk-plus-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b4a1cdf6-de1f-4556-9be9-576f47c57d88"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b43623c3-31a5-4003-902f-10cd28d97a60",
+        "spoolmandb_id": "novtau/silk-plus/pla/pink"
+      },
+      "finish": "silk",
+      "hex": "#D98097",
+      "id": "novtau-pla-silk-plus-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d51b891e-e648-4abe-b0b0-09d5e1e1fcba"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "297bef14-ebaa-4d98-b072-c2bb75d0803a",
+        "spoolmandb_id": "novtau/silk-plus/pla/purple"
+      },
+      "finish": "silk",
+      "hex": "#9D43AD",
+      "id": "novtau-pla-silk-plus-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91b6617d-3f26-4a3b-9e5a-8eaa5d907455"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30b21c3a-dd41-4f46-a6eb-aff957057d9a",
+        "spoolmandb_id": "novtau/silk-plus/pla/rose-gold"
+      },
+      "finish": "silk",
+      "hex": "#B15E44",
+      "id": "novtau-pla-silk-plus-rose-gold",
+      "name": "Rose Gold",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1362d3f-fa6c-4034-ab11-3ab58c3d9de5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eeeee517-dd47-4680-94fe-df930a1648fe",
+        "spoolmandb_id": "novtau/silk-plus/pla/black"
+      },
+      "finish": "silk",
+      "hex": "#2B2B2B",
+      "id": "novtau-pla-silk-plus-silk-black",
+      "name": "Silk Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ca5c4cb4-fe5e-4d9b-84f2-06cbe60527f8"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "804c82f9-c7fb-463f-9e3e-1fe205042ac3",
+        "spoolmandb_id": "novtau/silk-plus/pla/bronze"
+      },
+      "finish": "silk",
+      "hex": "#867E4E",
+      "id": "novtau-pla-silk-plus-silk-bronze",
+      "name": "Silk Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e54d311a-353c-4ab6-a2d9-e8e4040d6d59"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4d33e2a7-0169-4380-878d-3eb5f2c391c5",
+        "spoolmandb_id": "novtau/silk-plus/pla/rose-red"
+      },
+      "finish": "silk",
+      "hex": "#D03569",
+      "id": "novtau-pla-silk-plus-silk-rose-red",
+      "name": "Silk Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee737e1c-9aea-4eb1-9387-8da63a784152"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "63fcbcec-e3d8-46cc-9e9b-d412b0427517",
+        "spoolmandb_id": "novtau/silk-plus/pla/yellow"
+      },
+      "finish": "silk",
+      "hex": "#E4B716",
+      "id": "novtau-pla-silk-plus-silk-yellow",
+      "name": "Silk Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2fabdbe8-e06a-472e-b869-f5cd61d71c93"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c984818-f397-491a-83d7-1fbc3fbfd611",
+        "spoolmandb_id": "novtau/silk-plus/pla/silver"
+      },
+      "finish": "silk",
+      "hex": "#969699",
+      "id": "novtau-pla-silk-plus-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c12572e4-71b0-4fb5-a973-e72248fd0382"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "81720330-4099-4c37-abc2-2c32030899f9"
+      },
+      "finish": "silk",
+      "hex": "#97979B",
+      "id": "novtau-pla-silk-plus-titan-gray",
+      "name": "Titan Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "47a0a04e-8dff-49ca-a8ac-a362232730bb"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f8b10d45-d2c3-45ac-b650-b48fbc28cb9b",
+        "spoolmandb_id": "novtau/silk-plus/pla/turquoise"
+      },
+      "finish": "silk",
+      "hex": "#2BC8D4",
+      "id": "novtau-pla-silk-plus-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "63a2c8d9-1f05-414a-a4f9-74bb20d398f7"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b5a900d-046e-475c-8363-55f4d98617d2",
+        "spoolmandb_id": "novtau/silk-plus/pla/vermilion-red"
+      },
+      "finish": "silk",
+      "hex": "#E52428",
+      "id": "novtau-pla-silk-plus-vermilion-red",
+      "name": "Vermilion Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8d5503a5-4bb3-4d1c-85e5-c6bc97c29309"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1ece71a-2366-46fe-8796-22564d59ce8c",
+        "spoolmandb_id": "novtau/silk-plus/pla/white"
+      },
+      "finish": "silk",
+      "hex": "#D5D5D4",
+      "id": "novtau-pla-silk-plus-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "12ff40a1-6a54-48a2-92a8-a7827ad41313"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 145
+        }
+      ]
+    }
+  ]
+}

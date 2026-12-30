@@ -1,0 +1,687 @@
+{
+  "brand_id": "tinmorry",
+  "external_ids": {
+    "ofd_path": "tinmorry/PETG/rapid_eco_petg",
+    "ofd_uuid": "8d82b7d3-29f0-474b-8c91-0317d0602adf",
+    "spoolmandb_id": "tinmorry/rapid-eco/petg"
+  },
+  "id": "tinmorry-rapid-eco-petg",
+  "material_class": "PETG",
+  "name": "Rapid-Eco PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8d82b7d3-29f0-474b-8c91-0317d0602adf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tinmorry/PETG/rapid_eco_petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tinmorry/rapid-eco/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tinmorry.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 75
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "87fe7027-945f-48a4-9409-1f12383eed76",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/apricot"
+      },
+      "hex": "#D8C094",
+      "id": "tinmorry-rapid-eco-petg-apricot",
+      "name": "Apricot",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d6fd394-c99d-4a26-8a68-3a691aa551b2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45b7ed33-d6fb-44a8-aa0b-78d6947f62de",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/black"
+      },
+      "hex": "#000000",
+      "id": "tinmorry-rapid-eco-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5a20f5e4-cdc9-45ff-bb60-0252f28ddb6d"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7ad48b89-6115-499b-a832-496d018d2d68",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/bright-yellow"
+      },
+      "hex": "#FADB24",
+      "id": "tinmorry-rapid-eco-petg-bright-yellow",
+      "name": "Bright Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b60f9c8-ca06-4477-8f93-88d092668622"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3b3f267e-4604-4636-b3e9-2b1746b22969",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/carter-yellow"
+      },
+      "hex": "#E8BD00",
+      "id": "tinmorry-rapid-eco-petg-carter-yellow",
+      "name": "Carter Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "43cba015-9ce0-4c32-8966-cd5003665a82"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "79a81315-fcf9-47e3-ae03-8bc1b350f60b",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/chameleon-blue-purple"
+      },
+      "hex": "#224C5D",
+      "id": "tinmorry-rapid-eco-petg-chameleon-blue-purple",
+      "multi_color_hexes": [
+        "#224C5D",
+        "#583061"
+      ],
+      "name": "Chameleon Blue/Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23bd031d-4352-48ff-9f32-0df482ea04b6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2d18926-565f-4d06-8e9d-30e0544535c0",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/coffee"
+      },
+      "hex": "#AD7441",
+      "id": "tinmorry-rapid-eco-petg-coffee",
+      "name": "Coffee",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e03e4086-2615-4fd8-84f3-efcace2b585b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c6f27ba-8616-44b8-9f94-534dbeba2881",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/cold-white"
+      },
+      "hex": "#EAECF5",
+      "id": "tinmorry-rapid-eco-petg-cold-white",
+      "name": "Cold White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e0d075d4-5a13-4236-996f-dabdf8fbe771"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2b70bedc-6d11-4f49-99c5-c469435654c1",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/dark-green"
+      },
+      "hex": "#00CC00",
+      "id": "tinmorry-rapid-eco-petg-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "aee543f7-f6d4-4203-99b5-e15ab1cf46bb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "57bd11c2-b748-418f-9cf9-49dd12eb2d7b",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/dark-red"
+      },
+      "hex": "#DB3E14",
+      "id": "tinmorry-rapid-eco-petg-dark-red",
+      "name": "Dark Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4024e6b4-7bee-41ee-bff8-5ea4c9e8bf5e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "547aac71-6cc5-4f9a-855a-e9664b8decb1",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/fluorescent-green"
+      },
+      "hex": "#B4E657",
+      "id": "tinmorry-rapid-eco-petg-fluorescent-green",
+      "name": "Fluorescent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c2c606be-b80e-45ce-9037-5b31c655ed49"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "dc1f3542-47d7-4a92-bc57-f0e38ab1a0fe",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/fluorescent-purple-red"
+      },
+      "hex": "#DB3FA9",
+      "id": "tinmorry-rapid-eco-petg-fluorescent-purple-red",
+      "name": "Fluorescent Purple Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0147ccf1-d235-422e-b5df-309fe729bf90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e219d853-2631-40fd-ab7a-c09542707c01",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/fluorescent-rose-red"
+      },
+      "hex": "#FC496D",
+      "id": "tinmorry-rapid-eco-petg-fluorescent-rose-red",
+      "name": "Fluorescent Rose Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7887e944-bb4a-44e0-9d94-c18c72432544"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "13c6ca71-3579-475a-8fe1-45f931f80c57",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/fluorescent-yellow"
+      },
+      "hex": "#F2DE00",
+      "id": "tinmorry-rapid-eco-petg-fluorescent-yellow",
+      "name": "Fluorescent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be3f9e51-8d2b-4a4f-aed9-382374f33658"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0a88b17c-92a5-4e64-9db8-0bf9b43b6ea2",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/grey"
+      },
+      "hex": "#A2AAAD",
+      "id": "tinmorry-rapid-eco-petg-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91af2bc4-08a6-4f41-9f69-d1f45e9b3a29"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b9ddc346-0232-456b-b5d4-00be94b8a57f",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/ivory-white"
+      },
+      "hex": "#EFEFEF",
+      "id": "tinmorry-rapid-eco-petg-ivory-white",
+      "name": "Ivory White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5dbaa098-69db-49e8-b7bb-6b31ea3b5bee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e36fa1fa-56a2-4800-ade1-fb4046cecb01",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/klein-blue"
+      },
+      "hex": "#0378D0",
+      "id": "tinmorry-rapid-eco-petg-klein-blue",
+      "name": "Klein Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c137d15f-9303-4cbe-a4c8-5003842ecd50"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4bb2074c-f07e-4f97-964f-a92502f6d5a6",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/light-grey"
+      },
+      "hex": "#D6D7D8",
+      "id": "tinmorry-rapid-eco-petg-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40856c1b-fa23-4501-b47a-9144dd8db277"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5bdb6ee-381f-4693-8e67-5353e994a27d",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/meeple-white"
+      },
+      "hex": "#E0DABB",
+      "id": "tinmorry-rapid-eco-petg-meeple-white",
+      "name": "Meeple White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eee5dd32-afcd-4715-8fb6-3f6ac5b52617"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88ae47ee-39b3-40fe-82de-da9e70821a59",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/mint-green"
+      },
+      "hex": "#82E3EC",
+      "id": "tinmorry-rapid-eco-petg-mint-green",
+      "name": "Mint Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94e50d61-1a02-4035-bf32-859b13c0a47a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b115d6d7-c03e-4e89-b88e-ed371b45a2b7",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/olive-green"
+      },
+      "hex": "#857C00",
+      "id": "tinmorry-rapid-eco-petg-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f4863d79-3813-4251-b744-b45f05287f73"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5ede7c54-925c-4fde-bbec-e965ed3f51d1",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/orange"
+      },
+      "hex": "#FA8423",
+      "id": "tinmorry-rapid-eco-petg-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c7c7a23-f7a6-49d5-8e0b-00426cff0d8f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "706a1901-e432-42a2-826a-434ea7daa224",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/pink"
+      },
+      "hex": "#FCAFC0",
+      "id": "tinmorry-rapid-eco-petg-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "160e407b-4626-4da4-aeb0-6a8e5c82935a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "72a9259a-07d7-4b1e-ad80-d6640fc17eed",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/sakura-pink"
+      },
+      "hex": "#F87FB5",
+      "id": "tinmorry-rapid-eco-petg-sakura-pink",
+      "name": "Sakura Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efde57c0-09e4-46fa-b245-4ed974068183"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "88e8d77e-83e4-4db4-85b1-7ca6c522e528",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/skin"
+      },
+      "hex": "#F0DDC2",
+      "id": "tinmorry-rapid-eco-petg-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "abfb39a6-74cc-43a0-8506-8c564a53734e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0f043d49-73f4-4177-98fe-225a64e0de72",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/sky-blue"
+      },
+      "hex": "#0099E6",
+      "id": "tinmorry-rapid-eco-petg-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8827d27a-93d7-42ca-999a-66c8d548b323"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df3a48dc-200b-4ae8-ac9a-879cefb32a38",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/sparkly-black"
+      },
+      "hex": "#3E413F",
+      "id": "tinmorry-rapid-eco-petg-sparkly-black",
+      "name": "Sparkly Black",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "70b89488-6af3-4b7e-b507-eacee707d389"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6a4f1c47-1be8-4fdf-a383-4161e125e358",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/sparkly-blue"
+      },
+      "hex": "#375680",
+      "id": "tinmorry-rapid-eco-petg-sparkly-blue",
+      "name": "Sparkly Blue",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c5444c04-086e-45b5-b7da-62b13a18abc8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3f0d66e5-bb0a-416a-9152-9edec82e2550",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/sparkly-red"
+      },
+      "hex": "#A6464E",
+      "id": "tinmorry-rapid-eco-petg-sparkly-red",
+      "name": "Sparkly Red",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6fe949a6-87c4-4b64-8d00-06f92a3df7fb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca3b1436-7bdc-4a8b-a4b3-07c8b8447e92",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/sparkly-silver"
+      },
+      "hex": "#818184",
+      "id": "tinmorry-rapid-eco-petg-sparkly-silver",
+      "name": "Sparkly Silver",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ca6cc84-6855-45ba-b9ff-5ac467fda48f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b02c8cea-2ab7-4220-aa77-edd45c4d87bf",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/sparkly-violet"
+      },
+      "hex": "#6000B0",
+      "id": "tinmorry-rapid-eco-petg-sparkly-violet",
+      "name": "Sparkly Violet",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8b7f687b-430e-4590-89e5-7f38504bb5d8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "721ec069-332b-427f-9d3b-d23d6a7fa6e7",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/transparent"
+      },
+      "hex": "#E4E7E5",
+      "id": "tinmorry-rapid-eco-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7eb5646c-2621-4d7d-87f5-5861e883f4ee"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "157007c9-289c-4d8e-9bfe-9f7e49857cb7",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/transparent-blue"
+      },
+      "hex": "#40B6E4",
+      "id": "tinmorry-rapid-eco-petg-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ba84ab3e-f3a6-4e9b-81bf-a2867ba913ce"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49b17ed7-3433-4280-855d-485f1be9ac89",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/transparent-green"
+      },
+      "hex": "#7FE200",
+      "id": "tinmorry-rapid-eco-petg-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d29596aa-70ba-44d7-b308-7c8b65c0ea62"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "568ccdd3-c63b-4d44-a7d6-dbcc223c6333",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/transparent-red"
+      },
+      "hex": "#E72F1D",
+      "id": "tinmorry-rapid-eco-petg-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02f74ca4-7d38-42d5-887d-08054503d6de"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "221df42b-b29e-446c-a778-859383eeb68c",
+        "spoolmandb_id": "tinmorry/rapid-eco/petg/vinca-blue"
+      },
+      "hex": "#617FCC",
+      "id": "tinmorry-rapid-eco-petg-vinca-blue",
+      "name": "Vinca Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d4e0f918-6de3-40fa-b81f-a50fda2e7656"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

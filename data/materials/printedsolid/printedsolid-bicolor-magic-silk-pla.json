@@ -1,0 +1,476 @@
+{
+  "brand_id": "printedsolid",
+  "external_ids": {
+    "ofd_path": "printedsolid/PLA/bicolor_magic_silk_pla",
+    "ofd_uuid": "c3add0ed-7bd9-4ca8-b7f5-13ec6f4c5965"
+  },
+  "id": "printedsolid-bicolor-magic-silk-pla",
+  "material_class": "PLA",
+  "name": "Bicolor Magic Silk PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c3add0ed-7bd9-4ca8-b7f5-13ec6f4c5965",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/printedsolid/PLA/bicolor_magic_silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "66857833-8695-4581-84be-b382fb3232f1"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-black-bronze",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#99A45F"
+      ],
+      "name": "Black-Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "61991e35-5833-4816-97f6-12217ed3e592"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "526dd8d7-16c2-434f-becb-5ef0dabae98e"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-black-copper",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#000000",
+        "#863938"
+      ],
+      "name": "Black-Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a44aed16-8614-44c7-9bf0-3b069e07bf68"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a6f28cf-f853-4720-9a26-d556386817b5"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-blue-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#41A840"
+      ],
+      "name": "Blue-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67783af2-d863-4f93-a936-99406452b449"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b0c65c17-fc24-4bcb-a487-365c98578353"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-blue-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0353BA",
+        "#E72F1D"
+      ],
+      "name": "Blue-Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b9e3180d-46c0-4fae-9910-2547127a3252"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "22d9b05e-eb5d-4dd6-86f7-01a9c79e880b"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-blue-redwine",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#ED1536"
+      ],
+      "name": "Blue-Redwine",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e7ea6a5e-397c-4fef-a317-36841a70c5b4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "38e91bb3-c077-4b69-a85e-deec3ecb7a08"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-blue-rosered",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#C80181"
+      ],
+      "name": "Blue-RoseRed",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "298bf399-59b7-497e-9556-04d8cc99c0c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "52073533-019a-44c1-87bf-f5d1a262c3bf"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-blue-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0099E6",
+        "#EBFF57"
+      ],
+      "name": "Blue-Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dbcb433f-bad6-4012-8a0f-0278b12596c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8d76ce39-c473-4e9c-8d40-25358c85d059"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-darkblue-darkgreen",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#0E21AE",
+        "#206233"
+      ],
+      "name": "DarkBlue-DarkGreen",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b7c07471-a6ff-4da8-8d47-0064d592b1be"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "05a58a6f-91fe-43a1-a4d8-646dcf67536c"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-gold-copper",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#863938"
+      ],
+      "name": "Gold -Copper",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "41e0e24c-710a-44ad-958a-cae05d475944"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e69939da-2a26-4079-a49c-b8122e239a6c"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-gold-red",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#DE1619"
+      ],
+      "name": "Gold-Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7dc57fd1-e732-4746-b618-fa62626b2850"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1f829128-7c57-4ba4-a35b-7d8ecd9a8942"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-gold-rosered",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#C90D6E"
+      ],
+      "name": "Gold-RoseRed",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c39cc582-1ab7-4544-b2f3-43ca04453353"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d8e23950-1d39-4812-8961-cc0b5af08609"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-gold-silver",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#FFCB47",
+        "#A8B0BD"
+      ],
+      "name": "Gold-Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e72be026-4485-4159-ac8b-738fb79d3840"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a2cc7da3-1a68-4468-85fe-02a1fa6562ff"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-purple-yellow",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#EBFF57",
+        "#5C50E0"
+      ],
+      "name": "Purple-Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14d44090-548d-4148-8280-db67f7c41f0c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "01b26fba-4497-4818-986f-0dd584fde76d"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-purplered-darkgreen",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#1E5A4F",
+        "#C80181"
+      ],
+      "name": "PurpleRed-DarkGreen",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf25bfc2-8757-4b31-bcb4-9fc8edcfa2d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "867e91a8-c0a3-4010-81ea-e8f519dfda92"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-purplered-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#B645A9",
+        "#41A840"
+      ],
+      "name": "Purplered-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c08b1132-6be7-4c35-8181-e04682f514eb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "788a04b4-966f-4026-bebd-29acf48b85cd"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-silver-black",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#A8B0BD",
+        "#000000"
+      ],
+      "name": "Silver-Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b0190108-1223-4cf6-8f85-69b5a0013be1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "543c5d28-0f6e-4957-87e3-3d763110a55a"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-silver-bronze",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#A8B0BD",
+        "#99A45F"
+      ],
+      "name": "Silver-Bronze",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "541e56c0-4288-41ee-969b-17cd47de45dc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "24ac4f5f-496d-4110-b3ac-571730e05fce"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-silver-darkblue",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#A8B0BD",
+        "#0E21AE"
+      ],
+      "name": "Silver-DarkBlue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d8d81e95-f038-4162-ac54-3d52c7fa52a6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "84d082fe-8723-4b82-9552-ab3e9966315b"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-silver-green",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#A8B0BD",
+        "#1E5A4F"
+      ],
+      "name": "Silver-Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0039ec4-47f6-40cf-8044-560224b441c1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1666b98b-bcba-4398-af54-10a8ffdcd3dd"
+      },
+      "finish": "silk",
+      "id": "printedsolid-bicolor-magic-silk-pla-silver-purple",
+      "multi_color_direction": "coaxial",
+      "multi_color_hexes": [
+        "#A8B0BD",
+        "#5C50E0"
+      ],
+      "name": "Silver-Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2fedc37a-c8df-4d6d-b34a-ec6e11f8df5e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "brand_id": "extrudr",
+  "external_ids": {
+    "ofd_path": "extrudr/ABS/durapro_abs",
+    "ofd_uuid": "bfb3984c-249d-4f7d-8bac-37794ab14342",
+    "spoolmandb_id": "extrudr/durapro/abs"
+  },
+  "id": "extrudr-durapro-abs",
+  "material_class": "ABS",
+  "name": "DuraPro ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bfb3984c-249d-4f7d-8bac-37794ab14342",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/extrudr/ABS/durapro_abs"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "extrudr/durapro/abs",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/extrudr.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1020,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 260,
+        "type": "plastic"
+      },
+      {
+        "tare_weight_g": 600,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3a43ef36-d78b-49a9-b433-6059354863fc",
+        "spoolmandb_id": "extrudr/durapro/abs/anthracite"
+      },
+      "hex": "#55555E",
+      "id": "extrudr-durapro-abs-anthracite",
+      "name": "Anthracite",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0d3c0bbb-e709-4419-9570-579e5cfd60cb"
+          },
+          "gtin": {
+            "spool": "9010241082063"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c33b66a4-f2b5-4996-be5f-91b4221c807a"
+          },
+          "gtin": {
+            "spool": "9010241092062"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be007184-0136-43cc-9e39-8c63115844d5"
+          },
+          "gtin": {
+            "spool": "9010241085064"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2b218ef6-3e48-48bd-ba36-6f89458d9969",
+        "spoolmandb_id": "extrudr/durapro/abs/black"
+      },
+      "hex": "#000000",
+      "id": "extrudr-durapro-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "08b6e780-1f34-4ddd-b197-bcd18b9018c0"
+          },
+          "gtin": {
+            "spool": "9010241082025"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "5937d38d-c853-4c40-aa1a-b5daf7ec1374"
+          },
+          "gtin": {
+            "spool": "9010241092024"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f66589b3-6688-4deb-a4dd-fc052df80a3e"
+          },
+          "gtin": {
+            "spool": "9010241081028"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "916287be-1df4-4650-8cd7-7efee68fb8ff"
+          },
+          "gtin": {
+            "spool": "9010241087020"
+          },
+          "net_weight_g": 5000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "484d210d-4570-4940-b79b-09fcf7aab8fd"
+          },
+          "gtin": {
+            "spool": "9010241085026"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5b639c7c-5c2b-4048-8bb8-550b16f8883b",
+        "spoolmandb_id": "extrudr/durapro/abs/blue"
+      },
+      "hex": "#0353BA",
+      "id": "extrudr-durapro-abs-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5e70d4e8-1eb5-4375-84a2-ce1531b97f44"
+          },
+          "gtin": {
+            "spool": "9010241082148"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "86611d52-6716-45e6-95e2-ea9e292a63f7"
+          },
+          "gtin": {
+            "spool": "9010241092147"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a49d74a0-fca1-44f0-badd-a1e2e2516716"
+          },
+          "gtin": {
+            "spool": "9010241081141"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8034e886-f766-444b-afaf-6048347a66a8"
+          },
+          "gtin": {
+            "spool": "9010241085149"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ea4fdf07-7913-4dd6-99e5-cc479adb27d3",
+        "spoolmandb_id": "extrudr/durapro/abs/grey"
+      },
+      "hex": "#C5C5BF",
+      "id": "extrudr-durapro-abs-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9b9345b8-79ff-4495-b3b1-b2aab17bd5a7"
+          },
+          "gtin": {
+            "spool": "9010241082049"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3cd8b798-fe41-478c-8907-a2e4ea98cf99"
+          },
+          "gtin": {
+            "spool": "9010241092048"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32a3cc07-f08a-451d-88d6-e764bbf780a2"
+          },
+          "gtin": {
+            "spool": "9010241081042"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "321dc046-20c2-4534-aa73-4f233ab0efd2",
+        "spoolmandb_id": "extrudr/durapro/abs/metallic"
+      },
+      "hex": "#63646B",
+      "id": "extrudr-durapro-abs-metallic",
+      "name": "Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cea4819e-7669-4206-a9fe-3427c58029b6"
+          },
+          "gtin": {
+            "spool": "9010241082056"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ab1bd038-f42c-492b-a9bc-acc26b69f028"
+          },
+          "gtin": {
+            "spool": "9010241092055"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32bec97f-92e1-4052-85fa-2d4b03461c2c"
+          },
+          "gtin": {
+            "spool": "9010241085057"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5f0f0d76-433e-4329-aa92-6d05508507d0",
+        "spoolmandb_id": "extrudr/durapro/abs/nature"
+      },
+      "hex": "#EFE8D8",
+      "id": "extrudr-durapro-abs-nature",
+      "name": "Nature",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6886e9f6-4136-470b-9dbb-6100c2207ae2"
+          },
+          "gtin": {
+            "spool": "9010241082032"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7b9bc51f-7f5b-4a13-a0fa-bbc8c562ad19"
+          },
+          "gtin": {
+            "spool": "9010241092031"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "737537dc-38d9-4921-a711-1b342d407d9c"
+          },
+          "gtin": {
+            "spool": "9010241081035"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0b008047-677a-4828-963e-0eabb0efaa3f"
+          },
+          "gtin": {
+            "spool": "9010241091034"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ab593ef-163e-48b6-a9cb-c397048592bb"
+          },
+          "gtin": {
+            "spool": "9010241085033"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a2dc42cf-43a2-4fe0-9f02-9e02719a2eb9",
+        "spoolmandb_id": "extrudr/durapro/abs/red"
+      },
+      "hex": "#E03F26",
+      "id": "extrudr-durapro-abs-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77be21e7-968f-4740-9164-1867698c0f83"
+          },
+          "gtin": {
+            "spool": "9010241082155"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e42d76e8-4d1b-4cbf-b588-b5afa4d1a66a"
+          },
+          "gtin": {
+            "spool": "9010241092154"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6e706f2f-7ff5-4ee7-80fd-8a21d2adeb14"
+          },
+          "gtin": {
+            "spool": "9010241081158"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29f28a3c-e61b-4bb8-8963-b6a6fe0e393d",
+        "spoolmandb_id": "extrudr/durapro/abs/silver"
+      },
+      "hex": "#C9D0D4",
+      "id": "extrudr-durapro-abs-silver",
+      "name": "Silver",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d78480a-db78-458e-888a-98eb32be50cf"
+          },
+          "gtin": {
+            "spool": "9010241082087"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92e601a2-8803-4bc8-b334-151555f5aa6f"
+          },
+          "gtin": {
+            "spool": "9010241084081"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "14c00ef3-645b-4a13-ab1a-2c7a94f2940d",
+        "spoolmandb_id": "extrudr/durapro/abs/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "extrudr-durapro-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "defa72f7-7ce9-4ec9-95db-a5e68f62ff4c"
+          },
+          "gtin": {
+            "spool": "9010241082018"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "17623466-ccb2-4142-aabf-5fa18c03b2f6"
+          },
+          "gtin": {
+            "spool": "9010241092017"
+          },
+          "net_weight_g": 750,
+          "spool_type": "plastic",
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a80d7786-f0cc-4545-9a02-8516ce759c96"
+          },
+          "gtin": {
+            "spool": "9010241081011"
+          },
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 2000,
+          "spool_type": "plastic",
+          "tare_weight_g": 600
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9568469d-659c-4192-9cdf-69c88b1e6ce6"
+          },
+          "gtin": {
+            "spool": "9010241085019"
+          },
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 10000,
+          "spool_type": "plastic",
+          "tare_weight_g": 1020
+        }
+      ]
+    }
+  ]
+}

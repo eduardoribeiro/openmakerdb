@@ -1,0 +1,121 @@
+{
+  "brand_id": "eolas-prints",
+  "external_ids": {
+    "ofd_path": "eolas_prints/PLA/high_speed_pla",
+    "ofd_uuid": "aca9119e-3946-47de-a8d9-cb8335dbd3eb"
+  },
+  "id": "eolas-prints-high-speed-pla",
+  "material_class": "PLA",
+  "name": "High Speed PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aca9119e-3946-47de-a8d9-cb8335dbd3eb",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/eolas_prints/PLA/high_speed_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 200
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a0f2d222-c614-432c-9583-87a39c012f35"
+      },
+      "hex": "#000000",
+      "id": "eolas-prints-high-speed-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "58345491-3c20-48fc-8d09-b2bec3c6759b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7d90bedf-3ba0-4139-9b97-019a29fa6849"
+      },
+      "hex": "#0E21AE",
+      "id": "eolas-prints-high-speed-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e85af5fd-1b7a-4ff9-8ae9-633154ff5479"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8ab185f-2028-4459-b1d9-345ca71fddc7"
+      },
+      "hex": "#A2AAAD",
+      "id": "eolas-prints-high-speed-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c35ba5d2-50ef-4ae0-88f3-1031cc709a90"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b6be6428-145a-46e3-af1a-d70e57d2b331"
+      },
+      "hex": "#EC0000",
+      "id": "eolas-prints-high-speed-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "234159d4-1801-4a12-b8f1-65d75198e5ca"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0760e607-fd6e-4bd7-996a-e24e4d7c5500"
+      },
+      "hex": "#F5F5F5",
+      "id": "eolas-prints-high-speed-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7350b053-230d-4ffa-943b-b3557671fc28"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

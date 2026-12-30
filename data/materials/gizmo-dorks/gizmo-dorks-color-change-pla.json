@@ -1,0 +1,116 @@
+{
+  "brand_id": "gizmo-dorks",
+  "external_ids": {
+    "ofd_path": "gizmo_dorks/PLA/color_change_pla",
+    "ofd_uuid": "000b8b52-49d2-49bb-b06c-15499e013850"
+  },
+  "id": "gizmo-dorks-color-change-pla",
+  "material_class": "PLA",
+  "name": "Color Change PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "000b8b52-49d2-49bb-b06c-15499e013850",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/gizmo_dorks/PLA/color_change_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 225,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e622b4e3-7db1-4c96-906d-4a6ec1fb8a8d"
+      },
+      "id": "gizmo-dorks-color-change-pla-blue-to-white",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#0378D0"
+      ],
+      "name": "Blue to White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2490606c-6f2e-46ba-bdc1-26b7003cd42c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a405aec-b63e-49ac-bbd6-b021fe2ba0d6"
+      },
+      "id": "gizmo-dorks-color-change-pla-green-to-yellow",
+      "multi_color_hexes": [
+        "#FBE200",
+        "#91C500"
+      ],
+      "name": "Green to Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b6dd782-faa7-4574-914c-b6cfc720387b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0d1e3e3f-4be2-4dce-8396-5087a292da5d"
+      },
+      "id": "gizmo-dorks-color-change-pla-grey-to-white",
+      "multi_color_hexes": [
+        "#FFFFFF",
+        "#9FA4A8"
+      ],
+      "name": "Grey to White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb057502-4470-4f49-bef1-f646d2192e5e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "95e05b98-9ca1-4c57-894f-5b71ce0f76b2"
+      },
+      "id": "gizmo-dorks-color-change-pla-purple-to-pink",
+      "multi_color_hexes": [
+        "#6C47B2",
+        "#C80181"
+      ],
+      "name": "Purple to Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8710c7c-b063-4502-8705-7ae317c8d000"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

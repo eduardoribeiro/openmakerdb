@@ -1,0 +1,78 @@
+{
+  "brand_id": "3do",
+  "external_ids": {
+    "ofd_path": "3do/PETG/petg",
+    "ofd_uuid": "04b0181d-4aac-4377-94ec-0b34ae49b334",
+    "spoolmandb_id": "3do/petg/petg"
+  },
+  "id": "3do-petg",
+  "material_class": "PETG",
+  "name": "PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "04b0181d-4aac-4377-94ec-0b34ae49b334",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3do/PETG/petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "3do/petg/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/3do.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "27afd3eb-d05e-4fec-9e25-0dcb0792e8ac",
+        "spoolmandb_id": "3do/petg/petg/black"
+      },
+      "hex": "#0A0A0A",
+      "id": "3do-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "641c8c26-322f-4c11-ad23-395bce3bcba5"
+          },
+          "gtin": {
+            "spool": "571203013010"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8e45f4ba-da4a-4a2a-9cd9-fcafa5da1557",
+        "spoolmandb_id": "3do/petg/petg/transparent"
+      },
+      "hex": "#EDEDED",
+      "id": "3do-petg-transparent",
+      "name": "Transparent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b571624-adc0-4799-a8a8-afccef315ba1"
+          },
+          "gtin": {
+            "spool": "571203013020"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "sakata-3d",
+  "external_ids": {
+    "ofd_path": "sakata_3d/HIPS/hips",
+    "ofd_uuid": "e8b91d86-d38e-404a-bb17-8b409a889629"
+  },
+  "id": "sakata-3d-hips",
+  "material_class": "HIPS",
+  "name": "HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e8b91d86-d38e-404a-bb17-8b409a889629",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/sakata_3d/HIPS/hips"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 75,
+      "min": 65
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 245,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cbbf0d9b-79bc-47b7-8bf9-3784aa8b8c0f"
+      },
+      "hex": "#000000",
+      "id": "sakata-3d-hips-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e56bdbb-9582-484a-9dea-239afe8a5a43"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bb50f99a-f714-405d-9511-6fd96f9e8301"
+      },
+      "hex": "#F5F5F4",
+      "id": "sakata-3d-hips-natural-white",
+      "name": "Natural white",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92af76f3-1d09-429c-8dd0-fa85399cf4a4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

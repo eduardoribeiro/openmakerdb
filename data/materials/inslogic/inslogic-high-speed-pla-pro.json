@@ -1,0 +1,186 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/PLA/high_speed_pla_pro",
+    "ofd_uuid": "71c7a605-01d3-4334-bdee-748423ec0479",
+    "spoolmandb_id": "inslogic/high-speed-pro/pla"
+  },
+  "id": "inslogic-high-speed-pla-pro",
+  "material_class": "PLA",
+  "name": "High Speed PLA Pro",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "71c7a605-01d3-4334-bdee-748423ec0479",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/PLA/high_speed_pla_pro"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "inslogic/high-speed-pro/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/inslogic.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.26,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 232,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "eca2609e-aa1b-4145-a287-62769464a5a4",
+        "spoolmandb_id": "inslogic/high-speed-pro/pla/black"
+      },
+      "hex": "#101820",
+      "id": "inslogic-high-speed-pla-pro-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5b077f07-55e0-4e06-ae94-54bd67fbbf2c"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "cbdd5acc-1811-4cf0-aeda-05254adfcb4f",
+        "spoolmandb_id": "inslogic/high-speed-pro/pla/blue"
+      },
+      "hex": "#0032A0",
+      "id": "inslogic-high-speed-pla-pro-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3a128c0-a8c1-450e-a6ea-66960438edbb"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3fdda9a4-5d9e-4662-bd81-4048abbe242f",
+        "spoolmandb_id": "inslogic/high-speed-pro/pla/green"
+      },
+      "hex": "#00AA13",
+      "id": "inslogic-high-speed-pla-pro-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57638d28-16eb-421b-aecc-7c8bd6a7ed77"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5765b10a-5da0-4b34-8406-9ff9f2ce3bc5",
+        "spoolmandb_id": "inslogic/high-speed-pro/pla/grey"
+      },
+      "hex": "#A7A8A9",
+      "id": "inslogic-high-speed-pla-pro-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57371c3c-35b1-46cd-8bce-d44f5554c819"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55b401d5-7aed-49ca-8504-e33e911c513f",
+        "spoolmandb_id": "inslogic/high-speed-pro/pla/red"
+      },
+      "hex": "#CD001A",
+      "id": "inslogic-high-speed-pla-pro-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78d07801-4a1f-4c12-8b99-7498cba4dc7b"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c687f229-74e2-490c-b6e0-40f4f302946c",
+        "spoolmandb_id": "inslogic/high-speed-pro/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "inslogic-high-speed-pla-pro-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c88c440-12d8-4961-9992-a5e6e18f67d9"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81e00f85-77c7-4cab-8dac-3d1aaa3b044a",
+        "spoolmandb_id": "inslogic/high-speed-pro/pla/yellow"
+      },
+      "hex": "#F8E600",
+      "id": "inslogic-high-speed-pla-pro-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37f004ef-b276-4128-be6b-da5baffc1610"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 232
+        }
+      ]
+    }
+  ]
+}

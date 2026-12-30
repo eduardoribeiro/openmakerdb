@@ -1,0 +1,56 @@
+{
+  "brand_id": "inslogic",
+  "external_ids": {
+    "ofd_path": "inslogic/ABS/abs_fr_v0",
+    "ofd_uuid": "4281fd73-86ee-45b7-8a09-b8eff95a2f29"
+  },
+  "id": "inslogic-abs-fr-v0",
+  "material_class": "ABS",
+  "name": "ABS FR V0",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "4281fd73-86ee-45b7-8a09-b8eff95a2f29",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/inslogic/ABS/abs_fr_v0"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "1617ef4e-5371-4353-9c17-56366a8bae3a"
+      },
+      "hex": "#F5F5DC",
+      "id": "inslogic-abs-fr-v0-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d7d1d3a5-3980-475a-b3de-5f437a3e1afb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

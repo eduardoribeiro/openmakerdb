@@ -1,0 +1,240 @@
+{
+  "brand_id": "qidi-tech",
+  "external_ids": {
+    "ofd_path": "qidi_tech/PLA/basic",
+    "ofd_uuid": "871e64f6-6d66-48db-b5f5-23554b38329f",
+    "spoolmandb_id": "qidi-tech/basic/pla"
+  },
+  "id": "qidi-tech-pla-basic",
+  "material_class": "PLA",
+  "name": "PLA Basic",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "871e64f6-6d66-48db-b5f5-23554b38329f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/qidi_tech/PLA/basic"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "qidi-tech/basic/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/qiditech.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.17,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 245,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f49d9d80-1660-42e1-aafc-5f0938bebdb1",
+        "spoolmandb_id": "qidi-tech/basic/pla/black"
+      },
+      "hex": "#000000",
+      "id": "qidi-tech-pla-basic-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "159c4906-e48e-44e2-a35a-9ee45d342677"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3cd46eb1-a388-43d6-946b-1248085a9eb7",
+        "spoolmandb_id": "qidi-tech/basic/pla/blue"
+      },
+      "hex": "#0074BC",
+      "id": "qidi-tech-pla-basic-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a527ffd2-6527-4e5a-a90e-9b76e9c323e5"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "aec88aae-b887-4d5c-8fe8-a481c70bd8e5",
+        "spoolmandb_id": "qidi-tech/basic/pla/brown"
+      },
+      "hex": "#6D3F2B",
+      "id": "qidi-tech-pla-basic-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6c89f58-a298-420b-91ba-b85b51c31d2f"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f67bf813-ea4e-4d35-b759-f8d5525fdfbc",
+        "spoolmandb_id": "qidi-tech/basic/pla/dark-green"
+      },
+      "hex": "#1F4E3A",
+      "id": "qidi-tech-pla-basic-dark-green",
+      "name": "Dark Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ebe6522-9f76-4d74-8823-5b1406caf444"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c454df10-b553-4ecb-963a-6c9c1812c484",
+        "spoolmandb_id": "qidi-tech/basic/pla/gray"
+      },
+      "hex": "#888B8D",
+      "id": "qidi-tech-pla-basic-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b04064a5-b262-456d-9928-8d4505b6bba6"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bbd8171e-1616-44d8-bd49-2bf9955d394d",
+        "spoolmandb_id": "qidi-tech/basic/pla/red"
+      },
+      "hex": "#D3100C",
+      "id": "qidi-tech-pla-basic-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2097bf53-f13d-494e-b54b-5603f73604ed"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0b2525e4-0ac5-4fe3-947b-192a7d82eaaf",
+        "spoolmandb_id": "qidi-tech/basic/pla/skin"
+      },
+      "hex": "#E3BC9A",
+      "id": "qidi-tech-pla-basic-skin",
+      "name": "Skin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "49a0d7ba-1d73-4277-b9c9-ed5dd96f6fc4"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1653a1f-912f-47a6-a699-0e1e8ee07dfd",
+        "spoolmandb_id": "qidi-tech/basic/pla/sky-blue"
+      },
+      "hex": "#9BCBEB",
+      "id": "qidi-tech-pla-basic-sky-blue",
+      "name": "Sky Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f894a7e7-aa0a-4207-9cc2-582e43e460fe"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1ed59e3-ae1a-4c6a-8358-f46ac9a40b18",
+        "spoolmandb_id": "qidi-tech/basic/pla/white"
+      },
+      "hex": "#F2F0EB",
+      "id": "qidi-tech-pla-basic-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90421c4c-e759-403c-89e2-ba3d5c44dee2"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af5c9875-dae3-48a6-b172-75bb42617757",
+        "spoolmandb_id": "qidi-tech/basic/pla/yellow"
+      },
+      "hex": "#F8C711",
+      "id": "qidi-tech-pla-basic-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5124bed-48de-4caa-b350-b261f6a8285d"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 245
+        }
+      ]
+    }
+  ]
+}

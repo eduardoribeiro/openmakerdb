@@ -1,0 +1,70 @@
+{
+  "brand_id": "colorfabb",
+  "external_ids": {
+    "ofd_path": "colorfabb/PLA/semi_pla",
+    "ofd_uuid": "ffe5bb1a-e2db-4645-ac71-a0d9164b9d7a"
+  },
+  "id": "colorfabb-semi-pla",
+  "material_class": "PLA",
+  "name": "Semi PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ffe5bb1a-e2db-4645-ac71-a0d9164b9d7a",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/colorfabb/PLA/semi_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "52719805-964b-40fe-a3ad-76c615fa9d32"
+      },
+      "hex": "#000000",
+      "id": "colorfabb-semi-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9aa2ec8b-199c-491b-b234-6b5ff91b60af"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91f94888-6f2c-49ea-b6db-1867140a7922"
+      },
+      "hex": "#FFFFFF",
+      "id": "colorfabb-semi-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "77409107-6e7b-4835-98af-10e0405eb789"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

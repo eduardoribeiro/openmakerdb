@@ -1,0 +1,53 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PETG/cf_petg",
+    "ofd_uuid": "6dce04ff-91ae-4b6d-bcd2-28a9a7d96997"
+  },
+  "id": "smart-materials-3d-petg-cf",
+  "material_class": "PETG",
+  "name": "PETG CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "6dce04ff-91ae-4b6d-bcd2-28a9a7d96997",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PETG/cf_petg"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 90,
+      "min": 60
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 255,
+      "min": 235
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "36ed8a50-8722-4335-8f9c-9a61b7874043"
+      },
+      "hex": "#000000",
+      "id": "smart-materials-3d-petg-cf-cf",
+      "name": "Cf",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "56e9b243-e0d3-450c-a874-42fcdffccc44"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

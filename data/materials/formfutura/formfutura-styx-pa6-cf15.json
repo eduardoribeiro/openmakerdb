@@ -1,0 +1,130 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PA6/pa6_cf",
+    "ofd_uuid": "27247dca-7d6e-484b-81ef-0f6dd111357f"
+  },
+  "id": "formfutura-styx-pa6-cf15",
+  "material_class": "PA6",
+  "name": "STYX PA6-CF15",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "27247dca-7d6e-484b-81ef-0f6dd111357f",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PA6/pa6_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.18,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 295,
+      "min": 255
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 1040,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 625,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 785,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a9fdaa82-1317-4383-bcf8-5776fc2cb625"
+      },
+      "hex": "#000000",
+      "id": "formfutura-styx-pa6-cf15-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "807d4927-5e0d-47e6-ae67-5480b2e6fbce"
+          },
+          "gtin": {
+            "spool": "8720574293944"
+          },
+          "net_weight_g": 500,
+          "sku": "SX65-175BLCK-00500",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b13fce5d-36c2-450b-9bc5-175168a4d908"
+          },
+          "gtin": {
+            "spool": "8720629064093"
+          },
+          "net_weight_g": 2300,
+          "sku": "SX65-175BLCK-02300",
+          "tare_weight_g": 625
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "09b9cfc8-6183-40c4-bc13-776ba33d3118"
+          },
+          "gtin": {
+            "spool": "8720629064109"
+          },
+          "net_weight_g": 4500,
+          "sku": "SX65-175BLCK-04500",
+          "tare_weight_g": 785
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e1b472f-e986-4fb2-849b-f33baf3d674f"
+          },
+          "gtin": {
+            "spool": "8720629064116"
+          },
+          "net_weight_g": 8000,
+          "sku": "SX65-175BLCK-08000",
+          "tare_weight_g": 1040
+        }
+      ]
+    },
+    {
+      "discontinued": true,
+      "external_ids": {
+        "ofd_uuid": "edc0d43f-dbfc-456e-a635-61e67bf02913"
+      },
+      "hex": "#000000",
+      "id": "formfutura-styx-pa6-cf15-luvocom-3f-paht-cf-9891-black",
+      "name": "LUVOCOM 3F PAHT CF 9891 Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8de7e5c1-fbf8-42c5-8c13-e3148c5d79a7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

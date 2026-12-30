@@ -1,0 +1,138 @@
+{
+  "brand_id": "francofil",
+  "external_ids": {
+    "ofd_path": "francofil/ASA/asa",
+    "ofd_uuid": "ad3d61fe-cb2d-4430-9dc1-1325964b1475"
+  },
+  "id": "francofil-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "ad3d61fe-cb2d-4430-9dc1-1325964b1475",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/francofil/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 240
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "2d8ea37b-4163-443f-b9c8-957c17b989e0"
+      },
+      "hex": "#000000",
+      "id": "francofil-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27c9e3c9-7cbb-4865-8b80-5f84229f620c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0c4a0444-1ae5-4dd6-8d81-05030357b1bd"
+      },
+      "hex": "#F5F5F5",
+      "id": "francofil-asa-blanc",
+      "name": "Blanc",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd035f38-8ebd-4e09-9084-d496f0a00273"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43fe2d04-c4cf-4ba2-a1f1-17c1a6079e6e"
+      },
+      "hex": "#6F727E",
+      "id": "francofil-asa-gris",
+      "name": "Gris",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "059eb7a4-7d51-45a9-8869-9746ff5a7066"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c94d9130-6cf1-4963-bd48-f1325dbdf692"
+      },
+      "hex": "#E80078",
+      "id": "francofil-asa-rose-fme-pmuc",
+      "name": "Rose FME PMUC",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2deaa7ad-e58a-484d-8e5b-a2a53b4aa1ee"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5852ea44-b6bb-485d-b3ea-90001cd01bd0"
+      },
+      "hex": "#E72F1D",
+      "id": "francofil-asa-rouge",
+      "name": "Rouge",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cabe393d-91e5-4f81-9f74-0f88a8897e29"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "06feccd3-3a9d-492a-8b64-c47f3626c7d2"
+      },
+      "hex": "#F9F3E5",
+      "id": "francofil-asa-virgin",
+      "name": "Virgin",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5bec3e38-3c17-476b-9a13-bb2036f944d7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

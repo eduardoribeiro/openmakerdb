@@ -1,0 +1,126 @@
+{
+  "brand_id": "push-plastic",
+  "external_ids": {
+    "ofd_path": "push_plastic/ABS/matte_abs",
+    "ofd_uuid": "aef7777c-1d33-416a-ab95-07f16f9712f3"
+  },
+  "id": "push-plastic-matte-abs",
+  "material_class": "ABS",
+  "name": "Matte ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "aef7777c-1d33-416a-ab95-07f16f9712f3",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/push_plastic/ABS/matte_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.04,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 260,
+      "min": 230
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4a8c4dd2-19ad-42f4-941d-3c88397620e8"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "push-plastic-matte-abs-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d4d622a-5e63-441a-b631-6be25e6d2a4b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8dcab52b-acf8-4cff-ad74-733011077fc6"
+      },
+      "finish": "matte",
+      "hex": "#4C5051",
+      "id": "push-plastic-matte-abs-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c3c7e0b3-342b-46fc-8f85-f7db6128309a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ff9da6a-5dd3-4314-9509-33072cb8e919"
+      },
+      "finish": "matte",
+      "hex": "#C5C5BF",
+      "id": "push-plastic-matte-abs-light-grey",
+      "name": "Light Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc690044-c078-4a28-a5cb-f2dc21b41464"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb3270c1-9168-4443-838c-2ba536f75d78"
+      },
+      "finish": "matte",
+      "hex": "#DFDFD3",
+      "id": "push-plastic-matte-abs-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e90fad66-4eb3-4ea1-8c50-5c47859f3649"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ca458915-08f1-4a81-b3ca-43980a25036d"
+      },
+      "finish": "matte",
+      "hex": "#FFFFFF",
+      "id": "push-plastic-matte-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c882083b-5cd2-43a6-b63b-e80c2fa74a7a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "spoolmandb_id": "polymaker/fiberon/pa12-cf10"
+  },
+  "id": "polymaker-fiberon-pa12-cf10",
+  "material_class": "PA12-CF10",
+  "name": "Fiberon™",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "polymaker/fiberon/pa12-cf10",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/polymaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 25
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "flags": [
+      "carbon-fiber"
+    ],
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 280
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 190,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 425,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "polymaker/fiberon/pa12-cf10/black"
+      },
+      "hex": "#302F2F",
+      "id": "polymaker-fiberon-pa12-cf10-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 500,
+          "spool_type": "cardboard",
+          "tare_weight_g": 190
+        },
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 425
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "brand_id": "epax",
+  "external_ids": {
+    "ofd_path": "epax/PLA/luminous_high_speed_glow_pla",
+    "ofd_uuid": "414cff17-bee0-415d-aaf3-2d2d10526d8b"
+  },
+  "id": "epax-luminous-high-speed-glow-pla",
+  "material_class": "PLA",
+  "name": "Luminous High Speed Glow PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "414cff17-bee0-415d-aaf3-2d2d10526d8b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/epax/PLA/luminous_high_speed_glow_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "bde901ae-a874-4994-a956-978bc222dda3"
+      },
+      "glow": true,
+      "id": "epax-luminous-high-speed-glow-pla-green",
+      "multi_color_hexes": [
+        "#70FA00",
+        "#DEE2DA"
+      ],
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2370f47-7089-44d0-8b08-04a9350280db"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4e52c929-ffc7-4ae9-91ae-8ca9ab103a16"
+      },
+      "glow": true,
+      "id": "epax-luminous-high-speed-glow-pla-rainbow",
+      "multi_color_hexes": [
+        "#62E480",
+        "#00BFB3",
+        "#FBE0B1",
+        "#F5EC97"
+      ],
+      "name": "Rainbow",
+      "pattern": "gradient",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c61229f7-efff-4c81-ae4b-57380b3fbd46"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

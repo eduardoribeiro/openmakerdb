@@ -1,0 +1,89 @@
+{
+  "brand_id": "bavaria-filaments",
+  "external_ids": {
+    "ofd_path": "bavaria_filaments/PLA/pla_marmor_sandstein",
+    "ofd_uuid": "38c18e13-2642-4a37-81ac-97df745307a8"
+  },
+  "id": "bavaria-filaments-pla-marmor-sandstein",
+  "material_class": "PLA",
+  "name": "PLA Marmor/Sandstein",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "38c18e13-2642-4a37-81ac-97df745307a8",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bavaria_filaments/PLA/pla_marmor_sandstein"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "5ff05194-c7fd-49ad-9b09-62b8641a9869"
+      },
+      "hex": "#C8CBC8",
+      "id": "bavaria-filaments-pla-marmor-sandstein-grau",
+      "name": "Grau",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6faf4bfb-c619-49f5-a63f-14a228ccc246"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9747d3ce-02f7-4627-8c39-f7d0cd2ad830"
+      },
+      "hex": "#CFAC82",
+      "id": "bavaria-filaments-pla-marmor-sandstein-sandstein",
+      "name": "Sandstein",
+      "pattern": "stone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "64038626-89ad-4c46-a1cf-dfc3a949e171"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8a55ab3-76c5-4f19-afe4-2096a0c3da00"
+      },
+      "hex": "#FAFAFA",
+      "id": "bavaria-filaments-pla-marmor-sandstein-wei",
+      "name": "Weiß",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f4ddda8-aafb-47cc-aa62-fdd58952574a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "refill"
+        }
+      ]
+    }
+  ]
+}

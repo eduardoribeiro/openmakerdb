@@ -1,0 +1,148 @@
+{
+  "brand_id": "protopasta",
+  "external_ids": {
+    "ofd_path": "protopasta/PETG/simply_petg",
+    "ofd_uuid": "e560a527-6928-4834-8843-ee4bbdb2ac10",
+    "spoolmandb_id": "protopasta/simply/petg"
+  },
+  "id": "protopasta-simply-petg",
+  "material_class": "PETG",
+  "name": "Simply PETG",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "e560a527-6928-4834-8843-ee4bbdb2ac10",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/protopasta/PETG/simply_petg"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "protopasta/simply/petg",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/protopasta.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 80,
+      "min": 80
+    },
+    "density_g_cm3": 1.2,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 250
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 75,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "22e703e1-3d86-48a0-8895-844fdf61f6a6",
+        "spoolmandb_id": "protopasta/simply/petg/black"
+      },
+      "finish": "glossy",
+      "hex": "#101010",
+      "id": "protopasta-simply-petg-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ccfc6013-06ea-45d5-8d09-54cb8ce6eb0c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "79087dfd-66ca-4293-a22c-ff0dab99c803"
+          },
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bcaa2c65-0593-4c33-9ee5-df2a7075144c",
+        "spoolmandb_id": "protopasta/simply/petg/clear"
+      },
+      "finish": "glossy",
+      "hex": "#FFFFFF",
+      "id": "protopasta-simply-petg-clear",
+      "name": "Clear",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39af05c2-3d87-4419-b336-852b16663b99"
+          },
+          "gtin": {
+            "spool": "640970864822"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5981593-1b4a-46eb-9b39-5b7b87ac1fed"
+          },
+          "net_weight_g": 3000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "732aaa8f-4ee2-4bc1-ba92-da04828e2102",
+        "spoolmandb_id": "protopasta/simply/petg/white"
+      },
+      "finish": "glossy",
+      "hex": "#FCFCFC",
+      "id": "protopasta-simply-petg-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2c70c54d-fd1f-432b-8421-194e7a00a09b"
+          },
+          "gtin": {
+            "spool": "640970864891"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "44cd5fc4-1ff4-4b4c-8b01-3f5870cfb661"
+          },
+          "gtin": {
+            "spool": "640970865287"
+          },
+          "net_weight_g": 3000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 75
+        }
+      ]
+    }
+  ]
+}

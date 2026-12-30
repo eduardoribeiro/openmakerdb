@@ -1,0 +1,59 @@
+{
+  "brand_id": "creality",
+  "external_ids": {
+    "ofd_path": "creality/PC/hyper_pc",
+    "ofd_uuid": "90b3c8da-caf9-430c-817a-4ae3b23654d4"
+  },
+  "id": "creality-hyper-pc",
+  "material_class": "PC",
+  "name": "Hyper PC",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "90b3c8da-caf9-430c-817a-4ae3b23654d4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/creality/PC/hyper_pc"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "79f01337-411e-4f21-bdfb-88e090a3cc7f"
+      },
+      "hex": "#D8DDDF",
+      "id": "creality-hyper-pc-hyper-pc",
+      "name": "Hyper PC",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2352e658-9ecd-4669-9133-336360744905"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ceafdcad-13b6-4065-8f5a-10007c6373e3"
+          },
+          "net_weight_g": 750
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "51ae1727-7aae-45f9-8e9b-e2bdb942a981"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "brand_id": "fiberon",
+  "external_ids": {
+    "ofd_path": "fiberon/PA6/pa612_esd",
+    "ofd_uuid": "798e7acc-e4fa-4b7d-8d6f-17c9b53c1702"
+  },
+  "id": "fiberon-pa612-esd-pa6",
+  "material_class": "PA6",
+  "name": "PA612-ESD",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "798e7acc-e4fa-4b7d-8d6f-17c9b53c1702",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/fiberon/PA6/pa612_esd"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 50,
+      "min": 40
+    },
+    "density_g_cm3": 1.1,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 10,
+      "temp_c": 100
+    },
+    "nozzle_temp_c": {
+      "max": 300,
+      "min": 280
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "f24e1d23-34ab-47d0-9363-c18399e5bc8e"
+      },
+      "hex": "#101820",
+      "id": "fiberon-pa612-esd-pa6-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cc2f8297-c8ce-4938-bcb7-e9f3ff34f130"
+          },
+          "gtin": {
+            "spool": "6938936716211"
+          },
+          "net_weight_g": 500
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "439e1d6f-9e23-4322-a4bd-5bf45fe45672"
+          },
+          "gtin": {
+            "spool": "6938936716228"
+          },
+          "net_weight_g": 3000
+        }
+      ]
+    }
+  ]
+}

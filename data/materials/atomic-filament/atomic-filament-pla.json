@@ -1,0 +1,1408 @@
+{
+  "brand_id": "atomic-filament",
+  "external_ids": {
+    "ofd_path": "atomic_filament/PLA/pla",
+    "ofd_uuid": "40a87c69-fb91-484e-8b14-c5d3a8e5432e"
+  },
+  "id": "atomic-filament-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "40a87c69-fb91-484e-8b14-c5d3a8e5432e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/atomic_filament/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "9135fb07-f783-46a0-8689-2f9b0d8d114b"
+      },
+      "hex": "#C80181",
+      "id": "atomic-filament-pla-amethyst-violet-gemstone-translucent",
+      "name": "Amethyst Violet Gemstone Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e771be4-86fe-47d7-b986-4d430a5dd5a0"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2710ff65-2074-4db8-a431-019b6a6409e4"
+      },
+      "hex": "#36DBE7",
+      "id": "atomic-filament-pla-aqua-gemstone-translucent",
+      "name": "Aqua Gemstone Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73727dca-d54a-40be-8f2d-846df685d275"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "100a76ba-1fc5-40e1-b937-a863ec417475"
+      },
+      "hex": "#5FBCDD",
+      "id": "atomic-filament-pla-baby-blue-v2",
+      "name": "Baby Blue v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97e916a2-230d-429c-bc43-38c286c1e0cb"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7cadbbc4-fa6f-456c-9c2c-f073e556679d"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "02df714b-4100-42f2-9da3-d0d20aad40c4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11f3e0a4-f3cf-49db-aca5-c1ac1d6cdf33"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-black-hi-flow",
+      "name": "Black Hi-Flow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "917cb0c6-1cd7-402b-9699-69dd9e161408"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2f25f5cd-cd21-4ca4-8c67-38e8833dbff8"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-black-marble",
+      "name": "Black Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "003570a8-7980-43f6-9d3f-c7c85fbdd0b4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6985f477-0488-4300-a8b2-b7daf70cc53a"
+      },
+      "hex": "#FFFFFF",
+      "id": "atomic-filament-pla-bright-white",
+      "name": "Bright White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "29306784-59ba-4802-8111-ae5e827db520"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b16ef32a-83e0-4e3d-ba5b-aaebcf9db52b"
+      },
+      "hex": "#675652",
+      "id": "atomic-filament-pla-bronze-metallic",
+      "name": "Bronze Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f964b0c-1bcd-48a9-8133-659642fa0c82"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5766bf27-1576-4225-ac8c-209f97dfc1bf"
+      },
+      "hex": "#144F3B",
+      "id": "atomic-filament-pla-bug-eyes-shade-shifting",
+      "name": "Bug Eyes Shade-Shifting",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2f7a3dae-2018-4a6c-9296-cf388cf43213"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20f4b1b5-a128-44a5-9e82-37b17f5828dd"
+      },
+      "hex": "#98282F",
+      "id": "atomic-filament-pla-candy-apple-golden-pearl",
+      "name": "Candy Apple Golden Pearl",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "da46cdf6-12f2-47d2-909b-cdc91a65cf0e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c8c79ec7-ae8e-4007-b55b-b1301f5331d0"
+      },
+      "hex": "#488D94",
+      "id": "atomic-filament-pla-chameleon-coastline-shade-shifting",
+      "name": "Chameleon Coastline Shade-Shifting",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3cfb7f0c-aca8-4d98-a9b9-245808873e8e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ad79c4a-71c6-4a97-8b59-905906caf62b"
+      },
+      "hex": "#E4E7E5",
+      "id": "atomic-filament-pla-clear-natural-filament-no-yellow-hue",
+      "name": "Clear / Natural Filament \"NO YELLOW HUE\"",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1e6a59c6-e5d1-4779-830c-e96252eb184f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c2e519f-c4d3-4c62-9bd3-58bd514cea3d"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-cosmic-graphite-v2",
+      "name": "Cosmic Graphite v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3b19aac5-aefb-4d90-b6ab-346f6847bdf8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c5134831-fc21-46f6-8d67-76800f839415"
+      },
+      "hex": "#520B0F",
+      "id": "atomic-filament-pla-dark-cherry-red",
+      "name": "Dark Cherry Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ae31bdd-54e7-4c4e-9e69-c61358625b4a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "930577db-5567-44fc-8965-1c900c64b763"
+      },
+      "hex": "#267F67",
+      "id": "atomic-filament-pla-emerald-green-gemstone-translucent",
+      "name": "Emerald Green Gemstone Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b5c4eda5-e796-4514-ac07-d6c232aa4486"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2a017bd5-f586-45fa-a9df-6de09f315b8d"
+      },
+      "hex": "#26272B",
+      "id": "atomic-filament-pla-extreme-impact-gun-metal-gray",
+      "name": "Extreme Impact Gun Metal Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93f0d873-e296-47e9-a761-fecdbb5c8c28"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1ddd2335-756a-40b9-a6d2-5393702c7e7b"
+      },
+      "hex": "#55555E",
+      "id": "atomic-filament-pla-extreme-impact-gun-metal-gray-v2",
+      "name": "Extreme Impact Gun Metal Gray v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8db69878-220b-40af-88e6-b0058ebe1cf8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "72a9610b-b613-48c6-8034-4de571262596"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-extreme-impact-modified-black",
+      "name": "Extreme Impact Modified Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60cfd632-fc58-4fd5-9b63-87432e577932"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17d6b5b0-56d9-4194-8109-46751ae7f116"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-extreme-jet-black",
+      "name": "Extreme JET Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "eb3cd44b-e0f7-4e73-908d-fc884bf7c22f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f939d870-e4fe-4599-ae04-a2472e131f05"
+      },
+      "hex": "#E72F1D",
+      "id": "atomic-filament-pla-fluorescent-translucent-neon-hot-pink",
+      "name": "Fluorescent Translucent Neon Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7bdfb2ea-9588-4042-8854-b058b95d4503"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2c67f89c-b8f5-4af4-93d7-f1783ff6c92f"
+      },
+      "hex": "#565670",
+      "id": "atomic-filament-pla-galactic-blue-translucent-iridescent",
+      "name": "Galactic Blue Translucent Iridescent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "deab095a-8670-4ee3-8e9f-a2d62dd60ece"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "af0d41b1-fa3c-4436-aee2-d6949b7a93b3"
+      },
+      "hex": "#A2918D",
+      "id": "atomic-filament-pla-galactic-purple-translucent-iridescent",
+      "name": "Galactic Purple Translucent Iridescent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d5b4e589-ea75-456a-a52d-6e0ef9eb9698"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7c485033-c3c7-43b5-8d8d-5e51ece3eff7"
+      },
+      "hex": "#E20010",
+      "id": "atomic-filament-pla-gemstone-ruby-red-translucent",
+      "name": "Gemstone Ruby Red Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6290afb9-33b3-4e63-83b9-d43fe8af1d6e"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6884ea37-3f31-47f0-b671-ebe5fb8b67a6"
+      },
+      "hex": "#C01616",
+      "id": "atomic-filament-pla-golden-blood-diamond-translucent",
+      "name": "Golden Blood Diamond Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "246afd8f-5d4c-4a00-b579-bb12291c2847"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6f883d11-1526-4278-830f-3f6817007eb9"
+      },
+      "hex": "#55555E",
+      "id": "atomic-filament-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fcd000ad-5de6-4bcb-bc30-4baa47456373"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e2a9f2bc-0839-4e06-8ba2-bb4ab37a2725"
+      },
+      "hex": "#CC00E3",
+      "id": "atomic-filament-pla-groovy-purple-shade-shifting",
+      "name": "Groovy Purple Shade-Shifting",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1f5b8e49-4c8d-4b62-87fc-f8da6b399352"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "95a65b14-f331-4f0a-8401-2cb8f1ba28dd"
+      },
+      "hex": "#55555E",
+      "id": "atomic-filament-pla-gun-metal-gray-v2",
+      "name": "Gun Metal Gray v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40812c1d-c048-4206-b9a5-dc0b369aa6b3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de98f5bc-ca65-4f99-9419-4ecc90e90df5"
+      },
+      "hex": "#55555E",
+      "id": "atomic-filament-pla-gun-metal-gray-v2-filament",
+      "name": "Gun Metal Gray v2 Filament",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8701d870-0bef-43fe-b98f-9a7c2c53ef23"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8a7b08ae-4bcb-486f-a9d0-d4edb76af986"
+      },
+      "hex": "#F06E92",
+      "id": "atomic-filament-pla-hot-pink",
+      "name": "Hot Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a7b589f-72d3-429e-bd2d-19d81ed6a533"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9cb55a77-d882-4f0b-9054-dd5b07f83264"
+      },
+      "hex": "#DF3303",
+      "id": "atomic-filament-pla-illusion-cherry-iridescent",
+      "name": "Illusion Cherry Iridescent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7a35fd35-99c8-4c3c-9307-26ee05bc0fdf"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1919ebc4-930b-444b-bbf6-ab36d7e3a334"
+      },
+      "hex": "#6C47B2",
+      "id": "atomic-filament-pla-indigo-golden-sparkle-v3-translucent",
+      "name": "Indigo Golden Sparkle v3 Translucent",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "11d96238-1825-4bcf-8ab2-32c5d0420013"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3e13206b-499f-4ae9-b5ed-cfb77e6ae467"
+      },
+      "hex": "#FF5786",
+      "id": "atomic-filament-pla-iridescent-bubblegum",
+      "name": "Iridescent Bubblegum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ce014c0-4129-4bbe-a8fe-1eeb7862e14e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a00f1c15-f5f4-48b4-a2ae-de8e496960fb"
+      },
+      "hex": "#F67405",
+      "id": "atomic-filament-pla-iridescent-orange-translucent",
+      "name": "Iridescent Orange Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e399a90-27ae-469e-a8e3-6e83239d25a4"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "368dc6dc-6f10-41b7-b66a-92c41fd03061"
+      },
+      "hex": "#F14147",
+      "id": "atomic-filament-pla-kandy-blast",
+      "name": "Kandy Blast",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "90e0f8b7-19eb-4578-9bd0-5ad78561bdd0"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a11840e6-7916-46c3-afb7-34ca074c7c98"
+      },
+      "hex": "#B8AF99",
+      "id": "atomic-filament-pla-khaki",
+      "name": "Khaki",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8dbd8eca-a2cb-4e05-8213-210a33472b23"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ed304bd6-b95f-4bce-803b-0de8e4d8aaca"
+      },
+      "hex": "#AFAEAB",
+      "id": "atomic-filament-pla-light-gray-hi-flow",
+      "name": "Light Gray Hi-Flow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d1edbfc5-bf0f-417a-9e93-22a6468f733f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b2499488-bcc8-4e6f-8d2c-b409be27aee5"
+      },
+      "hex": "#AFAEAB",
+      "id": "atomic-filament-pla-light-gray-v2",
+      "name": "Light Gray v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1de166a3-5836-4c78-af25-b0a1a77ad3e3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3620cdd3-aa69-4e08-a56e-29c2a8194316"
+      },
+      "hex": "#55331A",
+      "id": "atomic-filament-pla-majestic-brown",
+      "name": "Majestic Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d630860-97da-4558-bc87-506ee72e0b74"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55193da1-9de5-4ed8-a237-af4f2b0b333d"
+      },
+      "hex": "#EDF0F2",
+      "id": "atomic-filament-pla-marble",
+      "name": "Marble",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4ef513bf-4f2c-4a7b-83ae-1c2d8e43a472"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "830c46d4-8da9-4e9f-bd92-3883cd1202b8"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-meltmiser-black",
+      "name": "MeltMiser Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d95e276-3853-4b93-be71-0b091285c22a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d1349ab5-e413-4c8e-adc8-5e65e04f8c45"
+      },
+      "hex": "#F5F5F4",
+      "id": "atomic-filament-pla-meltmiser-white",
+      "name": "MeltMiser White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c410edcf-879b-46a4-8b2c-bf1624fa1dd8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65b95635-2220-4c83-a875-4277c5cdbca6"
+      },
+      "hex": "#ABACB0",
+      "id": "atomic-filament-pla-metallic-silver-v2",
+      "name": "Metallic Silver V2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5ab66806-6c5d-46d4-b56b-02e735359dbc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "980123af-5bc7-49d3-a9fb-8898c4a03013"
+      },
+      "hex": "#ADEBB3",
+      "id": "atomic-filament-pla-minty-green",
+      "name": "Minty Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "995fd70a-44f1-4760-a529-1136271b903b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "87510ad1-6f24-47b2-8d1a-7c7e2f094df9"
+      },
+      "hex": "#224C5D",
+      "id": "atomic-filament-pla-mysterious-abyss-v2-pearl",
+      "name": "Mysterious Abyss v2 Pearl",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6835bfc0-0d56-4b7e-9b31-89cdafa58d12"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b59d005d-086e-4a30-88c5-c88470193d07"
+      },
+      "hex": "#480199",
+      "id": "atomic-filament-pla-navy-blue",
+      "name": "Navy Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0aaf614a-4451-4328-b6f3-c9dcaffa0e24"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e4d6141f-df25-461e-97c7-6490c8ad071d"
+      },
+      "hex": "#83E665",
+      "id": "atomic-filament-pla-neon-green-uv-reactive-v2",
+      "name": "Neon Green UV Reactive v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b492e5e-4187-49eb-aafd-f712a2ffe737"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "75e402f7-f642-4f41-a589-cbb17cb79977"
+      },
+      "hex": "#FF5F2E",
+      "id": "atomic-filament-pla-neon-orange-uv-reactive",
+      "name": "Neon Orange UV Reactive",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7730b0b8-fba8-4685-980d-2a52fd11e4d2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8c81433b-af98-44f6-814f-f08efad79543"
+      },
+      "hex": "#EBFF57",
+      "id": "atomic-filament-pla-neon-yellow-uv-reactive",
+      "name": "Neon Yellow UV Reactive",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88f83235-5019-4594-8dad-1bd1b6c8c9de"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "949afcca-0323-4e0c-9f35-48de0374471d"
+      },
+      "hex": "#606935",
+      "id": "atomic-filament-pla-olive-drab-green",
+      "name": "Olive Drab Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a4020972-db44-4e8b-a67e-ae7628dbff2e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6536e7d-ebe1-435c-bb21-15155e471704"
+      },
+      "hex": "#AE96D4",
+      "id": "atomic-filament-pla-pastel-lilac",
+      "name": "Pastel Lilac",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84c6598a-deec-4cfe-ab02-0e17768bf03a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e34788b-1578-4b97-bcd4-0ed5d94584ec"
+      },
+      "hex": "#6D8DFD",
+      "id": "atomic-filament-pla-pearlescent-blue",
+      "name": "Pearlescent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a39a34f8-7028-4b14-8173-e67d12ac6d3b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fc70546e-fb39-4dfb-88d5-ae6bd31d8509"
+      },
+      "hex": "#83E665",
+      "id": "atomic-filament-pla-pearlescent-translucent-neon-green-v2",
+      "name": "Pearlescent Translucent Neon Green V2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "544f8428-c76f-4026-9e26-0da9a1a989c2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "385a2570-d034-4b28-8c90-ba9b6a8cb541"
+      },
+      "hex": "#EBFF57",
+      "id": "atomic-filament-pla-pearlescent-translucent-neon-yellow",
+      "name": "Pearlescent Translucent Neon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "88e93d07-30e5-4f10-803f-75137ddac1fa"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3715e27d-abe2-4eae-b804-5b59667cb4c9"
+      },
+      "hex": "#E2DEDB",
+      "id": "atomic-filament-pla-pearly-peach",
+      "name": "Pearly Peach",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "417a9d4c-db3a-4292-8fd0-410a48b317d4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2336e8b4-4ecd-43b9-89f9-0573919268d1"
+      },
+      "hex": "#5C50E0",
+      "id": "atomic-filament-pla-perfect-blue",
+      "name": "Perfect Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "97166fa7-cd73-4451-8ab4-fc07c37b2b29"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "885dc6bc-cac3-4009-ae97-77084d96b883"
+      },
+      "hex": "#F67405",
+      "id": "atomic-filament-pla-perfect-orange",
+      "name": "Perfect Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e8f38f85-f2cb-4458-87df-080cb17b70fc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "696888c0-4131-4282-9753-d7b26413919e"
+      },
+      "hex": "#7F068C",
+      "id": "atomic-filament-pla-perfect-purple",
+      "name": "Perfect Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b982462c-ad8c-424b-a46c-947c3ed80638"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "16c5f7a6-073f-4f83-af16-32abbef37b0e"
+      },
+      "hex": "#E72F1D",
+      "id": "atomic-filament-pla-perfect-red",
+      "name": "Perfect Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "350873e7-7c2a-4474-a8be-09a904078f6e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ef7a0eef-da88-4205-8f4d-df137e1eb546"
+      },
+      "hex": "#FBE200",
+      "id": "atomic-filament-pla-perfect-yellow",
+      "name": "Perfect Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "01f8e7c8-8071-4adf-9bb4-a81982cee613"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d96fdf68-2691-42c8-b592-0834834ff1a5"
+      },
+      "hex": "#206233",
+      "id": "atomic-filament-pla-pine-green-v2",
+      "name": "Pine Green v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "db8cc53b-7e3e-480f-996b-8b79a61adca1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f1e5c054-f563-4ace-a23f-e730ed080ebb"
+      },
+      "hex": "#089A45",
+      "id": "atomic-filament-pla-reprap-green",
+      "name": "RepRap Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bf39e79a-0bdd-4639-a32f-61994534c053"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65ca1a80-2762-4919-b9b4-cfef455a5431"
+      },
+      "hex": "#BF7473",
+      "id": "atomic-filament-pla-rose-gold-metallic-translucent",
+      "name": "Rose Gold Metallic Translucent",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "690b9a61-dd2d-4e13-b7d1-69dfe85ecdad"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "817c3274-85b5-45d6-85f7-acbb9167564c"
+      },
+      "hex": "#0E21AE",
+      "id": "atomic-filament-pla-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd30ccd3-84cf-43d2-9694-dbefa8955409"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "48b8d7cf-3c0f-4a46-af8f-3f469246f6db"
+      },
+      "hex": "#1D7C6A",
+      "id": "atomic-filament-pla-shamrock-sparkle",
+      "name": "Shamrock Sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cf23374c-fc9e-436d-96e8-444776457b16"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a85b4d4a-710c-4786-99d8-7f56c4e2e6da"
+      },
+      "hex": "#55555E",
+      "id": "atomic-filament-pla-starlight-gray",
+      "name": "Starlight Gray",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1a1987c-2550-4774-908a-ba7a6db7fd55"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a86d397b-a042-4a45-87b5-4a0200361462"
+      },
+      "hex": "#5E1490",
+      "id": "atomic-filament-pla-starry-night-translucent-v3",
+      "name": "Starry Night Translucent v3",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "74c09089-5385-4007-87a1-660904f16ae5"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "704a94e2-01b2-41be-a90e-e9cdde86b048"
+      },
+      "hex": "#0E21AE",
+      "id": "atomic-filament-pla-too-good-to-be-blue-shade-shifting",
+      "name": "Too Good to be Blue Shade-Shifting",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0a5b4dc-a051-44dc-bdec-a327b77a8413"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d6f908a1-4cfe-4317-a9d8-5b6854861a39"
+      },
+      "hex": "#F67405",
+      "id": "atomic-filament-pla-translucent-bright-orange",
+      "name": "Translucent Bright Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1fcfb61d-c9ef-497e-b732-d7d4b2fbbf60"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ff546d0-4268-4d9f-b540-3013aeb1b025"
+      },
+      "hex": "#2E56F1",
+      "id": "atomic-filament-pla-translucent-cosmic-ray-blue",
+      "name": "Translucent Cosmic Ray Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "248deda1-63bd-4f5b-b391-b925ee74264f"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3dca9c2a-26f2-4fbb-96e4-6845149e0bab"
+      },
+      "hex": "#FD4E6F",
+      "id": "atomic-filament-pla-translucent-flamingo-sunset",
+      "name": "Translucent Flamingo Sunset",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ec544adb-bbc8-4826-8b7f-141f93b6c964"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6997bcd0-4c30-462f-9380-386f612f922a"
+      },
+      "hex": "#3F017F",
+      "id": "atomic-filament-pla-translucent-midnight-blue",
+      "name": "Translucent Midnight Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ea5e8414-fe36-4016-82b8-9981687ed78b"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6c32306a-262e-4c13-9e3b-9187b07b4d27"
+      },
+      "hex": "#0BD10B",
+      "id": "atomic-filament-pla-translucent-neon-green-v2-uv-reactive",
+      "name": "Translucent Neon Green v2 - UV REACTIVE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e79c5a76-389f-4131-80e5-658945126bff"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e7fbf1a6-222f-41e4-86a7-a104dc1d92ca"
+      },
+      "hex": "#EBFF57",
+      "id": "atomic-filament-pla-translucent-neon-yellow-uv-reactive",
+      "name": "Translucent Neon Yellow - UV REACTIVE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f85e4100-c5ce-4bf5-b8a6-278badbae65b"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2595dca1-f907-4b59-9506-1843ce32e6f1"
+      },
+      "hex": "#0022FF",
+      "id": "atomic-filament-pla-translucent-sapphire-blue",
+      "name": "Translucent Sapphire Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4b277511-5e67-4d06-b1ea-e432a37f838c"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3856d21b-e48c-437a-b403-f2f59508317b"
+      },
+      "hex": "#000000",
+      "id": "atomic-filament-pla-translucent-smoke-black",
+      "name": "Translucent Smoke Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f1883578-4bab-4360-bbd2-627bc4de5d58"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "00925034-78ae-4859-a5c0-9b54ce076f5b"
+      },
+      "hex": "#36DBE7",
+      "id": "atomic-filament-pla-tropical-sea-iridescent-translucent-v2",
+      "name": "Tropical Sea Iridescent Translucent v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e5eec11-c6fd-44aa-a5a6-96c30a97a5c1"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6e31eaa1-1dcc-4f66-b49e-5036de3c516f"
+      },
+      "hex": "#CE8D00",
+      "id": "atomic-filament-pla-true-gold-v2",
+      "name": "True Gold v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd7b11c6-f6fc-4763-b015-ffa19e8ad21c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "df51422b-3a64-4dc2-96d7-9d72229dd9c6"
+      },
+      "hex": "#00A594",
+      "id": "atomic-filament-pla-turquoise",
+      "name": "Turquoise",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6197f75a-cd8b-4b52-a269-d27e2114fdc9"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b3895baf-d580-461c-94c5-89227f1d38dc"
+      },
+      "hex": "#FFFFFF",
+      "id": "atomic-filament-pla-ultra-impact-modified-white-v2",
+      "name": "Ultra Impact Modified White v2",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b867a6f3-2b62-43ce-a492-e50e9a068d69"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "brand_id": "formfutura",
+  "external_ids": {
+    "ofd_path": "formfutura/PEKK/pekk",
+    "ofd_uuid": "5b6319ab-9c5e-4148-a1c4-32ebf8709592"
+  },
+  "id": "formfutura-luvocom-3f-pekk-50082",
+  "material_class": "PEKK",
+  "name": "LUVOCOM 3F PEKK 50082",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "5b6319ab-9c5e-4148-a1c4-32ebf8709592",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/formfutura/PEKK/pekk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 160,
+      "min": 120
+    },
+    "density_g_cm3": 1.27,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 360,
+      "min": 320
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 100,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cb2a867f-6cf4-40c1-910c-47523ef876b1"
+      },
+      "hex": "#5D4A2D",
+      "id": "formfutura-luvocom-3f-pekk-50082-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45ae0691-145a-439d-bd02-ec1d947dacaa"
+          },
+          "net_weight_g": 200,
+          "sku": "PEKK-175NTRL-00200",
+          "tare_weight_g": 100
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f9d0cd79-8213-4dec-bd43-33306870a1e6"
+          },
+          "gtin": {
+            "spool": "8719956556593"
+          },
+          "net_weight_g": 500,
+          "sku": "PEKK-175NTRL-00500",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

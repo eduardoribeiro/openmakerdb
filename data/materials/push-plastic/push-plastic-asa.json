@@ -1,0 +1,104 @@
+{
+  "brand_id": "push-plastic",
+  "external_ids": {
+    "ofd_path": "push_plastic/ASA/asa",
+    "ofd_uuid": "0e0da2f8-4ff1-4e8e-afdc-63ed2788ca76"
+  },
+  "id": "push-plastic-asa",
+  "material_class": "ASA",
+  "name": "ASA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "0e0da2f8-4ff1-4e8e-afdc-63ed2788ca76",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/push_plastic/ASA/asa"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 120,
+      "min": 100
+    },
+    "density_g_cm3": 1.06,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 250,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "eebc4941-47de-4b3a-9ab7-d307f9787773"
+      },
+      "hex": "#000000",
+      "id": "push-plastic-asa-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f40d04da-8e05-44c6-8017-9e5b961fe16c"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "793c9f7f-57db-46c0-9d85-b1fbf6c61844"
+      },
+      "hex": "#DFDFD3",
+      "id": "push-plastic-asa-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07edc5b5-8428-423e-8886-8c33167cfcc1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bc6678db-c640-469e-9f89-c0a9007ed02f"
+      },
+      "hex": "#6A6C6E",
+      "id": "push-plastic-asa-silver-metallic",
+      "name": "Silver Metallic",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a1906db6-2a0b-48a6-80ed-b6d313beb04a"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "29ae2bd7-0e9d-4cee-88a6-1c714b47b48e"
+      },
+      "hex": "#FFFFFF",
+      "id": "push-plastic-asa-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "81c199ed-1114-449c-9815-49fc19b06549"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

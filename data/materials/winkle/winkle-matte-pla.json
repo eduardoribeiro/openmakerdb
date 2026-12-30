@@ -1,0 +1,139 @@
+{
+  "brand_id": "winkle",
+  "external_ids": {
+    "ofd_path": "winkle/PLA/matte_pla",
+    "ofd_uuid": "fab9e9ed-8031-420e-8866-fe5e7133700e",
+    "spoolmandb_id": "winkle/matte/pla"
+  },
+  "id": "winkle-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "fab9e9ed-8031-420e-8866-fe5e7133700e",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/winkle/PLA/matte_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "winkle/matte/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/winkle.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a40aa794-b2b5-4602-b4aa-0967bf64e10a",
+        "spoolmandb_id": "winkle/matte/pla/cobalt-blue"
+      },
+      "finish": "matte",
+      "hex": "#0066D9",
+      "id": "winkle-matte-pla-cobalt-blue",
+      "name": "Cobalt Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7ae4a7a9-068c-42ee-86b6-261092ed0a8b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7b0e7ea9-9012-4148-90fa-3e2a54ea2ca1",
+        "spoolmandb_id": "winkle/matte/pla/cream-white"
+      },
+      "finish": "matte",
+      "hex": "#F5F5F5",
+      "id": "winkle-matte-pla-cream-white",
+      "name": "Cream White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f29e5ab0-c373-4f7e-a417-4d1747f64998"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "560c8962-be4a-47ec-b06f-c9554373c987",
+        "spoolmandb_id": "winkle/matte/pla/graphite-black"
+      },
+      "finish": "matte",
+      "hex": "#292824",
+      "id": "winkle-matte-pla-graphite-black",
+      "name": "Graphite Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6cf8126-15b6-405f-acc4-2345cf577cf7"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a856f7f8-d509-40ae-aeb1-848d6818c941",
+        "spoolmandb_id": "winkle/matte/pla/raspberry-red"
+      },
+      "finish": "matte",
+      "hex": "#B7293E",
+      "id": "winkle-matte-pla-raspberry-red",
+      "name": "Raspberry Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e850d7a-0f0b-44c2-87ad-d99a0b6c209b"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "37e58630-1ffb-4fcb-bc4c-833ca2646267",
+        "spoolmandb_id": "winkle/matte/pla/smoke-gray"
+      },
+      "finish": "matte",
+      "hex": "#A2AAAD",
+      "id": "winkle-matte-pla-smoke-gray",
+      "name": "Smoke Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a71eccf7-ea37-483b-bc40-65ed43e029f4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

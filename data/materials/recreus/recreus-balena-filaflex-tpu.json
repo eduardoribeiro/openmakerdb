@@ -1,0 +1,53 @@
+{
+  "brand_id": "recreus",
+  "external_ids": {
+    "ofd_path": "recreus/TPU/balena_filaflex_tpu",
+    "ofd_uuid": "46a68a02-a977-4111-bff0-09923b2480d1"
+  },
+  "id": "recreus-balena-filaflex-tpu",
+  "material_class": "TPU",
+  "name": "Balena Filaflex TPU",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "46a68a02-a977-4111-bff0-09923b2480d1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/recreus/TPU/balena_filaflex_tpu"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 30
+    },
+    "density_g_cm3": 1.21,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dddaaf40-5452-4fd3-987b-4a9d16d1e79f"
+      },
+      "hex": "#F9F3E5",
+      "id": "recreus-balena-filaflex-tpu-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7e39586-e864-4965-afa4-d0204f83bcd2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

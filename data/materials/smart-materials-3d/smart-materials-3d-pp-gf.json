@@ -1,0 +1,53 @@
+{
+  "brand_id": "smart-materials-3d",
+  "external_ids": {
+    "ofd_path": "smart_materials_3d/PP/gf_pp",
+    "ofd_uuid": "7b8c6a72-0da2-44b9-a1a3-58c6e91dafaf"
+  },
+  "id": "smart-materials-3d-pp-gf",
+  "material_class": "PP",
+  "name": "PP GF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "7b8c6a72-0da2-44b9-a1a3-58c6e91dafaf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/smart_materials_3d/PP/gf_pp"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 0.9,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "876b1f4b-b036-4447-8463-030ae691900a"
+      },
+      "hex": "#F0EBE5",
+      "id": "smart-materials-3d-pp-gf-gf",
+      "name": "Gf",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b8a62553-fb30-423a-97a6-c46fa40b10a8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

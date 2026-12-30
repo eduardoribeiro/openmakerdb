@@ -1,0 +1,61 @@
+{
+  "brand_id": "polymaker",
+  "external_ids": {
+    "spoolmandb_id": "polymaker/polywood/pla"
+  },
+  "id": "polymaker-polywood-pla",
+  "material_class": "PLA",
+  "name": "PolyWood™",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "polymaker/polywood/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/polymaker.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 0.8,
+    "nozzle_temp_c": {
+      "max": 210,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 125,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "polymaker/polywood/pla/wood"
+      },
+      "hex": "#D2A273",
+      "id": "polymaker-polywood-pla-wood",
+      "name": "Wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 600,
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        },
+        {
+          "diameter_mm": 2.85,
+          "net_weight_g": 600,
+          "spool_type": "cardboard",
+          "tare_weight_g": 125
+        }
+      ]
+    }
+  ]
+}

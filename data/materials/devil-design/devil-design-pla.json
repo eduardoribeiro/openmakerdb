@@ -1,0 +1,1312 @@
+{
+  "brand_id": "devil-design",
+  "external_ids": {
+    "ofd_path": "devil_design/PLA/pla",
+    "ofd_uuid": "51199567-4328-45ed-bbc5-ef74544e06f1",
+    "spoolmandb_id": "devil-design/pla/pla"
+  },
+  "id": "devil-design-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "51199567-4328-45ed-bbc5-ef74544e06f1",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/devil_design/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "devil-design/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/devildesign.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "nozzle_temp_c": {
+      "max": 235,
+      "min": 200
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 260,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "07628635-ca1a-4407-90da-75bc34073453"
+      },
+      "hex": "#999596",
+      "id": "devil-design-pla-aluminium",
+      "name": "ALUMINIUM",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7207cce-4ecf-406a-b3c6-8700cfa7984a"
+          },
+          "gtin": {
+            "spool": "5902280030980"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "devil-design/pla/pla/aluminum"
+      },
+      "hex": "#858583",
+      "id": "devil-design-pla-aluminum",
+      "name": "Aluminum",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e19a957-96ca-4cd7-8307-135b7c67e52c",
+        "spoolmandb_id": "devil-design/pla/pla/beige"
+      },
+      "hex": "#D4B6A3",
+      "id": "devil-design-pla-beige",
+      "name": "BEIGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5afdfeb3-0f18-4e11-867a-ab4859223ec4"
+          },
+          "gtin": {
+            "spool": "5902280030416"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b39db6bb-8f72-48c3-b201-3e03e213177b",
+        "spoolmandb_id": "devil-design/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "devil-design-pla-black",
+      "name": "BLACK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bd1356d-d028-4ff1-954a-cab94b36fe6b"
+          },
+          "gtin": {
+            "spool": "5902280030652"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e3c2eb63-582d-43b1-b7ec-aabb0daa4453"
+          },
+          "gtin": {
+            "spool": "5902280030287"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9e51f230-cd0a-4b30-a986-058f78139d0f",
+        "spoolmandb_id": "devil-design/pla/pla/blue"
+      },
+      "hex": "#39B9DB",
+      "id": "devil-design-pla-blue",
+      "name": "BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cd9447ee-e112-4e72-afc8-af10c257ce2b"
+          },
+          "gtin": {
+            "spool": "5902280030614"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "03ed6716-e74f-4066-8479-d05d0755c4ba"
+      },
+      "hex": "#AD4E38",
+      "id": "devil-design-pla-brick-red",
+      "name": "BRICK RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8f1718e5-9c75-433d-beca-d65a1395cf85"
+          },
+          "gtin": {
+            "spool": "5902280033479"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ccb1b75f-bb69-492b-bdb9-54583b6627a5",
+        "spoolmandb_id": "devil-design/pla/pla/bright-green"
+      },
+      "hex": "#58C91B",
+      "id": "devil-design-pla-bright-green",
+      "name": "BRIGHT GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5d69fbc6-c8de-406f-9412-a12adab1405c"
+          },
+          "gtin": {
+            "spool": "5902280030683"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e1f24066-90cd-46c1-bb7b-43e9e32ceef6",
+        "spoolmandb_id": "devil-design/pla/pla/bright-orange"
+      },
+      "hex": "#FA8423",
+      "id": "devil-design-pla-bright-orange",
+      "name": "BRIGHT ORANGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "57df4b8d-ea28-4897-a137-3c8db9af9501"
+          },
+          "gtin": {
+            "spool": "5902280031819"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8fb44108-a705-479a-9f72-36392e4a0cd5",
+        "spoolmandb_id": "devil-design/pla/pla/bright-pink"
+      },
+      "hex": "#F2306E",
+      "id": "devil-design-pla-bright-pink",
+      "name": "BRIGHT PINK",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "62ff4e11-14e9-4e5f-99f3-93ba5d4aa9a5"
+          },
+          "gtin": {
+            "spool": "5902280031871"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f827ba0f-1aed-406e-aa34-9a4aa3ff3532",
+        "spoolmandb_id": "devil-design/pla/pla/bright-yellow"
+      },
+      "hex": "#F8CC00",
+      "id": "devil-design-pla-bright-yellow",
+      "name": "BRIGHT YELLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "640d12a6-b2cb-494e-8d3d-63a004f01d4f"
+          },
+          "gtin": {
+            "spool": "5902280030669"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f5ae9e0-fddd-42d7-ba9b-c318114ca80c",
+        "spoolmandb_id": "devil-design/pla/pla/brown"
+      },
+      "hex": "#9A491A",
+      "id": "devil-design-pla-brown",
+      "name": "BROWN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ac912da1-0207-4116-8ca4-d0ff2db11bb3"
+          },
+          "gtin": {
+            "spool": "5902280030645"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "23143bee-85d0-4792-a4bb-2c78a5213c69",
+        "spoolmandb_id": "devil-design/pla/pla/copper"
+      },
+      "hex": "#C06341",
+      "id": "devil-design-pla-copper",
+      "name": "COPPER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "800e966f-7539-4d9a-ba33-1a8381373b98"
+          },
+          "gtin": {
+            "spool": "5902280030997"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e896e720-48d1-4342-9a42-58d3cd7cd103",
+        "spoolmandb_id": "devil-design/pla/pla/dark-brown"
+      },
+      "hex": "#724E3D",
+      "id": "devil-design-pla-dark-brown",
+      "name": "DARK BROWN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1409e0ae-912b-4ff3-ade9-e9b90eb75318"
+          },
+          "gtin": {
+            "spool": "5902280033080"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1e1882f2-0e19-4cd5-8b49-9fdb7ee40a6c",
+        "spoolmandb_id": "devil-design/pla/pla/dark-copper"
+      },
+      "hex": "#904029",
+      "id": "devil-design-pla-dark-copper",
+      "name": "DARK COPPER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8385989c-d2a9-4498-8965-195df3378b2b"
+          },
+          "gtin": {
+            "spool": "5902280033332"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "edab4bb8-66b0-4db4-ab4e-b5ca6203130d",
+        "spoolmandb_id": "devil-design/pla/pla/dark-gray"
+      },
+      "hex": "#595959",
+      "id": "devil-design-pla-dark-gray",
+      "name": "DARK GRAY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4983b989-76c3-4eaa-85f2-2b2dbf574a19"
+          },
+          "gtin": {
+            "spool": "5902280032014"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d28217b5-44ff-4855-bfe6-b255a73f17f3",
+        "spoolmandb_id": "devil-design/pla/pla/dark-orange"
+      },
+      "hex": "#F55928",
+      "id": "devil-design-pla-dark-orange",
+      "name": "DARK ORANGE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e318f28-7aa4-4788-9c71-b745cc97121f"
+          },
+          "gtin": {
+            "spool": "5902280032816"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ff6bb88d-a105-4243-acb0-bbf4eb53d1ad",
+        "spoolmandb_id": "devil-design/pla/pla/dark-red"
+      },
+      "hex": "#EC0000",
+      "id": "devil-design-pla-dark-red",
+      "name": "DARK RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "92337870-7e52-46a5-8504-c3f839043f43"
+          },
+          "gtin": {
+            "spool": "5902280033172"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "devil-design/pla/pla/dark-steel"
+      },
+      "hex": "#293843",
+      "id": "devil-design-pla-dark-steel",
+      "name": "Dark Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e5b41c62-0cd5-4fb6-969f-9a3c24f3b409",
+        "spoolmandb_id": "devil-design/pla/pla/dark-violet"
+      },
+      "hex": "#BB264D",
+      "id": "devil-design-pla-dark-violet",
+      "name": "DARK VIOLET",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "be581af8-163d-4849-b55f-e36185575ced"
+          },
+          "gtin": {
+            "spool": "5902280033189"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f51e9ca4-6f54-4c2c-b908-5578fcfb4f06",
+        "spoolmandb_id": "devil-design/pla/pla/emerald-green"
+      },
+      "hex": "#32CABD",
+      "id": "devil-design-pla-emerald-green",
+      "name": "EMERALD GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a087f78-99b3-4d3c-97cb-d5e2ed031204"
+          },
+          "gtin": {
+            "spool": "5902280032038"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2d0c23e-a469-4363-b09c-3c0d3b937abc",
+        "spoolmandb_id": "devil-design/pla/pla/galaxy-black"
+      },
+      "hex": "#292824",
+      "id": "devil-design-pla-galaxy-black",
+      "name": "GALAXY BLACK",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "226820e4-4785-4a35-bf7b-d0d82b314102"
+          },
+          "gtin": {
+            "spool": "5902280031895"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f555396e-a0f1-449c-8ac4-b84b54e7e793",
+        "spoolmandb_id": "devil-design/pla/pla/galaxy-green"
+      },
+      "hex": "#144F3B",
+      "id": "devil-design-pla-galaxy-green",
+      "name": "GALAXY GREEN",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f91cc7bc-4c21-40ca-9517-ee9b95346799"
+          },
+          "gtin": {
+            "spool": "5902280032885"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c10c708-564f-481c-a047-977c91412246",
+        "spoolmandb_id": "devil-design/pla/pla/galaxy-red"
+      },
+      "hex": "#AC1A17",
+      "id": "devil-design-pla-galaxy-red",
+      "name": "GALAXY RED",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e3ee31c-2e8f-4a14-8331-b9e8fb36f97c"
+          },
+          "gtin": {
+            "spool": "5902280032151"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "36b47638-e31d-4a8b-9237-8cabf3b4faef",
+        "spoolmandb_id": "devil-design/pla/pla/galaxy-super-blue"
+      },
+      "hex": "#0E21AE",
+      "id": "devil-design-pla-galaxy-super-blue",
+      "name": "GALAXY SUPER BLUE",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "36967efb-92f7-4148-a076-7e7be56c365f"
+          },
+          "gtin": {
+            "spool": "5902280032878"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "be21385f-937d-4fc6-b5fe-ca7ffc3ebb01",
+        "spoolmandb_id": "devil-design/pla/pla/galaxy-violet"
+      },
+      "hex": "#413A7A",
+      "id": "devil-design-pla-galaxy-violet",
+      "name": "GALAXY VIOLET",
+      "pattern": "sparkle",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d3618781-f5e1-4765-b209-fbeaa96d86e6"
+          },
+          "gtin": {
+            "spool": "5902280031888"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "devil-design/pla/pla/glow-in-the-dark-blue"
+      },
+      "hex": "#3079BE",
+      "id": "devil-design-pla-glow-in-the-dark-blue",
+      "name": "Glow In The Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "07165be9-1ba0-4e96-abad-4b7f62126395",
+        "spoolmandb_id": "devil-design/pla/pla/gold"
+      },
+      "hex": "#CE8D00",
+      "id": "devil-design-pla-gold",
+      "name": "GOLD",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7abae95e-2362-44c3-b1fe-c90775ba1d84"
+          },
+          "gtin": {
+            "spool": "5902280030690"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "7fa29709-ea0d-48d2-9f0e-acb7008a3032",
+        "spoolmandb_id": "devil-design/pla/pla/graphite"
+      },
+      "hex": "#292824",
+      "id": "devil-design-pla-graphite",
+      "name": "GRAPHITE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bed14637-de9c-4079-bc0b-09e7afba2a69"
+          },
+          "gtin": {
+            "spool": "5902280033196"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a3bdf5c6-4b5c-45b1-b99e-8f25bd804b0d",
+        "spoolmandb_id": "devil-design/pla/pla/gray"
+      },
+      "hex": "#A2AAAD",
+      "id": "devil-design-pla-gray",
+      "name": "GRAY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e96066ad-7415-418f-a8c0-7ddde0c92871"
+          },
+          "gtin": {
+            "spool": "5902280030607"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c062a6f2-e255-47b0-bca1-e6985aacacd8"
+          },
+          "gtin": {
+            "spool": "5902280032045"
+          },
+          "net_weight_g": 2000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "27a40ee7-408f-4b8c-87f0-609fd86ed6e7"
+      },
+      "hex": "#8E8D71",
+      "id": "devil-design-pla-graystone",
+      "name": "GRAYSTONE",
+      "pattern": "stone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f7f79eb0-1d43-44e8-b83d-1797d107cb1a"
+          },
+          "gtin": {
+            "spool": "5902280033462"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2aaf2051-4a92-452e-b476-0af9394c19bd",
+        "spoolmandb_id": "devil-design/pla/pla/green"
+      },
+      "hex": "#0B6A2F",
+      "id": "devil-design-pla-green",
+      "name": "GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "854cebd2-4014-45f4-a7fe-b935f34f4386"
+          },
+          "gtin": {
+            "spool": "5902280030638"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1c824161-7585-49c6-a433-c2da39500bcb",
+        "spoolmandb_id": "devil-design/pla/pla/hot-red"
+      },
+      "hex": "#CA0230",
+      "id": "devil-design-pla-hot-red",
+      "name": "HOT RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "642dc8ce-88d9-40e5-9c7a-eff263352015"
+          },
+          "gtin": {
+            "spool": "5902280033448"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2cdb8b5c-9670-49c4-90ac-c9105014941f",
+        "spoolmandb_id": "devil-design/pla/pla/light-brown"
+      },
+      "hex": "#AE7749",
+      "id": "devil-design-pla-light-brown",
+      "name": "LIGHT BROWN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5c006919-0e75-4b18-867e-645aaa421779"
+          },
+          "gtin": {
+            "spool": "5902280033202"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4f76c6a0-9a9d-4764-8896-bdfa3a7e64e7",
+        "spoolmandb_id": "devil-design/pla/pla/light-gray"
+      },
+      "hex": "#D6D7D8",
+      "id": "devil-design-pla-light-gray",
+      "name": "LIGHT GRAY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "52741b48-5e4d-47b1-95af-b6a51202f5a5"
+          },
+          "gtin": {
+            "spool": "5902280033059"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "334b3cf7-dc2c-43cd-9531-9801169bcd2f",
+        "spoolmandb_id": "devil-design/pla/pla/light-green"
+      },
+      "hex": "#58C91B",
+      "id": "devil-design-pla-light-green",
+      "name": "LIGHT GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6da03de-3929-45ed-97f9-e7e4be0b8343"
+          },
+          "gtin": {
+            "spool": "5902280031710"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "devil-design/pla/pla/light-steel"
+      },
+      "hex": "#253C4F",
+      "id": "devil-design-pla-light-steel",
+      "name": "Light Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6db4abe5-982b-4039-8891-1fdaf19cdc4e",
+        "spoolmandb_id": "devil-design/pla/pla/marble-dark"
+      },
+      "hex": "#C5C7C4",
+      "id": "devil-design-pla-marble-dark",
+      "name": "MARBLE DARK",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "356b82b8-5f68-4fad-af52-26519d461b5c"
+          },
+          "gtin": {
+            "spool": "5902280031017"
+          },
+          "net_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ff58aef1-b0da-4bf6-b165-e02cb720f6ab"
+          },
+          "gtin": {
+            "spool": "5902280032861"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "faec4d10-28c9-45ea-9155-5520ca76c330",
+        "spoolmandb_id": "devil-design/pla/pla/marble-light"
+      },
+      "hex": "#D6D7D8",
+      "id": "devil-design-pla-marble-light",
+      "name": "MARBLE LIGHT",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3e86d171-3b0f-42bc-813d-2ac5317f021f"
+          },
+          "gtin": {
+            "spool": "5902280032199"
+          },
+          "net_weight_g": 330
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7055a99d-1c5b-4b76-9f0a-d6e09fae900a"
+          },
+          "gtin": {
+            "spool": "5902280032854"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5740161c-746f-432e-8d2a-275be5b6c4db",
+        "spoolmandb_id": "devil-design/pla/pla/mint"
+      },
+      "hex": "#98FBCB",
+      "id": "devil-design-pla-mint",
+      "name": "MINT",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "003da415-fece-4631-a83b-7d775bb61dd3"
+          },
+          "gtin": {
+            "spool": "5902280031079"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "de577629-8a6e-4041-a59b-d18b16162681",
+        "spoolmandb_id": "devil-design/pla/pla/natural"
+      },
+      "hex": "#DFDFD3",
+      "id": "devil-design-pla-natural",
+      "name": "NATURAL",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "27abf46a-b5af-4438-b155-cb94125b9341"
+          },
+          "gtin": {
+            "spool": "5902280030546"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e8e6c8c2-0de1-42bb-b6ae-52e0830a7e8d",
+        "spoolmandb_id": "devil-design/pla/pla/navy-blue"
+      },
+      "hex": "#2B3B61",
+      "id": "devil-design-pla-navy-blue",
+      "name": "NAVY BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1d911c81-5487-49cf-bd59-e6e7950e207b"
+          },
+          "gtin": {
+            "spool": "5902280030621"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2bfcf8e-ae66-4850-85b1-c7400c52dd23",
+        "spoolmandb_id": "devil-design/pla/pla/ocean-blue"
+      },
+      "hex": "#3292B2",
+      "id": "devil-design-pla-ocean-blue",
+      "name": "OCEAN BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd6f7160-1288-48b0-ab5a-beff145ea7e1"
+          },
+          "gtin": {
+            "spool": "5902280032021"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "30a034f9-4fbf-4ea5-b748-e5c07b234b17",
+        "spoolmandb_id": "devil-design/pla/pla/olive-green"
+      },
+      "hex": "#707126",
+      "id": "devil-design-pla-olive-green",
+      "name": "OLIVE GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d6129c43-ef57-4366-89a4-b3c1ecb900b1"
+          },
+          "gtin": {
+            "spool": "5902280032830"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "606fb507-734b-4bb7-9251-454542b15e36",
+        "spoolmandb_id": "devil-design/pla/pla/pc-gray"
+      },
+      "hex": "#D6D7D8",
+      "id": "devil-design-pla-pc-gray",
+      "name": "PC GRAY",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a620c636-491f-4421-8296-b7b081e3c39d"
+          },
+          "gtin": {
+            "spool": "5902280031062"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "99a69cb1-4c67-4291-b7d4-4b375c7ef729",
+        "spoolmandb_id": "devil-design/pla/pla/pink-pearl"
+      },
+      "hex": "#D55D8C",
+      "id": "devil-design-pla-pink-pearl",
+      "name": "PINK PEARL",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "67139bac-85b5-482f-87fe-096dec8f2bb5"
+          },
+          "gtin": {
+            "spool": "5902280031703"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5d9d7886-6683-4e5d-911b-fb951332fcd9",
+        "spoolmandb_id": "devil-design/pla/pla/race-green"
+      },
+      "hex": "#1E5A4F",
+      "id": "devil-design-pla-race-green",
+      "name": "RACE GREEN",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "565e0391-188e-44c0-8f4e-2e4cd272c8c6"
+          },
+          "gtin": {
+            "spool": "5902280032847"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9ab72594-7d5c-4dbc-95f9-eba50a955da5",
+        "spoolmandb_id": "devil-design/pla/pla/red"
+      },
+      "hex": "#E31A1F",
+      "id": "devil-design-pla-red",
+      "name": "RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ee158e65-e4d7-45d7-97d5-e9f74c4945fa"
+          },
+          "gtin": {
+            "spool": "5902280030591"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a447ad6a-2f06-49a0-b400-5be7794ac576"
+      },
+      "hex": "#E2C077",
+      "id": "devil-design-pla-sandstone",
+      "name": "SANDSTONE",
+      "pattern": "stone",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ae50be88-b0c8-4770-bf1f-f73da99e35cf"
+          },
+          "gtin": {
+            "spool": "5902280033455"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d3e22402-336e-4ca4-a929-e3ed93c998d7",
+        "spoolmandb_id": "devil-design/pla/pla/silver"
+      },
+      "hex": "#999AA0",
+      "id": "devil-design-pla-silver",
+      "name": "SILVER",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1cd042ff-456a-493b-a679-4c5c05edee52"
+          },
+          "gtin": {
+            "spool": "5902280033745"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "eca7a259-a1ad-4528-b0e4-06ee815cdcb7"
+      },
+      "hex": "#808080",
+      "id": "devil-design-pla-silver-old",
+      "name": "SILVER - OLD",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e52f9127-39d9-497f-86f7-448d3710836b"
+          },
+          "gtin": {
+            "spool": "5902280030676"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9b026373-afb2-445f-8088-d4180d0284de",
+        "spoolmandb_id": "devil-design/pla/pla/super-blue"
+      },
+      "hex": "#0066D9",
+      "id": "devil-design-pla-super-blue",
+      "name": "SUPER BLUE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "21fbcabb-4fd0-4a8d-afc9-c7ec40ad75a4"
+          },
+          "gtin": {
+            "spool": "5902280030140"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "190da93d-1023-4032-85a1-fde7eb19d977",
+        "spoolmandb_id": "devil-design/pla/pla/super-red"
+      },
+      "hex": "#E03F26",
+      "id": "devil-design-pla-super-red",
+      "name": "SUPER RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bd90b246-be80-4903-90a5-f1c5fe467f92"
+          },
+          "gtin": {
+            "spool": "5902280033165"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5c282043-3bf6-456d-90f9-e1adf7a2fda6",
+        "spoolmandb_id": "devil-design/pla/pla/super-yellow"
+      },
+      "hex": "#F6FB38",
+      "id": "devil-design-pla-super-yellow",
+      "name": "SUPER YELLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c8fa719a-c4bb-4d60-b48b-137e0e120df4"
+          },
+          "gtin": {
+            "spool": "5902280032380"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "532670dd-7080-4739-9753-5ba8dd10b8f3"
+      },
+      "hex": "#FFF5B5",
+      "id": "devil-design-pla-vanilla",
+      "name": "VANILLA",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d574007d-7090-4346-ab4b-6ed7ad4a52ed"
+          },
+          "gtin": {
+            "spool": "5902280031086"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "8186e8c5-70fa-42cc-aee6-8e6ddab663cc",
+        "spoolmandb_id": "devil-design/pla/pla/white"
+      },
+      "hex": "#EFEFEF",
+      "id": "devil-design-pla-white",
+      "name": "WHITE",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "96b07704-8e57-4645-964f-d144c61db5b7"
+          },
+          "gtin": {
+            "spool": "5902280030553"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e551b088-af5f-434b-b253-8ae86b3df432"
+          },
+          "gtin": {
+            "spool": "5902280030263"
+          },
+          "net_weight_g": 2000
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2585afce-36a1-4499-89bf-b5dfde38d45b"
+          },
+          "gtin": {
+            "spool": "5902280030942"
+          },
+          "net_weight_g": 5000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e6cd8e24-8978-4775-b675-e830bfb2a4b5",
+        "spoolmandb_id": "devil-design/pla/pla/yellow"
+      },
+      "hex": "#F8CC00",
+      "id": "devil-design-pla-yellow",
+      "name": "YELLOW",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "45bac64b-5a40-43e8-a1ed-d40355bcac7e"
+          },
+          "gtin": {
+            "spool": "5902280030577"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 260
+        }
+      ]
+    }
+  ]
+}

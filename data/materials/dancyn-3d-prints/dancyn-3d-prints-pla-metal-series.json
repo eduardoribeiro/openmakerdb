@@ -1,0 +1,96 @@
+{
+  "brand_id": "dancyn-3d-prints",
+  "external_ids": {
+    "ofd_path": "dancyn_3d_prints/PLA/pla_metal_series",
+    "ofd_uuid": "1f4bc131-d958-4bf1-a5cf-055e7d178f14"
+  },
+  "id": "dancyn-3d-prints-pla-metal-series",
+  "material_class": "PLA",
+  "name": "PLA Metal Series",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "1f4bc131-d958-4bf1-a5cf-055e7d178f14",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/dancyn_3d_prints/PLA/pla_metal_series"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 0
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "c9590f72-affa-4ff9-a64d-7504474af1e3"
+      },
+      "hex": "#4B72AD",
+      "id": "dancyn-3d-prints-pla-metal-series-deep-sea",
+      "name": "Deep Sea",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33388ddf-faaa-47d0-a0cf-174124e167d3"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b94a423e-d51b-4b42-afb3-49c88794f617"
+      },
+      "hex": "#D06A66",
+      "id": "dancyn-3d-prints-pla-metal-series-ember-steel",
+      "name": "Ember Steel",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6aa08855-0c78-417e-ac8c-d83b7214dadc"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2b8865cd-8069-480f-be1e-6c8a7f917b36"
+      },
+      "hex": "#35C0A4",
+      "id": "dancyn-3d-prints-pla-metal-series-emerald-green",
+      "name": "Emerald Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7f21381e-3ec4-45cb-a695-d9f9968f3c87"
+          },
+          "net_weight_g": 1000,
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

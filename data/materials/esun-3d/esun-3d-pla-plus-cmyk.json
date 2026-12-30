@@ -1,0 +1,134 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/pla+_cmyk",
+    "ofd_uuid": "8b63a8a7-15ad-4943-b973-15e3332acaaa"
+  },
+  "id": "esun-3d-pla-plus-cmyk",
+  "material_class": "PLA",
+  "name": "PLA+ CMYK",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8b63a8a7-15ad-4943-b973-15e3332acaaa",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/pla+_cmyk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.23,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dc765adc-da0c-41b6-90cc-e50c465be1e1"
+      },
+      "hex": "#1CD5FC",
+      "id": "esun-3d-pla-plus-cmyk-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "237dbd6b-8545-4c38-9aec-4628cafa3f0f"
+          },
+          "gtin": {
+            "spool": "6922572211742"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA+CMYK175CY1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2230b0ff-fe4e-40e4-9ab6-e8ef9be7d4ca"
+      },
+      "hex": "#FD8FED",
+      "id": "esun-3d-pla-plus-cmyk-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d28ea1f1-3ffa-472a-84b5-c1a54831998d"
+          },
+          "gtin": {
+            "spool": "6922572211759"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA+CMYK175O-PP1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "048e5550-85f2-4f12-921d-a7e4ff49a0bb"
+      },
+      "hex": "#F5F6F1",
+      "id": "esun-3d-pla-plus-cmyk-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4e8a7282-69db-4028-b3a9-ca6f5f765863"
+          },
+          "gtin": {
+            "spool": "6922572211766"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA+CMYK175W1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fb012efd-f066-45c1-9fc8-5c93fa793061"
+      },
+      "hex": "#F6DE00",
+      "id": "esun-3d-pla-plus-cmyk-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2440e47e-3e5a-4b4e-8fce-4947fb978dce"
+          },
+          "gtin": {
+            "spool": "6922572211773"
+          },
+          "net_weight_g": 1000,
+          "sku": "PLA+CMYK175Y1R1",
+          "spool_type": "refill",
+          "tare_weight_g": 140
+        }
+      ]
+    }
+  ]
+}

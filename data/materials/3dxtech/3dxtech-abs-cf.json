@@ -1,0 +1,53 @@
+{
+  "brand_id": "3dxtech",
+  "external_ids": {
+    "ofd_path": "3dxtech/ABS/cf_abs",
+    "ofd_uuid": "2fdb6083-73da-4802-8179-edff7f33bab5"
+  },
+  "id": "3dxtech-abs-cf",
+  "material_class": "ABS",
+  "name": "ABS CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "2fdb6083-73da-4802-8179-edff7f33bab5",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/3dxtech/ABS/cf_abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 100
+    },
+    "density_g_cm3": 1.11,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 220
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "6828a0cf-007d-4322-986d-38b8970e50db"
+      },
+      "hex": "#000000",
+      "id": "3dxtech-abs-cf-carbonx-plus-cf",
+      "name": "CarbonX +CF",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ce497d54-f8c2-47f2-a058-77f374eb83f2"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

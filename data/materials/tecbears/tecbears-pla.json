@@ -1,0 +1,467 @@
+{
+  "brand_id": "tecbears",
+  "external_ids": {
+    "ofd_path": "tecbears/PLA/pla",
+    "ofd_uuid": "bc54e65b-c20a-4288-a1ef-17a37bca85a4",
+    "spoolmandb_id": "tecbears/pla/pla"
+  },
+  "id": "tecbears-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "bc54e65b-c20a-4288-a1ef-17a37bca85a4",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/tecbears/PLA/pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "tecbears/pla/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/tecbears.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 70,
+      "min": 50
+    },
+    "density_g_cm3": 1.25,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 50
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 127,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 135,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "a57cf133-3548-4680-80c9-822b3681bb78",
+        "spoolmandb_id": "tecbears/pla/pla/beige"
+      },
+      "hex": "#F4E0DC",
+      "id": "tecbears-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "40ea0823-efc2-4269-9299-aceb65fbeb35"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad87d3d5-96f2-4624-a7e8-ec14b81175f1",
+        "spoolmandb_id": "tecbears/pla/pla/black"
+      },
+      "hex": "#000000",
+      "id": "tecbears-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9bd58cf5-d0e8-463a-8849-fa3849e9d7a3"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6b93e186-041c-482e-bf47-9c2db962467d",
+        "spoolmandb_id": "tecbears/pla/pla/blue"
+      },
+      "hex": "#0353BA",
+      "id": "tecbears-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd627b0a-332e-4fe8-ba8c-d6a83c8e9a1e"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b8631935-bebc-438b-9d0b-3daa62e43541",
+        "spoolmandb_id": "tecbears/pla/pla/cherry-wood"
+      },
+      "hex": "#81615D",
+      "id": "tecbears-pla-cherry-wood",
+      "name": "Cherry Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "cfe0e068-0100-42b2-904f-0da78f42f586"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f7d0bf94-797f-48c9-b8f5-6876050d718d",
+        "spoolmandb_id": "tecbears/pla/pla/cyan"
+      },
+      "hex": "#1ADAFB",
+      "id": "tecbears-pla-cyan",
+      "name": "Cyan",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5f43a689-6f74-48f1-8acd-6272a3d460e4"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4a6daaa1-9c62-41d6-b54c-b25f9c779591",
+        "spoolmandb_id": "tecbears/pla/pla/green"
+      },
+      "hex": "#00FF00",
+      "id": "tecbears-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73e32970-595f-4ec0-aa95-22fe42db0c76"
+          },
+          "net_weight_g": 1100,
+          "sku": "B0FGTWFXG2",
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "28327f90-ff35-4478-a2d4-d748428e3e79",
+        "spoolmandb_id": "tecbears/pla/pla/grey"
+      },
+      "hex": "#808080",
+      "id": "tecbears-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a733a1b8-263b-4a51-ae95-3a84c29c1fa6"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "81c590c2-6f87-46bd-bc3f-d99d0fc62764",
+        "spoolmandb_id": "tecbears/pla/pla/maple-wood"
+      },
+      "hex": "#CAAC78",
+      "id": "tecbears-pla-maple-wood",
+      "name": "Maple Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b5ec2d1-f1c5-4347-ab12-c853efb7369f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "91cc86b8-b84e-490a-ad14-2697306f884f",
+        "spoolmandb_id": "tecbears/pla/pla/olive-green"
+      },
+      "hex": "#4C5E46",
+      "id": "tecbears-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e61839f7-19d6-43ef-a781-1713c413b174"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "25a86fb4-9daf-49cb-99cb-13854f1ff080",
+        "spoolmandb_id": "tecbears/pla/pla/orange"
+      },
+      "hex": "#F67405",
+      "id": "tecbears-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6c0f1b4c-c3b4-4b78-a951-3b604216828f"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "32470fe7-c3c6-4e36-bf3d-ff7ed74a4236",
+        "spoolmandb_id": "tecbears/pla/pla/pink"
+      },
+      "hex": "#FF00CB",
+      "id": "tecbears-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "03a6e501-7eb2-4ad3-87be-af243cfb6b56"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 127
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ad477bd2-d089-44f4-a13b-f24364f728a5",
+        "spoolmandb_id": "tecbears/pla/pla/purple"
+      },
+      "hex": "#6C47B2",
+      "id": "tecbears-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "caa8eb9e-db43-4bcb-8fe5-30e15d08e924"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "e3676b84-3dbc-4a4a-a5a4-6539e7da98f2",
+        "spoolmandb_id": "tecbears/pla/pla/red"
+      },
+      "hex": "#FF0000",
+      "id": "tecbears-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "032e8661-d043-4920-9efc-188db18699e5"
+          },
+          "net_weight_g": 1100,
+          "tare_weight_g": 135
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "50a550ea-4018-491a-b7ae-5bcc11165856",
+        "spoolmandb_id": "tecbears/pla/pla/transparent-blue"
+      },
+      "hex": "#0353BA",
+      "id": "tecbears-pla-transparent-blue",
+      "name": "Transparent Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2b6ef440-01c6-4723-870e-11a71e9a7094"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "90812d9b-49f7-4209-a3ea-c3339d89fa38",
+        "spoolmandb_id": "tecbears/pla/pla/transparent-green"
+      },
+      "hex": "#06B100",
+      "id": "tecbears-pla-transparent-green",
+      "name": "Transparent Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8863fee2-2ce4-43db-b234-7636251ad101"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "17488d2c-919f-417d-81b1-7522f33525b7",
+        "spoolmandb_id": "tecbears/pla/pla/transparent-orange"
+      },
+      "hex": "#F67405",
+      "id": "tecbears-pla-transparent-orange",
+      "name": "Transparent Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4af03bce-8e3a-4baa-85c0-a5ccb809d2d2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c843ae95-e333-47dc-a327-ed4c590d7c66",
+        "spoolmandb_id": "tecbears/pla/pla/transparent-purple"
+      },
+      "hex": "#6C47B2",
+      "id": "tecbears-pla-transparent-purple",
+      "name": "Transparent Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0606a1cb-2148-4799-b0f2-dc84879cf4e2"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2e0ef035-86c9-4a6a-898d-a175be83c24b",
+        "spoolmandb_id": "tecbears/pla/pla/transparent-red"
+      },
+      "hex": "#DE1619",
+      "id": "tecbears-pla-transparent-red",
+      "name": "Transparent Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c641671e-ecd8-40a6-a380-f963f18e98d8"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a57739e0-de78-4bce-91a1-115d29c60400",
+        "spoolmandb_id": "tecbears/pla/pla/transparent-yellow"
+      },
+      "hex": "#FBE200",
+      "id": "tecbears-pla-transparent-yellow",
+      "name": "Transparent Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a41cc722-545a-499d-8506-e5d19de15c74"
+          },
+          "net_weight_g": 1000
+        }
+      ],
+      "translucent": true
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "fdd375a5-e5f8-432f-b2c6-2932213db8a5",
+        "spoolmandb_id": "tecbears/pla/pla/walnut-wood"
+      },
+      "hex": "#503529",
+      "id": "tecbears-pla-walnut-wood",
+      "name": "Walnut Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "07228d4e-c91b-4361-8a08-f4d0a3586434"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6359b19c-7e01-419a-bc4d-9982842ba4f8",
+        "spoolmandb_id": "tecbears/pla/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "tecbears-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7d267b5a-7eea-4f1c-b845-d4588bebc5e1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "f2492c95-b66b-4cd5-9965-9f9f39eae895",
+        "spoolmandb_id": "tecbears/pla/pla/wood"
+      },
+      "hex": "#B38F6E",
+      "id": "tecbears-pla-wood",
+      "name": "Wood",
+      "pattern": "wood",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "30504368-fed9-4125-9f8c-27c9a45a49f8"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

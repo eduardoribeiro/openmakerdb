@@ -1,0 +1,87 @@
+{
+  "brand_id": "colorfabb",
+  "external_ids": {
+    "ofd_path": "colorfabb/PLA/pla",
+    "ofd_uuid": "40e1e738-de7e-4195-a801-62aecd469a94"
+  },
+  "id": "colorfabb-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "40e1e738-de7e-4195-a801-62aecd469a94",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/colorfabb/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 50
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "dd482fce-7677-41fd-98e0-8aa957a30f38"
+      },
+      "hex": "#6A6C6E",
+      "id": "colorfabb-pla-regrind",
+      "name": "Regrind",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "492d2f72-9a62-4baf-b92c-9bc323e4fbf1"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "905c802f-32cf-46e4-bcb0-bc736625f93e"
+      },
+      "hex": "#6A6C6E",
+      "id": "colorfabb-pla-steelfill",
+      "name": "steelFill",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6d3f0ced-b34a-4978-a545-d3352e36bedc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4dfec896-86a5-4b2e-8822-31ccf2b55d9c"
+      },
+      "hex": "#FFFFFF",
+      "id": "colorfabb-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b445ab31-e710-4370-8bfc-77d99dbb7415"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

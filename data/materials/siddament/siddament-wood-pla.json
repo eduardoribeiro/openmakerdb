@@ -1,0 +1,83 @@
+{
+  "brand_id": "siddament",
+  "external_ids": {
+    "ofd_path": "siddament/PLA/wood_pla",
+    "ofd_uuid": "9cf00e62-de18-4721-a0e1-6ac3e7956eb0"
+  },
+  "id": "siddament-wood-pla",
+  "material_class": "PLA",
+  "name": "Wood PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9cf00e62-de18-4721-a0e1-6ac3e7956eb0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/siddament/PLA/wood_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 60
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "temp_c": 45
+    },
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 200,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "7377dfff-d279-4824-8c90-ff9139a19039"
+      },
+      "hex": "#8B7155",
+      "id": "siddament-wood-pla-dark",
+      "name": "Dark",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b41e243d-86d4-4236-b66a-d16470b4551f"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.004",
+          "tare_weight_g": 200
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "43138b1f-9ef2-4c14-8409-ff1bc9e36ae6"
+      },
+      "hex": "#A69B69",
+      "id": "siddament-wood-pla-light",
+      "name": "Light",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1a2bed48-bc8d-411c-906b-bf114cac1105"
+          },
+          "net_weight_g": 1000,
+          "sku": "8.003",
+          "tare_weight_g": 200
+        }
+      ]
+    }
+  ]
+}

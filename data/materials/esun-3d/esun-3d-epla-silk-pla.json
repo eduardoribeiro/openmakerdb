@@ -1,0 +1,61 @@
+{
+  "brand_id": "esun-3d",
+  "external_ids": {
+    "ofd_path": "esun_3d/PLA/epla_silk",
+    "ofd_uuid": "816cc6f2-8834-4da3-bd3f-75f50182d0b0"
+  },
+  "id": "esun-3d-epla-silk-pla",
+  "material_class": "PLA",
+  "name": "ePLA-Silk",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "816cc6f2-8834-4da3-bd3f-75f50182d0b0",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/esun_3d/PLA/epla_silk"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 45
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 150,
+        "type": "cardboard"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4ab90689-4409-4341-8261-067f3d2e6995"
+      },
+      "hex": "#C0C0C0",
+      "id": "esun-3d-epla-silk-pla-silver-metal",
+      "name": "Silver Metal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd58725c-b866-4248-a383-99cc6d03fbd4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 150
+        }
+      ]
+    }
+  ]
+}

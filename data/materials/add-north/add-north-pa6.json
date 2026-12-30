@@ -1,0 +1,53 @@
+{
+  "brand_id": "add-north",
+  "external_ids": {
+    "ofd_path": "add_north/PA6/pa6",
+    "ofd_uuid": "c05b108e-51b0-4362-9f53-eea938fb896b"
+  },
+  "id": "add-north-pa6",
+  "material_class": "PA6",
+  "name": "PA6",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c05b108e-51b0-4362-9f53-eea938fb896b",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/add_north/PA6/pa6"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 100,
+      "min": 80
+    },
+    "density_g_cm3": 1.14,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 290,
+      "min": 250
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "e32f5061-fc54-463a-9865-e8f6548073df"
+      },
+      "hex": "#ADD8AB",
+      "id": "add-north-pa6-addlantis-pastel-green",
+      "name": "Addlantis Pastel Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6b599e93-2890-41e3-aee4-eeb67582fe33"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

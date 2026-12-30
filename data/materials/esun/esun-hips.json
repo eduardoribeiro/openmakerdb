@@ -1,0 +1,85 @@
+{
+  "brand_id": "esun",
+  "external_ids": {
+    "spoolmandb_id": "esun/hips/hips"
+  },
+  "id": "esun-hips",
+  "material_class": "HIPS",
+  "name": "HIPS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "esun/hips/hips",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/esun.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 115,
+      "min": 100
+    },
+    "density_g_cm3": 1.05,
+    "diameter_mm": 1.75,
+    "nozzle_temp_c": {
+      "max": 270,
+      "min": 230
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 240,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "spoolmandb_id": "esun/hips/hips/black"
+      },
+      "hex": "#000000",
+      "id": "esun-hips-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 240
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "esun/hips/hips/natural"
+      },
+      "hex": "#BEB8AC",
+      "id": "esun-hips-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 240
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "spoolmandb_id": "esun/hips/hips/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "esun-hips-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "net_weight_g": 1000,
+          "tare_weight_g": 240
+        }
+      ]
+    }
+  ]
+}

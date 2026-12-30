@@ -1,0 +1,82 @@
+{
+  "brand_id": "xzn",
+  "external_ids": {
+    "ofd_path": "xzn/PLA/marble_pla",
+    "ofd_uuid": "3b2927bb-88c0-460e-b214-192668eb2260",
+    "spoolmandb_id": "xzn/marble/pla"
+  },
+  "id": "xzn-marble-pla",
+  "material_class": "PLA",
+  "name": "Marble PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "3b2927bb-88c0-460e-b214-192668eb2260",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/xzn/PLA/marble_pla"
+    },
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "spoolmandb",
+      "upstream_id": "xzn/marble/pla",
+      "url": "https://github.com/Donkie/SpoolmanDB/blob/main/filaments/xzn.json"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 20
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 220,
+      "min": 190
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "fa99ade1-de4b-4c62-b924-87f0913a42a4",
+        "spoolmandb_id": "xzn/marble/pla/grey"
+      },
+      "hex": "#B0B0B0",
+      "id": "xzn-marble-pla-grey",
+      "name": "Grey",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a2cf86d1-b418-4ba1-80b3-b5ec85d5d7dc"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "55fbd0f9-092d-4a19-9039-a042c7e5a3cf",
+        "spoolmandb_id": "xzn/marble/pla/white"
+      },
+      "hex": "#FFFFFF",
+      "id": "xzn-marble-pla-white",
+      "name": "White",
+      "pattern": "marble",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "241a0235-c15c-4d11-b60d-ca9e5026b127"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

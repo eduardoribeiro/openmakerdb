@@ -1,17 +1,11 @@
 import { createHash } from "node:crypto";
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join, relative, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
-import Ajv2020 from "ajv/dist/2020.js";
-import addFormats from "ajv-formats";
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { join, relative } from "node:path";
+import { KINDS, type Kind, loadValidators, readJson, root } from "./lib/schemas.ts";
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const validateOnly = process.argv.includes("--validate-only");
-const KINDS = ["brands", "machines", "materials", "profiles"] as const;
-type Kind = (typeof KINDS)[number];
-const SCHEMA_FOR: Record<Kind, string> = { brands: "brand", machines: "machine", materials: "material", profiles: "profile" };
+const BUNDLE_VERSION = 2;
 
-const readJson = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 const walk = (dir: string): string[] =>
   readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walk(join(dir, e.name)) : e.name.endsWith(".json") ? [join(dir, e.name)] : [],
@@ -25,12 +19,8 @@ const sortDeep = (v: any): any =>
 const stable = (v: unknown) => JSON.stringify(sortDeep(v), null, 2) + "\n";
 const sha256 = (s: string) => createHash("sha256").update(s).digest("hex");
 
-const ajv = new Ajv2020({ allErrors: true, strict: true, strictRequired: false });
-addFormats(ajv);
-ajv.addSchema(readJson(join(root, "schemas/common.schema.json")));
-const validators = Object.fromEntries(
-  KINDS.map((k) => [k, ajv.compile(readJson(join(root, `schemas/${SCHEMA_FOR[k]}.schema.json`)))]),
-) as Record<Kind, ReturnType<typeof ajv.compile>>;
+const validators = loadValidators();
+const sources: Record<string, { name: string; url: string; license: string; notice: string; license_file?: string }> = readJson(join(root, "sources/sources.json"));
 
 const errors: string[] = [];
 const warnings: string[] = [];
@@ -52,33 +42,48 @@ for (const kind of KINDS) {
     const key = `${kind}:${doc.id}`;
     if (fileOf.has(key)) errors.push(`${rel}: duplicate ${kind} id "${doc.id}" (also ${fileOf.get(key)})`);
     fileOf.set(key, rel);
+    for (const p of doc.provenance) if (!sources[p.source]) errors.push(`${rel}: provenance source "${p.source}" is not in sources/sources.json`);
     items[kind].push(doc);
   }
 }
 
 // Referential integrity
 const ids = (k: Kind) => new Set(items[k].map((d) => d.id));
-const brandIds = ids("brands"), machineIds = ids("machines"), materialIds = ids("materials");
+const brandIds = ids("brands"), machineIds = ids("machines");
+const machineById = new Map(items.machines.map((m) => [m.id, m]));
+const materialById = new Map(items.materials.map((m) => [m.id, m]));
 const need = (set: Set<string>, id: string, what: string, from: string) => {
   if (!set.has(id)) errors.push(`${from}: ${what} "${id}" does not exist`);
 };
 for (const m of items.machines) need(brandIds, m.brand_id, "brand_id", fileOf.get(`machines:${m.id}`)!);
+const variantIds = new Set<string>();
 for (const m of items.materials) {
   const f = fileOf.get(`materials:${m.id}`)!;
   need(brandIds, m.brand_id, "brand_id", f);
-  const vids = new Set<string>();
-  for (const v of m.variants) { if (vids.has(v.id)) errors.push(`${f}: duplicate variant id "${v.id}"`); vids.add(v.id); }
+  for (const v of m.variants) {
+    if (variantIds.has(v.id)) errors.push(`${f}: duplicate variant id "${v.id}" (variant ids are global)`);
+    variantIds.add(v.id);
+  }
 }
 const matches = (mm: any, mc: any) =>
   (!mm.tech_type || mm.tech_type === mc.tech_type) &&
   (!mm.enclosure || mm.enclosure.includes(mc.enclosure)) &&
-  (mm.heated_chamber === undefined || mm.heated_chamber === mc.heated_chamber.active) &&
+  (mm.heated_chamber === undefined || mm.heated_chamber === !!mc.heated_chamber?.active) &&
   (!mm.kinematics || mm.kinematics.includes(mc.kinematics)) &&
   (!mm.min_build_volume_mm || (["x", "y", "z"] as const).every((a) => mm.min_build_volume_mm[a] === undefined || mc.build_volume_mm[a] >= mm.min_build_volume_mm[a]));
 for (const p of items.profiles) {
   const f = fileOf.get(`profiles:${p.id}`)!;
-  need(materialIds, p.material_id, "material_id", f);
-  if (p.machine_id) need(machineIds, p.machine_id, "machine_id", f);
+  const mat = materialById.get(p.material_id);
+  if (!mat) errors.push(`${f}: material_id "${p.material_id}" does not exist`);
+  else {
+    if (mat.tech_type !== p.tech_type) errors.push(`${f}: tech_type "${p.tech_type}" differs from material "${mat.id}" (${mat.tech_type})`);
+    if (p.variant_id && !mat.variants.some((v: any) => v.id === p.variant_id)) errors.push(`${f}: variant_id "${p.variant_id}" is not a variant of "${mat.id}"`);
+  }
+  if (p.machine_id) {
+    need(machineIds, p.machine_id, "machine_id", f);
+    const mc = machineById.get(p.machine_id);
+    if (mc && mc.tech_type !== p.tech_type) errors.push(`${f}: tech_type "${p.tech_type}" differs from machine "${mc.id}" (${mc.tech_type})`);
+  }
   if (p.machine_match && !items.machines.some((mc) => matches(p.machine_match, mc))) warnings.push(`${f}: machine_match matches no known machine`);
 }
 
@@ -92,32 +97,52 @@ const total = KINDS.reduce((n, k) => n + items[k].length, 0);
 console.log(`validated ${total} files (${KINDS.map((k) => `${items[k].length} ${k}`).join(", ")})`);
 if (validateOnly) process.exit(0);
 
-// Build dist
+// ---------------- build dist ----------------
 const byId = <T extends { id: string }>(a: T[]) => [...a].sort((x, y) => x.id.localeCompare(y.id));
-const all = Object.fromEntries(KINDS.map((k) => [k, byId(items[k])]));
-const fdmMachines = items.machines.filter((m) => m.tech_type === "fdm");
-const fdmMaterials = items.materials.filter((m) => m.tech_type === "fdm");
-const fdmMachineIds = new Set(fdmMachines.map((m) => m.id));
-const fdmMaterialIds = new Set(fdmMaterials.map((m) => m.id));
-const fdmProfiles = items.profiles.filter((p) => fdmMaterialIds.has(p.material_id) && (!p.machine_id || fdmMachineIds.has(p.machine_id)));
-const usedBrands = new Set([...fdmMachines, ...fdmMaterials].map((x) => x.brand_id));
-const fdm = {
-  brands: byId(items.brands.filter((b) => usedBrands.has(b.id))),
-  machines: byId(fdmMachines), materials: byId(fdmMaterials), profiles: byId(fdmProfiles),
-};
+const all = Object.fromEntries(KINDS.map((k) => [k, byId(items[k])])) as Record<Kind, any[]>;
+
+/** One technology's slice: its machines and materials, profiles for those materials, and the brands they use. */
+function slice(tech: string): Record<Kind, any[]> {
+  const machines = items.machines.filter((m) => m.tech_type === tech);
+  const materials = items.materials.filter((m) => m.tech_type === tech);
+  const machineIdSet = new Set(machines.map((m) => m.id));
+  const materialIdSet = new Set(materials.map((m) => m.id));
+  const profiles = items.profiles.filter((p) => p.tech_type === tech && materialIdSet.has(p.material_id) && (!p.machine_id || machineIdSet.has(p.machine_id)));
+  const used = new Set([...machines, ...materials].map((x) => x.brand_id));
+  return { brands: byId(items.brands.filter((b) => used.has(b.id))), machines: byId(machines), materials: byId(materials), profiles: byId(profiles) };
+}
+
+// NOTICE.md: every source that contributed to a record, with its notice and (when it has one) its licence text.
+const usedSources = [...new Set(KINDS.flatMap((k) => items[k].flatMap((d) => d.provenance.map((p: any) => p.source as string))))].sort();
+const notice = [
+  "# Notices",
+  "",
+  "openmakerdb is a collection. Original contributions are CC0 1.0; records imported from other databases keep their",
+  "upstream licence, recorded in each record's `provenance`. The sources used in this bundle:",
+  "",
+  ...usedSources.flatMap((key) => {
+    const s = sources[key];
+    const text = s.license_file ? readFileSync(join(root, s.license_file), "utf8").trim() : null;
+    return [`## ${s.name} (${s.license})`, "", s.notice, "", ...(text ? ["```text", text, "```", ""] : [])];
+  }),
+].join("\n");
 
 const out = join(root, "dist/v1");
 mkdirSync(out, { recursive: true });
-const files: Record<string, { body: string; counts: Record<string, number> }> = {
-  "all.json": { body: stable({ version: 1, ...all }), counts: Object.fromEntries(KINDS.map((k) => [k, all[k].length])) },
-  "fdm.json": { body: stable({ version: 1, ...fdm }), counts: Object.fromEntries(KINDS.map((k) => [k, (fdm as any)[k].length])) },
+const counts = (d: Record<Kind, any[]>) => Object.fromEntries(KINDS.map((k) => [k, d[k].length]));
+const files: Record<string, { body: string; counts?: Record<string, number> }> = {
+  "all.json": { body: stable({ version: BUNDLE_VERSION, ...all }), counts: counts(all) },
+  "fdm.json": { body: stable({ version: BUNDLE_VERSION, ...slice("fdm") }), counts: counts(slice("fdm")) },
+  "sla.json": { body: stable({ version: BUNDLE_VERSION, ...slice("sla") }), counts: counts(slice("sla")) },
+  "NOTICE.md": { body: notice + "\n" },
 };
 for (const [name, f] of Object.entries(files)) writeFileSync(join(out, name), f.body);
 
 const index = {
-  version: 1,
+  version: BUNDLE_VERSION,
   generated_at: process.env.SOURCE_DATE_EPOCH ? new Date(Number(process.env.SOURCE_DATE_EPOCH) * 1000).toISOString() : new Date().toISOString(),
-  files: Object.fromEntries(Object.entries(files).sort().map(([name, f]) => [name, { path: name, sha256: sha256(f.body), bytes: Buffer.byteLength(f.body), counts: f.counts }])),
+  sources: usedSources,
+  files: Object.fromEntries(Object.entries(files).sort().map(([name, f]) => [name, { path: name, sha256: sha256(f.body), bytes: Buffer.byteLength(f.body), ...(f.counts ? { counts: f.counts } : {}) }])),
 };
 writeFileSync(join(out, "index.json"), stable(index));
-console.log(`wrote dist/v1/{index,fdm,all}.json`);
+console.log(`wrote dist/v1/{index,fdm,sla,all}.json and NOTICE.md`);

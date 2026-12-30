@@ -1,0 +1,65 @@
+{
+  "brand_id": "yoopai",
+  "external_ids": {
+    "ofd_path": "yoopai/PLA/silk_pla",
+    "ofd_uuid": "9e16e8db-1062-472a-8cfa-25a65f40489c"
+  },
+  "id": "yoopai-silk-pla",
+  "material_class": "PLA",
+  "name": "SILK PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "9e16e8db-1062-472a-8cfa-25a65f40489c",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/yoopai/PLA/silk_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 65,
+      "min": 35
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 250,
+        "type": "plastic"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "0f3736e3-4e8b-4fca-859c-ef8dad495532"
+      },
+      "finish": "silk",
+      "hex": "#FF0000",
+      "id": "yoopai-silk-pla-candy-red",
+      "name": "CANDY RED",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1dc118fa-456a-41e5-8482-9d5539c16382"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "plastic",
+          "tare_weight_g": 250
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "brand_id": "bambu-lab",
+  "external_ids": {
+    "ofd_path": "bambu_lab/PLA/pla_cf",
+    "ofd_uuid": "d83ea1c8-7c62-43d4-b413-760e10f2e9bc"
+  },
+  "id": "bambu-lab-pla-cf",
+  "material_class": "PLA",
+  "name": "PLA-CF",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "d83ea1c8-7c62-43d4-b413-760e10f2e9bc",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/bambu_lab/PLA/pla_cf"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 45,
+      "min": 35
+    },
+    "chamber_temp_c": {
+      "max": 45,
+      "min": 25
+    },
+    "density_g_cm3": 1.22,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.03,
+    "drying": {
+      "duration_h": 8,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 240,
+      "min": 210
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "4c3eedc6-5c1e-4023-adfc-c2108bead313"
+      },
+      "hex": "#000000",
+      "id": "bambu-lab-pla-cf-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c22cba51-82f4-44da-827e-674cb01a2bf2"
+          },
+          "gtin": {
+            "refill": "6975337031758",
+            "spool": "6975337031758"
+          },
+          "net_weight_g": 1000,
+          "sku": "14100",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ae2f5919-df52-4eb7-a24c-672854444f1c"
+      },
+      "hex": "#951E23",
+      "id": "bambu-lab-pla-cf-burgundy-red",
+      "name": "Burgundy Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "343e236e-4074-4a4e-a43c-b0e1d491cc97"
+          },
+          "gtin": {
+            "spool": "6975337032458"
+          },
+          "net_weight_g": 1000,
+          "sku": "14200"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "02252b53-5d85-4bc3-a93f-fd5d1c0433c5"
+      },
+      "hex": "#69398E",
+      "id": "bambu-lab-pla-cf-iris-purple",
+      "name": "Iris Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1142b59c-65f4-491a-bda9-debf842b8050"
+          },
+          "gtin": {
+            "spool": "6975337033394"
+          },
+          "net_weight_g": 1000,
+          "sku": "14700"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1a8057a8-dee4-4be3-a5a9-75b2b53f43ce"
+      },
+      "hex": "#6E88BC",
+      "id": "bambu-lab-pla-cf-jeans-blue",
+      "name": "Jeans Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0a9385b0-6bbd-4d62-b34f-77cdae1c515f"
+          },
+          "gtin": {
+            "spool": "6975337032472"
+          },
+          "net_weight_g": 1000,
+          "sku": "14600"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "20c95ade-3617-4d37-9e45-123186edc232"
+      },
+      "hex": "#4D5054",
+      "id": "bambu-lab-pla-cf-lava-gray",
+      "name": "Lava Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "33b63be6-0468-4914-9b87-7fc625425c69"
+          },
+          "gtin": {
+            "refill": "6975337039990",
+            "spool": "6975337039990"
+          },
+          "net_weight_g": 1000,
+          "sku": "14101",
+          "spool_type": "refill"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c17cd3a6-d1e7-4d09-afba-02cd47d03b9b"
+      },
+      "hex": "#5C9748",
+      "id": "bambu-lab-pla-cf-matcha-green",
+      "name": "Matcha Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a722dbd5-f7ca-4a2a-bfff-063eb929ac1e"
+          },
+          "gtin": {
+            "spool": "6975337032465"
+          },
+          "net_weight_g": 1000,
+          "sku": "14500"
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "1131215e-ff61-4ece-bec6-211a2dd0dae6"
+      },
+      "hex": "#2842AD",
+      "id": "bambu-lab-pla-cf-royal-blue",
+      "name": "Royal Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f746c407-88d3-45c1-bd11-028c60df68d6"
+          },
+          "gtin": {
+            "spool": "6975337033400"
+          },
+          "net_weight_g": 1000,
+          "sku": "14601"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "brand_id": "hobby-lobby",
+  "external_ids": {
+    "ofd_path": "hobby_lobby/PLA/matte_pla",
+    "ofd_uuid": "c61a8bea-3aa6-4953-af46-6223e398cbdf"
+  },
+  "id": "hobby-lobby-matte-pla",
+  "material_class": "PLA",
+  "name": "Matte PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "c61a8bea-3aa6-4953-af46-6223e398cbdf",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/hobby_lobby/PLA/matte_pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 40
+    },
+    "density_g_cm3": 1.24,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 172,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "3131ac0f-76f7-4a03-98e5-060cedd8eaea"
+      },
+      "finish": "matte",
+      "hex": "#000000",
+      "id": "hobby-lobby-matte-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "80aa0dfe-ed6f-436f-a631-c7acbfdfef72"
+          },
+          "net_weight_g": 1000,
+          "sku": "2645349",
+          "tare_weight_g": 172
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "0987f951-fc90-4bf9-8353-2ccde7fe32c9"
+      },
+      "finish": "matte",
+      "hex": "#76767D",
+      "id": "hobby-lobby-matte-pla-gray",
+      "name": "Gray",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a0fe8252-66f9-4ebb-8d3c-c688a319d0af"
+          },
+          "net_weight_g": 1000,
+          "sku": "2645356",
+          "tare_weight_g": 172
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c2fca642-c6df-4d1c-8bad-f0fef24850c0"
+      },
+      "finish": "matte",
+      "hex": "#BF96AD",
+      "id": "hobby-lobby-matte-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "374cc6f6-765d-4a2a-bc29-4fb25f57e2bb"
+          },
+          "net_weight_g": 1000,
+          "sku": "2645364",
+          "tare_weight_g": 172
+        }
+      ]
+    }
+  ]
+}

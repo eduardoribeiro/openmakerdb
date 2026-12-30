@@ -1,0 +1,57 @@
+{
+  "brand_id": "mosaic",
+  "external_ids": {
+    "ofd_path": "mosaic/ABS/abs",
+    "ofd_uuid": "8df1c549-a8a1-45dd-825c-7a8342308fba"
+  },
+  "id": "mosaic-abs",
+  "material_class": "ABS",
+  "name": "ABS",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "8df1c549-a8a1-45dd-825c-7a8342308fba",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/mosaic/ABS/abs"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 110,
+      "min": 90
+    },
+    "density_g_cm3": 1.12,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.05,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 70
+    },
+    "nozzle_temp_c": {
+      "max": 275,
+      "min": 275
+    }
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "cf6bb328-ac2c-4e3e-8b9a-b785c1f2d086"
+      },
+      "hex": "#F5F5F5",
+      "id": "mosaic-abs-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3a26222e-eb27-4ad4-be1d-994860951e63"
+          },
+          "net_weight_g": 1000
+        }
+      ]
+    }
+  ]
+}

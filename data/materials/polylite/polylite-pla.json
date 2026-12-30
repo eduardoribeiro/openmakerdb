@@ -1,0 +1,1620 @@
+{
+  "brand_id": "polylite",
+  "external_ids": {
+    "ofd_path": "polylite/PLA/pla",
+    "ofd_uuid": "f7df0fc5-5e8c-46c2-bf0b-bf1fd6c23c46"
+  },
+  "id": "polylite-pla",
+  "material_class": "PLA",
+  "name": "PLA",
+  "provenance": [
+    {
+      "last_synced": "2026-12-30",
+      "license": "MIT",
+      "source": "ofd",
+      "upstream_id": "f7df0fc5-5e8c-46c2-bf0b-bf1fd6c23c46",
+      "url": "https://github.com/SimplyPrint/open-filament-database/tree/main/data/polylite/PLA/pla"
+    }
+  ],
+  "schema_version": 2,
+  "specs": {
+    "bed_temp_c": {
+      "max": 60,
+      "min": 25
+    },
+    "density_g_cm3": 1.17,
+    "diameter_mm": 1.75,
+    "diameter_tolerance_mm": 0.02,
+    "drying": {
+      "duration_h": 6,
+      "temp_c": 55
+    },
+    "nozzle_temp_c": {
+      "max": 230,
+      "min": 190
+    },
+    "spool_types": [
+      {
+        "tare_weight_g": 140,
+        "type": "cardboard"
+      },
+      {
+        "tare_weight_g": 425,
+        "type": "unknown"
+      },
+      {
+        "tare_weight_g": 819,
+        "type": "unknown"
+      }
+    ]
+  },
+  "tech_type": "fdm",
+  "variants": [
+    {
+      "external_ids": {
+        "ofd_uuid": "d2a150cc-1561-4f8b-b52f-a2a00b28a16e"
+      },
+      "hex": "#39B9DB",
+      "id": "polylite-pla-aqua-blue",
+      "name": "Aqua Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1c9ef9f4-43db-4c83-a375-028a21c9111e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "de444896-0565-4598-9f74-849f8b3519f6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d87c2d1-408f-4f09-a9b8-29f4036e9304"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a0a45cb2-19c8-47bb-bb1b-f64a640a17a6"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "753097b4-7032-4c28-8142-7d290c226fcc"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "bdbdbcd7-41b2-460f-a7e9-96fba06f91ac"
+      },
+      "hex": "#0066D9",
+      "id": "polylite-pla-azure-blue",
+      "name": "Azure Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "870317b7-ad60-40d8-9d1b-f1087b6bb710"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "a4110c0e-1845-471a-93d4-b8d9bc16c959"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "32f20032-8181-4da8-8dec-e4f04ed7948a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "97e27efe-d775-4fb0-8575-18f7892ab55f"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "84dd5993-ddfc-45b3-bdcb-2f3d7d6877ac"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ec28a05f-d715-4f14-a198-f96cbc2914bc"
+      },
+      "hex": "#C6AD74",
+      "id": "polylite-pla-beige",
+      "name": "Beige",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "82f833f2-6a35-438c-9e3f-d49123258dc2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8ccbf3bc-2153-478c-b7af-fd81e70d4ce4"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "998e0010-1f4a-4f08-b449-86902a74cf36"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "01f170d6-716c-45ad-b400-db02d6d3b0d7"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "86d5fd0d-e118-467d-96ae-9939cd950541"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5543db83-e20d-4f97-9f2a-ee68b88f122f"
+      },
+      "hex": "#080A0D",
+      "id": "polylite-pla-black",
+      "name": "Black",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4d5cf874-7841-4491-9f91-38a605680acc"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "1d94e438-7ab2-4424-9080-7cf23c72c404"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9c1cdb7f-df89-42f7-82de-b80032622524"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d3c59bee-2cc8-4766-a939-9b10a16179bb"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "734cbbd8-b4c4-4f6b-ac98-e35d70ffccb5"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "45b9214d-4564-4cb0-8220-3602d76cbbf5"
+      },
+      "hex": "#003776",
+      "id": "polylite-pla-blue",
+      "name": "Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f59e19eb-b51e-44c7-a458-dec18f76d65b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4ef25628-4f11-4f67-9ce5-8965681c7723"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bb46de3b-bebb-4054-add8-3c605b477874"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6690f977-d5f3-4e79-a7ee-8ebec155f694"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6f8db8b6-5a64-43fa-892a-bc5ccc2416dc"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2ce640d2-889d-4426-b1f2-0a3a747b9a3b"
+      },
+      "hex": "#55331A",
+      "id": "polylite-pla-brown",
+      "name": "Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b70b6b67-67cf-4daf-bcdc-3f60711fe024"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "89e1e775-285a-4f4d-b441-39aae9474477"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f60f3bfe-fab6-4a79-8084-b9d7d2e6eeaf"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "386269ea-0cf5-4347-88fa-938c36524c5e"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef3fd30b-c194-4d54-a754-d63fa9fcee8c"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "49b48bd3-6909-4376-a75e-6516bea33787"
+      },
+      "hex": "#EAECF5",
+      "id": "polylite-pla-cold-white",
+      "name": "Cold White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7b63781e-2966-42c4-b31e-5b197d5502ad"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f3003974-8d46-4ec8-9617-a8cc284e7a4a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "5435bad8-13ad-43ff-8840-51c7cf2423b0"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "31852712-590b-41db-bec6-947e6a7ac036"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4531a915-39a3-4e56-8357-504675d43280"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b251dbc7-68a1-44b6-b5a4-c785f0209bdc"
+      },
+      "hex": "#E5C8A2",
+      "id": "polylite-pla-cream",
+      "name": "Cream",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "14638819-38fa-4a5a-8a2c-fbddf19f682d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2f52d607-f4d0-40e9-b63c-641f90381333"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "17f2eba9-9b01-41be-906c-5d58258f22f1"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "153c64e4-fed4-45e7-a360-22f2bbfaa803"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "7c4adc07-140e-4525-97e9-4aab7bb51f2a"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "c0775a6b-1d02-4f75-b291-0635bcd02be9"
+      },
+      "hex": "#041B3D",
+      "id": "polylite-pla-dark-blue",
+      "name": "Dark Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ecb187fa-38de-462d-82ce-4ea3911348de"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "939b9a18-0062-462a-bf20-1a9506ed9275"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "94d0c512-293e-45ac-8f72-e69b0f282002"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "0db1c5fb-7b67-42c8-8d7c-68bb4bb7905c"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "e6b94d56-6ec0-4545-b016-5022cfa100c1"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d5baf96a-4d3e-4566-8874-6b8d98cf16f1"
+      },
+      "hex": "#6E8393",
+      "id": "polylite-pla-dark-grey",
+      "name": "Dark Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "98b2ce68-55dc-4752-8794-a22b3ba71f5f"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ac483ca6-28c3-4cae-aad4-94c18f73d76d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1dfd1696-8676-4904-a9f2-28bde12e53db"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7f975179-31ab-4f81-a8d9-811e16d3b1fc"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9a14edfb-8942-403e-b2a9-c8dcc414e24b"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "11307e39-e51b-490d-8ba7-71b6a9a2f18c"
+      },
+      "hex": "#4C5E46",
+      "id": "polylite-pla-dark-grey-green",
+      "name": "Dark Grey Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "af569b45-37d7-4bb0-a55d-323c37032d41"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d6abd873-947e-4182-b8b4-81f432828b99"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "4101128e-c143-4b56-b914-61c1ca8a2cb6"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e3a423a9-ca79-499c-a981-da42375bcacb"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "ef7ca401-5a7e-4812-9866-c7fe367d989f"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "a38c72b9-2593-4c1b-a4b9-2e1a2edd37cd"
+      },
+      "hex": "#06924D",
+      "id": "polylite-pla-green",
+      "name": "Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "00db4dde-3809-40ec-ac55-713be657cb55"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "534de865-5b8d-4077-a319-bc074b27e23c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a3c208d3-0d18-449b-befc-8f8ce8ac091a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "70503cf5-c942-43ad-a2a4-af654ad7ef13"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f2d7f379-4476-4aac-9b92-0c9d00b2f1b9"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6d17797d-92fc-455c-aed8-b619af023904"
+      },
+      "hex": "#8C9099",
+      "id": "polylite-pla-grey",
+      "name": "Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2e8d21b9-39f7-4653-af99-c989e0ad238d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6aaa3c47-b293-43d4-9807-0436056e870c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a9056753-b6b3-47c1-abf2-a1f094af43e1"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e796cb34-591e-4b67-8176-8f885dbdea81"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b10de2b5-0fbc-4a32-a224-f596e3cdbeb6"
+          },
+          "gtin": {
+            "spool": "6938936709183"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "5aee9bf6-d989-4e34-8025-747311954a50"
+      },
+      "hex": "#446B20",
+      "id": "polylite-pla-jungle-green",
+      "name": "Jungle Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d675c47a-b923-4804-a596-df881fb22a9a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "31776eb1-94a9-4d25-8b77-06cc029718bf"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "48859dd8-c1b3-404d-b200-c5581ce42a01"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "af8c542d-c744-4f96-9140-7d18b1236e2b"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "9ba5df66-0b90-4b2d-b4fe-023dcd61a74d"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2669888f-cbb7-4c8b-951b-3e8a4389ee88"
+      },
+      "hex": "#F1D335",
+      "id": "polylite-pla-lemon-yellow",
+      "name": "Lemon Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "93515943-9abe-47cd-adf3-c7f6db415d26"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "666d4f05-332d-477a-b3b5-b74846d69954"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1b6d1325-8fa5-4580-a7e1-5f58c9f1e388"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "c6c99647-9ca0-42b9-88fb-0b2775e5e999"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "39bdd56f-2671-4d08-aa82-8f87bdb717a7"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "3ef2a543-ac00-4105-a2b0-af3b9e8b3716"
+      },
+      "hex": "#DEDE00",
+      "id": "polylite-pla-lime-green",
+      "name": "Lime Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "50226f8a-b5d9-449a-b7c2-2d3ad93a1982"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "d2ba3266-bd1f-449f-a01b-56c0ff105eab"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "0f8ba202-af5c-4c96-b4d6-06bf9325d9fa"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "9d57a8af-5b2c-40a1-80df-016e5fcaf1df"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fa72f0e6-dd64-4e9f-9920-f0b9fb5d7517"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "4dc4535a-21bc-43eb-b24b-098725895700"
+      },
+      "hex": "#F2306E",
+      "id": "polylite-pla-magenta",
+      "name": "Magenta",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b77d7eca-8b58-4ad2-bfaf-e282bd2c8f85"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "37ed2894-60fa-42f4-9efe-ac50a545ee4e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a13b5265-ecd1-4d6a-9771-0205f0b3956a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8876071a-e118-4945-8867-3fcc3ca35391"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "d9944918-c094-45e5-8ded-4b0073bce977"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "6014168f-64f0-423d-9da9-32c8ea727ac8"
+      },
+      "hex": "#E8E6D0",
+      "id": "polylite-pla-natural",
+      "name": "Natural",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a6efc516-878a-4285-8eb4-624b4e94c791"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7f5c9698-3be4-42e4-b970-35fc32142c3a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "805aca86-ccae-4432-8402-721b823dfc16"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3a021601-a23d-4922-93bc-c3f4c5ee9ebe"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "37589c79-3ad2-4d69-b3b6-3ce69bd0e0b4"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "41be2391-b688-4a3b-a61c-a703b9a41a0e"
+      },
+      "hex": "#A99465",
+      "id": "polylite-pla-olive-brown",
+      "name": "Olive Brown",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "8fb38a06-4471-4d0c-afe8-14353737694e"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "4012cc9f-7eac-4655-9019-af0bf7ecc29c"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "359f3656-0551-4c77-bb4c-27d02ebf5cfe"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "6f0f8b0a-3bf9-4155-80ea-07a467090cb5"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "3d0edcdd-b221-4b7f-b08f-e676b6a2bf2c"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "d79117e4-8f70-434a-9694-bc8096531112"
+      },
+      "hex": "#857C00",
+      "id": "polylite-pla-olive-green",
+      "name": "Olive Green",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f0d63d3d-d78f-4b22-9f7c-7e7456ed6860"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "e2860fcb-e071-4428-aaf8-ca504cc2971d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2eff3c42-34b6-4d87-a755-fcdbe6b4fe9d"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "362a0f6a-12dd-4ef2-945a-7a19c12bd9cc"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6cbf1bef-5bbd-4462-8d41-bb617bf732af"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "9272e72d-41af-42b7-a910-9a08d2cfaa9d"
+      },
+      "hex": "#F67405",
+      "id": "polylite-pla-orange",
+      "name": "Orange",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "13984fe6-75c7-4a68-8bb4-ae382a1a7fa2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "30628461-8815-460c-aaab-511d1f1170da"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "efccff3e-1609-4de5-814c-dbd8444f4a5b"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "144efd50-de4d-456c-a4b1-6e28317e68f3"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16605eef-4009-4158-990a-6e83bc73d4f9"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "36967f8f-3b20-4bc2-ad0c-bab0a59d7e70"
+      },
+      "hex": "#EE9BB5",
+      "id": "polylite-pla-pink",
+      "name": "Pink",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "78a04d24-3bf6-4075-8045-a0ebfbe6da0b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "55a1bd1f-f43e-495c-8e26-845b12571c41"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "bc4fcc90-d55e-455f-a2f7-9aa1e2c4fee4"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "04954519-b453-43ca-8319-3132a407e323"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "23b7cceb-d600-47d7-81ad-b970f479ec3d"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "2bd11c84-f1ae-48ef-adc1-2eece715cad8"
+      },
+      "hex": "#4CC0C7",
+      "id": "polylite-pla-polymaker-teal",
+      "name": "Polymaker Teal",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a33504a6-45f3-47f8-909c-90c65178568a"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b8808627-478a-4936-93d6-8332d57fefd3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2561ccc9-f725-4d84-a48a-e19580941e71"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b30ce43c-fcb4-4ade-8f40-d77e3d353f3f"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "1458620f-2b0b-485e-9455-31dcc72556b3"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "ff493512-64be-4525-9548-e37153620efc"
+      },
+      "hex": "#6C47B2",
+      "id": "polylite-pla-purple",
+      "name": "Purple",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "b73d69a5-e447-47b5-8240-6a34a7ca380b"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ea3cc158-7dcd-447f-9e1f-db59b0208dd2"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f91ebae4-cfcf-422e-974e-da2fe259483b"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "7fb8beb0-f723-40b4-b79b-813ced99c4e2"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "131a918a-940e-45be-be1b-87072365798e"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "65bdcdc7-a35b-4639-95ef-967f17ef9dd1"
+      },
+      "hex": "#E72F1D",
+      "id": "polylite-pla-red",
+      "name": "Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73fcbd1a-ecb1-4096-aca1-8d49902af52d"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "3ceb93e3-3922-4763-8261-babe6ff83e86"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "fcff6186-78fa-454f-b2d7-2254f868bd57"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "ac704c2c-5024-426c-a8e1-fea823ab4b2d"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "df66a706-5918-4650-949c-2d6cd4d66a5e"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "909fe6eb-c9ca-462e-8986-73e00363c34c"
+      },
+      "hex": "#616469",
+      "id": "polylite-pla-steel-grey",
+      "name": "Steel Grey",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "2d7d8088-f27a-456e-a634-4cf3d8c90ee3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "b4feda6e-7047-47bc-955c-1aefe6464076"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "009d8a90-31c6-42c7-9fa3-3d5d656b6b08"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "27933be0-9406-4a61-a900-bfefb2cd9445"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6806dda8-bfa4-4d4b-9cac-e4baccd2cf98"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "92f4413e-bd1f-4ba7-9431-f38325c9e250"
+      },
+      "hex": "#40719A",
+      "id": "polylite-pla-stone-blue",
+      "name": "Stone Blue",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "893f45e3-903f-45de-bb54-513c56632450"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "64c6cbfd-51be-4c39-b16b-62ce1ccbf2a3"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "73532421-f743-4a3b-9b49-18babfd34fec"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "2d779e93-d35e-43b2-ad60-91373563017e"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "16e6b00f-8636-4565-ba85-8fdfa002c4dc"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "24f10288-ed89-489c-8f24-91843c5fd4e3"
+      },
+      "hex": "#E2DEDB",
+      "id": "polylite-pla-white",
+      "name": "White",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "a7f11152-8a8d-4758-a7dd-c9a5af019c38"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "19a749ad-50d2-4c4f-b07c-a39bfd469527"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "6a2c636a-6703-4f82-a351-1bcc89a423d1"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "31d5f7ea-1139-4f5f-b782-7c1b25f59c61"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "f34c0a1b-826b-4350-b1b3-57aafb11507f"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "041aacf7-fff0-4e3d-a591-a585c111a8e9"
+      },
+      "hex": "#E0191E",
+      "id": "polylite-pla-wine-red",
+      "name": "Wine Red",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "c64e3a12-39ce-4c4a-970c-399aa2040f3e"
+          },
+          "gtin": {
+            "spool": "6938936706984"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "bbfea54e-a961-4397-aa5d-31079f7d94a5"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "538d8398-d34a-4c00-9a62-aa13f84f81dd"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "75ff2ea4-3e96-4b52-844d-4fc6a3b6d465"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "68dcf674-80e2-4ccc-a5c8-25066a0ba33c"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    },
+    {
+      "external_ids": {
+        "ofd_uuid": "b03b7e58-b78d-411f-958b-e0aa828f5698"
+      },
+      "hex": "#F3B400",
+      "id": "polylite-pla-yellow",
+      "name": "Yellow",
+      "sizes": [
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "60944fcd-cf88-44cd-a006-f55d0a8d6b34"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "f2cd08a8-18c6-49ae-b1e0-43201dac4de6"
+          },
+          "net_weight_g": 1000,
+          "spool_type": "cardboard",
+          "tare_weight_g": 140
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "dd07b373-a818-4306-af6f-1d26d0aee439"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 2.85,
+          "external_ids": {
+            "ofd_uuid": "8c40453c-b53d-4f1a-8750-de9d9255917a"
+          },
+          "net_weight_g": 3000,
+          "tare_weight_g": 425
+        },
+        {
+          "diameter_mm": 1.75,
+          "external_ids": {
+            "ofd_uuid": "91b2d995-21a0-489b-af8a-095152924117"
+          },
+          "net_weight_g": 5000,
+          "tare_weight_g": 819
+        }
+      ]
+    }
+  ]
+}
