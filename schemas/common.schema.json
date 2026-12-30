@@ -15,6 +15,24 @@
       "minProperties": 1,
       "additionalProperties": false
     },
+    "machineMatch": {
+      "type": "object",
+      "description": "Capability filter; all given fields must match.",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "tech_type": { "$ref": "common.schema.json#/$defs/techType" },
+        "enclosure": { "type": "array", "items": { "enum": ["none", "partial", "full"] }, "minItems": 1 },
+        "heated_chamber": { "type": "boolean" },
+        "kinematics": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "min_build_volume_mm": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "x": { "type": "number" }, "y": { "type": "number" }, "z": { "type": "number" } }
+        }
+      }
+    },
+    "accessoryCategory": { "enum": ["build_plate", "hotend", "dryer", "multi_material_system", "label_printer"] },
     "tempRangeC": {
       "type": "object",
       "properties": { "min": { "type": "number", "minimum": -50, "maximum": 600 }, "max": { "type": "number", "minimum": -50, "maximum": 600 } },

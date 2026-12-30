@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmakerdb.org/schemas/accessory.schema.json",
+  "title": "Accessory",
+  "description": "Hardware that is not a machine or a consumable: build plates, hotends, dryers, multi-material systems (AMS/CFS) and label printers. Linked to machines by id (compatible_machine_ids) and/or by capability filter (compatible_match).",
+  "type": "object",
+  "required": ["schema_version", "id", "name", "brand_id", "category", "tech_types", "specs", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "brand_id": { "$ref": "common.schema.json#/$defs/id" },
+    "category": { "$ref": "common.schema.json#/$defs/accessoryCategory" },
+    "tech_types": {
+      "type": "array",
+      "description": "Technologies this accessory is used with; decides which bundles (fdm.json, sla.json) include it.",
+      "items": { "$ref": "common.schema.json#/$defs/techType" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "compatible_machine_ids": {
+      "type": "array",
+      "description": "Machines this accessory is known to work with (each must exist in data/machines).",
+      "items": { "$ref": "common.schema.json#/$defs/id" },
+      "uniqueItems": true
+    },
+    "compatible_match": { "$ref": "common.schema.json#/$defs/machineMatch" },
+    "gtin": { "$ref": "common.schema.json#/$defs/gtinCode" },
+    "sku": { "type": "string" },
+    "discontinued": { "type": "boolean" },
+    "url": { "$ref": "common.schema.json#/$defs/url" },
+    "specs": { "type": "object" },
+    "locked_fields": { "$ref": "common.schema.json#/$defs/lockedFields" },
+    "provenance": { "$ref": "common.schema.json#/$defs/provenance" }
+  },
+  "allOf": [
+    { "if": { "properties": { "category": { "const": "build_plate" } } }, "then": { "properties": { "specs": { "$ref": "#/$defs/buildPlate" } } } },
+    { "if": { "properties": { "category": { "const": "hotend" } } }, "then": { "properties": { "specs": { "$ref": "#/$defs/hotend" } } } },
+    { "if": { "properties": { "category": { "const": "dryer" } } }, "then": { "properties": { "specs": { "$ref": "#/$defs/dryer" } } } },
+    { "if": { "properties": { "category": { "const": "multi_material_system" } } }, "then": { "properties": { "specs": { "$ref": "#/$defs/multiMaterialSystem" } } } },
+    { "if": { "properties": { "category": { "const": "label_printer" } } }, "then": { "properties": { "specs": { "$ref": "#/$defs/labelPrinter" } } } }
+  ],
+  "$defs": {
+    "mm": { "type": "number", "exclusiveMinimum": 0, "maximum": 2000 },
+    "buildPlate": {
+      "type": "object",
+      "required": ["surface"],
+      "additionalProperties": false,
+      "properties": {
+        "surface": { "enum": ["pei_smooth", "pei_textured", "pei_powder", "glass", "g10", "cool_plate", "engineering_plate", "spring_steel", "other"] },
+        "width_mm": { "$ref": "#/$defs/mm" },
+        "depth_mm": { "$ref": "#/$defs/mm" },
+        "thickness_mm": { "type": "number", "exclusiveMinimum": 0, "maximum": 20 },
+        "double_sided": { "type": "boolean" },
+        "flexible": { "type": "boolean" },
+        "magnetic": { "type": "boolean" },
+        "max_temp_c": { "type": "number", "minimum": 0, "maximum": 250 },
+        "recommended_material_classes": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]*$" }, "uniqueItems": true }
+      }
+    },
+    "hotend": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "nozzle_diameters_mm": { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0, "maximum": 3 }, "minItems": 1, "uniqueItems": true },
+        "nozzle_material": { "enum": ["brass", "hardened_steel", "stainless_steel", "copper", "ruby", "tungsten_carbide", "other"] },
+        "filament_diameter_mm": { "enum": [1.75, 2.85] },
+        "max_temp_c": { "type": "number", "minimum": 0, "maximum": 600 },
+        "heater_power_w": { "type": "number", "exclusiveMinimum": 0, "maximum": 500 },
+        "max_volumetric_flow_mm3_s": { "type": "number", "exclusiveMinimum": 0 },
+        "quick_swap": { "type": "boolean" },
+        "all_metal": { "type": "boolean" },
+        "mount": { "type": "string", "description": "Mounting or form factor, e.g. 'volcano', 'revo', 'e3d-v6', 'proprietary'" }
+      }
+    },
+    "dryer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_temp_c": { "type": "number", "minimum": 0, "maximum": 150 },
+        "spool_capacity": { "type": "integer", "minimum": 1, "maximum": 16 },
+        "max_spool_diameter_mm": { "$ref": "#/$defs/mm" },
+        "max_spool_width_mm": { "$ref": "#/$defs/mm" },
+        "power_w": { "type": "number", "exclusiveMinimum": 0, "maximum": 3000 },
+        "humidity_sensor": { "type": "boolean" },
+        "feed_through": { "type": "boolean", "description": "Can feed a printer while drying" },
+        "timer": { "type": "boolean" },
+        "presets_for": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]*$" }, "uniqueItems": true }
+      }
+    },
+    "multiMaterialSystem": {
+      "type": "object",
+      "required": ["system_type", "slots"],
+      "additionalProperties": false,
+      "properties": {
+        "system_type": { "enum": ["ams", "cfs", "mmu", "other"] },
+        "slots": { "type": "integer", "minimum": 1, "maximum": 32 },
+        "max_chained_units": { "type": "integer", "minimum": 1, "maximum": 16 },
+        "filament_diameter_mm": { "enum": [1.75, 2.85] },
+        "spool_diameter_mm": { "$ref": "common.schema.json#/$defs/range" },
+        "supported_material_classes": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]*$" }, "uniqueItems": true },
+        "rfid": { "type": "boolean" },
+        "humidity_sensor": { "type": "boolean" },
+        "heated_dry": { "type": "boolean", "description": "Can dry filament inside the unit" },
+        "needs_spool_adapter": { "type": "boolean" },
+        "external": { "type": "boolean", "description": "Separate unit (true) or built into the machine (false)" }
+      }
+    },
+    "labelPrinter": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "technology": { "enum": ["thermal_direct", "thermal_transfer", "inkjet", "laser", "other"] },
+        "print_width_mm": { "$ref": "#/$defs/mm" },
+        "resolution_dpi": { "type": "integer", "minimum": 72, "maximum": 1200 },
+        "label_width_mm": { "$ref": "common.schema.json#/$defs/range" },
+        "connectivity": { "type": "array", "items": { "enum": ["usb", "bluetooth", "wifi", "lan", "serial"] }, "uniqueItems": true },
+        "label_formats": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "cutter": { "type": "boolean" }
+      }
+    }
+  }
+}

@@ -3,11 +3,11 @@
 Brand-neutral, Git-hosted community database of maker **materials**, **machines** and environment-aware **profiles** (FDM and SLA/resin today; laser, plotter and CNC later). JSON Schema (Draft 2020-12) validated and compiled to static JSON for apps such as Stockroom. All catalogue data lives here; apps consume it and never feed it.
 
 ```
-schemas/   brand · machine · material · profile (+ common $defs), schema_version 2
-data/      brands/ machines/<brand>/ materials/<brand>/ profiles/      (file name = id)
+schemas/   brand · machine · material · accessory · profile (+ common $defs), schema_version 2
+data/      brands/ machines/<brand>/ materials/<brand>/ accessories/ profiles/      (file name = id)
 sources/   upstream registry, pinned SHAs (*.lock.json), brand/class aliases
 scripts/   build-dist.ts · sync-ofd.ts · sync-spoolmandb.ts · lib/
-dist/v1/   index.json (SHA-256) · all.json · fdm.json · sla.json · NOTICE.md   (generated, not committed)
+dist/v1/   index.json (SHA-256) · all.json · fdm.json · sla.json · color-index.json · NOTICE.md   (generated, not committed)
 ```
 
 ```sh
@@ -39,6 +39,15 @@ Data courtesy of the Open Filament Database and SpoolmanDB; see `LICENSES/` and 
 ## Profiles
 
 A profile links a `material_id` to **either** a specific `machine_id` **or** a `machine_match` capability filter (`tech_type`, `enclosure`, `heated_chamber`, `kinematics`, `min_build_volume_mm`), with optional `variant_id`, `environment` (ambient temperature, relative humidity, enclosure state, FEP type), `settings` and a `trust` tier. SLA settings are strict canonical units: `layer_height_um` as integer microns, lift/retract speeds in mm/s.
+
+## Accessories and colour index
+
+`accessory` records cover build plates, hotends, dryers, multi-material systems (AMS/CFS) and label printers. Each has a
+`category`, strict per-category `specs`, and links to machines by id (`compatible_machine_ids`, checked at build time) and/or a
+`compatible_match` capability filter. AMS/CFS units are separate records linked to machines, not part of the machine record.
+
+`color-index.json` is generated: one entry per distinct hex with the variants that use it and the closest other colours
+(CIEDE2000, up to 6 within ΔE 8). Multi-colour spools are not indexed.
 
 ## Contributing
 

@@ -1,13 +1,14 @@
 import { createHash } from "node:crypto";
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
+import { colorIndex } from "./lib/color.ts";
 import { KINDS, type Kind, loadValidators, readJson, root } from "./lib/schemas.ts";
 
 const validateOnly = process.argv.includes("--validate-only");
 const BUNDLE_VERSION = 2;
 
 const walk = (dir: string): string[] =>
-  readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+  !existsSync(dir) ? [] : readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walk(join(dir, e.name)) : e.name.endsWith(".json") ? [join(dir, e.name)] : [],
   );
 
@@ -24,7 +25,7 @@ const sources: Record<string, { name: string; url: string; license: string; noti
 
 const errors: string[] = [];
 const warnings: string[] = [];
-const items: Record<Kind, any[]> = { brands: [], machines: [], materials: [], profiles: [] };
+const items: Record<Kind, any[]> = { brands: [], machines: [], materials: [], accessories: [], profiles: [] };
 const fileOf = new Map<string, string>();
 
 for (const kind of KINDS) {
@@ -63,6 +64,15 @@ for (const m of items.materials) {
   for (const v of m.variants) {
     if (variantIds.has(v.id)) errors.push(`${f}: duplicate variant id "${v.id}" (variant ids are global)`);
     variantIds.add(v.id);
+  }
+}
+for (const a of items.accessories) {
+  const f = fileOf.get(`accessories:${a.id}`)!;
+  need(brandIds, a.brand_id, "brand_id", f);
+  for (const mid of a.compatible_machine_ids ?? []) {
+    need(machineIds, mid, "compatible_machine_ids entry", f);
+    const mc = machineById.get(mid);
+    if (mc && !a.tech_types.includes(mc.tech_type)) errors.push(`${f}: machine "${mid}" is ${mc.tech_type}, not in tech_types ${JSON.stringify(a.tech_types)}`);
   }
 }
 const matches = (mm: any, mc: any) =>
@@ -108,8 +118,9 @@ function slice(tech: string): Record<Kind, any[]> {
   const machineIdSet = new Set(machines.map((m) => m.id));
   const materialIdSet = new Set(materials.map((m) => m.id));
   const profiles = items.profiles.filter((p) => p.tech_type === tech && materialIdSet.has(p.material_id) && (!p.machine_id || machineIdSet.has(p.machine_id)));
-  const used = new Set([...machines, ...materials].map((x) => x.brand_id));
-  return { brands: byId(items.brands.filter((b) => used.has(b.id))), machines: byId(machines), materials: byId(materials), profiles: byId(profiles) };
+  const accessories = items.accessories.filter((a) => a.tech_types.includes(tech));
+  const used = new Set([...machines, ...materials, ...accessories].map((x) => x.brand_id));
+  return { brands: byId(items.brands.filter((b) => used.has(b.id))), machines: byId(machines), materials: byId(materials), accessories: byId(accessories), profiles: byId(profiles) };
 }
 
 // NOTICE.md: every source that contributed to a record, with its notice and (when it has one) its licence text.
@@ -134,6 +145,7 @@ const files: Record<string, { body: string; counts?: Record<string, number> }> =
   "all.json": { body: stable({ version: BUNDLE_VERSION, ...all }), counts: counts(all) },
   "fdm.json": { body: stable({ version: BUNDLE_VERSION, ...slice("fdm") }), counts: counts(slice("fdm")) },
   "sla.json": { body: stable({ version: BUNDLE_VERSION, ...slice("sla") }), counts: counts(slice("sla")) },
+  "color-index.json": { body: stable({ version: BUNDLE_VERSION, ...colorIndex(items.materials, items.brands) }) },
   "NOTICE.md": { body: notice + "\n" },
 };
 for (const [name, f] of Object.entries(files)) writeFileSync(join(out, name), f.body);
@@ -145,4 +157,4 @@ const index = {
   files: Object.fromEntries(Object.entries(files).sort().map(([name, f]) => [name, { path: name, sha256: sha256(f.body), bytes: Buffer.byteLength(f.body), ...(f.counts ? { counts: f.counts } : {}) }])),
 };
 writeFileSync(join(out, "index.json"), stable(index));
-console.log(`wrote dist/v1/{index,fdm,sla,all}.json and NOTICE.md`);
+console.log(`wrote dist/v1/{index,fdm,sla,all,color-index}.json and NOTICE.md`);

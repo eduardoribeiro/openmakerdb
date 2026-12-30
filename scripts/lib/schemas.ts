@@ -5,9 +5,9 @@ import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 
 export const root = join(dirname(fileURLToPath(import.meta.url)), "../..");
-export const KINDS = ["brands", "machines", "materials", "profiles"] as const;
+export const KINDS = ["brands", "machines", "materials", "accessories", "profiles"] as const;
 export type Kind = (typeof KINDS)[number];
-const SCHEMA_FOR: Record<Kind, string> = { brands: "brand", machines: "machine", materials: "material", profiles: "profile" };
+const SCHEMA_FOR: Record<Kind, string> = { brands: "brand", machines: "machine", materials: "material", accessories: "accessory", profiles: "profile" };
 
 export const readJson = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 

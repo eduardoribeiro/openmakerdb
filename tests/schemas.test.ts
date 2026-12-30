@@ -101,3 +101,24 @@ test("locked_fields must be JSON pointers", () => {
   ok("materials", { ...clone(fdmMaterial), locked_fields: ["/specs/density_g_cm3"] });
   bad("materials", { ...clone(fdmMaterial), locked_fields: ["specs.density"] }, "pattern");
 });
+
+// ---- accessories ----
+const plate = { schema_version: 2, id: "acme-pei-plate", name: "Textured PEI plate", brand_id: "acme", category: "build_plate", tech_types: ["fdm"],
+  compatible_machine_ids: ["acme-x1"], specs: { surface: "pei_textured", width_mm: 235, depth_mm: 235, double_sided: true, max_temp_c: 110 }, provenance: prov };
+const cfs = { schema_version: 2, id: "acme-feeder-4", name: "Feeder 4", brand_id: "acme", category: "multi_material_system", tech_types: ["fdm"],
+  compatible_machine_ids: ["acme-x1"], compatible_match: { enclosure: ["full"] }, specs: { system_type: "cfs", slots: 4, external: true, rfid: true, spool_diameter_mm: { max: 200 } }, provenance: prov };
+
+test("accessories validate per category", () => {
+  ok("accessories", plate); ok("accessories", cfs);
+  ok("accessories", { ...clone(plate), id: "acme-hotend", category: "hotend", specs: { nozzle_diameters_mm: [0.4, 0.6], nozzle_material: "hardened_steel", max_temp_c: 350, quick_swap: true } });
+  ok("accessories", { ...clone(plate), id: "acme-dryer", category: "dryer", specs: { max_temp_c: 70, spool_capacity: 2, feed_through: true } });
+  ok("accessories", { ...clone(plate), id: "acme-labels", category: "label_printer", specs: { technology: "thermal_direct", print_width_mm: 48, resolution_dpi: 203, connectivity: ["usb", "bluetooth"] } });
+});
+
+test("accessory specs are strict and category-specific", () => {
+  bad("accessories", { ...clone(plate), specs: { surface: "pei_textured", slots: 4 } }, "additionalProperties");
+  bad("accessories", { ...clone(plate), category: "hotend" }, "additionalProperties");   // build-plate spec on a hotend
+  bad("accessories", { ...clone(cfs), specs: { slots: 4 } }, "system_type");
+  bad("accessories", { ...clone(cfs), tech_types: [] }, "minItems");
+  bad("accessories", { ...clone(plate), category: "toaster" }, "enum");
+});
