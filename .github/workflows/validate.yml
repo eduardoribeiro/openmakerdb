@@ -1,5 +1,8 @@
 name: validate
-on: [pull_request, push]
+on:
+  pull_request:
+  push:
+    branches: [main]
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -9,3 +12,16 @@ jobs:
         with: { node-version: 22 }
       - run: npm install
       - run: npm run build
+      # Publish dist/v1 so apps (e.g. Stockroom) can fetch https://<owner>.github.io/openmakerdb/v1/index.json
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+  deploy:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.deployment.outputs.page_url }}" }
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

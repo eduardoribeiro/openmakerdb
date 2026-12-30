@@ -23,3 +23,9 @@ A profile links a `material_id` to **either** a specific `machine_id` **or** a `
 Add a JSON file under `data/<kind>/<id>.json`; `id` must equal the file name. Materials need a `provenance` block (`source`, `upstream_id`, `license`, `last_synced`). CI runs `npm run build` on every PR. Seed entries are marked `source: "seed"` and their numbers are unverified starting points.
 
 Data and schemas: CC0-1.0.
+
+## Publishing
+
+CI publishes `dist/` to GitHub Pages on every push to `main`, so apps can fetch
+`https://<owner>.github.io/openmakerdb/v1/index.json`, read the SHA-256 listed there for `fdm.json`, and verify the download.
+(One-time setup: repository Settings → Pages → Source: GitHub Actions.)
