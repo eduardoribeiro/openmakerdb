@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "creality-ender-3-v4",
+  "name": "Ender-3 V4",
+  "brand_id": "creality",
+  "tech_type": "fdm",
+  "kinematics": "bed-slinger",
+  "enclosure": "none",
+  "heated_chamber": {
+    "active": false
+  },
+  "build_volume_mm": {
+    "x": 220,
+    "y": 220,
+    "z": 235
+  },
+  "limits": {
+    "max_nozzle_temp_c": 300,
+    "max_bed_temp_c": 100,
+    "max_speed_mm_s": 500,
+    "nozzle_diameters_mm": [
+      0.4
+    ],
+    "max_accel_mm_s2": 12000
+  },
+  "multi_material": {
+    "units": [
+      {
+        "type": "cfs",
+        "name": "Creality Filament System",
+        "slots": 4,
+        "max_units": 4
+      }
+    ]
+  },
+  "url": "https://www.creality.com/br/products/ender-3-v4"
+}

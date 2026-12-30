@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "creality-k2",
+  "name": "K2",
+  "brand_id": "creality",
+  "tech_type": "fdm",
+  "kinematics": "corexy",
+  "enclosure": "full",
+  "heated_chamber": {
+    "active": false
+  },
+  "build_volume_mm": {
+    "x": 260,
+    "y": 260,
+    "z": 260
+  },
+  "limits": {
+    "max_nozzle_temp_c": 300,
+    "max_bed_temp_c": 100,
+    "max_speed_mm_s": 600,
+    "max_accel_mm_s2": 20000
+  },
+  "multi_material": {
+    "units": [
+      {
+        "type": "cfs",
+        "name": "Creality Filament System",
+        "slots": 4,
+        "max_units": 4,
+        "supports_rfid": false
+      }
+    ]
+  },
+  "url": "https://www.creality.com/products/k2-series-3d-printer"
+}

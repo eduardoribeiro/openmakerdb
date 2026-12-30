@@ -11,7 +11,10 @@
     "name": { "type": "string", "minLength": 1 },
     "brand_id": { "$ref": "common.schema.json#/$defs/id" },
     "tech_type": { "$ref": "common.schema.json#/$defs/techType" },
-    "kinematics": { "enum": ["cartesian", "corexy", "corexz", "delta", "belt", "scara", "gantry", "bed-slinger", "other"] },
+    "kinematics": {
+      "description": "Motion system. bed-slinger: head moves X+Z, bed moves Y (often called 'cartesian'). corexy: head moves X+Y on fixed motors, bed moves Z. corexz: CoreXZ belt layout, bed moves Y. hybrid-cartesian: head moves X+Y on independent motors, bed moves Z. delta: three towers, stationary bed. polar: rotating bed plus radius and Z.",
+      "enum": ["bed-slinger", "cartesian", "corexy", "corexz", "hybrid-cartesian", "delta", "polar", "belt", "scara", "gantry", "other"]
+    },
     "enclosure": { "enum": ["none", "partial", "full"] },
     "heated_chamber": {
       "type": "object",
@@ -39,6 +42,7 @@
         "max_nozzle_temp_c": { "type": "number" },
         "max_bed_temp_c": { "type": "number" },
         "max_speed_mm_s": { "type": "number" },
+        "max_accel_mm_s2": { "type": "number", "exclusiveMinimum": 0 },
         "nozzle_diameters_mm": { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0 } }
       }
     },
